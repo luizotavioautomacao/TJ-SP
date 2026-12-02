@@ -17,6 +17,8 @@ planos/
   regra-pareto.md               Plano 80/20 focado nos temas que mais caem (~4h45/dia)
   temas-alta-probabilidade.md   Revisão de véspera para a semana da prova (08–14/03)
 Makefile                        Submódulo recursos/: make recursos (baixar) · make atualizar · make status
+index.html                      Landing page da GoTech.Education (hero.gotech.education); CTAs levam a front-end/ e links antigos com ?s= ou ?doc= são redirecionados para lá
+assets/gotech/                  Cópia estática do visual de gotech.education (CSS compilado, logo, lâmpada, foguete, selos ODS 4/8/10, textura subtle-pattern) usada pela landing
 front-end/
   index.html                    Site: uma seção por pasta de markdown/ (veja front-end/README.md)
   markdown/
