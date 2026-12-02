@@ -509,6 +509,10 @@
   .hj-fase.meta{border-color:rgba(241,125,106,.6);background:rgba(241,125,106,.1)}
   .hj-fase.meta small{color:#F17D6A}
   .hj-seta{align-self:center;color:rgba(255,255,255,.5);font-size:1.4rem}
+  .hj-fase.especial{border-style:dashed;border-color:rgba(251,191,36,.7);background:rgba(251,191,36,.08)}
+  .hj-fase.especial small{color:#fbbf24}
+  .hj-fase .req{display:block;margin-top:.55rem;font-style:normal;font-weight:700;font-size:.74rem;line-height:1.3;color:#22d3ee}
+  @media (max-width:1199px){.hj-seta{display:none}.hj-fases{display:grid;grid-template-columns:repeat(2,1fr)}}  /* 4 cartões: grade 2x2, sem setas soltas */
   .hj-btns{display:flex;gap:.75rem;flex-wrap:wrap;margin-top:2rem}
   .hj-btn{display:inline-flex;align-items:center;gap:.5rem;font-weight:700;border-radius:10px;padding:.85rem 1.4rem;text-decoration:none;transition:transform .15s,box-shadow .15s}
   .hj-btn:hover{transform:translateY(-2px)}
@@ -559,19 +563,24 @@
   .hj-gauge-rotulo{color:#64748b;font-size:.8rem}
   .hj-fonte{color:#94a3b8;font-size:.75rem;margin-top:1.4rem}
   .hj-fonte a{color:#64748b}
-  .hj-trilha{display:grid;grid-template-columns:repeat(3,1fr);gap:1.25rem;margin-top:2.2rem}
+  .hj-trilha{display:grid;grid-template-columns:repeat(4,1fr);gap:1.25rem;margin-top:2.2rem}
   .hj-etapa{background:#fff;border:1px solid #e2e8f0;border-radius:18px;padding:1.6rem;position:relative}
   .hj-etapa .tag{font-size:.7rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:#074ece}
   .hj-etapa h4{color:#081E39;font-weight:800;font-size:1.15rem;margin:.4rem 0}
   .hj-etapa .sal{font-family:'Russo One',sans-serif;color:#081E39;font-size:1.5rem}
   .hj-etapa p{color:#64748b;font-size:.9rem;margin:.4rem 0 0}
-  .hj-etapa.f1{border-top:5px solid #22d3ee}.hj-etapa.f2{border-top:5px solid #074ece}.hj-etapa.f3{border-top:5px solid #F17D6A}
+  .hj-etapa.f1{border-top:5px solid #22d3ee}.hj-etapa.f2{border-top:5px solid #074ece}.hj-etapa.f3{border-top:5px solid #F17D6A}.hj-etapa.f4{border-top:5px solid #f59e0b}
+  .hj-etapa .req{display:inline-block;margin-top:.7rem;font-size:.76rem;font-weight:700;line-height:1.35;color:#074ece;background:rgba(7,78,206,.08);border-radius:8px;padding:.35rem .6rem}
+  .hj-etapa.f3 .req{color:#b8412f;background:rgba(241,125,106,.14)}
+  .hj-etapa.f4 .req{color:#92400e;background:rgba(245,158,11,.16)}
   .hj-etapa .barra{height:8px;border-radius:99px;background:#e2e8f0;margin-top:1rem;overflow:hidden}
   .hj-etapa .barra i{display:block;height:100%;border-radius:99px}
   .intro-text{font-family:inherit!important}
   .intro-text h3,.intro-text h4{font-family:'Russo One',sans-serif}
-  @media (max-width:991px){.hj-gauges{grid-template-columns:repeat(2,1fr)}.hj-trilha{grid-template-columns:1fr}}
-  @media (max-width:575px){.hj-linha{grid-template-columns:repeat(2,1fr)}.hj-seta{display:none}.hj-hero{padding:3.5rem 0 3rem}.hj-edital{padding:1.4rem}.hj-contagem{font-size:2.4rem}}
+  @media (max-width:1199px){.hj-trilha{grid-template-columns:repeat(2,1fr)}}
+  @media (max-width:991px){.hj-gauges{grid-template-columns:repeat(2,1fr)}}
+  @media (max-width:767px){.hj-trilha{grid-template-columns:1fr}}
+  @media (max-width:575px){.hj-linha{grid-template-columns:repeat(2,1fr)}.hj-seta{display:none}.hj-fases{grid-template-columns:1fr}.hj-hero{padding:3.5rem 0 3rem}.hj-edital{padding:1.4rem}.hj-contagem{font-size:2.4rem}}
 </style>
 <style>
   /* Fundos em ciclo A -> B -> C */
@@ -859,6 +868,11 @@
   .hj-hero.bg-a .hj-fase span{color:#64748b}
   .hj-hero.bg-a .hj-fase.meta{border-color:#F17D6A;background:#fff7f5}
   .hj-hero.bg-a .hj-fase.meta small{color:#e05c47}
+  .hj-hero.bg-a .hj-fase.especial{border-color:#d97706;background:#fffbeb}
+  .hj-hero.bg-a .hj-fase.especial small{color:#b45309}
+  .hj-hero.bg-a .hj-fase .req{color:#074ece}
+  .hj-hero.bg-a .hj-fase.meta .req{color:#b8412f}
+  .hj-hero.bg-a .hj-fase.especial .req{color:#b45309}
   .hj-hero.bg-a .hj-seta{color:#94a3b8}
   .hj-hero.bg-a .hj-btn.sec{color:#081E39;border-color:#081E39;background:#fff}
   /* Edital sobre o gradiente B: card em vidro */
@@ -939,6 +953,8 @@
   .link-front:hover{color:#F17D6A}
   .bg-b .link-front{color:#fff}
   .bg-b .link-front:hover{color:#F17D6A}
+  .bg-b .hj-etapa .link-front{color:#074ece}  /* os cartões da trilha são brancos mesmo dentro do fundo azul */
+  .bg-b .hj-etapa .link-front:hover{color:#F17D6A}
 </style>
 <section class="hj-hero bg-a" data-bg="A" id="home">
   <div id="particles-hj"></div>
@@ -968,7 +984,9 @@
       <div class="hj-seta">→</div>
       <div class="hj-fase"><small>Durante</small><strong>Tecnologia e IA</strong><span>Matéria de prova e base da Fase 2</span></div>
       <div class="hj-seta">→</div>
-      <div class="hj-fase meta"><small>Fase 2 · a meta</small><strong>Concurso de TI</strong><span>Salários na casa dos R$ 16 mil</span></div>
+      <div class="hj-fase meta"><small>Fase 2 · a meta</small><strong>Concurso de TI</strong><span> <a href="https://www.vunesp.com.br/TRFT2601" class="link-front" target="_blank" rel="noopener">TRF3 </a>· R$ 16 mil </span><em class="req">Curso superior · tecnólogo ou graduação</em></div>
+      <div class="hj-seta">→</div>
+      <div class="hj-fase especial"><small>Fase 3 · etapa especial</small><strong>Concurso de nível superior</strong><span><a href="https://www.cebraspe.org.br/concursos/cd_26_analista" class="link-front" target="_blank" rel="noopener">Câmara dos Deputados</a> · R$ 32 mil</span><em class="req">Graduação na área do cargo</em></div>
     </div>
     <div class="hj-btns">
       <a class="hj-btn prim" href="front-end/">Começar pelo TJ-SP <i class="fas fa-arrow-right"></i></a>
@@ -1120,12 +1138,21 @@
         <span class="tag">Etapa 3 · Fase 2</span>
         <h4>Concurso de tecnologia</h4>
         <div class="sal">≈ R$ 16 mil</div>
-        <p>Analista e auditor de TI no serviço público: dados, sistemas, segurança e IA.</p>
+        <p>Analista e auditor de TI no serviço público: dados, sistemas, segurança e IA. Veja um <a href="https://www.vunesp.com.br/TRFT2601" class="link-front" target="_blank" rel="noopener">edital</a>.</p>
+        <div class="req">Curso superior: tecnólogo (2 a 3 anos) ou graduação, conforme o edital</div>
         <div class="barra"><i style="width:100%;background:#F17D6A"></i></div>
+      </div>
+      <div class="hj-etapa f4">
+        <span class="tag">Etapa 4 · Fase 3 · especial</span>
+        <h4>Concurso de nível superior</h4>
+        <div class="sal">≈ R$ 32 mil</div>
+        <p>Para quem já tem graduação. <a href="https://www.cebraspe.org.br/concursos/cd_26_analista" class="link-front" target="_blank" rel="noopener">Analista Legislativo da Câmara dos Deputados</a> (edital 2026, encerradas em 17/11/2026).</p>
+        <div class="req">Graduação na área do cargo</div>
+        <div class="barra"><i style="width:100%;background:#f59e0b"></i></div>
       </div>
     </div>
     <p class="hj-fonte text-center">Salários de TI variam por órgão e por edital. Analista de TI na esfera pública costuma começar entre R$ 8 mil e R$ 16 mil, e auditorias de TI chegam a
-      <a href="https://www.oliberal.com/concurso/area-de-tecnologia-reune-concursos-no-brasil-com-remuneracao-de-ate-r-19-7-mil-1.1142558" target="_blank" rel="noopener">R$ 19,7 mil</a>.</p>
+      <a href="https://www.oliberal.com/concurso/area-de-tecnologia-reune-concursos-no-brasil-com-remuneracao-de-ate-r-19-7-mil-1.1142558" target="_blank" rel="noopener">R$ 19,7 mil</a>. Na etapa especial, o Analista Legislativo da Câmara dos Deputados tem remuneração inicial de R$ 32.070,88 e exige graduação na área do cargo (<a href="https://www.cebraspe.org.br/camara-dos-deputados-divulga-concurso-publico-para-analista-legislativo/" target="_blank" rel="noopener">Cebraspe</a>, <a href="https://www.opovo.com.br/noticias/economia/2026/10/03/camara-abre-concurso-com-184-vagas-e-salario-de-rs-32-mil.html" target="_blank" rel="noopener">O Povo</a>). Cargo de analista é de nível superior: o tecnólogo (graduação de 2 a 3 anos) costuma valer quando o edital pede “curso superior” ou “graduação”, mas não quando exige bacharelado ou licenciatura (<a href="https://www.estrategiaconcursos.com.br/blog/requisitos-para-concursos-de-ti/amp/" target="_blank" rel="noopener">Estratégia Concursos</a>).</p>
     <div class="text-center mt-4">
       <a class="hj-btn claro" href="front-end/">Começar a Etapa 1 com o TJ-SP <i class="fas fa-arrow-right"></i></a>
     </div>
@@ -1970,8 +1997,8 @@
     <div class="line"></div>
   </div>
 <!-- Time (shared/team do /hero de gotech.education), no mesmo fundo, antes da lâmpada -->
-<section id="team" class="team-section two-members">
-  <h2 class="fw-bold mt-2 mb-1 text-center ods-title" style="color:#081E39;font-size:1.6rem;">Mentores</h2>
+<section id="team" class="team-section one-member">
+  <h2 class="fw-bold mt-2 mb-1 text-center ods-title" style="color:#081E39;font-size:1.6rem;">Founder</h2>
   <p style="color:#64748b;font-size:0.95rem;">Quem está por trás da Jornada do Herói, do primeiro concurso à carreira em tecnologia.</p>
   <div class="team-container">
       <div class="team-member" style="background: #FFF;">
@@ -1980,14 +2007,6 @@
             <h3 >Luiz Oliveira</h3>
             <h6></h6>
             <p>Engenheiro de Controle e Automação - Experiência em transformar ideias em produtos escaláveis e apaixonado por tecnologias, dados e educação.</p>
-        </a>
-      </div>
-      <div class="team-member" style="background: #FFF;">
-        <a href="https://gotech.education/mentor/fernando" rel="noopener noreferrer">
-          <img alt="Fernando Oliveira" src="front-end/assets/gotech/fernando.jpg" />
-            <h3 >Fernando Oliveira</h3>
-            <h6></h6>
-            <p>Mentor, Coach, Palestrante e Especialista do Comportamento Humano - Apaixonado em motivar pessoas para alavancar os resultados que elas desejam.</p>
         </a>
       </div>
   </div>
@@ -2006,10 +2025,10 @@
   .team-member h3{margin:8px 0 4px 0;font-size:1.1em}
   .team-member h4{margin:0;font-weight:bold;color:#555}
   .team-member p{font-size:.9em;color:#666}
-  .team-section.two-members .team-container{justify-content:center;gap:60px;column-gap:150px}
-  .team-section.two-members .team-member{width:280px;max-width:320px}
+  .team-section.one-member .team-container{justify-content:center;gap:60px;column-gap:150px}
+  .team-section.one-member .team-member{width:280px;max-width:320px}
 </style>
-<div id="chama" class="text-center bg-a" data-bg="A" style="padding: calc(3rem - 30px) 1rem 1rem 1rem; margin-top: 80px; width: 100%;">
+<div id="chama" class="text-center bg-a" data-bg="A" style="padding: calc(3rem - 30px) 1rem 1rem 1rem; margin-top: 50px; width: 100%;">
   <!-- Lâmpada -->
   <div style="position: relative; width: 200px; height: 200px; margin: 0 auto;">
     <img id="lampadaImg" class="d-block img-fluid" alt="SoftSkills" style="object-fit: cover; width: 100%; height: 100%; opacity: 1; transition: opacity 0.1s linear;" src="front-end/assets/gotech/lampada.png" />
