@@ -18,13 +18,15 @@ planos/
   temas-alta-probabilidade.md   Revisão de véspera para a semana da prova (08–14/03)
 Makefile                        Submódulo recursos/: make recursos (baixar) · make atualizar · make status
 front-end/
-  index.html                    Site: simulados, provas oficiais e leitura do edital (?doc=edital)
+  index.html                    Site: uma seção por pasta de markdown/ (veja front-end/README.md)
   markdown/
-    edital-2026.md              Edital 02/2026 em Markdown (gerado: make -C tools edital)
-    simulado1.md                48 questões originais no estilo Vunesp, com gabarito comentado
-    simulado2.md                Simulado 2: uma questão nova por questão do simulado 1
-    TJ-SP-<ano>.md              Provas oficiais 2017, 2018, 2021, 2023, 2024 (e reaplicação) e 2025 com gabarito (geradas)
-    img/TJ-SP-<ano>/            Figuras recortadas das provas oficiais
+    index.json                  Lista dos .md mostrados no site (gerada: make -C tools indice)
+    edital/edital-2026.md       Edital 02/2026 em Markdown (gerado: make -C tools edital)
+    provas/TJ-SP-<ano>.md       Provas oficiais 2017, 2018, 2021, 2023, 2024 (e reaplicação) e 2025 com gabarito (geradas)
+    provas/img/TJ-SP-<ano>/     Figuras recortadas das provas oficiais
+    simulados/simulado1.md      48 questões originais no estilo Vunesp, com gabarito comentado
+    simulados/simulado2.md      Simulado 2: uma questão nova por questão do simulado 1
+    flash-cards/                Tabelas de revisão de lei seca
 recursos/                       Submódulo git (repositório privado recursos-TJ-SP)
   edital/                       PDF do edital (+ cópia do edital-2026.md)
   material/                     Materiais de estudo em PDF
@@ -78,6 +80,6 @@ As questões foram elaboradas no estilo Vunesp e **não são cópias de provas r
 Os simulados podem ser feitos direto no navegador, com correção automática:
 **https://luizotavioautomacao.github.io/TJ-SP/**
 
-As respostas ficam salvas no navegador de cada aluno. **Conferir** mostra a nota por matéria e o gabarito comentado; **Zerar** apaga tudo para recomeçar. A página (`front-end/index.html`) lê os arquivos de `front-end/markdown/`, então qualquer edição neles aparece no site. Para incluir um simulado novo, adicione o `.md` em `front-end/markdown/` e uma linha na lista `SIMULADOS` do `front-end/index.html`.
+As respostas ficam salvas no navegador de cada aluno. **Conferir** mostra a nota por matéria e o gabarito comentado; **Zerar** apaga as respostas daquele simulado para recomeçar. A página (`front-end/index.html`) lê os arquivos de `front-end/markdown/`, então qualquer edição neles aparece no site. Cada pasta é uma seção (`edital/`, `provas/`, `simulados/`, `flash-cards/`), e o que ficar solto na raiz de `markdown/` aparece em "Outros". Para incluir um arquivo novo, coloque o `.md` na pasta e rode `make -C tools indice` (o deploy também gera a lista). Detalhes em `front-end/README.md`.
 
 As provas oficiais são geradas a partir dos PDFs com `make -C tools provas` (ou `prova-2017`, `prova-2018`, `prova-2021`, `prova-2023`, `prova-2024`, `prova-2024-reaplicacao`, `prova-2025`).

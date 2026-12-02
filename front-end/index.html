@@ -61,6 +61,21 @@ hr { display: none; }
 
 /* Lista de simulados */
 .list { display: grid; gap: 12px; margin-top: 24px; }
+/* Seções da página inicial como "expander" (estilo st.expander do Streamlit) */
+.exp { margin-top: 16px; border: 1px solid var(--border); border-radius: 10px; background: var(--surface); }
+.exp:first-of-type { margin-top: 32px; }
+.exp > summary { display: flex; align-items: center; gap: 10px; padding: 14px 18px; cursor: pointer; list-style: none;
+  font: 600 1.1rem/1.3 "Source Serif 4", Georgia, serif; border-radius: 10px; user-select: none; }
+.exp > summary::-webkit-details-marker { display: none; }
+.exp > summary:hover { color: var(--accent); }
+.exp > summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.exp .exp-qtd { font: 500 .78rem/1 Inter, system-ui, sans-serif; color: var(--muted); background: var(--surface-2); border-radius: 99px; padding: 4px 9px; }
+.exp .exp-seta { margin-left: auto; width: 18px; height: 18px; flex: none; color: var(--muted); transition: transform .2s; }
+.exp[open] .exp-seta { transform: rotate(180deg); }
+.exp[open] > summary { border-bottom: 1px solid var(--border); border-radius: 10px 10px 0 0; }
+.exp > .list { margin: 0; padding: 16px; }
+.exp .card-link { box-shadow: none; }
+@media (prefers-reduced-motion: reduce) { .exp .exp-seta { transition: none; } }
 .card-link { display: block; padding: 18px 20px; background: var(--surface); border: 1px solid var(--border); border-radius: 12px; text-decoration: none; color: var(--text); box-shadow: var(--shadow); transition: border-color .15s; }
 .card-link:hover { border-color: var(--accent); }
 .card-link strong { display: block; font-size: 1.05rem; }
@@ -123,6 +138,12 @@ hr { display: none; }
 .doc table { border-collapse: collapse; width: 100%; font-size: .88rem; }
 .doc th, .doc td { border-bottom: 1px solid var(--border); padding: 7px 10px; text-align: left; vertical-align: top; }
 .doc th { background: var(--surface-2); font-weight: 600; }
+/* Tabelas largas: saem da coluna de leitura e usam a largura da janela (ver alargaTabelas) */
+.doc .table-wrap.larga { position: relative; }
+/* Se nem assim couberem (celular): altura limitada para a barra horizontal ficar visível, cabeçalho fixo */
+.doc .table-wrap.rola { max-height: 80vh; overflow: auto; }
+.doc .table-wrap.rola thead th { position: sticky; top: 0; z-index: 1; box-shadow: 0 1px 0 var(--border); }
+.doc .dica-rola { font-size: .8rem; color: var(--muted); margin: 12px 0 -8px; }
 .doc tr:last-child td { border-bottom: 0; }
 .toc { background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 14px 18px; margin: 20px 0 8px; box-shadow: var(--shadow); }
 .toc summary { cursor: pointer; font-weight: 600; }
@@ -151,6 +172,25 @@ h2.section { scroll-margin-top: 16px; }
 .md { font-size: .9rem; color: var(--muted); margin-top: 48px; }
 .err { color: var(--bad); }
 @media (max-width: 480px) { h1 { font-size: 1.55rem; } .btn { padding: 9px 12px; } .q { padding: 16px; } }
+/* Impressão (Ctrl+P / PDF): desfaz o alargamento de tela (estilos inline de alargaTabelas), sem rolagem nem cortes.
+   Documentos com tabela larga ganham A4 em paisagem (regra @page injetada por alargaTabelas). */
+@media print {
+  @page { margin: 12mm; }
+  html, body { background: #fff !important; }
+  main { max-width: none; padding: 0; }
+  .back, .topo, .chips, .toc, .dica-rola, #bar { display: none !important; }
+  .doc { font-size: 10.5pt; color: #000; overflow-wrap: break-word; }
+  .doc .table-wrap { width: auto !important; margin: 8px 0 12px !important; max-height: none !important; overflow: visible !important;
+    border: 0; border-radius: 0; background: none; }
+  .doc table { font-size: 7.5pt; }
+  .doc th, .doc td { padding: 3px 5px; border: 1px solid #bbb; overflow-wrap: break-word; hyphens: auto; }
+  .doc td:first-child { white-space: nowrap; }
+  .doc thead { display: table-header-group; }
+  .doc thead th { position: static !important; box-shadow: none; background: #eee; }
+  .doc tr { break-inside: avoid; }
+  .doc h2, .doc h3, .doc h4 { break-after: avoid; }
+  .doc a { color: inherit; text-decoration: none; }
+}
 </style>
 </head>
 <body>
@@ -166,24 +206,61 @@ h2.section { scroll-margin-top: 16px; }
   </div>
 </div>
 <script>
-// Simulados disponíveis. Para incluir um novo, adicione o arquivo em markdown/ e uma linha aqui.
-const SIMULADOS = [
-  { id: 'tjsp2025', file: 'markdown/TJ-SP-2025.md', desc: 'Prova oficial de 07/12/2025 · 70 questões', oficial: true },
-  { id: 'tjsp2024', file: 'markdown/TJ-SP-2024.md', desc: 'Prova oficial de 08/09/2024 · 100 questões', oficial: true },
-  { id: 'tjsp2024r', file: 'markdown/TJ-SP-2024-reaplicacao.md', desc: 'Reaplicação de 24/11/2024 (Comarca da Capital) · 100 questões', oficial: true },
-  { id: 'tjsp2023', file: 'markdown/TJ-SP-2023.md', desc: 'Prova oficial de 28/05/2023 · 100 questões', oficial: true },
-  { id: 'tjsp2021', file: 'markdown/TJ-SP-2021.md', desc: 'Prova oficial de 31/10/2021 · 100 questões', oficial: true },
-  { id: 'tjsp2018', file: 'markdown/TJ-SP-2018.md', desc: 'Prova oficial de 25/03/2018 (Interior) · 100 questões', oficial: true },
-  { id: 'tjsp2017', file: 'markdown/TJ-SP-2017.md', desc: 'Prova oficial de 02/07/2017 · 100 questões', oficial: true },
-  { id: 'simulado1', file: 'markdown/simulado1.md', desc: '48 questões + 8 extras de negação com quantificadores' },
-  { id: 'simulado2', file: 'markdown/simulado2.md', desc: 'Uma questão nova para cada questão do Simulado 1' },
+// O conteúdo vem de markdown/index.json (gerado por: make -C tools indice).
+// Cada subpasta de markdown/ é uma seção. Pastas listadas aqui têm título, ordem e tipo próprios;
+// uma pasta nova vira seção sozinha, e os arquivos soltos na raiz de markdown/ caem em "Outros".
+// tipo: 'simulado' (questões com gabarito), 'doc' (leitura) ou 'auto' (decide pelas questões do arquivo).
+const SECOES = [
+  { pasta: 'edital', titulo: 'Edital', tipo: 'doc' },
+  { pasta: 'provas', titulo: 'Provas anteriores (oficiais)', tipo: 'simulado', ordem: 'desc' },
+  { pasta: 'simulados', titulo: 'Simulados autorais (estilo Vunesp, não são provas reais)', tipo: 'simulado' },
+  { pasta: 'flash-cards', titulo: 'Flash cards', tipo: 'doc' },
 ];
+const OUTROS = { pasta: '', titulo: 'Outros', tipo: 'auto' };
 
-// Documentos de consulta (lidos como Markdown, sem questões)
-const DOCUMENTOS = [
-  { id: 'edital', file: 'markdown/edital-2026.md', titulo: 'Edital de Abertura n.º 02/2026',
+// Opcional, por arquivo: id (mantém links ?s=... antigos e as respostas salvas), título e descrição.
+// Uma pasta também pode trazer essa configuração num secao.json próprio (ver .github/scripts/indice_markdown.py).
+// Sem entrada aqui, o id é o caminho sem .md, o título é o "# " do arquivo e a descrição é o nº de questões.
+const EXTRA = {
+  'edital/edital-2026.md': { id: 'edital', titulo: 'Edital de Abertura n.º 02/2026',
     desc: 'Texto integral: inscrições, provas, critérios de aprovação, conteúdo programático (Anexo VIII) e cronogramas' },
-];
+  'provas/TJ-SP-2025.md': { id: 'tjsp2025', desc: 'Prova oficial de 07/12/2025 · 70 questões' },
+  'provas/TJ-SP-2024.md': { id: 'tjsp2024', desc: 'Prova oficial de 08/09/2024 · 100 questões' },
+  'provas/TJ-SP-2024-reaplicacao.md': { id: 'tjsp2024r', desc: 'Reaplicação de 24/11/2024 (Comarca da Capital) · 100 questões' },
+  'provas/TJ-SP-2023.md': { id: 'tjsp2023', desc: 'Prova oficial de 28/05/2023 · 100 questões' },
+  'provas/TJ-SP-2021.md': { id: 'tjsp2021', desc: 'Prova oficial de 31/10/2021 · 100 questões' },
+  'provas/TJ-SP-2018.md': { id: 'tjsp2018', desc: 'Prova oficial de 25/03/2018 (Interior) · 100 questões' },
+  'provas/TJ-SP-2017.md': { id: 'tjsp2017', desc: 'Prova oficial de 02/07/2017 · 100 questões' },
+  'simulados/simulado1.md': { id: 'simulado1', desc: '48 questões + 8 extras de negação com quantificadores' },
+  'simulados/simulado2.md': { id: 'simulado2', desc: 'Uma questão nova para cada questão do Simulado 1' },
+  'flash-cards/direito-penal.md': { titulo: 'Direito Penal', desc: 'Tabela de revisão dos crimes do edital (CP, arts. 293 a 359)' },
+};
+
+const titulo = p => p.replace(/[-_]+/g, ' ').replace(/^./, c => c.toUpperCase());
+const ano = a => +(a.match(/\d{4}/) || [0])[0];
+
+// Monta as seções a partir do índice: as de SECOES, depois as pastas com secao.json,
+// depois pastas novas, por último "Outros". O índice antigo era uma lista simples.
+function montar(indice) {
+  const arquivos = Array.isArray(indice) ? indice : indice.arquivos;
+  const cfgPasta = Array.isArray(indice) ? {} : (indice.secoes || {});
+  const itens = arquivos.map(e => {
+    const x = EXTRA[e.arquivo] || cfgPasta[e.pasta]?.arquivos?.[e.arquivo.slice(e.pasta.length + 1)] || {};
+    return { ...e, file: 'markdown/' + e.arquivo, id: x.id || e.arquivo.replace(/\.md$/i, ''),
+             titulo: x.titulo || e.titulo, desc: x.desc ?? (e.questoes ? `${e.questoes} questões` : '') };
+  });
+  const configuradas = Object.entries(cfgPasta).filter(([p]) => !SECOES.some(s => s.pasta === p))
+    .map(([p, c]) => ({ pasta: p, titulo: c.titulo || titulo(p), tipo: c.tipo || 'auto', ordem: c.ordem }));
+  const novas = [...new Set(itens.map(i => i.pasta))].filter(p => p && !SECOES.some(s => s.pasta === p) && !cfgPasta[p])
+    .sort().map(p => ({ pasta: p, titulo: titulo(p), tipo: 'auto' }));
+  const secoes = [...SECOES, ...configuradas, ...novas, OUTROS].map(sec => {
+    const lista = itens.filter(i => i.pasta === sec.pasta);
+    if (sec.ordem === 'desc') lista.sort((a, b) => ano(b.arquivo) - ano(a.arquivo) || (a.id.length - b.id.length) || a.id.localeCompare(b.id));
+    lista.forEach(i => { i.tipo = sec.tipo === 'auto' ? (i.questoes ? 'simulado' : 'doc') : sec.tipo; });
+    return { ...sec, itens: lista };
+  }).filter(sec => sec.itens.length);
+  return { secoes, itens };
+}
 
 const app = document.getElementById('app');
 const md = s => marked.parse(s);
@@ -237,33 +314,40 @@ function parse(text) {
   return { title, intro: intro.join('\n'), segs, answers, footer };
 }
 
-function renderList() {
+function renderList(secoes) {
   document.title = 'Simulados TJ-SP';
+  const abertas = store.get('tjsp:secoes') || {};
   app.innerHTML = `
     <h1>Simulados TJ-SP</h1>
     <p class="intro">Escrevente Técnico Judiciário · Vunesp. Suas respostas ficam salvas neste navegador;
     use <b>Conferir</b> para ver o resultado, <b>Continuar</b> para voltar a responder sem perder as marcações e <b>Zerar</b> para recomeçar.</p>
-    <h2 class="section">Edital</h2>
-    <div class="list">${DOCUMENTOS.map(d => `
-      <a class="card-link" href="?doc=${d.id}"><strong>${d.titulo}</strong><span>${d.desc}</span></a>`).join('')}
-    </div>
-    ${[['Provas anteriores (oficiais)', true], ['Simulados autorais (estilo Vunesp, não são provas reais)', false]].map(([t, of]) => `
-    <h2 class="section">${t}</h2>
-    <div class="list">${SIMULADOS.filter(s => !!s.oficial === of).map(s => `
-      <a class="card-link" href="?s=${s.id}"><strong id="t-${s.id}">${s.id}</strong><span>${s.desc}</span></a>`).join('')}
-    </div>`).join('')}`;
-  SIMULADOS.forEach(s => fetch(s.file).then(r => r.text()).then(t => {
-    const m = t.match(/^#\s+(.+)$/m); if (m) document.getElementById('t-' + s.id).textContent = m[1];
-  }).catch(() => {}));
+    ${secoes.map(sec => `
+    <details class="exp" data-sec="${sec.pasta || 'outros'}"${abertas[sec.pasta || 'outros'] ? ' open' : ''}>
+      <summary><span>${sec.titulo}</span><span class="exp-qtd">${sec.itens.length}</span>
+        <svg class="exp-seta" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 8l5 5 5-5"/></svg></summary>
+      <div class="list">${sec.itens.map(i => `
+        <a class="card-link" href="?${i.tipo === 'simulado' ? 's' : 'doc'}=${encodeURIComponent(i.id)}"><strong>${mdi(i.titulo)}</strong>${i.desc ? `<span>${i.desc}</span>` : ''}</a>`).join('')}
+      </div>
+    </details>`).join('')}`;
+  // Lembra quais seções o usuário deixou abertas (começam recolhidas, como o st.expander padrão)
+  app.querySelectorAll('details.exp').forEach(d => d.addEventListener('toggle', () => {
+    const atual = store.get('tjsp:secoes') || {};
+    atual[d.dataset.sec] = d.open; store.set('tjsp:secoes', atual);
+  }));
 }
+
+// Caminhos relativos de imagens no Markdown são relativos à pasta do arquivo, não à página
+const ajustaImagens = (text, file) => {
+  const dir = file.replace(/[^/]*$/, '');
+  return text.replace(/(!\[[^\]]*\]\()(?!https?:|\/)([^)]+\))/g, `$1${dir}$2`);
+};
 
 async function renderSimulado(sim) {
   let text;
   try { const r = await fetch(sim.file, { cache: 'no-cache' }); if (!r.ok) throw 0; text = await r.text(); }
   catch { app.innerHTML = `<a class="back" href="./">← Simulados</a><p class="err">Não foi possível carregar o simulado.</p>`; return; }
 
-  const dir = sim.file.replace(/[^/]*$/, '');
-  text = text.replace(/(!\[[^\]]*\]\()(?!https?:|\/)([^)]+\))/g, `$1${dir}$2`);
+  text = ajustaImagens(text, sim.file);
   const data = parse(text);
   const qs = data.segs.filter(s => s.type === 'q');
   const key = 'tjsp:' + sim.id;
@@ -406,10 +490,34 @@ function slug(t) {
   return t.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
 }
 
+// Tabela mais larga que a coluna de texto: estende até a largura da janela (máx. 1400px), centralizada.
+// Se ainda não couber, rola dentro de uma caixa de altura limitada, com aviso.
+function alargaTabelas(art) {
+  const ajusta = () => {
+    const vw = document.documentElement.clientWidth, cw = art.clientWidth, esq = art.getBoundingClientRect().left;
+    art.querySelectorAll('.table-wrap').forEach(w => {
+      w.style.width = w.style.marginLeft = ''; w.classList.remove('larga', 'rola');
+      w.previousElementSibling?.classList.contains('dica-rola') && w.previousElementSibling.remove();
+      if (w.scrollWidth <= w.clientWidth + 1) return;
+      const alvo = Math.max(cw, Math.min(vw - 32, 1400));
+      if (alvo > cw) { w.classList.add('larga'); w.style.width = alvo + 'px'; w.style.marginLeft = ((vw - alvo) / 2 - esq) + 'px'; }
+      if (w.scrollWidth > w.clientWidth + 1) {
+        w.classList.add('rola');
+        w.insertAdjacentHTML('beforebegin', '<p class="dica-rola">↔ Tabela larga: role para o lado para ver todas as colunas.</p>');
+      }
+    });
+  };
+  ajusta();
+  let t; addEventListener('resize', () => { clearTimeout(t); t = setTimeout(ajusta, 120); });
+  // Tabela que não cabe na coluna de texto também não cabe num A4 em retrato: imprime em paisagem
+  if (!document.getElementById('print-paisagem') && art.querySelector('.table-wrap.larga, .table-wrap.rola'))
+    document.head.insertAdjacentHTML('beforeend', '<style id="print-paisagem">@media print { @page { size: A4 landscape; } }</style>');
+}
+
 async function renderDoc(doc) {
   document.title = doc.titulo;
   let text;
-  try { const r = await fetch(doc.file, { cache: 'no-cache' }); if (!r.ok) throw 0; text = await r.text(); }
+  try { const r = await fetch(doc.file, { cache: 'no-cache' }); if (!r.ok) throw 0; text = ajustaImagens(await r.text(), doc.file); }
   catch { app.innerHTML = `<a class="back" href="./">← Simulados</a><p class="err">Não foi possível carregar o documento.</p>`; return; }
 
   app.innerHTML = `<a class="back" href="./">← Simulados</a><article class="doc">${md(text)}</article>`;
@@ -417,6 +525,7 @@ async function renderDoc(doc) {
 
   // tabelas com rolagem própria no celular
   art.querySelectorAll('table').forEach(t => { const w = document.createElement('div'); w.className = 'table-wrap'; t.replaceWith(w); w.appendChild(t); });
+  alargaTabelas(art);
   // links externos em nova aba
   art.querySelectorAll('a[href^="http"]').forEach(a => { a.target = '_blank'; a.rel = 'noopener'; });
 
@@ -455,11 +564,20 @@ async function renderDoc(doc) {
   if (location.hash) document.getElementById(decodeURIComponent(location.hash.slice(1)))?.scrollIntoView();
 }
 
-const params = new URLSearchParams(location.search);
-const doc = DOCUMENTOS.find(d => d.id === params.get('doc'));
-const sid = params.get('s');
-const sim = SIMULADOS.find(s => s.id === sid);
-doc ? renderDoc(doc) : sim ? renderSimulado(sim) : renderList();
+(async () => {
+  let indice;
+  try { const r = await fetch('markdown/index.json', { cache: 'no-cache' }); if (!r.ok) throw 0; indice = await r.json(); }
+  catch {
+    app.innerHTML = `<h1>Simulados TJ-SP</h1><p class="err">Não foi possível carregar markdown/index.json. Gere a lista com <code>make -C tools indice</code>.</p>`;
+    return;
+  }
+  const { secoes, itens } = montar(indice);
+  const params = new URLSearchParams(location.search);
+  const id = params.get('s') || params.get('doc');
+  const item = id && itens.find(i => i.id === id);
+  if (!item) return renderList(secoes);
+  item.tipo === 'simulado' ? renderSimulado(item) : renderDoc(item);
+})();
 </script>
 </body>
 </html>

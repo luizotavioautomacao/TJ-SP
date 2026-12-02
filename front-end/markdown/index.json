@@ -1,0 +1,71 @@
+{
+ "arquivos": [
+  {
+   "arquivo": "edital/edital-2026.md",
+   "pasta": "edital",
+   "titulo": "Edital de Abertura n.º 02/2026 – Concurso Público",
+   "questoes": 0
+  },
+  {
+   "arquivo": "flash-cards/direito-penal.md",
+   "pasta": "flash-cards",
+   "titulo": "Direito Penal — TJ-SP Escrevente (Vunesp) — Tabela de revisão",
+   "questoes": 0
+  },
+  {
+   "arquivo": "provas/TJ-SP-2017.md",
+   "pasta": "provas",
+   "titulo": "TJ-SP 2017 — Escrevente Técnico Judiciário (prova oficial)",
+   "questoes": 100
+  },
+  {
+   "arquivo": "provas/TJ-SP-2018.md",
+   "pasta": "provas",
+   "titulo": "TJ-SP 2018 — Escrevente Técnico Judiciário (prova oficial)",
+   "questoes": 100
+  },
+  {
+   "arquivo": "provas/TJ-SP-2021.md",
+   "pasta": "provas",
+   "titulo": "TJ-SP 2021 — Escrevente Técnico Judiciário (prova oficial)",
+   "questoes": 100
+  },
+  {
+   "arquivo": "provas/TJ-SP-2023.md",
+   "pasta": "provas",
+   "titulo": "TJ-SP 2023 — Escrevente Técnico Judiciário (prova oficial)",
+   "questoes": 100
+  },
+  {
+   "arquivo": "provas/TJ-SP-2024-reaplicacao.md",
+   "pasta": "provas",
+   "titulo": "TJ-SP 2024 (reaplicação) — Escrevente Técnico Judiciário (prova oficial)",
+   "questoes": 100
+  },
+  {
+   "arquivo": "provas/TJ-SP-2024.md",
+   "pasta": "provas",
+   "titulo": "TJ-SP 2024 — Escrevente Técnico Judiciário (prova oficial)",
+   "questoes": 100
+  },
+  {
+   "arquivo": "provas/TJ-SP-2025.md",
+   "pasta": "provas",
+   "titulo": "TJ-SP 2025 — Escrevente Técnico Judiciário (prova oficial)",
+   "questoes": 70
+  },
+  {
+   "arquivo": "simulados/simulado1.md",
+   "pasta": "simulados",
+   "titulo": "Simulado 1 — TJ-SP Escrevente",
+   "questoes": 56
+  },
+  {
+   "arquivo": "simulados/simulado2.md",
+   "pasta": "simulados",
+   "titulo": "Simulado 2 — TJ-SP Escrevente",
+   "questoes": 48
+  }
+ ],
+ "secoes": {}
+}
