@@ -18,9 +18,9 @@ planos/
   temas-alta-probabilidade.md   Revisão de véspera para a semana da prova (08–14/03)
 Makefile                        Submódulo recursos/: make recursos (baixar) · make atualizar · make status
 index.html                      Landing page da GoTech.Education (hero.gotech.education); CTAs levam a front-end/ e links antigos com ?s= ou ?doc= são redirecionados para lá
-assets/gotech/                  Cópia estática do visual de gotech.education (CSS compilado, logo, lâmpada, foguete, selos ODS 4/8/10, textura subtle-pattern) usada pela landing
 front-end/
   index.html                    Site: uma seção por pasta de markdown/ (veja front-end/README.md)
+  assets/gotech/                Cópia estática do visual de gotech.education (CSS compilado, logo, lâmpada, foguete, selos ODS 4/8/10, textura subtle-pattern, fotos dos mentores) usada pela landing. Fica em front-end/ porque o deploy (.github/workflows/pages.yml) só publica index.html e front-end/
   markdown/
     index.json                  Lista dos .md mostrados no site (gerada: make -C tools indice)
     edital/edital-2026.md       Edital 02/2026 em Markdown (gerado: make -C tools edital)
