@@ -570,6 +570,9 @@
   .hj-etapa .sal{font-family:'Russo One',sans-serif;color:#081E39;font-size:1.5rem}
   .hj-etapa p{color:#64748b;font-size:.9rem;margin:.4rem 0 0}
   .hj-etapa.f1{border-top:5px solid #22d3ee}.hj-etapa.f2{border-top:5px solid #074ece}.hj-etapa.f3{border-top:5px solid #F17D6A}.hj-etapa.f4{border-top:5px solid #f59e0b}
+  .hj-status{display:block;width:fit-content;margin:.6rem 0 .1rem;padding:.28rem .7rem;border-radius:999px;font-size:.7rem;font-weight:800;letter-spacing:.06em;text-transform:uppercase;line-height:1.3;color:#fff}
+  .hj-status::before{content:"";display:inline-block;width:.5rem;height:.5rem;border-radius:50%;background:#fff;margin-right:.45rem;vertical-align:.04em}
+  .hj-status.aberta{background:#15803d}.hj-status.encerrada{background:#b91c1c}
   .hj-etapa .req{display:inline-block;margin-top:.7rem;font-size:.76rem;font-weight:700;line-height:1.35;color:#074ece;background:rgba(7,78,206,.08);border-radius:8px;padding:.35rem .6rem}
   .hj-etapa.f3 .req{color:#b8412f;background:rgba(241,125,106,.14)}
   .hj-etapa.f4 .req{color:#92400e;background:rgba(245,158,11,.16)}
@@ -1129,13 +1132,15 @@
       </div>
       <div class="hj-etapa f2">
         <span class="tag">Etapa 2 · Fase 1</span>
+        <span class="hj-status aberta" id="hjEtapaStatus">Inscrições abertas</span>
         <h4>Aprovação em concurso de nível médio</h4>
         <div class="sal">R$ 6.782+</div>
-        <p>Exemplo: <a href="front-end/" class="link-front">Escrevente do TJ-SP</a>. Renda estável e benefícios para continuar estudando.</p>
+        <p> <a href="front-end/" class="link-front">Escrevente do TJ-SP</a>. Renda estável e benefícios para continuar estudando.</p>
         <div class="barra"><i style="width:42%;background:#074ece"></i></div>
       </div>
       <div class="hj-etapa f3">
         <span class="tag">Etapa 3 · Fase 2</span>
+        <span class="hj-status encerrada">Inscrições encerradas</span>
         <h4>Concurso de tecnologia</h4>
         <div class="sal">≈ R$ 16 mil</div>
         <p>Analista e auditor de TI no serviço público: dados, sistemas, segurança e IA. Veja um <a href="https://www.vunesp.com.br/TRFT2601" class="link-front" target="_blank" rel="noopener">edital</a>.</p>
@@ -1144,6 +1149,7 @@
       </div>
       <div class="hj-etapa f4">
         <span class="tag">Etapa 4 · Fase 3 · especial</span>
+        <span class="hj-status encerrada">Inscrições encerradas</span>
         <h4>Concurso de nível superior</h4>
         <div class="sal">≈ R$ 32 mil</div>
         <p>Para quem já tem graduação. <a href="https://www.cebraspe.org.br/concursos/cd_26_analista" class="link-front" target="_blank" rel="noopener">Analista Legislativo da Câmara dos Deputados</a> (edital 2026, encerradas em 17/11/2026).</p>
@@ -1946,6 +1952,7 @@
     }
   } else {
     st.classList.add('fechado'); stt.textContent = 'Inscrições encerradas';
+    var se = document.getElementById('hjEtapaStatus'); if (se) { se.className = 'hj-status encerrada'; se.textContent = 'Inscrições encerradas'; }
     el.textContent = '14/03'; txt.textContent = 'data da prova (2027)';
     if (g) { g.querySelector('.arco').style.strokeDashoffset = g.querySelector('.arco').dataset.len; g.querySelector('.hj-gauge-valor').textContent = 'Encerradas'; g.querySelector('.hj-gauge-rotulo').textContent = 'Inscrições'; }
   }
