@@ -158,6 +158,11 @@ hr { display: none; }
 /* Se nem assim couberem (celular): altura limitada para a barra horizontal ficar visível, cabeçalho fixo */
 .doc .table-wrap.rola { max-height: 80vh; overflow: auto; }
 .doc .table-wrap.rola thead th { position: sticky; top: 0; z-index: 1; box-shadow: 0 1px 0 var(--border); }
+/* Diagramas Mermaid (```mermaid): rolam dentro do próprio contêiner em telas estreitas */
+.doc .diagrama { overflow-x: auto; margin: 16px 0 20px; padding: 14px; text-align: center; background: var(--surface); border: 1px solid var(--border); border-radius: 12px; }
+.doc .diagrama svg { max-width: 100%; height: auto; }
+/* Diagrama largo: sai da coluna de leitura e usa a largura da janela (ver ajustaDiagramas) */
+.doc .diagrama.larga { position: relative; }
 .doc .dica-rola { font-size: .8rem; color: var(--muted); margin: 12px 0 -8px; }
 .doc tr:last-child td { border-bottom: 0; }
 .toc { background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 14px 18px; margin: 20px 0 8px; box-shadow: var(--shadow); }
@@ -214,6 +219,10 @@ h2.section { scroll-margin-top: 16px; }
   .doc tr { break-inside: avoid; }
   .doc h2, .doc h3, .doc h4 { break-after: avoid; }
   .doc a { color: inherit; text-decoration: none; }
+  /* Diagramas Mermaid: na tela rolam (min-width inline); no papel encolhem até caber na largura e na altura da folha */
+  .doc .diagrama { overflow: visible !important; width: auto !important; margin: 8px 0 12px !important; padding: 0; border: 0; background: none; break-inside: avoid; }
+  .doc .diagrama svg { min-width: 0 !important; width: 100% !important; max-width: min(100%, var(--mmd-w, 100%)) !important;
+    height: auto !important; max-height: 240mm; }
 }
 </style>
 </head>
@@ -258,6 +267,7 @@ const EXTRA = {
   'simulados/simulado1.md': { id: 'simulado1', desc: '48 questões + 8 extras de negação com quantificadores' },
   'simulados/simulado2.md': { id: 'simulado2', desc: 'Uma questão nova para cada questão do Simulado 1' },
   'flash-cards/direito-penal.md': { titulo: 'Direito Penal', desc: 'Tabela de revisão dos crimes do edital (CP, arts. 293 a 359)' },
+  'flash-cards/mapa-direito.md': { titulo: 'Mapa do Direito', desc: 'Como os ramos se ligam e em que ordem estudar, com casos práticos', ordem: 1 },
 };
 
 const titulo = p => p.replace(/[-_]+/g, ' ').replace(/^./, c => c.toUpperCase());
@@ -271,7 +281,7 @@ function montar(indice) {
   const itens = arquivos.map(e => {
     const x = EXTRA[e.arquivo] || cfgPasta[e.pasta]?.arquivos?.[e.arquivo.slice(e.pasta.length + 1)] || {};
     return { ...e, file: 'markdown/' + e.arquivo, id: x.id || e.arquivo.replace(/\.md$/i, ''),
-             titulo: x.titulo || e.titulo, desc: x.desc ?? (e.questoes ? `${e.questoes} questões` : '') };
+             titulo: x.titulo || e.titulo, desc: x.desc ?? (e.questoes ? `${e.questoes} questões` : ''), ordem: x.ordem };
   });
   const configuradas = Object.entries(cfgPasta).filter(([p]) => !SECOES.some(s => s.pasta === p))
     .map(([p, c]) => ({ pasta: p, titulo: c.titulo || titulo(p), tipo: c.tipo || 'auto', ordem: c.ordem }));
@@ -280,6 +290,8 @@ function montar(indice) {
   const secoes = [...SECOES, ...configuradas, ...novas, OUTROS].map(sec => {
     const lista = itens.filter(i => i.pasta === sec.pasta);
     if (sec.ordem === 'desc') lista.sort((a, b) => ano(b.arquivo) - ano(a.arquivo) || (a.id.length - b.id.length) || a.id.localeCompare(b.id));
+    // 'ordem' (número, em EXTRA) fixa a posição do item na seção; ordenação estável: quem não tem fica depois, na ordem de antes
+    lista.sort((a, b) => (a.ordem ?? Infinity) - (b.ordem ?? Infinity) || 0);
     lista.forEach(i => { i.tipo = sec.tipo === 'auto' ? (i.questoes ? 'simulado' : 'doc') : sec.tipo; });
     return { ...sec, itens: lista };
   }).filter(sec => sec.itens.length);
@@ -546,6 +558,59 @@ function alargaTabelas(art) {
     document.head.insertAdjacentHTML('beforeend', '<style id="print-paisagem">@media print { @page { size: A4 landscape; } }</style>');
 }
 
+// Diagramas Mermaid: a biblioteca só é baixada se o documento tiver algum bloco ```mermaid (versão fixa, mesmo CDN do marked).
+// Se não carregar (CDN fora do ar, sem internet) ou se um diagrama falhar, o bloco continua como código.
+const MERMAID_URL = 'https://cdn.jsdelivr.net/npm/mermaid@11.4.0/dist/mermaid.esm.min.mjs';
+async function desenhaDiagramas(art) {
+  const blocos = [...art.querySelectorAll('pre > code.language-mermaid')];
+  if (!blocos.length) return;
+  let mermaid;
+  try { ({ default: mermaid } = await import(MERMAID_URL)); }
+  catch (e) { console.warn('Diagramas não carregados; o código fica visível.', e); return; }
+  const tema = document.documentElement.dataset.theme;
+  const escuro = tema === 'dark' || (tema !== 'light' && matchMedia('(prefers-color-scheme: dark)').matches);
+  mermaid.initialize({ startOnLoad: false, securityLevel: 'strict', theme: escuro ? 'dark' : 'neutral' });
+  let n = 0;
+  for (const code of blocos) {
+    const id = 'mmd-' + (++n);
+    try {
+      // Mermaid 11 lê rótulo que começa com "1. " como lista markdown ("Unsupported markdown: list"): o ponto ganha barra invertida
+      const fonte = code.textContent.replace(/"(\d+)\.(\s)/g, '"$1\\.$2');
+      const { svg } = await mermaid.render(id, fonte);
+      const box = document.createElement('div'); box.className = 'diagrama'; box.innerHTML = svg;
+      const el = box.querySelector('svg'), vb = el?.viewBox?.baseVal;
+      if (vb?.width) { box.dataset.largura = vb.width; el.style.setProperty('--mmd-w', vb.width + 'px'); }  // largura natural (tela e impressão)
+      code.parentElement.replaceWith(box);
+    } catch (e) { console.warn('Diagrama ' + n + ' não pôde ser desenhado; o código fica visível.', e); document.getElementById('d' + id)?.remove(); }
+  }
+  ajustaDiagramas(art);
+}
+
+// Diagrama mais largo que a coluna de texto: como as tabelas (alargaTabelas), sai da coluna e usa a largura da janela;
+// o SVG encolhe até caber inteiro. Só rola de lado se precisasse encolher a menos da metade (celular), para o texto não sumir.
+const ESCALA_MIN_DIAGRAMA = 0.5;
+function ajustaDiagramas(art) {
+  const ajusta = () => {
+    const vw = document.documentElement.clientWidth, cw = art.clientWidth, esq = art.getBoundingClientRect().left;
+    art.querySelectorAll('.diagrama[data-largura]').forEach(b => {
+      const svg = b.querySelector('svg'), natural = +b.dataset.largura;
+      b.style.width = b.style.marginLeft = svg.style.minWidth = ''; b.classList.remove('larga', 'rola');
+      b.previousElementSibling?.classList.contains('dica-rola') && b.previousElementSibling.remove();
+      const folga = b.offsetWidth - b.clientWidth + parseFloat(getComputedStyle(b).paddingLeft) * 2;  // borda + padding
+      if (natural <= cw - folga) return;
+      const alvo = Math.max(cw, Math.min(vw - 32, 1400));
+      if (alvo > cw) { b.classList.add('larga'); b.style.width = alvo + 'px'; b.style.marginLeft = ((vw - alvo) / 2 - esq) + 'px'; }
+      if ((alvo - folga) / natural < ESCALA_MIN_DIAGRAMA) {
+        svg.style.minWidth = Math.round(natural * ESCALA_MIN_DIAGRAMA) + 'px';
+        b.classList.add('rola');
+        b.insertAdjacentHTML('beforebegin', '<p class="dica-rola">↔ Diagrama largo: role para o lado para ver tudo.</p>');
+      }
+    });
+  };
+  ajusta();
+  let t; addEventListener('resize', () => { clearTimeout(t); t = setTimeout(ajusta, 120); });
+}
+
 async function renderDoc(doc) {
   document.title = doc.titulo;
   let text;
@@ -560,6 +625,7 @@ async function renderDoc(doc) {
   alargaTabelas(art);
   // links externos em nova aba
   art.querySelectorAll('a[href^="http"]').forEach(a => { a.target = '_blank'; a.rel = 'noopener'; });
+  desenhaDiagramas(art);
 
   // âncoras e sumário a partir dos títulos de nível 2
   const usados = {};

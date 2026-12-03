@@ -63,7 +63,7 @@ O GitHub Pages não deixa o navegador listar o conteúdo de uma pasta, então o 
 
 Uma pasta pode ter um **`secao.json`** com título, tipo e títulos e descrições dos arquivos da seção. O gerador copia essa configuração para o índice. Útil para pastas que ficam fora do git: a configuração vai junto com a pasta, e o site publicado simplesmente não mostra a seção.
 
-Opcional: no `index.html`, a constante `EXTRA` permite dar a um arquivo um título curto, uma descrição ou um `id` fixo. Sem entrada em `EXTRA`, o título é o `# ` do arquivo, a descrição é o número de questões e o `id` é o caminho sem `.md` (ex.: `?doc=flash-cards/direito-penal`). Título, ordem e tipo de cada seção ficam na constante `SECOES`.
+Opcional: no `index.html`, a constante `EXTRA` permite dar a um arquivo um título curto, uma descrição ou um `id` fixo. Sem entrada em `EXTRA`, o título é o `# ` do arquivo, a descrição é o número de questões e o `id` é o caminho sem `.md` (ex.: `?doc=flash-cards/direito-penal`). O campo `ordem` (número) fixa a posição do arquivo na seção (1 = primeiro); sem ele, vale a ordem alfabética do índice. Título, ordem e tipo de cada seção ficam na constante `SECOES`.
 
 Tabelas largas: no leitor de documentos, a tabela que não cabe na coluna de texto (760px) se estende até a largura da janela (máx. 1400px). Se ainda assim não couber, como no celular, fica numa caixa com rolagem, cabeçalho fixo e o aviso "↔ Tabela larga" (função `alargaTabelas`).
 

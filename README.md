@@ -28,7 +28,7 @@ front-end/
     provas/img/TJ-SP-<ano>/     Figuras recortadas das provas oficiais
     simulados/simulado1.md      48 questões originais no estilo Vunesp, com gabarito comentado
     simulados/simulado2.md      Simulado 2: uma questão nova por questão do simulado 1
-    flash-cards/                Tabelas de revisão de lei seca
+    flash-cards/                Tabelas de revisão de lei seca e mapa do Direito (ordem de estudo e casos práticos)
 recursos/                       Submódulo git (repositório privado recursos-TJ-SP)
   edital/                       PDF do edital (+ cópia do edital-2026.md)
   material/                     Materiais de estudo em PDF
