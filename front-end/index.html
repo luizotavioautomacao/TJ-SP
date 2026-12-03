@@ -166,6 +166,15 @@ hr { display: none; }
 .toc li { margin: 3px 0; break-inside: avoid; }
 .toc a { text-decoration: none; }
 .toc a:hover { text-decoration: underline; }
+/* Sumário das matérias, visível antes de Conferir: cada item leva às questões da matéria */
+.sumario { background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 16px 20px; margin: 20px 0; box-shadow: var(--shadow); }
+.sumario-t { font-weight: 600; margin-bottom: 8px; }
+.sumario ol { margin: 0; padding-left: 20px; columns: 2; column-gap: 28px; font-size: .92rem; }
+.sumario li { margin: 4px 0; break-inside: avoid; }
+.sumario a { text-decoration: none; }
+.sumario a:hover, .sumario a:focus-visible { text-decoration: underline; text-underline-offset: 3px; }
+.sumario-n { color: var(--muted); font-size: .85em; font-variant-numeric: tabular-nums; margin-left: 8px; white-space: nowrap; }
+.sumario .hint { color: var(--muted); font-size: .85rem; margin: 10px 0 0; }
 .chips { display: flex; flex-wrap: wrap; gap: 8px; margin: 14px 0 4px; }
 .chip { font-size: .85rem; padding: 6px 12px; border-radius: 99px; background: var(--accent-soft); color: var(--accent); text-decoration: none; font-weight: 500; }
 .chip:hover { text-decoration: underline; }
@@ -183,7 +192,7 @@ h2.section { scroll-margin-top: 16px; }
 .result td a::after { content: " ↓"; color: var(--muted); font-size: .8em; opacity: .45; transition: opacity .15s; }
 .result td a:hover::after, .result td a:focus-visible::after { opacity: 1; }
 .result td .anul { color: var(--muted); font-size: .8rem; margin-right: 8px; }
-@media (max-width: 560px) { .toc ol { columns: 1; } }
+@media (max-width: 560px) { .toc ol, .sumario ol { columns: 1; } }
 .md { font-size: .9rem; color: var(--muted); margin-top: 48px; }
 .err { color: var(--bad); }
 @media (max-width: 480px) { h1 { font-size: 1.55rem; } .btn { padding: 9px 12px; } .q { padding: 16px; } }
@@ -193,7 +202,7 @@ h2.section { scroll-margin-top: 16px; }
   @page { margin: 12mm; }
   html, body { background: #fff !important; }
   main { max-width: none; padding: 0; }
-  .back, .topo, .chips, .toc, .dica-rola, #bar { display: none !important; }
+  .back, .topo, .chips, .toc, .sumario, .dica-rola, #bar { display: none !important; }
   .doc { font-size: 10.5pt; color: #000; overflow-wrap: break-word; }
   .doc .table-wrap { width: auto !important; margin: 8px 0 12px !important; max-height: none !important; overflow: visible !important;
     border: 0; border-radius: 0; background: none; }
@@ -443,7 +452,7 @@ async function renderSimulado(sim) {
       const ok = ans && (ans.anulada || mine === ans.letter);
       if (ok) correct++;
       if (ans?.anulada) anuladas++; else if (ok) certas++; else if (mine) erradas++;
-      const sec = (bySec[q.section] ||= { ok: 0, n: 0, anul: 0 }); sec.n++; if (ok) sec.ok++; if (ans?.anulada) sec.anul++;
+      const sec = (bySec[q.section] ||= { ok: 0, n: 0, anul: 0, resp: 0 }); sec.n++; if (mine) sec.resp++; if (ok) sec.ok++; if (ans?.anulada) sec.anul++;
       el.querySelectorAll('.opt').forEach(b => {
         const l = b.dataset.l;
         b.disabled = state.checked;
@@ -466,7 +475,15 @@ async function renderSimulado(sim) {
     btnCheck.title = state.checked ? 'Esconde o gabarito e volta a responder, mantendo as respostas marcadas' : 'Mostra o resultado e o gabarito comentado';
 
     const res = document.getElementById('result');
-    if (!state.checked) { res.innerHTML = ''; return; }
+    if (!state.checked) {
+      // Antes de conferir: sumário das matérias para ir direto às questões (âncoras #sec-...)
+      res.innerHTML = `<nav class="sumario" aria-label="Matérias da prova">
+        <div class="sumario-t">Matérias</div>
+        <ol>${Object.entries(bySec).filter(([s]) => s).map(([s, v]) => `<li>${secId[s] ? `<a href="#${secId[s]}" title="Ir para as questões de ${s.replace(/"/g, '&quot;')}">${mdi(s)}</a>` : mdi(s)}<span class="sumario-n" title="Respondidas / total">${v.resp}/${v.n}</span></li>`).join('')}</ol>
+        <p class="hint">Clique numa matéria para ir às questões dela.</p>
+      </nav>`;
+      return;
+    }
     const pct = Math.round(100 * correct / qs.length);
     const branco = qs.length - certas - erradas - anuladas; // não respondidas, sem contar as anuladas
     const plural = (n, um, varios) => `${n} ${n === 1 ? um : varios}`;
