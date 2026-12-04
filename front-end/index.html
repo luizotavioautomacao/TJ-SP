@@ -102,11 +102,15 @@ hr { display: none; }
 .q-stem ul { margin: 0 0 10px; padding-left: 22px; }
 .q-id { display: inline-block; font-weight: 700; font-size: .8rem; color: var(--accent); background: var(--accent-soft); border-radius: 6px; padding: 1px 8px; margin-right: 6px; vertical-align: 1px; }
 .opts { display: grid; gap: 8px; margin-top: 12px; }
-.opt-row { display: flex; gap: 6px; align-items: stretch; }
-.opt-row .opt { flex: 1; min-width: 0; }
-.riscar { flex: none; width: 34px; font: 700 .85rem Inter, sans-serif; color: var(--muted); background: none; border: 1.5px dashed var(--border); border-radius: 10px; cursor: pointer; }
-.riscar:hover:not(:disabled) { color: var(--bad); border-color: var(--bad); }
-.riscar.on { color: var(--surface); background: var(--bad); border: 1.5px solid var(--bad); }
+.opt-row { position: relative; }
+.opt-row .opt { padding-right: 52px; }
+/* F = tag dentro da alternativa, no canto direito (botão irmão posicionado: não pode ficar dentro do botão da alternativa) */
+.riscar { position: absolute; right: 12px; top: 50%; transform: translateY(-50%); height: 22px; min-width: 26px; padding: 0 7px;
+  font: 700 .72rem/1 Inter, sans-serif; color: var(--muted); background: var(--surface); border: 1px dashed var(--border); border-radius: 999px; cursor: pointer; transition: color .12s, background .12s, border-color .12s; }
+.riscar[hidden] { display: none; }
+.riscar:hover:not(:disabled) { color: var(--bad); border: 1px solid var(--bad); background: var(--surface); }
+.riscar.on { color: var(--surface); background: var(--bad); border: 1px solid var(--bad); }
+.riscar.on:hover:not(:disabled) { color: var(--bad); background: var(--surface); }
 .riscar:disabled { cursor: default; opacity: .55; }
 .opt.riscada .opt-txt { text-decoration: line-through; text-decoration-thickness: 2px; }
 .opt.riscada:not(.correct):not(.wrong) { opacity: .5; }
@@ -533,6 +537,7 @@ async function renderSimulado(sim) {
           : (l === mine ? ' selected' : '')) + (rs ? ' riscada' : '');
         const f = b.nextElementSibling;
         f.disabled = state.checked; f.classList.toggle('on', rs); f.setAttribute('aria-pressed', rs);
+        f.hidden = l === mine; // a alternativa marcada não pode ser riscada: desmarque-a para o F voltar
       });
       const aux = el.querySelector('.aux'); if (aux) aux.hidden = !state.checked;
       const why = el.querySelector('.why');
