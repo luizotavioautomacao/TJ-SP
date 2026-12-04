@@ -421,24 +421,21 @@ function parse(text) {
 
 function renderList(secoes) {
   document.title = 'Estudos TJ-SP';
-  const abertas = store.get('tjsp:secoes') || {};
+  // Ao carregar, só a seção "Comece aqui" vem aberta; depois o usuário abre e fecha à vontade (não é lembrado entre visitas)
+  const ABERTA_AO_CARREGAR = 'estudar';
+  try { localStorage.removeItem('tjsp:secoes'); } catch {} // estado antigo, que reabria as seções da última visita
   app.innerHTML = `
     <h1>Estudos TJ-SP</h1>
     <p class="intro">Escrevente Técnico Judiciário · Vunesp. Suas respostas ficam salvas neste navegador;
     use <b>Conferir</b> para ver o resultado, <b>Continuar</b> para voltar a responder sem perder as marcações e <b>Zerar</b> para recomeçar.</p>
     ${secoes.map(sec => `
-    <details class="exp" data-sec="${sec.pasta || 'outros'}"${abertas[sec.pasta || 'outros'] ? ' open' : ''}>
+    <details class="exp" data-sec="${sec.pasta || 'outros'}"${sec.pasta === ABERTA_AO_CARREGAR ? ' open' : ''}>
       <summary><span>${sec.titulo}</span><span class="exp-qtd">${sec.itens.length}</span>
         <svg class="exp-seta" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 8l5 5 5-5"/></svg></summary>
       <div class="list">${sec.itens.map(i => `
         <a class="card-link" href="?${i.tipo === 'simulado' ? 's' : 'doc'}=${encodeURIComponent(i.id)}"><strong>${mdi(i.titulo)}</strong>${i.desc ? `<span>${i.desc}</span>` : ''}</a>`).join('')}
       </div>
     </details>`).join('')}`;
-  // Lembra quais seções o usuário deixou abertas (começam recolhidas, como o st.expander padrão)
-  app.querySelectorAll('details.exp').forEach(d => d.addEventListener('toggle', () => {
-    const atual = store.get('tjsp:secoes') || {};
-    atual[d.dataset.sec] = d.open; store.set('tjsp:secoes', atual);
-  }));
 }
 
 // Caminhos relativos de imagens no Markdown são relativos à pasta do arquivo, não à página
