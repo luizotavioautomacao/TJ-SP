@@ -184,17 +184,31 @@ Um motorista embriagado atropela e mata um pedestre.
 
 > **Repare:** aqui não há servidor público, mas o mesmo fato ainda gera três processos independentes.
 
-### Caso 5 — A empresa que poluiu o rio
+#### E se o motorista fosse servidor público?
 
-Uma fábrica despeja resíduos tóxicos em um rio. O diretor sabia.
+Apesar de ser **agente público**, o atropelamento **não vira crime funcional** (crime contra a Administração). Continua sendo crime de trânsito comum, porque o fato não decorre do exercício do cargo. As três esferas continuam independentes; o que muda depende de ele estar ou não em serviço:
+
+| Situação | Penal | Civil | Administrativa |
+|---|---|---|---|
+| **Fora do serviço** (carro próprio) | O mesmo crime (art. 302 do CTB). Com embriaguez, a pena é de 5 a 8 anos; como passa de 4 anos, o juiz **pode** decretar a perda do cargo, desde que de forma motivada na sentença (CP, art. 92, I, *b*) | Ele mesmo indeniza a família, como qualquer pessoa | Em regra não há falta funcional por um fato da vida privada; a perda do cargo, se vier, vem da sentença penal |
+| **Em serviço** (viatura oficial) | O mesmo crime (art. 302 do CTB) | O **Estado** indeniza a família sem precisar provar culpa e depois cobra do servidor em ação de regresso (CF, art. 37, § 6º) | Além das medidas de trânsito, **processo disciplinar** pelo estatuto (em SP, Lei 10.261/1968) |
+
+> **Pegadinha:** ser servidor público não transforma todo crime em crime funcional. Só é crime contra a Administração quando o fato tem relação com o cargo (ex.: peculato, concussão, prevaricação).
+
+### Caso 5 — A empresa de coleta de lixo que poluiu o rio
+
+Uma empresa privada **contratada pelo município para a coleta de lixo** (um serviço público) despeja o chorume do aterro em um rio. O diretor sabia.
 
 | Esfera | Réu | O que acontece | Base |
 |---|---|---|---|
-| **Penal** | **A empresa** e **o diretor** | Crime ambiental. A pessoa jurídica também pode ser ré. | Lei 9.605/1998 |
-| **Administrativa** | A empresa | Multa e embargo aplicados pelo órgão ambiental | Lei 9.605/1998 |
-| **Civil** | A empresa | Ação civil pública do Ministério Público para reparar o dano | Lei 7.347/1985 |
+| **Penal** | **A empresa** e **o diretor** | Crime ambiental (poluição). A pessoa jurídica também pode ser ré. | Lei 9.605/1998, art. 54 |
+| **Administrativa (ambiental)** | A empresa | Multa e embargo aplicados pelo órgão ambiental | Lei 9.605/1998 |
+| **Administrativa (contrato)** | A empresa | O município aplica as sanções do contrato (advertência, multa, impedimento de licitar ou declaração de inidoneidade) e pode extinguir o contrato | Lei 14.133/2021, art. 156 |
+| **Civil** | A empresa (e o município, se falhou na fiscalização) | Ação civil pública do Ministério Público para reparar o dano. Como presta serviço público, a empresa responde **sem precisar provar culpa** (responsabilidade objetiva). O município responde junto se foi omisso, mas só paga se a empresa não pagar | Lei 7.347/1985 · CF, art. 37, § 6º · STJ, Súmula 652 |
 
 > **Repare:** este caso tem **dois réus** e mostra que **empresa pode responder por crime** quando o crime é ambiental.
+
+> **Função pública:** quem trabalha em empresa contratada para executar atividade típica da Administração é **equiparado a funcionário público para fins penais** (CP, art. 327, § 1º). Mas a equiparação só pesa nos crimes contra a Administração: se o diretor desviasse dinheiro do contrato, seria **peculato** (art. 312); a poluição continua sendo **crime ambiental**.
 
 ---
 
@@ -204,4 +218,5 @@ Uma fábrica despeja resíduos tóxicos em um rio. O diretor sabia.
 - **Material** (o que é proibido) vem antes do **processual** (como se aplica).
 - Um mesmo fato gera processos **independentes** em várias esferas.
 - A absolvição penal só vincula as outras esferas quando **nega o fato ou a autoria**, nunca por falta de provas.
+- Ser **agente público** não torna todo crime funcional: só os ligados ao cargo. Já quem trabalha em empresa que **presta serviço público** contratado é equiparado a funcionário público para fins penais (art. 327, § 1º, do CP).
 - **Improbidade** exige **dolo** e independe da aprovação das contas pelo Tribunal de Contas.

@@ -7,6 +7,18 @@
    "questoes": 0
   },
   {
+   "arquivo": "flash-cards/direito-administrativo.md",
+   "pasta": "flash-cards",
+   "titulo": "Direito Administrativo — TJ-SP Escrevente (Vunesp) — Tabela de revisão",
+   "questoes": 0
+  },
+  {
+   "arquivo": "flash-cards/direito-constitucional.md",
+   "pasta": "flash-cards",
+   "titulo": "Direito Constitucional — TJ-SP Escrevente (Vunesp) — Tabela de revisão",
+   "questoes": 0
+  },
+  {
    "arquivo": "flash-cards/direito-penal.md",
    "pasta": "flash-cards",
    "titulo": "Direito Penal — TJ-SP Escrevente (Vunesp) — Tabela de revisão",
@@ -16,6 +28,48 @@
    "arquivo": "flash-cards/mapa-direito.md",
    "pasta": "flash-cards",
    "titulo": "Mapa do Direito — como os ramos se ligam e em que ordem estudar",
+   "questoes": 0
+  },
+  {
+   "arquivo": "historias/direito-administrativo.md",
+   "pasta": "historias",
+   "titulo": "Histórias de fixação — Direito Administrativo",
+   "questoes": 0
+  },
+  {
+   "arquivo": "historias/direito-constitucional.md",
+   "pasta": "historias",
+   "titulo": "Histórias de fixação — Direito Constitucional",
+   "questoes": 0
+  },
+  {
+   "arquivo": "historias/direito-penal.md",
+   "pasta": "historias",
+   "titulo": "Histórias de fixação — Direito Penal",
+   "questoes": 0
+  },
+  {
+   "arquivo": "historias/direito-processual-civil.md",
+   "pasta": "historias",
+   "titulo": "Histórias de fixação — Direito Processual Civil",
+   "questoes": 0
+  },
+  {
+   "arquivo": "historias/direito-processual-penal.md",
+   "pasta": "historias",
+   "titulo": "Histórias de fixação — Direito Processual Penal",
+   "questoes": 0
+  },
+  {
+   "arquivo": "historias/direito.md",
+   "pasta": "historias",
+   "titulo": "Histórias de fixação — Direito integrado (um caso, todas as matérias)",
+   "questoes": 0
+  },
+  {
+   "arquivo": "historias/legislacao-interna.md",
+   "pasta": "historias",
+   "titulo": "Histórias de fixação — Legislação Interna do TJ-SP",
    "questoes": 0
   },
   {
@@ -71,7 +125,48 @@
    "pasta": "simulados",
    "titulo": "Simulado 2 — TJ-SP Escrevente",
    "questoes": 48
+  },
+  {
+   "arquivo": "simulados/simulado3.md",
+   "pasta": "simulados",
+   "titulo": "Simulado 3 — TJ-SP Escrevente · Histórias correlacionadas",
+   "questoes": 50
   }
  ],
- "secoes": {}
+ "secoes": {
+  "historias": {
+   "titulo": "Histórias de fixação (Direito + Português Vunesp)",
+   "tipo": "doc",
+   "arquivos": {
+    "direito-penal.md": {
+     "titulo": "Direito Penal",
+     "desc": "5 histórias · peculato, concussão e corrupção, prevaricação, falsidades, denunciação caluniosa"
+    },
+    "direito-processual-penal.md": {
+     "titulo": "Direito Processual Penal",
+     "desc": "4 histórias · impedimento e suspeição, citação por edital, recursos no Júri, JECrim"
+    },
+    "direito-constitucional.md": {
+     "titulo": "Direito Constitucional",
+     "desc": "4 histórias · remédios, nacionalidade e direitos sociais, arts. 37 a 41, art. 92"
+    },
+    "direito-administrativo.md": {
+     "titulo": "Direito Administrativo",
+     "desc": "4 histórias · provimento, deveres e proibições, processo disciplinar, improbidade"
+    },
+    "direito-processual-civil.md": {
+     "titulo": "Direito Processual Civil",
+     "desc": "4 histórias · prazos, atos do escrivão, citação e intimação, JEC"
+    },
+    "legislacao-interna.md": {
+     "titulo": "Legislação Interna do TJ-SP",
+     "desc": "4 histórias · teletrabalho, eproc, Normas da Corregedoria, Plano de Cargos"
+    },
+    "direito.md": {
+     "titulo": "Direito integrado (todas as matérias)",
+     "desc": "5 casos · desacato e JECrim, senha do eproc e improbidade, intérprete e falso testemunho, Juizado da Fazenda, tráfico de influência e concurso PcD"
+    }
+   }
+  }
+ }
 }
