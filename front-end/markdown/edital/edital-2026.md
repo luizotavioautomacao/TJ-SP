@@ -1,4 +1,4 @@
-> ⚠️ **Não gaste energia lendo o edital.** Se quiser fazer uma pergunta, clique em **📋 Copiar tudo** (ou selecione tudo e copie), cole no ChatGPT, Gemini, Claude.ai ou DeepSeek e faça as perguntas sobre o edital.
+> ⚠️ **Não gaste energia lendo o edital.** Se quiser fazer uma pergunta, clique em **📋 Copiar tudo** e cole no ChatGPT, Gemini, Claude.ai ou DeepSeek e faça as perguntas sobre o edital.
 
 <!-- copiar-tudo -->
 
