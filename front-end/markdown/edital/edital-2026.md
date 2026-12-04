@@ -1,3 +1,5 @@
+
+> ⚠️ **Não gaste energia lendo o edital.** Se quiser fazer uma pergunta, selecione tudo, copie e cole no ChatGPT, no Claude.ai ou no DeepSeek e faça as perguntas sobre o edital.
 # [Edital de Abertura n.º 02/2026 – Concurso Público](https://www.vunesp.com.br/TJSP2607)
 
 **Poder Judiciário · Tribunal de Justiça do Estado de São Paulo**
