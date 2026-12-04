@@ -32,6 +32,8 @@ Complementa os Simulados 1 e 2 sem repetir questões. Os temas seguem o núcleo 
 
 **A1.** {Língua Portuguesa} De acordo com o texto, o esquema de Rui foi descoberto porque:
 
+> 📚 Os **eventos** do eproc equivalem à certidão: conclusão, publicação e trânsito em julgado **não são certificados à mão** (Res. 963/2025, art. 28). E a certidão narratória tem a mesma validade da certidão de objeto e pé (art. 31).
+
 - [ ] A) o primo de Rui confessou o pagamento à Corregedoria.
 - [ ] B) a produtividade de Rui caiu depois que a meta subiu.
 - [ ] C) o sistema registrava data, hora e usuário de cada movimentação.
@@ -39,6 +41,8 @@ Complementa os Simulados 1 e 2 sem repetir questões. Os temas seguem o núcleo 
 - [ ] E) uma correição presencial encontrou as certidões irregulares.
 
 **A2.** {Língua Portuguesa} A fala da juíza no período (10) sintetiza a ideia de que:
+
+> 📚 A independência tem exceção: a absolvição penal por **inexistência do fato** ou **negativa de autoria** repercute no administrativo (Lei 10.261, art. 250, § 2º) e na improbidade (Lei 8.429, art. 21, § 3º). Absolvição por **falta de provas** não repercute.
 
 - [ ] A) uma única conduta gerou responsabilização em esferas diferentes.
 - [ ] B) Rui foi condenado três vezes pelo mesmo crime.
@@ -48,6 +52,8 @@ Complementa os Simulados 1 e 2 sem repetir questões. Os temas seguem o núcleo 
 
 **A3.** {Língua Portuguesa} No período (3), a expressão "para minutar certidões em seu lugar" exprime, em relação ao pagamento feito ao primo, ideia de:
 
+> 📚 Orações reduzidas de infinitivo: **para** + infinitivo = finalidade; **por** + infinitivo = causa; **ao** + infinitivo = tempo ("Ao chegar, assinou o ponto").
+
 - [ ] A) causa.
 - [ ] B) consequência.
 - [ ] C) condição.
@@ -55,6 +61,8 @@ Complementa os Simulados 1 e 2 sem repetir questões. Os temas seguem o núcleo 
 - [ ] E) concessão.
 
 **A4.** {Língua Portuguesa} Transpondo para a voz passiva analítica o trecho "Rui aceitou o dinheiro", do período (5), obtém-se, de acordo com a norma-padrão e sem alteração do tempo verbal:
+
+> 📚 Passiva **analítica** = ser + particípio, no mesmo tempo da ativa. Passiva **sintética** = verbo transitivo direto + **se** ("Aceitou-se o dinheiro"), em regra sem agente expresso.
 
 - [ ] A) O dinheiro era aceito por Rui.
 - [ ] B) O dinheiro foi aceito por Rui.
@@ -64,6 +72,8 @@ Complementa os Simulados 1 e 2 sem repetir questões. Os temas seguem o núcleo 
 
 **A5.** {Língua Portuguesa} Assinale a alternativa que preenche corretamente as lacunas: "Rui enviou as certidões ___ juíza, referiu-se ___ meta da unidade e, depois do escândalo, voltou ___ trabalhar no fórum."
 
+> 📚 Nunca há crase antes de verbo, de palavra masculina e de pronomes pessoais e de tratamento (salvo senhora, senhorita e dona). Teste: troque por um masculino; se virar "ao", há crase ("ao juiz" → "à juíza").
+
 - [ ] A) a – a – à
 - [ ] B) à – a – à
 - [ ] C) a – à – a
@@ -71,6 +81,8 @@ Complementa os Simulados 1 e 2 sem repetir questões. Os temas seguem o núcleo 
 - [ ] E) à – à – a
 
 **A6.** {Língua Portuguesa} A concordância verbal está de acordo com a norma-padrão em:
+
+> 📚 A impessoalidade de **haver** (existir) e **fazer** (tempo) passa para o auxiliar: "**Deve** haver erros", "**Vai** fazer dez anos". Já existir, ocorrer e acontecer concordam com o sujeito.
 
 - [ ] A) Fazem dois anos que Rui trabalha em casa.
 - [ ] B) Houveram muitas queixas sobre a fila de publicação.
@@ -80,6 +92,8 @@ Complementa os Simulados 1 e 2 sem repetir questões. Os temas seguem o núcleo 
 
 **A7.** {Direito Penal} Ao receber os R$ 5.000,00 para antecipar as publicações, Rui e o advogado que lhe ofereceu o dinheiro cometeram, respectivamente, os crimes de:
 
+> 📚 Compare: corrupção passiva (**solicitar, receber, aceitar promessa**, art. 317) x concussão (**exigir**, art. 316) x excesso de exação (exigir **tributo** indevido ou cobrar por meio vexatório, art. 316, § 1º). Corrupção ativa (art. 333) é **oferecer ou prometer**; quem só **paga** o que o funcionário pediu não comete corrupção ativa.
+
 - [ ] A) concussão e corrupção ativa.
 - [ ] B) corrupção passiva e corrupção ativa.
 - [ ] C) prevaricação e tráfico de influência.
@@ -87,6 +101,8 @@ Complementa os Simulados 1 e 2 sem repetir questões. Os temas seguem o núcleo 
 - [ ] E) peculato e corrupção ativa.
 
 **A8.** {Direito Penal} Rui era usuário autorizado do eproc. Ao inserir no sistema a informação falsa de urgência, para manter a vantagem recebida, praticou especificamente o crime de:
+
+> 📚 Art. 313-A: funcionário **autorizado** insere ou facilita dado falso, ou altera ou exclui dado correto, com fim de vantagem ou dano (reclusão de 2 a 12 anos). Art. 313-B: **modificar ou alterar o sistema ou programa** sem autorização (detenção de 3 meses a 2 anos, aumentada se houver dano).
 
 - [ ] A) falsificação de documento público (art. 297 do CP).
 - [ ] B) modificação ou alteração não autorizada de sistema de informações (art. 313-B do CP).
@@ -96,6 +112,8 @@ Complementa os Simulados 1 e 2 sem repetir questões. Os temas seguem o núcleo 
 
 **A9.** {Legislação Interna} Sobre a conduta descrita no período (3), à luz da Resolução TJSP 850/2021 (teletrabalho), é correto afirmar que ela:
 
+> 📚 Outras **vedações** ao teletrabalho (Res. 850, art. 11): penalidade disciplinar nos **últimos 2 anos**; desligamento por descumprimento ou **remoção** nos **últimos 6 meses**; o **1º ano** do estágio probatório; contraindicação médica.
+
 - [ ] A) é vedada, porque o servidor não pode utilizar terceiros para cumprir as metas; descumprido o dever, ele presta esclarecimentos ao gestor em 2 dias úteis e pode ter o teletrabalho suspenso.
 - [ ] B) é permitida, desde que o terceiro seja estudante de Direito supervisionado pelo servidor.
 - [ ] C) é permitida, porque no teletrabalho o que importa é o cumprimento da meta.
@@ -103,6 +121,8 @@ Complementa os Simulados 1 e 2 sem repetir questões. Os temas seguem o núcleo 
 - [ ] E) é vedada e implica, automaticamente, a demissão do servidor, sem processo.
 
 **A10.** {Direito Administrativo} No processo administrativo disciplinar, a penalidade prevista na Lei estadual 10.261/1968 para a conduta de Rui de receber vantagem indevida em razão do cargo é a:
+
+> 📚 Prescrição da pena disciplinar: **5 anos** para demissão. Se a falta também é crime, vale o prazo da prescrição penal **em abstrato**, quando superior a 5 anos (Lei 10.261, art. 261, III). A pena máxima da corrupção passiva é de 12 anos.
 
 - [ ] A) repreensão, por descumprimento do dever de zelo.
 - [ ] B) suspensão de até 90 dias, por se tratar da primeira falta.
@@ -112,6 +132,8 @@ Complementa os Simulados 1 e 2 sem repetir questões. Os temas seguem o núcleo 
 
 **A11.** {Direito Administrativo} Na ação de improbidade (Lei 8.429/1992), o recebimento dos R$ 5.000,00 enquadra-se como ato que:
 
+> 📚 O **ressarcimento** do dano não é pena. A indisponibilidade de bens garante só o ressarcimento, **não a multa** (Lei 8.429, art. 16, § 10). A ação prescreve em **8 anos** do fato (art. 23).
+
 - [ ] A) causa lesão ao erário (art. 10), com suspensão dos direitos políticos de até 12 anos.
 - [ ] B) atenta contra os princípios (art. 11), com multa de até 24 vezes a remuneração e sem perda da função.
 - [ ] C) importa enriquecimento ilícito (art. 9º), com perda da função, suspensão dos direitos políticos de até 14 anos e multa equivalente ao valor do acréscimo patrimonial.
@@ -119,6 +141,8 @@ Complementa os Simulados 1 e 2 sem repetir questões. Os temas seguem o núcleo 
 - [ ] E) não configura improbidade, porque o mesmo fato já é objeto de ação penal.
 
 **A12.** {Direito Constitucional} Supondo que Rui fosse servidor estável, a Constituição Federal (art. 41, § 1º) prevê que ele só perderia o cargo:
+
+> 📚 Além do art. 41, § 1º, o estável pode perder o cargo por **excesso de despesa com pessoal** (CF, art. 169, § 4º), depois de cortados os cargos em comissão e os não estáveis. Para adquirir a estabilidade, a avaliação especial de desempenho é **obrigatória** (art. 41, § 4º).
 
 - [ ] A) em virtude de sentença judicial transitada em julgado, e em nenhum outro caso.
 - [ ] B) em virtude de sentença judicial transitada em julgado, mediante processo administrativo com ampla defesa ou mediante avaliação periódica de desempenho, na forma de lei complementar, assegurada ampla defesa.
@@ -128,6 +152,8 @@ Complementa os Simulados 1 e 2 sem repetir questões. Os temas seguem o núcleo 
 
 **A13.** {Direito Processual Penal} Conforme o período (8), Rui foi citado por edital e não compareceu nem constituiu advogado. Segundo o Código de Processo Penal (art. 366):
 
+> 📚 Compare: a citação por **hora certa** no CPP **não** suspende o processo; nomeia-se defensor dativo (art. 362). Súmula 415 do STJ: a suspensão da prescrição do art. 366 dura, no máximo, o prazo prescricional da pena máxima cominada.
+
 - [ ] A) o processo prosseguirá à revelia, com a nomeação de defensor dativo.
 - [ ] B) o processo ficará suspenso, mas o prazo prescricional continuará correndo.
 - [ ] C) o processo será arquivado até que Rui seja encontrado.
@@ -135,6 +161,8 @@ Complementa os Simulados 1 e 2 sem repetir questões. Os temas seguem o núcleo 
 - [ ] E) Rui deverá ser citado por hora certa, pois se ocultou.
 
 **A14.** {Raciocínio Lógico} Segundo o art. 250, § 2º, da Lei 10.261/1968, é verdadeira a afirmação: "Se o servidor for absolvido criminalmente por negativa do fato ou da autoria, então será reintegrado". Uma afirmação **logicamente equivalente** a essa é:
+
+> 📚 Equivalências da condicional: **P → Q ≡ ¬Q → ¬P ≡ ¬P ∨ Q**. A recíproca (Q → P) e a inversa (¬P → ¬Q) são equivalentes **entre si**, mas não à original.
 
 - [ ] A) Se o servidor não for reintegrado, então não foi absolvido por negativa do fato ou da autoria.
 - [ ] B) Se o servidor for reintegrado, então foi absolvido por negativa do fato ou da autoria.
@@ -144,6 +172,8 @@ Complementa os Simulados 1 e 2 sem repetir questões. Os temas seguem o núcleo 
 
 **A15.** {Raciocínio Lógico} Considere a afirmação verdadeira, de acordo com a história: "Rui recebeu vantagem indevida e inseriu dado falso no eproc". A **negação lógica** dessa afirmação é:
 
+> 📚 De Morgan: **¬(P ∧ Q) ≡ ¬P ∨ ¬Q** e **¬(P ∨ Q) ≡ ¬P ∧ ¬Q**. A negação da conjunção também pode ser escrita como **P → ¬Q** ("Se recebeu, então não inseriu").
+
 - [ ] A) Rui não recebeu vantagem indevida e não inseriu dado falso no eproc.
 - [ ] B) Rui recebeu vantagem indevida ou inseriu dado falso no eproc.
 - [ ] C) Rui não recebeu vantagem indevida e inseriu dado falso no eproc.
@@ -151,6 +181,8 @@ Complementa os Simulados 1 e 2 sem repetir questões. Os temas seguem o núcleo 
 - [ ] E) Rui não recebeu vantagem indevida ou não inseriu dado falso no eproc.
 
 **A16.** {Raciocínio Lógico} Desde a reforma de 2021, é verdadeira a afirmação: "Todo ato de improbidade administrativa exige dolo". A **negação lógica** dessa afirmação é:
+
+> 📚 Negações dos quantificadores: "Todo A é B" → "Algum A **não** é B"; "Nenhum A é B" → "Algum A é B"; "Algum A é B" → "Nenhum A é B".
 
 - [ ] A) Nenhum ato de improbidade administrativa exige dolo.
 - [ ] B) Algum ato de improbidade administrativa não exige dolo.
@@ -162,6 +194,8 @@ Complementa os Simulados 1 e 2 sem repetir questões. Os temas seguem o núcleo 
 
 > 💡 **Res. TJSP 850/2021, art. 9º, II e III:** podem ficar em teletrabalho até **50%** do quadro nas unidades de **1º grau** e até **70%** nas unidades ligadas à **Presidência, Vice-Presidência, Corregedoria e Presidências de Seção**. Nos dois casos, a fração é arredondada **para cima**.
 
+> 📚 Os servidores em teletrabalho pelo **Capítulo IV** (PcD, doença grave ou filhos e dependentes nessa condição) **entram** no cálculo dos limites de 70% e 50% (Res. 850, art. 28).
+
 - [ ] A) 1
 - [ ] B) 2
 - [ ] C) 3
@@ -169,6 +203,8 @@ Complementa os Simulados 1 e 2 sem repetir questões. Os temas seguem o núcleo 
 - [ ] E) 5
 
 **A18.** {Matemática} O primo de Rui minutava 180 certidões em 6 dias, trabalhando 5 horas por dia. Mantido o mesmo ritmo, quantos dias ele levaria para minutar 240 certidões trabalhando 4 horas por dia?
+
+> 📚 Na regra de três composta, ache a constante (produção ÷ dias ÷ horas) ou verifique, grandeza por grandeza, se ela é **direta ou inversamente** proporcional à incógnita.
 
 - [ ] A) 8
 - [ ] B) 9
@@ -179,6 +215,8 @@ Complementa os Simulados 1 e 2 sem repetir questões. Os temas seguem o núcleo 
 **A19.** {Matemática} Na ação de improbidade, o acréscimo patrimonial de Rui foi de R$ 5.000,00. O juiz aplicou a multa civil máxima prevista para o art. 9º, já com o aumento máximo permitido quando a multa seria ineficaz diante da situação econômica do réu. Essa multa corresponde a que porcentagem do salário mensal de Rui, de R$ 8.000,00?
 
 > 💡 **Lei 8.429/1992, art. 12, I, e § 2º:** no art. 9º (enriquecimento ilícito), a multa civil é **equivalente ao valor do acréscimo patrimonial** e pode ser **aumentada até o dobro** se for ineficaz pela situação econômica do réu.
+
+> 📚 Sanções do art. 12 da Lei 8.429 (macete **14–12–4**): proibição de contratar por 14, 12 ou 4 anos; suspensão dos direitos políticos de até 14 e até 12 anos (o art. 11 não tem). Multa: equivalente ao acréscimo, equivalente ao dano, ou até 24 vezes a remuneração.
 
 - [ ] A) 125%
 - [ ] B) 62,5%
@@ -196,6 +234,8 @@ Complementa os Simulados 1 e 2 sem repetir questões. Os temas seguem o núcleo 
 
 **B1.** {Língua Portuguesa} Infere-se do primeiro parágrafo que:
 
+> 📚 Na Vunesp, alternativas de inferência erram quando **extrapolam**: generalizam ("sempre", "todos"), acrescentam fatos ou invertem a relação de causa. A certa se apoia em trechos do texto.
+
 - [ ] A) a contratação sem licitação gerou economia para o município.
 - [ ] B) a "emergência" serviu de pretexto para contratar a empresa do amigo sem licitação.
 - [ ] C) não havia outras empresas capazes de prestar o serviço na região.
@@ -203,6 +243,8 @@ Complementa os Simulados 1 e 2 sem repetir questões. Os temas seguem o núcleo 
 - [ ] E) o contrato era mais barato que a média cobrada na região.
 
 **B2.** {Língua Portuguesa} No período (7), a atitude de Marta indica que ela:
+
+> 📚 A vítima aciona a **pessoa jurídica** (responsabilidade objetiva); o agente responde só **em regresso**, por dolo ou culpa. O STF (Tema 940) não admite ação direta da vítima contra o agente.
 
 - [ ] A) desistiu de qualquer indenização.
 - [ ] B) pretende processar criminalmente o motorista.
@@ -212,6 +254,8 @@ Complementa os Simulados 1 e 2 sem repetir questões. Os temas seguem o núcleo 
 
 **B3.** {Língua Portuguesa} No período (3), a conjunção "embora" pode ser substituída, sem alteração de sentido e mantida a forma verbal "cobrassem", por:
 
+> 📚 Concessivas: **embora, ainda que, mesmo que, conquanto, posto que** (com subjuntivo). Condicionais: **se, caso, desde que, contanto que**. Trocar uma pela outra muda o sentido.
+
 - [ ] A) ainda que.
 - [ ] B) porque.
 - [ ] C) portanto.
@@ -219,6 +263,8 @@ Complementa os Simulados 1 e 2 sem repetir questões. Os temas seguem o núcleo 
 - [ ] E) logo.
 
 **B4.** {Língua Portuguesa} Passando para o plural a expressão "não havia emergência alguma", do período (1), obtém-se, de acordo com a norma-padrão:
+
+> 📚 Ficam no singular: **haver** = existir ou acontecer, e **haver e fazer** indicando tempo. Concordam com o sujeito: existir, ocorrer, acontecer, faltar, restar.
 
 - [ ] A) não haviam emergências.
 - [ ] B) não existia emergências.
@@ -228,6 +274,8 @@ Complementa os Simulados 1 e 2 sem repetir questões. Os temas seguem o núcleo 
 
 **B5.** {Língua Portuguesa} No período (6), em "o revendia a um posto", o pronome "o" refere-se a:
 
+> 📚 "**O**" retoma objeto direto e "**lhe**", objeto indireto: "revendia-**o** a um posto" (o diesel) x "revendia-**lhe** o diesel" (ao posto).
+
 - [ ] A) Caio.
 - [ ] B) posto.
 - [ ] C) caminhão.
@@ -235,6 +283,8 @@ Complementa os Simulados 1 e 2 sem repetir questões. Os temas seguem o núcleo 
 - [ ] E) parte do diesel.
 
 **B6.** {Direito Administrativo} A contratação da Limpa Já, sem licitação, por meio de uma emergência inexistente e com preço acima do mercado, configura, em tese, ato de improbidade:
+
+> 📚 Contexto (Lei 14.133/2021, fora do edital): a **emergência real** permite dispensa de licitação, com contrato de até **1 ano**, sem prorrogação (art. 75, VIII). O que torna a dispensa indevida é **fabricar** a emergência.
 
 - [ ] A) do art. 9º (enriquecimento ilícito), com perda dos bens acrescidos do prefeito.
 - [ ] B) do art. 11 (violação de princípios), punido apenas com multa de até 24 vezes a remuneração.
@@ -244,6 +294,8 @@ Complementa os Simulados 1 e 2 sem repetir questões. Os temas seguem o núcleo 
 
 **B7.** {Direito Penal} Caio é empregado da Limpa Já, contratada para executar a coleta de lixo do município. Ao desviar e revender o diesel pago pela prefeitura, que estava sob sua posse para abastecer o caminhão, ele cometeu:
 
+> 📚 Modalidades de peculato: **apropriação** (tinha a posse e fica com o bem), **desvio** (dá outro destino), **furto** (não tinha a posse e subtrai valendo-se do cargo) e **culposo** (concorre por culpa para o crime de outro). A pena aumenta de **1/3** para ocupantes de cargo em comissão ou de direção (art. 327, § 2º).
+
 - [ ] A) furto, porque Caio não é funcionário público para nenhum efeito.
 - [ ] B) peculato, porque se equipara a funcionário público quem trabalha para empresa contratada para executar atividade típica da Administração.
 - [ ] C) apropriação indébita, crime comum sem relação com a Administração.
@@ -251,6 +303,8 @@ Complementa os Simulados 1 e 2 sem repetir questões. Os temas seguem o núcleo 
 - [ ] E) receptação, porque vendeu o combustível a terceiro.
 
 **B8.** {Direito Constitucional} Quanto à indenização pelos danos sofridos por Marta, de acordo com o art. 37, § 6º, da Constituição Federal:
+
+> 📚 A responsabilidade objetiva da prestadora vale também perante **não usuários** do serviço (STF, RE 591.874): Marta, pedestre, não precisava ser usuária da coleta.
 
 - [ ] A) a Limpa Já responde objetivamente, por ser pessoa jurídica de direito privado prestadora de serviço público, assegurado o direito de regresso contra Caio nos casos de dolo ou culpa.
 - [ ] B) Marta precisa provar o dolo de Caio para ser indenizada.
@@ -260,6 +314,8 @@ Complementa os Simulados 1 e 2 sem repetir questões. Os temas seguem o núcleo 
 
 **B9.** {Direito Processual Penal} Na esfera penal, o atropelamento gerou lesão corporal culposa, cuja pena máxima é de 1 ano de detenção. À luz da Lei 9.099/1995:
 
+> 📚 A **transação penal** (art. 76) não gera reincidência nem antecedentes; só impede nova transação por **5 anos**. O **sursis processual** (art. 89) cabe em crimes com pena **mínima** de até 1 ano e é proposto pelo MP.
+
 - [ ] A) a ação penal é pública incondicionada, porque houve dano à saúde.
 - [ ] B) Caio deve ser preso em flagrante e só será solto mediante fiança.
 - [ ] C) a composição civil dos danos não produz efeito na ação penal.
@@ -267,6 +323,8 @@ Complementa os Simulados 1 e 2 sem repetir questões. Os temas seguem o núcleo 
 - [ ] E) a ação depende de representação, e a composição civil dos danos homologada acarreta a renúncia ao direito de representação.
 
 **B10.** {Direito Processual Civil} Marta pede R$ 40.000,00 de indenização contra a Limpa Já. Considere o salário mínimo de R$ 1.600,00 (valor fictício para a questão). De acordo com a Lei 9.099/1995, Marta:
+
+> 📚 Ao optar pelo JEC, a parte **renuncia** ao que exceder 40 salários mínimos, salvo conciliação (Lei 9.099, art. 3º, § 3º). No **recurso** (10 dias), o advogado é sempre obrigatório (art. 41, § 2º).
 
 - [ ] A) não pode usar o Juizado Especial Cível, porque pessoa jurídica de direito privado não pode ser ré.
 - [ ] B) pode usar o Juizado e dispensar advogado, porque o valor é inferior a 40 salários mínimos.
@@ -276,6 +334,8 @@ Complementa os Simulados 1 e 2 sem repetir questões. Os temas seguem o núcleo 
 
 **B11.** {Direito Administrativo} Quanto à responsabilidade disciplinar de Caio pela Lei estadual 10.261/1968 (Estatuto dos Funcionários Públicos Civis do Estado de SP):
 
+> 📚 A equiparação do art. 327, § 1º, do CP vale **só para efeitos penais**. Na improbidade, o particular que **induz ou concorre dolosamente** responde pela Lei 8.429 (art. 3º).
+
 - [ ] A) o Estatuto não se aplica a Caio, que é empregado de empresa privada, e não funcionário público estadual; eventual punição no emprego segue as regras trabalhistas.
 - [ ] B) Caio responderá a processo administrativo disciplinar na prefeitura.
 - [ ] C) Caio sofrerá demissão a bem do serviço público pela Lei 10.261.
@@ -283,6 +343,8 @@ Complementa os Simulados 1 e 2 sem repetir questões. Os temas seguem o núcleo 
 - [ ] E) Caio só pode ser punido depois do trânsito em julgado da ação penal.
 
 **B12.** {Atualidades} A Limpa Já recolhe ISS ao município de Vila Serena. Com a reforma tributária do consumo (EC 132/2023), cuja fase de testes começou em 2026, o ISS será substituído gradualmente pelo:
+
+> 📚 Reforma do consumo: **IVA dual** = **CBS** (federal, substitui PIS e Cofins) + **IBS** (estados e municípios, substitui ICMS e ISS), mais o **Imposto Seletivo** sobre bens prejudiciais à saúde e ao meio ambiente. A transição vai de 2026 a 2033.
 
 - [ ] A) CBS, contribuição de competência federal.
 - [ ] B) Imposto Seletivo, de competência federal.
@@ -296,6 +358,8 @@ Q: "O peculato é infração de menor potencial ofensivo." (falsa, pois a pena m
 
 É **verdadeira** a proposição composta:
 
+> 📚 Tabela-verdade: a **condicional** só é falsa em V → F; a **conjunção** só é verdadeira com V e V; a **disjunção** só é falsa com F e F; a **bicondicional** é verdadeira quando os valores são iguais.
+
 - [ ] A) P e Q.
 - [ ] B) Se Q, então P.
 - [ ] C) Se P, então Q.
@@ -304,6 +368,8 @@ Q: "O peculato é infração de menor potencial ofensivo." (falsa, pois a pena m
 
 **B14.** {Raciocínio Lógico} É verdadeira, pela Lei 9.099/1995, a afirmação: "Se a lesão corporal é leve ou culposa, então a ação penal depende de representação". A **negação lógica** dessa afirmação é:
 
+> 📚 **¬(P → Q) ≡ P ∧ ¬Q**. Quando o antecedente é composto ("leve **ou** culposa"), ele é mantido inteiro, sem negar.
+
 - [ ] A) Se a lesão corporal não é leve nem culposa, então a ação penal não depende de representação.
 - [ ] B) A lesão corporal não é leve nem culposa, e a ação penal depende de representação.
 - [ ] C) A lesão corporal é leve e culposa, e a ação penal não depende de representação.
@@ -311,6 +377,8 @@ Q: "O peculato é infração de menor potencial ofensivo." (falsa, pois a pena m
 - [ ] E) A lesão corporal é leve ou culposa, e a ação penal não depende de representação.
 
 **B15.** {Matemática} O preço anual do contrato da Limpa Já supera a média cobrada pelas outras empresas da região em, aproximadamente:
+
+> 📚 Variação percentual = (valor comparado − base) ÷ **base**. Em "A supera B em x%", a base é **B**.
 
 - [ ] A) 25%
 - [ ] B) 30%
@@ -322,6 +390,8 @@ Q: "O peculato é infração de menor potencial ofensivo." (falsa, pois a pena m
 
 > 💡 **Lei 8.429/1992, art. 18, § 4º:** se o réu demonstrar incapacidade financeira de pagar de imediato, o juiz pode autorizar o parcelamento do débito em até **48 parcelas mensais**, corrigidas monetariamente.
 
+> 📚 Quem liquida o dano é a **pessoa jurídica prejudicada**, em **6 meses** do trânsito em julgado; se ela se omitir, o **MP** assume (Lei 8.429, art. 18, §§ 1º e 2º).
+
 - [ ] A) R$ 12.500,00
 - [ ] B) R$ 10.000,00
 - [ ] C) R$ 25.000,00
@@ -329,6 +399,8 @@ Q: "O peculato é infração de menor potencial ofensivo." (falsa, pois a pena m
 - [ ] E) R$ 6.250,00
 
 **B17.** {Matemática} O orçamento anual de Vila Serena é de R$ 48 milhões. O prejuízo de um ano de contrato (a diferença para a média da região) representa que porcentagem desse orçamento?
+
+> 📚 Confira por aproximação: 1% de R$ 48 milhões = R$ 480 mil. R$ 600 mil é um pouco mais que isso, ou seja, **1,25%**.
 
 - [ ] A) 0,125%
 - [ ] B) 12,5%
@@ -346,6 +418,8 @@ Q: "O peculato é infração de menor potencial ofensivo." (falsa, pois a pena m
 
 **C1.** {Língua Portuguesa} De acordo com o primeiro parágrafo, a fala do servidor:
 
+> 📚 Na LBI, **discriminação** é toda distinção, restrição ou exclusão, por ação ou **omissão**, que prejudique direitos da pessoa com deficiência, **inclusive a recusa de adaptações razoáveis** (art. 4º, § 1º).
+
 - [ ] A) demonstra zelo na organização da fila de atendimento.
 - [ ] B) garantiu a Dona Lurdes o atendimento prioritário.
 - [ ] C) foi ignorada pela neta, que preferiu não registrar o fato.
@@ -353,6 +427,8 @@ Q: "O peculato é infração de menor potencial ofensivo." (falsa, pois a pena m
 - [ ] E) revela tratamento discriminatório em razão da deficiência.
 
 **C2.** {Língua Portuguesa} No período (1), a palavra "conserto" pode ser substituída, sem alteração de sentido, por:
+
+> 📚 Parônimos e homônimos que caem: conserto (reparo) x concerto (harmonia, show); cessão (ceder) x sessão (reunião) x seção (divisão); ratificar (confirmar) x retificar (corrigir).
 
 - [ ] A) espetáculo musical.
 - [ ] B) reparo.
@@ -362,6 +438,8 @@ Q: "O peculato é infração de menor potencial ofensivo." (falsa, pois a pena m
 
 **C3.** {Língua Portuguesa} A regência verbal está de acordo com a norma-padrão em:
 
+> 📚 Regências que mais caem: **assistir a** (ver), **visar a** (pretender), **aspirar a** (desejar), **obedecer a**, **preferir A a B**, **chegar a**, **implicar** (sem preposição, no sentido de acarretar).
+
 - [ ] A) Paula obedeceu as regras do teletrabalho.
 - [ ] B) Dona Lurdes chegou no fórum logo cedo.
 - [ ] C) O servidor preferia mais atender os advogados do que os idosos.
@@ -369,6 +447,8 @@ Q: "O peculato é infração de menor potencial ofensivo." (falsa, pois a pena m
 - [ ] E) Seu Ivo esqueceu do prazo para se defender.
 
 **C4.** {Língua Portuguesa} A colocação pronominal está de acordo com a norma-padrão em:
+
+> 📚 Atraem a **próclise**: palavras negativas, pronomes relativos e indefinidos, advérbios sem pausa e conjunções subordinativas. No futuro do presente e do pretérito: **mesóclise** ou próclise, nunca ênclise.
 
 - [ ] A) Ninguém a atendeu naquela manhã.
 - [ ] B) Ninguém atendeu-a naquela manhã.
@@ -378,6 +458,8 @@ Q: "O peculato é infração de menor potencial ofensivo." (falsa, pois a pena m
 
 **C5.** {Direito das Pessoas com Deficiência} Segundo a Lei Brasileira de Inclusão (Lei 13.146/2015), a conduta do servidor descrita no período (2) configura, em tese:
 
+> 📚 LBI, art. 88: a pena aumenta de **1/3** se a vítima estiver sob cuidado e responsabilidade do agente (§ 1º); se o crime é cometido por **meio de comunicação social** ou publicação, a pena é de reclusão de **2 a 5 anos** e multa (§ 2º).
+
 - [ ] A) apenas falta administrativa, sem repercussão penal.
 - [ ] B) contravenção penal punida com multa.
 - [ ] C) crime de discriminação em razão da deficiência, punido com reclusão de 1 a 3 anos e multa.
@@ -385,6 +467,8 @@ Q: "O peculato é infração de menor potencial ofensivo." (falsa, pois a pena m
 - [ ] E) prevaricação, porque o servidor deixou de praticar ato de ofício.
 
 **C6.** {Direito das Pessoas com Deficiência} Segundo a Lei Brasileira de Inclusão, Dona Lurdes, como pessoa com deficiência, tem direito a:
+
+> 📚 A avaliação da deficiência, quando necessária, é **biopsicossocial**, por equipe multiprofissional e interdisciplinar (LBI, art. 2º, § 1º). Dona Lurdes também tem prioridade como **pessoa idosa** (60 anos ou mais), e os maiores de **80** têm prioridade especial (Estatuto da Pessoa Idosa).
 
 - [ ] A) atendimento prioritário apenas depois dos 80 anos.
 - [ ] B) atendimento prioritário apenas em serviços de saúde.
@@ -394,6 +478,8 @@ Q: "O peculato é infração de menor potencial ofensivo." (falsa, pois a pena m
 
 **C7.** {Direito Administrativo} Na esfera disciplinar da Lei 10.261/1968, a conduta do servidor do balcão:
 
+> 📚 Quem pune (Lei 10.261, art. 260): Chefes de Gabinete até a **suspensão**; Coordenadores até a suspensão de **60 dias**; Diretores até a de **30 dias**. Para repreensão, suspensão e multa, o procedimento é a **sindicância** (art. 269).
+
 - [ ] A) leva obrigatoriamente à demissão a bem do serviço público, porque todo crime gera essa pena.
 - [ ] B) descumpre o dever de tratar as pessoas com urbanidade e pode ser punida com repreensão, aplicada por escrito, sem prejuízo da responsabilidade penal.
 - [ ] C) não é falta disciplinar enquanto não houver condenação penal definitiva.
@@ -401,6 +487,8 @@ Q: "O peculato é infração de menor potencial ofensivo." (falsa, pois a pena m
 - [ ] E) só pode gerar cassação de aposentadoria.
 
 **C8.** {Legislação Interna} Segundo a Resolução TJSP 963/2025 (eproc), o prazo da neta, descrito no período (7):
+
+> 📚 Não há prorrogação pela indisponibilidade ocorrida entre **0h01 e 11h59**, nem em **feriados e fins de semana**, nem por falha do **equipamento do próprio usuário** (Res. 963, art. 21).
 
 - [ ] A) não é prorrogado, porque a indisponibilidade durou menos de 60 minutos.
 - [ ] B) não é prorrogado, porque a queda ocorreu fora do horário de expediente.
@@ -410,6 +498,8 @@ Q: "O peculato é infração de menor potencial ofensivo." (falsa, pois a pena m
 
 **C9.** {Legislação Interna} Paula está em teletrabalho porque o filho tem deficiência (Capítulo IV da Resolução TJSP 850/2021). Nesse regime:
 
+> 📚 No regime do Cap. IV, a **mudança no quadro de saúde** deve ser comunicada em **5 dias** (Res. 850, art. 33), e o servidor fica **dispensado** da produtividade superior à do trabalho presencial (art. 18).
+
 - [ ] A) o pedido é feito diretamente à Presidência, com laudo técnico, sem compensação de jornada e sem prejuízo da remuneração, e o laudo é renovado anualmente.
 - [ ] B) o pedido depende de autorização do gestor e vale só para o primeiro ano.
 - [ ] C) Paula precisa ter produtividade superior à dos servidores em trabalho presencial.
@@ -417,6 +507,8 @@ Q: "O peculato é infração de menor potencial ofensivo." (falsa, pois a pena m
 - [ ] E) Paula precisa compensar as horas em que cuida do filho.
 
 **C10.** {Direito Processual Civil} Sobre a contagem do prazo para recorrer no processo de Dona Lurdes, que segue o Código de Processo Civil, é correto afirmar que ele:
+
+> 📚 Prazo em **dobro**: litisconsortes com advogados de escritórios diferentes (**só em autos físicos**, art. 229), Fazenda, MP e Defensoria. Prazos do juiz (art. 226): despacho **5**, decisão interlocutória **10**, sentença **30** dias.
 
 - [ ] A) é contado em dias corridos, inclusive nos fins de semana.
 - [ ] B) é contado em dias úteis, incluindo o dia do começo.
@@ -426,6 +518,8 @@ Q: "O peculato é infração de menor potencial ofensivo." (falsa, pois a pena m
 
 **C11.** {Direito Processual Civil} Sobre a conduta do oficial de justiça descrita no período (5), de acordo com o Código de Processo Civil:
 
+> 📚 Também não se cita (CPC, art. 244): quem está em **culto religioso**; **noivos** nos 3 primeiros dias após o casamento; **doente em estado grave**. A hora certa exige **2 procuras** sem encontrar o citando e suspeita de ocultação (art. 252).
+
 - [ ] A) errou, porque a citação deve ser feita em qualquer circunstância.
 - [ ] B) errou, porque deveria ter feito a citação por hora certa.
 - [ ] C) só teria agido certo se Seu Ivo estivesse em culto religioso.
@@ -433,6 +527,8 @@ Q: "O peculato é infração de menor potencial ofensivo." (falsa, pois a pena m
 - [ ] E) agiu corretamente, porque não se cita parente do morto no dia do falecimento e nos 7 dias seguintes, salvo para evitar o perecimento do direito.
 
 **C12.** {Raciocínio Lógico} Pela Resolução TJSP 963/2025, é verdadeira a afirmação: "Se a indisponibilidade ocorre entre 23h01 e 24h, então o prazo que vence no dia é prorrogado". Sabe-se que o prazo do período (8) **não** foi prorrogado. Logo:
+
+> 📚 *Modus ponens*: P → Q e P, logo Q. *Modus tollens*: P → Q e ¬Q, logo ¬P. Falácias comuns: **afirmar o consequente** (Q, logo P) e **negar o antecedente** (¬P, logo ¬Q).
 
 - [ ] A) a indisponibilidade daquele dia durou menos de 60 minutos.
 - [ ] B) a indisponibilidade daquele dia não ocorreu entre 23h01 e 24h.
@@ -442,6 +538,8 @@ Q: "O peculato é infração de menor potencial ofensivo." (falsa, pois a pena m
 
 **C13.** {Matemática} Para garantir a acessibilidade de Dona Lurdes, o fórum vai construir uma rampa com inclinação de 1:12 (cada 1 m de altura exige 12 m de comprimento horizontal) para vencer um degrau de 0,60 m. O comprimento horizontal mínimo da rampa é de:
 
+> 📚 Inclinação em porcentagem = altura ÷ comprimento × 100. A rampa de 1:12 tem cerca de **8,33%** de inclinação.
+
 - [ ] A) 5,0 m
 - [ ] B) 6,0 m
 - [ ] C) 7,0 m
@@ -449,6 +547,8 @@ Q: "O peculato é infração de menor potencial ofensivo." (falsa, pois a pena m
 - [ ] E) 12,0 m
 
 **C14.** {Matemática} A sentença condenou Seu Ivo a devolver R$ 2.400,00, com acréscimo de 15%, e a pagar R$ 3.000,00 por danos morais. A neta cobra honorários de 20% sobre o total recebido. Quanto sobra para Dona Lurdes?
+
+> 📚 Aumento de x% = multiplicar por (1 + x/100); desconto de x% = multiplicar por (1 − x/100). Aumentos ou descontos **sucessivos se multiplicam**, não se somam.
 
 - [ ] A) R$ 4.608,00
 - [ ] B) R$ 4.320,00

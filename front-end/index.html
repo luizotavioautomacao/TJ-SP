@@ -102,6 +102,17 @@ hr { display: none; }
 .q-stem ul { margin: 0 0 10px; padding-left: 22px; }
 .q-id { display: inline-block; font-weight: 700; font-size: .8rem; color: var(--accent); background: var(--accent-soft); border-radius: 6px; padding: 1px 8px; margin-right: 6px; vertical-align: 1px; }
 .opts { display: grid; gap: 8px; margin-top: 12px; }
+.opt-row { display: flex; gap: 6px; align-items: stretch; }
+.opt-row .opt { flex: 1; min-width: 0; }
+.riscar { flex: none; width: 34px; font: 700 .85rem Inter, sans-serif; color: var(--muted); background: none; border: 1.5px dashed var(--border); border-radius: 10px; cursor: pointer; }
+.riscar:hover:not(:disabled) { color: var(--bad); border-color: var(--bad); }
+.riscar.on { color: var(--surface); background: var(--bad); border: 1.5px solid var(--bad); }
+.riscar:disabled { cursor: default; opacity: .55; }
+.opt.riscada .opt-txt { text-decoration: line-through; text-decoration-thickness: 2px; }
+.opt.riscada:not(.correct):not(.wrong) { opacity: .5; }
+.aux { margin-top: 8px; padding: 10px 14px; border-radius: 8px; font-size: .93rem; border-left: 3px solid var(--accent); background: var(--accent-soft); }
+.aux p { margin: 4px 0; }
+@media print { .riscar { display: none; } }
 .opt { display: flex; gap: 12px; align-items: flex-start; width: 100%; text-align: left; font: inherit; color: inherit; background: var(--surface-2); border: 1.5px solid transparent; border-radius: 10px; padding: 10px 12px; cursor: pointer; transition: border-color .12s, background .12s; }
 .opt:hover:not(:disabled) { border-color: var(--border); }
 .opt:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
@@ -326,7 +337,8 @@ const store = {
 const OPT_RE = /^- (?:\[[ xX]\] )?([A-E])\) (.*)$/;
 const QID_RE = /^\*\*([A-Z]+\d+)\.\*\*\s*/;
 const TAG_RE = /^\{([^}]+)\}\s*/;          // **A1.** {Direito Penal} enunciado
-const DICA_RE = /^>\s*💡\s?(.*)$/;          // linhas "> 💡 ..." no enunciado = dica escondida (botão Estudar)
+const DICA_RE = /^>\s*💡\s?(.*)$/;
+const AUX_RE = /^>\s*📚\s?(.*)$/;           // linhas "> 📚 ..." = texto auxiliar de estudo, mostrado só depois de Conferir          // linhas "> 💡 ..." no enunciado = dica escondida (botão Estudar)
 const ANS_RE = /^\|\s*([A-Z]+\d+)\s*\|\s*\*\*([A-E]|Anulada)\*\*\s*\|(.*)\|\s*$/;
 
 function parse(text) {
@@ -364,10 +376,12 @@ function parse(text) {
     if (qm) {
       flush(); let resto = l.replace(QID_RE, ''); const tm = resto.match(TAG_RE);
       if (tm) resto = resto.replace(TAG_RE, '');
-      q = { type: 'q', id: qm[1], section, tag: tm ? tm[1].trim() : '', stem: [resto], dica: [], options: [] }; continue;
+      q = { type: 'q', id: qm[1], section, tag: tm ? tm[1].trim() : '', stem: [resto], dica: [], aux: [], options: [] }; continue;
     }
     const dm = q && l.match(DICA_RE);
     if (dm) { q.dica.push(dm[1]); continue; }
+    const am = q && l.match(AUX_RE);
+    if (am) { q.aux.push(am[1]); continue; }
     if (q) q.stem.push(l); else buf.push(l);
   }
   if (q && q.options.length) segs.push(q);
@@ -413,6 +427,8 @@ async function renderSimulado(sim) {
   const qs = data.segs.filter(s => s.type === 'q');
   const key = 'tjsp:' + sim.id;
   let state = store.get(key) || { answers: {}, checked: false };
+  state.riscadas ||= {}; // { A1: ['B','D'] }: alternativas marcadas como F
+  const riscada = (id, l) => (state.riscadas[id] || []).includes(l);
   const save = () => store.set(key, state);
   document.title = data.title || sim.id;
 
@@ -440,17 +456,28 @@ async function renderSimulado(sim) {
       <div class="q-stem">${stem.replace(/^<p>/, `<p><span class="q-id">${s.id}</span>`)}</div>
       ${s.dica.length ? `<button type="button" class="estudar" aria-expanded="false" title="Mostra a informação de lei que a questão pressupõe">📖 Estudar</button><div class="dica" hidden>${md(s.dica.join('\n'))}</div>` : ''}
       <div class="opts" role="radiogroup" aria-label="Alternativas da questão ${s.id}">
-        ${s.options.map(o => `<button type="button" class="opt" role="radio" data-l="${o.letter}"><span class="letter">${o.letter}</span><span>${mdi(o.text)}</span></button>`).join('')}
+        ${s.options.map(o => `<div class="opt-row"><button type="button" class="opt" role="radio" data-l="${o.letter}"><span class="letter">${o.letter}</span><span class="opt-txt">${mdi(o.text)}</span></button><button type="button" class="riscar" data-l="${o.letter}" aria-pressed="false" title="Marcar a alternativa ${o.letter} como falsa (risca e bloqueia). Clique de novo para desfazer">F</button></div>`).join('')}
       </div>
       <div class="why" hidden></div>
+      ${s.aux.length ? `<div class="aux" hidden><b>📚 Para complementar:</b> ${md(s.aux.join('\n')).replace(/^<p>/, '').replace(/<\/p>\s*$/, '')}</div>` : ''}
     </div>`;
   }).join('');
 
   qsEl.addEventListener('click', e => {
     const est = e.target.closest('.estudar');
     if (est) { const d = est.nextElementSibling; d.hidden = !d.hidden; est.setAttribute('aria-expanded', !d.hidden); est.classList.toggle('aberta', !d.hidden); return; }
+    const f = e.target.closest('.riscar');
+    if (f) {
+      if (state.checked) return;
+      const id = f.closest('.q').dataset.id, l = f.dataset.l, lista = state.riscadas[id] || [];
+      state.riscadas[id] = lista.includes(l) ? lista.filter(x => x !== l) : [...lista, l];
+      if (!state.riscadas[id].length) delete state.riscadas[id];
+      if (state.answers[id] === l && riscada(id, l)) delete state.answers[id]; // riscar a marcada desmarca
+      save(); paint(); return;
+    }
     const b = e.target.closest('.opt'); if (!b || state.checked) return;
     const id = b.closest('.q').dataset.id;
+    if (riscada(id, b.dataset.l)) return;
     state.answers[id] = state.answers[id] === b.dataset.l ? undefined : b.dataset.l;
     if (!state.answers[id]) delete state.answers[id];
     save(); paint();
@@ -478,7 +505,7 @@ async function renderSimulado(sim) {
       return;
     }
     clearTimeout(resetTimer); btnReset.classList.remove('danger'); btnReset.textContent = 'Zerar';
-    state = { answers: {}, checked: false }; save(); paint();
+    state = { answers: {}, checked: false, riscadas: {} }; save(); paint();
     window.scrollTo({ top: 0, behavior: 'smooth' });
   };
 
@@ -498,13 +525,16 @@ async function renderSimulado(sim) {
         const sec = (grupo[chave] ||= { ok: 0, n: 0, anul: 0, resp: 0, primeira: q.id }); sec.n++; if (mine) sec.resp++; if (ok) sec.ok++; if (ans?.anulada) sec.anul++;
       }
       el.querySelectorAll('.opt').forEach(b => {
-        const l = b.dataset.l;
-        b.disabled = state.checked;
+        const l = b.dataset.l, rs = riscada(q.id, l);
+        b.disabled = state.checked || rs;
         b.setAttribute('aria-checked', mine === l);
         b.className = 'opt' + (state.checked
           ? (ans && l === ans.letter ? ' correct' : (l === mine ? ' wrong' : ''))
-          : (l === mine ? ' selected' : ''));
+          : (l === mine ? ' selected' : '')) + (rs ? ' riscada' : '');
+        const f = b.nextElementSibling;
+        f.disabled = state.checked; f.classList.toggle('on', rs); f.setAttribute('aria-pressed', rs);
       });
+      const aux = el.querySelector('.aux'); if (aux) aux.hidden = !state.checked;
       const why = el.querySelector('.why');
       if (state.checked && ans) {
         why.hidden = false;
