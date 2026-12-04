@@ -117,6 +117,12 @@ hr { display: none; }
 .aux { margin-top: 8px; padding: 10px 14px; border-radius: 8px; font-size: .93rem; border-left: 3px solid var(--accent); background: var(--accent-soft); }
 .aux p { margin: 4px 0; }
 @media print { .riscar { display: none; } }
+.importar { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 14px; margin: 12px 0 16px; padding: 12px 16px; border-radius: 10px; background: var(--accent-soft); border: 1px solid var(--accent); font-size: .93rem; }
+.importar small { flex-basis: 100%; color: var(--muted); }
+.importar.ok { background: var(--ok-soft); border-color: var(--ok); }
+.importar-btn { font: 600 .9rem Inter, sans-serif; color: var(--surface); background: var(--accent); border: 0; border-radius: 8px; padding: 7px 14px; cursor: pointer; }
+.importar-btn:hover { filter: brightness(1.1); }
+@media print { .importar { display: none; } }
 .leis { margin: 28px 0 8px; padding: 18px 20px; border-radius: 12px; background: var(--surface); border: 1px solid var(--border); border-top: 4px solid var(--accent); scroll-margin-top: 16px; }
 .leis h2 { margin: 0 0 4px; }
 .leis h3 { margin: 16px 0 6px; font-size: 1rem; }
@@ -329,11 +335,13 @@ function montar(indice) {
   // "Questões para Estudar": um item por história, apontando para o mesmo arquivo (sem cópia do conteúdo)
   for (const it of [...itens]) if (it.estudar && it.historias) {
     const nome = it.titulo.split(/\s+[—–-]\s+/)[0]; // "Simulado 3"
+    it.partes = [];
     it.historias.forEach((h, k) => {
       const letra = (h.titulo.match(/História\s+([IVXLCDM]+|[A-Z])\b/) || [, String(k + 1)])[1]; // I, II, III…
       itens.push({ arquivo: it.arquivo, pasta: 'estudar', file: it.file, id: `${it.id}-historia-${letra.toLowerCase()}`,
         titulo: h.titulo.replace(/^📖\s*/, ''), desc: `Do ${nome} · ${h.questoes} questões`, questoes: h.questoes,
         parte: h.titulo, de: { id: it.id, titulo: nome } });
+      it.partes.push({ id: `${it.id}-historia-${letra.toLowerCase()}`, titulo: h.titulo.replace(/^📖\s*/, '').split(/\s+[—–-]\s+/)[0] });
     });
   }
   const configuradas = Object.entries(cfgPasta).filter(([p]) => !SECOES.some(s => s.pasta === p))
@@ -470,6 +478,7 @@ async function renderSimulado(sim) {
   app.innerHTML = `
     <a class="back" href="./">← Estudos TJ-SP</a>
     <h1>${mdi(data.title)}</h1>
+    <div id="importar"></div>
     <div class="intro">${md(data.intro)}</div>
     <div id="result"></div>
     <div id="qs"></div>
@@ -545,7 +554,36 @@ async function renderSimulado(sim) {
     window.scrollTo({ top: 0, behavior: 'smooth' });
   };
 
+  // Importar respostas dadas nos conjuntos por história (seção Comece aqui) para o simulado completo
+  let importadas = 0;
+  function pendentes() {
+    return (sim.partes || []).map(p => {
+      const st = store.get('tjsp:' + p.id); if (!st) return null;
+      const ans = Object.entries(st.answers || {}).filter(([id, l]) => state.answers[id] !== l);
+      const ris = Object.entries(st.riscadas || {}).filter(([id, ls]) => ls.some(l => !riscada(id, l)));
+      return ans.length || ris.length ? { ...p, ans, ris, n: Object.keys(st.answers || {}).length } : null;
+    }).filter(Boolean);
+  }
+  function atualizaImportar() {
+    const box = document.getElementById('importar'); if (!box) return;
+    const pend = pendentes();
+    if (!pend.length) { box.innerHTML = importadas ? `<div class="importar ok">✓ ${importadas} ${importadas === 1 ? 'resposta importada' : 'respostas importadas'} das Histórias.</div>` : ''; return; }
+    box.innerHTML = `<div class="importar">
+      <span>📥 Você respondeu questões deste simulado em <b>Comece aqui</b>: ${pend.map(p => `${p.titulo} (${p.n} ${p.n === 1 ? 'resposta' : 'respostas'})`).join(' · ')}.</span>
+      <button type="button" class="importar-btn">Importar respostas</button>
+      <small>A resposta da História substitui a daqui na mesma questão. As Histórias não mudam.</small></div>`;
+    box.querySelector('.importar-btn').onclick = () => {
+      for (const p of pend) {
+        for (const [id, l] of p.ans) { if (state.answers[id] !== l) importadas++; state.answers[id] = l; }
+        for (const [id, ls] of p.ris) state.riscadas[id] = [...new Set([...(state.riscadas[id] || []), ...ls])];
+      }
+      for (const [id, l] of Object.entries(state.answers)) if (riscada(id, l)) { state.riscadas[id] = state.riscadas[id].filter(x => x !== l); if (!state.riscadas[id].length) delete state.riscadas[id]; }
+      save(); paint();
+    };
+  }
+
   function paint() {
+    atualizaImportar();
     const answered = qs.filter(q => state.answers[q.id]).length;
     document.getElementById('progFill').style.width = (100 * answered / qs.length) + '%';
     let correct = 0, certas = 0, erradas = 0, anuladas = 0; const bySec = {}, byTag = {};
