@@ -117,6 +117,12 @@ hr { display: none; }
 .aux { margin-top: 8px; padding: 10px 14px; border-radius: 8px; font-size: .93rem; border-left: 3px solid var(--accent); background: var(--accent-soft); }
 .aux p { margin: 4px 0; }
 @media print { .riscar { display: none; } }
+.leis { margin: 28px 0 8px; padding: 18px 20px; border-radius: 12px; background: var(--surface); border: 1px solid var(--border); border-top: 4px solid var(--accent); scroll-margin-top: 16px; }
+.leis h2 { margin: 0 0 4px; }
+.leis h3 { margin: 16px 0 6px; font-size: 1rem; }
+.leis ul { margin: 0; padding-left: 0; list-style: none; display: grid; gap: 8px; }
+.leis li { font-size: .93rem; line-height: 1.5; }
+.leis-q { display: inline-block; min-width: 44px; margin-right: 6px; padding: 1px 6px; border-radius: 6px; font: 700 .78rem Inter, sans-serif; text-align: center; text-decoration: none; color: var(--accent); background: var(--accent-soft); }
 .opt { display: flex; gap: 12px; align-items: flex-start; width: 100%; text-align: left; font: inherit; color: inherit; background: var(--surface-2); border: 1.5px solid transparent; border-radius: 10px; padding: 10px 12px; cursor: pointer; transition: border-color .12s, background .12s; }
 .opt:hover:not(:disabled) { border-color: var(--border); }
 .opt:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
@@ -273,9 +279,13 @@ const SECOES = [
   { pasta: 'edital', titulo: 'Edital', tipo: 'doc' },
   { pasta: 'provas', titulo: 'Provas anteriores (oficiais)', tipo: 'simulado', ordem: 'desc' },
   { pasta: 'simulados', titulo: 'Simulados autorais (estilo Vunesp, não são provas reais)', tipo: 'simulado' },
+  // Seção virtual: cada história (## 📖 ...) de um simulado com estudar: true vira um conjunto, lido do próprio arquivo
+  { pasta: 'estudar', titulo: '👉 Comece aqui: Questões para Estudar (por história)', tipo: 'simulado' },
   { pasta: 'flash-cards', titulo: 'Flash cards', tipo: 'doc' },
 ];
 const OUTROS = { pasta: '', titulo: 'Outros', tipo: 'auto' };
+// Ordem das seções na página inicial (vale também para as de secao.json); as não listadas vêm depois, e "Outros" por último
+const ORDEM_SECOES = ['estudar', 'flash-cards', 'historias', 'simulados', 'provas', 'edital'];
 
 // Opcional, por arquivo: id (mantém links ?s=... antigos e as respostas salvas), título e descrição.
 // Uma pasta também pode trazer essa configuração num secao.json próprio (ver .github/scripts/indice_markdown.py).
@@ -292,6 +302,7 @@ const EXTRA = {
   'provas/TJ-SP-2017.md': { id: 'tjsp2017', desc: 'Prova oficial de 02/07/2017 · 100 questões' },
   'simulados/simulado1.md': { id: 'simulado1', desc: '48 questões + 8 extras de negação com quantificadores' },
   'simulados/simulado2.md': { id: 'simulado2', desc: 'Uma questão nova para cada questão do Simulado 1' },
+  'simulados/simulado3.md': { estudar: true }, // histórias A, B e C também na seção Questões para Estudar
   // Flash cards na ordem sugerida pelo mapa-direito.md: Constitucional → Administrativo → Penal → Processo Penal → Processo Civil → Legislação Interna
   'flash-cards/mapa-direito.md': { titulo: 'Mapa do Direito', desc: 'Como os ramos se ligam e em que ordem estudar, com casos práticos', ordem: 1 },
   'flash-cards/direito-constitucional.md': { titulo: 'Direito Constitucional', desc: 'Tabela de revisão da CF do edital (arts. 5º a 13, 37 a 41 e 92)', ordem: 2 },
@@ -313,8 +324,18 @@ function montar(indice) {
   const itens = arquivos.map(e => {
     const x = EXTRA[e.arquivo] || cfgPasta[e.pasta]?.arquivos?.[e.arquivo.slice(e.pasta.length + 1)] || {};
     return { ...e, file: 'markdown/' + e.arquivo, id: x.id || e.arquivo.replace(/\.md$/i, ''),
-             titulo: x.titulo || e.titulo, desc: x.desc ?? (e.questoes ? `${e.questoes} questões` : ''), ordem: x.ordem };
+             titulo: x.titulo || e.titulo, desc: x.desc ?? (e.questoes ? `${e.questoes} questões` : ''), ordem: x.ordem, estudar: x.estudar };
   });
+  // "Questões para Estudar": um item por história, apontando para o mesmo arquivo (sem cópia do conteúdo)
+  for (const it of [...itens]) if (it.estudar && it.historias) {
+    const nome = it.titulo.split(/\s+[—–-]\s+/)[0]; // "Simulado 3"
+    it.historias.forEach((h, k) => {
+      const letra = (h.titulo.match(/História\s+([IVXLCDM]+|[A-Z])\b/) || [, String(k + 1)])[1]; // I, II, III…
+      itens.push({ arquivo: it.arquivo, pasta: 'estudar', file: it.file, id: `${it.id}-historia-${letra.toLowerCase()}`,
+        titulo: h.titulo.replace(/^📖\s*/, ''), desc: `Do ${nome} · ${h.questoes} questões`, questoes: h.questoes,
+        parte: h.titulo, de: { id: it.id, titulo: nome } });
+    });
+  }
   const configuradas = Object.entries(cfgPasta).filter(([p]) => !SECOES.some(s => s.pasta === p))
     .map(([p, c]) => ({ pasta: p, titulo: c.titulo || titulo(p), tipo: c.tipo || 'auto', ordem: c.ordem }));
   const novas = [...new Set(itens.map(i => i.pasta))].filter(p => p && !SECOES.some(s => s.pasta === p) && !cfgPasta[p])
@@ -327,6 +348,8 @@ function montar(indice) {
     lista.forEach(i => { i.tipo = sec.tipo === 'auto' ? (i.questoes ? 'simulado' : 'doc') : sec.tipo; });
     return { ...sec, itens: lista };
   }).filter(sec => sec.itens.length);
+  const pos = sec => { const k = ORDEM_SECOES.indexOf(sec.pasta); return k >= 0 ? k : sec === OUTROS || !sec.pasta ? Infinity : ORDEM_SECOES.length; };
+  secoes.sort((a, b) => pos(a) - pos(b));
   return { secoes, itens };
 }
 
@@ -339,11 +362,12 @@ const store = {
 };
 
 const OPT_RE = /^- (?:\[[ xX]\] )?([A-E])\) (.*)$/;
-const QID_RE = /^\*\*([A-Z]+\d+)\.\*\*\s*/;
+const QID_RE = /^\*\*([A-Z]+-?\d+)\.\*\*\s*/;     // **Q1.**, **A1.** ou **II-16.** (história em algarismo romano)
 const TAG_RE = /^\{([^}]+)\}\s*/;          // **A1.** {Direito Penal} enunciado
 const DICA_RE = /^>\s*💡\s?(.*)$/;
-const AUX_RE = /^>\s*📚\s?(.*)$/;           // linhas "> 📚 ..." = texto auxiliar de estudo, mostrado só depois de Conferir          // linhas "> 💡 ..." no enunciado = dica escondida (botão Estudar)
-const ANS_RE = /^\|\s*([A-Z]+\d+)\s*\|\s*\*\*([A-E]|Anulada)\*\*\s*\|(.*)\|\s*$/;
+const AUX_RE = /^>\s*📚\s?(.*)$/;
+const LEI_RE = /^>\s*🔎\s?(.*)$/;           // linhas "> 🔎 ..." = lei para aprofundar: juntadas no fim da página depois de Conferir           // linhas "> 📚 ..." = texto auxiliar de estudo, mostrado só depois de Conferir
+const ANS_RE = /^\|\s*([A-Z]+-?\d+)\s*\|\s*\*\*([A-E]|Anulada)\*\*\s*\|(.*)\|\s*$/;
 
 function parse(text) {
   const lines = text.split(/\r?\n/);
@@ -380,12 +404,14 @@ function parse(text) {
     if (qm) {
       flush(); let resto = l.replace(QID_RE, ''); const tm = resto.match(TAG_RE);
       if (tm) resto = resto.replace(TAG_RE, '');
-      q = { type: 'q', id: qm[1], section, tag: tm ? tm[1].trim() : '', stem: [resto], dica: [], aux: [], options: [] }; continue;
+      q = { type: 'q', id: qm[1], section, tag: tm ? tm[1].trim() : '', stem: [resto], dica: [], aux: [], lei: [], options: [] }; continue;
     }
     const dm = q && l.match(DICA_RE);
     if (dm) { q.dica.push(dm[1]); continue; }
     const am = q && l.match(AUX_RE);
     if (am) { q.aux.push(am[1]); continue; }
+    const lm = q && l.match(LEI_RE);
+    if (lm) { q.lei.push(lm[1]); continue; }
     if (q) q.stem.push(l); else buf.push(l);
   }
   if (q && q.options.length) segs.push(q);
@@ -428,6 +454,14 @@ async function renderSimulado(sim) {
 
   text = ajustaImagens(text, sim.file);
   const data = parse(text);
+  if (sim.parte) { // conjunto de uma história: só a seção dela (narrativa + questões), sem o rodapé do simulado
+    const ini = data.segs.findIndex(s => s.type === 'section' && s.title === sim.parte);
+    const fim = data.segs.findIndex((s, k) => k > ini && s.type === 'section');
+    data.segs = ini < 0 ? [] : data.segs.slice(ini, fim < 0 ? undefined : fim);
+    data.title = sim.parte;
+    data.intro = `Conjunto de questões do **[${sim.de.titulo}](?s=${encodeURIComponent(sim.de.id)})**: só esta história. As respostas daqui ficam separadas das do simulado completo.`;
+    data.footer = '';
+  }
   const qs = data.segs.filter(s => s.type === 'q');
   const key = 'tjsp:' + sim.id;
   let state = store.get(key) || { answers: {}, checked: false };
@@ -442,6 +476,7 @@ async function renderSimulado(sim) {
     <div class="intro">${md(data.intro)}</div>
     <div id="result"></div>
     <div id="qs"></div>
+    ${blocoLeis(qs)}
     ${data.footer ? `<div class="md">${md(data.footer)}</div>` : ''}`;
 
   const qsEl = document.getElementById('qs');
@@ -554,6 +589,7 @@ async function renderSimulado(sim) {
     btnCheck.title = state.checked ? 'Esconde o gabarito e volta a responder, mantendo as respostas marcadas' : 'Mostra o resultado e o gabarito comentado';
 
     const res = document.getElementById('result');
+    const leisEl = document.getElementById('leis'); if (leisEl) leisEl.hidden = !state.checked;
     if (!state.checked) {
       // Antes de conferir: sumário das matérias para ir direto às questões (âncoras #sec-...)
       res.innerHTML = `<nav class="sumario" aria-label="Matérias da prova">
@@ -572,6 +608,7 @@ async function renderSimulado(sim) {
         <span><b>${certas}</b> ${certas === 1 ? 'certa' : 'certas'}</span><span><b>${erradas}</b> ${erradas === 1 ? 'errada' : 'erradas'}</span><span><b>${branco}</b> em branco</span>
         ${anuladas ? `<span><b>${anuladas}</b> ${anuladas === 1 ? 'anulada' : 'anuladas'} (ponto para todos, mesmo em branco)</span>` : ''}
       </div>
+      ${leisEl ? `<p class="hint leis-link">🔎 No fim da página: <a href="#leis">leis para aprofundar</a> (${leisEl.querySelectorAll('li').length} questões).</p>` : ''}
       ${Object.keys(byTag).length ? `<div class="sumario-t">Por matéria</div>` : ''}
       <table>${(Object.keys(byTag).length ? Object.entries(byTag) : Object.entries(bySec)).map(([s, v]) => `<tr><td>${byTag[s] ? `<a href="#q-${v.primeira}" title="Ir para a primeira questão de ${s.replace(/"/g, '&quot;')}">${mdi(s)}</a>` : secId[s] ? `<a href="#${secId[s]}" title="Ir para as questões de ${s.replace(/"/g, '&quot;')}">${mdi(s)}</a>` : mdi(s)}</td><td>${v.anul ? `<span class="anul" title="Questões anuladas contam como acerto">${plural(v.anul, 'anulada', 'anuladas')}</span>` : ''}${v.ok}/${v.n}</td></tr>`).join('')}</table>
       <p class="hint">Clique numa matéria para ir às questões dela. As explicações aparecem embaixo de cada questão. Clique em <b>Continuar</b> para esconder o gabarito e seguir respondendo (as respostas marcadas ficam) ou em <b>Zerar</b> para recomeçar do zero.</p>
@@ -582,6 +619,20 @@ async function renderSimulado(sim) {
   // Link com #matéria: posiciona agora e de novo quando as imagens terminarem de carregar (elas empurram o conteúdo)
   const irHash = () => document.getElementById(decodeURIComponent(location.hash.slice(1)))?.scrollIntoView({ behavior: 'instant' });
   if (location.hash) { irHash(); Promise.all([...qsEl.querySelectorAll('img')].filter(i => !i.complete).map(i => new Promise(r => { i.onload = i.onerror = r; }))).then(irHash); }
+}
+
+// Bloco "🔎 Leis para aprofundar": junta as linhas > 🔎 das questões, agrupadas por matéria; só aparece depois de Conferir
+function blocoLeis(qs) {
+  const com = qs.filter(q => q.lei && q.lei.length);
+  if (!com.length) return '';
+  const grupos = {};
+  for (const q of com) (grupos[q.tag || q.section || 'Outras'] ||= []).push(q);
+  return `<section class="leis" id="leis" hidden>
+    <h2>🔎 Leis para aprofundar</h2>
+    <p class="hint">O complemento do complemento: o que ler na lei seca depois do gabarito e do 📚 de cada questão.</p>
+    ${Object.entries(grupos).map(([g, lista]) => `<h3>${mdi(g)}</h3><ul>${lista.map(q =>
+      `<li><a class="leis-q" href="#q-${q.id}">${q.id}</a> ${mdi(q.lei.join(' '))}</li>`).join('')}</ul>`).join('')}
+  </section>`;
 }
 
 // Botão "Copiar tudo": usa a Clipboard API (localhost/https) e cai para execCommand fora de contexto seguro

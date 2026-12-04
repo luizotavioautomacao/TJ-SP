@@ -148,7 +148,21 @@
    "arquivo": "simulados/simulado3.md",
    "pasta": "simulados",
    "titulo": "Simulado 3 — TJ-SP Escrevente · Histórias correlacionadas",
-   "questoes": 50
+   "questoes": 50,
+   "historias": [
+    {
+     "titulo": "📖 História I — O atalho de Rui",
+     "questoes": 19
+    },
+    {
+     "titulo": "📖 História II — O caminhão de Vila Serena",
+     "questoes": 17
+    },
+    {
+     "titulo": "📖 História III — A senha de Dona Lurdes",
+     "questoes": 14
+    }
+   ]
   }
  ],
  "secoes": {

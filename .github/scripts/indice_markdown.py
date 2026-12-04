@@ -25,7 +25,7 @@ import sys
 
 RAIZ = os.path.abspath(os.path.join(os.path.dirname(__file__), '..', '..'))
 PADRAO = os.path.join(RAIZ, 'front-end', 'markdown')
-QUESTAO = re.compile(r'^\*\*[A-Z]+\d+\.\*\*', re.M)
+QUESTAO = re.compile(r'^\*\*[A-Z]+-?\d+\.\*\*', re.M)
 TITULO = re.compile(r'^#\s+(.+?)\s*$', re.M)
 IGNORAR = {'img'}  # pastas de figuras
 
@@ -48,12 +48,18 @@ def main():
                 texto = f.read()
             rel = os.path.relpath(caminho, base).replace(os.sep, '/')
             m = TITULO.search(texto)
+            # histórias (## 📖 ...) antes do gabarito: o site pode mostrar cada uma como conjunto de questões
+            corpo = re.split(r'^#\s.*Gabarito', texto, maxsplit=1, flags=re.M)[0]
+            blocos = re.split(r'^##\s+(📖.*)$', corpo, flags=re.M)
+            historias = [{'titulo': blocos[k].strip(), 'questoes': len(QUESTAO.findall(blocos[k + 1]))}
+                         for k in range(1, len(blocos) - 1, 2)]
             itens.append({
                 'arquivo': rel,
                 'pasta': rel.split('/')[0] if '/' in rel else '',
                 # o título vira o texto de um link no site: tira links e ênfase do Markdown
                 'titulo': re.sub(r'\[([^\]]*)\]\([^)]*\)', r'\1', m.group(1)).replace('**', '') if m else os.path.splitext(nome)[0],
                 'questoes': len(QUESTAO.findall(texto)),
+                **({'historias': historias} if historias else {}),
             })
     saida = os.path.join(base, 'index.json')
     with open(saida, 'w', encoding='utf-8') as f:
