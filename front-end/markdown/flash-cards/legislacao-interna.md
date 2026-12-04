@@ -1,4 +1,4 @@
-# Legislação Interna do TJ-SP — Escrevente (Vunesp) — Tabela de revisão
+# Legislação Interna — TJ-SP Escrevente (Vunesp) — Tabela de revisão
 
 Edital: **Resolução TJSP 850/2021** (teletrabalho) · **Resolução TJSP 963/2025** (eproc) · **LC 1.111/2010** (Plano de Cargos e Carreiras) · **Regimento Interno do TJSP** · **Normas da Corregedoria Geral da Justiça (NSCGJ)**, Tomo I, Cap. II (Seção I, subseções I e II), Cap. III (Seções I, II, V a VII, VIII subseções I a III, IX a XIX) e Cap. XI (Seções I a VII).
 

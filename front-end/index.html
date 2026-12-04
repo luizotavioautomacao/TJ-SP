@@ -277,8 +277,14 @@ const EXTRA = {
   'provas/TJ-SP-2017.md': { id: 'tjsp2017', desc: 'Prova oficial de 02/07/2017 · 100 questões' },
   'simulados/simulado1.md': { id: 'simulado1', desc: '48 questões + 8 extras de negação com quantificadores' },
   'simulados/simulado2.md': { id: 'simulado2', desc: 'Uma questão nova para cada questão do Simulado 1' },
-  'flash-cards/direito-penal.md': { titulo: 'Direito Penal', desc: 'Tabela de revisão dos crimes do edital (CP, arts. 293 a 359)' },
+  // Flash cards na ordem sugerida pelo mapa-direito.md: Constitucional → Administrativo → Penal → Processo Penal → Processo Civil → Legislação Interna
   'flash-cards/mapa-direito.md': { titulo: 'Mapa do Direito', desc: 'Como os ramos se ligam e em que ordem estudar, com casos práticos', ordem: 1 },
+  'flash-cards/direito-constitucional.md': { titulo: 'Direito Constitucional', desc: 'Tabela de revisão da CF do edital (arts. 5º a 13, 37 a 41 e 92)', ordem: 2 },
+  'flash-cards/direito-administrativo.md': { titulo: 'Direito Administrativo', desc: 'Tabela de revisão do Estatuto de SP (Lei 10.261/1968) e da Improbidade (Lei 8.429/1992)', ordem: 3 },
+  'flash-cards/direito-penal.md': { titulo: 'Direito Penal', desc: 'Tabela de revisão dos crimes do edital (CP, arts. 293 a 359)', ordem: 4 },
+  'flash-cards/direito-processual-penal.md': { titulo: 'Direito Processual Penal', desc: 'Tabela de revisão do CPP do edital (arts. 251 a 667) e do JECrim (Lei 9.099/1995)', ordem: 5 },
+  'flash-cards/direito-processual-civil.md': { titulo: 'Direito Processual Civil', desc: 'Tabela de revisão do CPC do edital (arts. 144 a 1.026), do JEC (Lei 9.099/1995) e do JEFP (Lei 12.153/2009)', ordem: 6 },
+  'flash-cards/legislacao-interna.md': { titulo: 'Legislação Interna', desc: 'Tabela de revisão do teletrabalho (Res. 850/2021), do eproc (Res. 963/2025), da LC 1.111/2010, do Regimento e das Normas da Corregedoria', ordem: 7 },
 };
 
 const titulo = p => p.replace(/[-_]+/g, ' ').replace(/^./, c => c.toUpperCase());
