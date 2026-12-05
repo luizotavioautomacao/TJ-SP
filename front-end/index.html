@@ -116,6 +116,9 @@ hr { display: none; }
 .opt.riscada:not(.correct):not(.wrong) { opacity: .5; }
 .aux { margin-top: 8px; padding: 10px 14px; border-radius: 8px; font-size: .93rem; border-left: 3px solid var(--accent); background: var(--accent-soft); }
 .aux p { margin: 4px 0; }
+.q-leis { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 10px; }
+.lei-tag { font-size: .78rem; padding: 3px 10px; border-radius: 999px; border: 1px solid var(--border); color: var(--muted); background: var(--surface); }
+.lei-tag b { color: var(--text, inherit); font-weight: 600; }
 @media print { .riscar { display: none; } }
 .importar { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 14px; margin: 12px 0 16px; padding: 12px 16px; border-radius: 10px; background: var(--accent-soft); border: 1px solid var(--accent); font-size: .93rem; }
 .importar small { flex-basis: 100%; color: var(--muted); }
@@ -285,7 +288,7 @@ const SECOES = [
   { pasta: 'edital', titulo: 'Edital', tipo: 'doc' },
   { pasta: 'provas', titulo: 'Provas anteriores (oficiais)', tipo: 'simulado', ordem: 'desc' },
   { pasta: 'simulados', titulo: 'Simulados autorais (estilo Vunesp, não são provas reais)', tipo: 'simulado' },
-  // Seção virtual: cada história (## 📖 ...) de um simulado com estudar: true vira um conjunto, lido do próprio arquivo
+  // Uma história por arquivo (estudar/historia-<romano>.md); provas, simulados e aulas a incluem com <!-- historia: R -->
   { pasta: 'estudar', titulo: '👉 Comece aqui: Questões para Estudar (por história)', tipo: 'simulado' },
   { pasta: 'flash-cards', titulo: 'Flash cards', tipo: 'doc' },
 ];
@@ -308,7 +311,6 @@ const EXTRA = {
   'provas/TJ-SP-2017.md': { id: 'tjsp2017', desc: 'Prova oficial de 02/07/2017 · 100 questões' },
   'simulados/simulado1.md': { id: 'simulado1', desc: '48 questões + 8 extras de negação com quantificadores' },
   'simulados/simulado2.md': { id: 'simulado2', desc: 'Uma questão nova para cada questão do Simulado 1' },
-  'simulados/simulado3.md': { estudar: true }, // histórias A, B e C também na seção Questões para Estudar
   // Flash cards na ordem sugerida pelo mapa-direito.md: Constitucional → Administrativo → Penal → Processo Penal → Processo Civil → Legislação Interna
   'flash-cards/mapa-direito.md': { titulo: 'Mapa do Direito', desc: 'Como os ramos se ligam e em que ordem estudar, com casos práticos', ordem: 1 },
   'flash-cards/direito-constitucional.md': { titulo: 'Direito Constitucional', desc: 'Tabela de revisão da CF do edital (arts. 5º a 13, 37 a 41 e 92)', ordem: 2 },
@@ -327,22 +329,19 @@ const ano = a => +(a.match(/\d{4}/) || [0])[0];
 function montar(indice) {
   const arquivos = Array.isArray(indice) ? indice : indice.arquivos;
   const cfgPasta = Array.isArray(indice) ? {} : (indice.secoes || {});
+  // I, II, III… em número, para a seção Comece aqui seguir a ordem das histórias (vale também para A, B…)
+  const romano = r => /^[IVXLCDM]+$/.test(r) ? [...r].reduce((t, c, i, v) => { const n = { I: 1, V: 5, X: 10, L: 50, C: 100, D: 500, M: 1000 }; return n[c] < (n[v[i + 1]] || 0) ? t - n[c] : t + n[c]; }, 0) : undefined;
   const itens = arquivos.map(e => {
     const x = EXTRA[e.arquivo] || cfgPasta[e.pasta]?.arquivos?.[e.arquivo.slice(e.pasta.length + 1)] || {};
     return { ...e, file: 'markdown/' + e.arquivo, id: x.id || e.arquivo.replace(/\.md$/i, ''),
-             titulo: x.titulo || e.titulo, desc: x.desc ?? (e.questoes ? `${e.questoes} questões` : ''), ordem: x.ordem, estudar: x.estudar };
+             titulo: x.titulo || e.titulo, desc: x.desc ?? (e.questoes ? `${e.questoes} questões` : ''), ordem: x.ordem, tipoArq: x.tipo };
   });
-  // "Questões para Estudar": um item por história, apontando para o mesmo arquivo (sem cópia do conteúdo)
-  for (const it of [...itens]) if (it.estudar && it.historias) {
-    const nome = it.titulo.split(/\s+[—–-]\s+/)[0]; // "Simulado 3"
-    it.partes = [];
-    it.historias.forEach((h, k) => {
-      const letra = (h.titulo.match(/História\s+([IVXLCDM]+|[A-Z])\b/) || [, String(k + 1)])[1]; // I, II, III…
-      itens.push({ arquivo: it.arquivo, pasta: 'estudar', file: it.file, id: `${it.id}-historia-${letra.toLowerCase()}`,
-        titulo: h.titulo.replace(/^📖\s*/, ''), desc: `Do ${nome} · ${h.questoes} questões`, questoes: h.questoes,
-        parte: h.titulo, de: { id: it.id, titulo: nome } });
-      it.partes.push({ id: `${it.id}-historia-${letra.toLowerCase()}`, titulo: h.titulo.replace(/^📖\s*/, '').split(/\s+[—–-]\s+/)[0] });
-    });
+  // Comece aqui: cada estudar/historia-<r>.md é um conjunto, na ordem do romano, com onde ele é usado.
+  // Quem inclui histórias (<!-- historia: R -->) ganha "partes", para importar as respostas dadas nos conjuntos.
+  for (const it of itens) {
+    const r = (it.arquivo.match(/^estudar\/historia-([ivxlcdm]+)\.md$/i) || [])[1];
+    if (r) { it.ordem ??= romano(r.toUpperCase()); if (it.usada_em) it.desc = `${it.questoes} questões · no ${it.usada_em.join(', no ')}`; }
+    if (it.inclui) it.partes = it.inclui.map(h => ({ id: `estudar/historia-${h.toLowerCase()}`, titulo: `História ${h}` }));
   }
   const configuradas = Object.entries(cfgPasta).filter(([p]) => !SECOES.some(s => s.pasta === p))
     .map(([p, c]) => ({ pasta: p, titulo: c.titulo || titulo(p), tipo: c.tipo || 'auto', ordem: c.ordem }));
@@ -353,7 +352,7 @@ function montar(indice) {
     if (sec.ordem === 'desc') lista.sort((a, b) => ano(b.arquivo) - ano(a.arquivo) || (a.id.length - b.id.length) || a.id.localeCompare(b.id));
     // 'ordem' (número, em EXTRA) fixa a posição do item na seção; ordenação estável: quem não tem fica depois, na ordem de antes
     lista.sort((a, b) => (a.ordem ?? Infinity) - (b.ordem ?? Infinity) || 0);
-    lista.forEach(i => { i.tipo = sec.tipo === 'auto' ? (i.questoes ? 'simulado' : 'doc') : sec.tipo; });
+    lista.forEach(i => { i.tipo = i.tipoArq || (sec.tipo === 'auto' ? (i.questoes ? 'simulado' : 'doc') : sec.tipo); }); // "tipo" no secao.json vale só para o arquivo
     return { ...sec, itens: lista };
   }).filter(sec => sec.itens.length);
   const pos = sec => { const k = ORDEM_SECOES.indexOf(sec.pasta); return k >= 0 ? k : sec === OUTROS || !sec.pasta ? Infinity : ORDEM_SECOES.length; };
@@ -374,6 +373,57 @@ const QID_RE = /^\*\*([A-Z]+-?\d+)\.\*\*\s*/;     // **Q1.**, **A1.** ou **II-16
 const TAG_RE = /^\{([^}]+)\}\s*/;          // **A1.** {Direito Penal} enunciado
 const DICA_RE = /^>\s*💡\s?(.*)$/;
 const AUX_RE = /^>\s*📚\s?(.*)$/;
+// Histórias reutilizáveis: uma linha <!-- historia: R --> em qualquer .md inclui estudar/historia-r.md
+// (texto e questões no lugar da linha; as linhas do gabarito dela no gabarito do arquivo). Mesma lógica do índice e do validador.
+const INC_RE = /^[ \t]*<!--\s*historia:\s*([IVXLCDM]+)\s*-->[ \t]*$/gm, GAB_H = /^#\s.*Gabarito.*$/m;
+function partesHistoria(s) {
+  const m = s.match(GAB_H); let corpo = m ? s.slice(0, m.index) : s, gab = m ? s.slice(m.index + m[0].length) : '';
+  const i = corpo.indexOf('\n## 📖'); if (i >= 0) corpo = corpo.slice(i + 1);
+  corpo = corpo.trimEnd().replace(/(\s*\n---\s*)+$/, '').trimEnd();
+  const f = gab.search(/^##\s+Fontes/m); gab = (f >= 0 ? gab.slice(0, f) : gab).trim();
+  return { corpo, titulo: corpo.split('\n')[0].replace('## 📖', '').trim(), gab };
+}
+async function comporHistorias(texto) {
+  const rs = [...new Set([...texto.matchAll(INC_RE)].map(m => m[1]))];
+  if (!rs.length) return texto;
+  const hs = {};
+  await Promise.all(rs.map(async r => {
+    try { const x = await fetch(`markdown/estudar/historia-${r.toLowerCase()}.md`, { cache: 'no-cache' }); if (!x.ok) throw 0; hs[r] = partesHistoria(await x.text()); }
+    catch { hs[r] = { corpo: `> ⚠️ História ${r} não encontrada.`, titulo: `História ${r}`, gab: '' }; }
+  }));
+  texto = texto.replace(INC_RE, (_, r) => hs[r].corpo);
+  const ins = rs.filter(r => hs[r].gab).map(r => `## ${hs[r].titulo}\n\n${hs[r].gab}`).join('\n\n');
+  const m = texto.match(GAB_H);
+  return m ? texto.slice(0, m.index + m[0].length) + '\n\n' + ins + '\n\n' + texto.slice(m.index + m[0].length).replace(/^\n+/, '')
+           : texto.trimEnd() + '\n\n# ✅ Gabarito comentado\n\n' + ins + '\n';
+}
+
+// Etiqueta da lei no fim da questão: número + nome, para gravar a associação. Detecta no enunciado, 💡, 📚, 🔎 e gabarito
+// (não nas alternativas, que podem citar a lei errada de propósito). Lei nova citada nos .md → acrescente aqui.
+const LEIS = [
+  [/\bLei (?:n[º°o.]?\s*)?10\.261\b|\bEstatuto dos Funcionários\b/, 'Lei 10.261/1968', 'Estatuto dos Funcionários Públicos de SP'],
+  [/\bLei (?:n[º°o.]?\s*)?8\.429\b|\bLIA\b/, 'Lei 8.429/1992', 'Improbidade Administrativa'],
+  [/\bLei (?:n[º°o.]?\s*)?14\.230\b/, 'Lei 14.230/2021', 'Reforma da Lei de Improbidade'],
+  [/\bCF\b|\bConstituição Federal\b/, 'CF/1988', 'Constituição Federal'],
+  [/\bCP\b|\bCódigo Penal\b/, 'Código Penal', 'Decreto-Lei 2.848/1940'],
+  [/\bCPP\b|\bCódigo de Processo Penal\b/, 'CPP', 'Código de Processo Penal (DL 3.689/1941)'],
+  [/\bCPC\b|\bCódigo de Processo Civil\b|\bLei (?:n[º°o.]?\s*)?13\.105\b/, 'CPC', 'Código de Processo Civil (Lei 13.105/2015)'],
+  [/\bLBI\b|\bLei (?:n[º°o.]?\s*)?13\.146\b|\bEstatuto da Pessoa com Deficiência\b/, 'Lei 13.146/2015', 'LBI · Estatuto da Pessoa com Deficiência'],
+  [/\bLei (?:n[º°o.]?\s*)?9\.099\b/, 'Lei 9.099/1995', 'Juizados Especiais Cíveis e Criminais'],
+  [/\bLei (?:n[º°o.]?\s*)?12\.153\b/, 'Lei 12.153/2009', 'Juizados Especiais da Fazenda Pública'],
+  [/\bRes(?:olução|\.)\s*(?:n[º°o.]?\s*)?850\b/, 'Res. 850/2021', 'Teletrabalho no TJ-SP'],
+  [/\bRes(?:olução|\.)\s*(?:n[º°o.]?\s*)?963\b/, 'Res. 963/2025', 'eproc no TJ-SP'],
+  [/\bRes(?:olução|\.)\s*(?:n[º°o.]?\s*)?230\b/, 'Res. CNJ 230/2016', 'Acessibilidade e inclusão de PcD no Judiciário'],
+  [/\b(?:LC|Lei Complementar)\s*(?:n[º°o.]?\s*)?1\.111\b/, 'LC 1.111/2010', 'Plano de Cargos e Carreiras do TJ-SP'],
+  [/\bNormas (?:de Serviço )?da Corregedoria\b|\bNSCGJ\b/, 'NSCGJ', 'Normas de Serviço da Corregedoria Geral da Justiça'],
+  [/\bLei (?:n[º°o.]?\s*)?8\.112\b/, 'Lei 8.112/1990', 'Estatuto dos Servidores Federais'],
+  [/\bLei (?:n[º°o.]?\s*)?14\.133\b/, 'Lei 14.133/2021', 'Licitações e Contratos'],
+  [/\bLei (?:n[º°o.]?\s*)?11\.419\b/, 'Lei 11.419/2006', 'Processo Judicial Eletrônico'],
+  [/\bEC\s*(?:n[º°o.]?\s*)?132\b/, 'EC 132/2023', 'Reforma Tributária'],
+  [/\b(?:LC|Lei Complementar)\s*(?:n[º°o.]?\s*)?214\b/, 'LC 214/2025', 'IBS e CBS (Reforma Tributária)'],
+];
+const leisDa = (...textos) => { const t = textos.flat().filter(Boolean).join('\n'); return LEIS.filter(([re]) => re.test(t)); };
+const etiquetasLei = ls => ls.length ? `<div class="q-leis" aria-label="Leis desta questão">${ls.map(([, n, nome]) => `<span class="lei-tag" title="${nome}">⚖️ <b>${n}</b> · ${nome}</span>`).join('')}</div>` : '';
 const LEI_RE = /^>\s*🔎\s?(.*)$/;           // linhas "> 🔎 ..." = lei para aprofundar: juntadas no fim da página depois de Conferir           // linhas "> 📚 ..." = texto auxiliar de estudo, mostrado só depois de Conferir
 const ANS_RE = /^\|\s*([A-Z]+-?\d+)\s*\|\s*\*\*([A-E]|Anulada)\*\*\s*\|(.*)\|\s*$/;
 
@@ -454,19 +504,11 @@ const ajustaImagens = (text, file) => {
 
 async function renderSimulado(sim) {
   let text;
-  try { const r = await fetch(sim.file, { cache: 'no-cache' }); if (!r.ok) throw 0; text = await r.text(); }
+  try { const r = await fetch(sim.file, { cache: 'no-cache' }); if (!r.ok) throw 0; text = await comporHistorias(await r.text()); }
   catch { app.innerHTML = `<a class="back" href="./">← Estudos TJ-SP</a><p class="err">Não foi possível carregar o simulado.</p>`; return; }
 
   text = ajustaImagens(text, sim.file);
   const data = parse(text);
-  if (sim.parte) { // conjunto de uma história: só a seção dela (narrativa + questões), sem o rodapé do simulado
-    const ini = data.segs.findIndex(s => s.type === 'section' && s.title === sim.parte);
-    const fim = data.segs.findIndex((s, k) => k > ini && s.type === 'section');
-    data.segs = ini < 0 ? [] : data.segs.slice(ini, fim < 0 ? undefined : fim);
-    data.title = sim.parte;
-    data.intro = `Conjunto de questões do **[${sim.de.titulo}](?s=${encodeURIComponent(sim.de.id)})**: só esta história. As respostas daqui ficam separadas das do simulado completo.`;
-    data.footer = '';
-  }
   const qs = data.segs.filter(s => s.type === 'q');
   const key = 'tjsp:' + sim.id;
   let state = store.get(key) || { answers: {}, checked: false };
@@ -505,6 +547,7 @@ async function renderSimulado(sim) {
       </div>
       <div class="why" hidden></div>
       ${s.aux.length ? `<div class="aux" hidden><b>📚 Para complementar:</b> ${md(s.aux.join('\n')).replace(/^<p>/, '').replace(/<\/p>\s*$/, '')}</div>` : ''}
+      ${etiquetasLei(leisDa(s.stem, s.dica, s.aux, s.lei, data.answers[s.id]?.why))}
     </div>`;
   }).join('');
 
@@ -569,7 +612,7 @@ async function renderSimulado(sim) {
     const pend = pendentes();
     if (!pend.length) { box.innerHTML = importadas ? `<div class="importar ok">✓ ${importadas} ${importadas === 1 ? 'resposta importada' : 'respostas importadas'} das Histórias.</div>` : ''; return; }
     box.innerHTML = `<div class="importar">
-      <span>📥 Você respondeu questões deste simulado em <b>Comece aqui</b>: ${pend.map(p => `${p.titulo} (${p.n} ${p.n === 1 ? 'resposta' : 'respostas'})`).join(' · ')}.</span>
+      <span>📥 Você respondeu questões desta página em <b>Comece aqui</b>: ${pend.map(p => `${p.titulo} (${p.n} ${p.n === 1 ? 'resposta' : 'respostas'})`).join(' · ')}.</span>
       <button type="button" class="importar-btn">Importar respostas</button>
       <small>A resposta da História substitui a daqui na mesma questão. As Histórias não mudam.</small></div>`;
     box.querySelector('.importar-btn').onclick = () => {
@@ -786,7 +829,7 @@ async function renderDoc(doc) {
   document.title = doc.titulo;
   let text;
   let bruto;
-  try { const r = await fetch(doc.file, { cache: 'no-cache' }); if (!r.ok) throw 0; bruto = await r.text(); text = ajustaImagens(bruto, doc.file); }
+  try { const r = await fetch(doc.file, { cache: 'no-cache' }); if (!r.ok) throw 0; bruto = await comporHistorias(await r.text()); text = ajustaImagens(bruto, doc.file); }
   catch { app.innerHTML = `<a class="back" href="./">← Estudos TJ-SP</a><p class="err">Não foi possível carregar o documento.</p>`; return; }
 
   // <!-- copiar-tudo --> no Markdown vira um botão que copia o arquivo inteiro (Markdown cru, sem o marcador)
@@ -849,7 +892,16 @@ async function renderDoc(doc) {
   const { secoes, itens } = montar(indice);
   const params = new URLSearchParams(location.search);
   const id = params.get('s') || params.get('doc');
-  const item = id && itens.find(i => i.id === id);
+  // Endereços antigos (antes de cada história virar um arquivo em estudar/): redireciona e leva as respostas salvas
+  const ANTIGOS = { 'simulados/simulado3-historia-i': 'estudar/historia-i', 'simulados/simulado3-historia-ii': 'estudar/historia-ii',
+    'simulados/simulado3-historia-iii': 'estudar/historia-iii', 'historias/historia-iv-provimento-historia-iv': 'estudar/historia-iv',
+    'historias/historia-iv-provimento': 'estudar/historia-iv' };
+  for (const [velho, novo] of Object.entries(ANTIGOS)) {
+    const v = store.get('tjsp:' + velho);
+    if (v && !store.get('tjsp:' + novo)) store.set('tjsp:' + novo, v);
+    if (v) try { localStorage.removeItem('tjsp:' + velho); } catch {}
+  }
+  const item = id && itens.find(i => i.id === (ANTIGOS[id] || id));
   if (!item) return renderList(secoes);
   item.tipo === 'simulado' ? renderSimulado(item) : renderDoc(item);
 })();

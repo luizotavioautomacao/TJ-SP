@@ -7,6 +7,39 @@
    "questoes": 0
   },
   {
+   "arquivo": "estudar/historia-i.md",
+   "pasta": "estudar",
+   "titulo": "História I — O atalho de Rui",
+   "questoes": 19,
+   "usada_em": [
+    "Simulado 3"
+   ]
+  },
+  {
+   "arquivo": "estudar/historia-ii.md",
+   "pasta": "estudar",
+   "titulo": "História II — O caminhão de Vila Serena",
+   "questoes": 17,
+   "usada_em": [
+    "Simulado 3"
+   ]
+  },
+  {
+   "arquivo": "estudar/historia-iii.md",
+   "pasta": "estudar",
+   "titulo": "História III — A senha de Dona Lurdes",
+   "questoes": 14,
+   "usada_em": [
+    "Simulado 3"
+   ]
+  },
+  {
+   "arquivo": "estudar/historia-iv.md",
+   "pasta": "estudar",
+   "titulo": "História IV — O quadro NO-TRA-RAR",
+   "questoes": 20
+  },
+  {
    "arquivo": "flash-cards/direito-administrativo.md",
    "pasta": "flash-cards",
    "titulo": "Direito Administrativo — TJ-SP Escrevente (Vunesp) — Tabela de revisão",
@@ -149,19 +182,10 @@
    "pasta": "simulados",
    "titulo": "Simulado 3 — TJ-SP Escrevente · Histórias correlacionadas",
    "questoes": 50,
-   "historias": [
-    {
-     "titulo": "📖 História I — O atalho de Rui",
-     "questoes": 19
-    },
-    {
-     "titulo": "📖 História II — O caminhão de Vila Serena",
-     "questoes": 17
-    },
-    {
-     "titulo": "📖 História III — A senha de Dona Lurdes",
-     "questoes": 14
-    }
+   "inclui": [
+    "I",
+    "II",
+    "III"
    ]
   }
  ],

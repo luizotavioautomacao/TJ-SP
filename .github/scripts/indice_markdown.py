@@ -29,6 +29,43 @@ QUESTAO = re.compile(r'^\*\*[A-Z]+-?\d+\.\*\*', re.M)
 TITULO = re.compile(r'^#\s+(.+?)\s*$', re.M)
 IGNORAR = {'img'}  # pastas de figuras
 
+# Histórias reutilizáveis: uma linha "<!-- historia: R -->" em qualquer .md (prova, simulado, aula) inclui
+# estudar/historia-r.md (texto + linhas do gabarito). O leitor (front-end/index.html) faz a mesma composição.
+INC = re.compile(r'^[ \t]*<!--\s*historia:\s*([IVXLCDM]+)\s*-->[ \t]*$', re.M)
+GAB = re.compile(r'^#\s.*Gabarito.*$', re.M)
+
+
+def partes_historia(s):
+    m = GAB.search(s)
+    corpo, gab = (s[:m.start()], s[m.end():]) if m else (s, '')
+    i = corpo.find('\n## 📖')
+    corpo = corpo[i + 1:] if i >= 0 else corpo
+    corpo = re.sub(r'(\s*\n---\s*)+$', '', corpo.rstrip()).rstrip()
+    f = re.search(r'^##\s+Fontes', gab, re.M)
+    gab = (gab[:f.start()] if f else gab).strip()
+    return corpo, corpo.split('\n', 1)[0].replace('## 📖', '').strip(), gab
+
+
+def compor(texto, base):
+    rs = INC.findall(texto)
+    if not rs:
+        return texto
+    hs = {}
+    for r in rs:
+        p = os.path.join(base, 'estudar', f'historia-{r.lower()}.md')
+        if os.path.isfile(p):
+            with open(p, encoding='utf-8') as f:
+                hs[r] = partes_historia(f.read())
+        else:
+            print(f'aviso: história {r} não encontrada ({os.path.relpath(p, RAIZ)})')
+            hs[r] = (f'> ⚠️ História {r} não encontrada.', f'História {r}', '')
+    texto = INC.sub(lambda m: hs[m.group(1)][0], texto)
+    ins = '\n\n'.join(f'## {hs[r][1]}\n\n{hs[r][2]}' for r in dict.fromkeys(rs) if hs[r][2])
+    m = GAB.search(texto)
+    if not m:
+        return texto.rstrip() + '\n\n# ✅ Gabarito comentado\n\n' + ins + '\n'
+    return texto[:m.end()] + '\n\n' + ins + '\n\n' + texto[m.end():].lstrip('\n')
+
 
 def main():
     base = os.path.abspath(sys.argv[1] if len(sys.argv) > 1 else PADRAO)
@@ -48,19 +85,23 @@ def main():
                 texto = f.read()
             rel = os.path.relpath(caminho, base).replace(os.sep, '/')
             m = TITULO.search(texto)
-            # histórias (## 📖 ...) antes do gabarito: o site pode mostrar cada uma como conjunto de questões
-            corpo = re.split(r'^#\s.*Gabarito', texto, maxsplit=1, flags=re.M)[0]
-            blocos = re.split(r'^##\s+(📖.*)$', corpo, flags=re.M)
-            historias = [{'titulo': blocos[k].strip(), 'questoes': len(QUESTAO.findall(blocos[k + 1]))}
-                         for k in range(1, len(blocos) - 1, 2)]
+            inclui = list(dict.fromkeys(INC.findall(texto)))
+            texto = compor(texto, base)
             itens.append({
                 'arquivo': rel,
                 'pasta': rel.split('/')[0] if '/' in rel else '',
                 # o título vira o texto de um link no site: tira links e ênfase do Markdown
                 'titulo': re.sub(r'\[([^\]]*)\]\([^)]*\)', r'\1', m.group(1)).replace('**', '') if m else os.path.splitext(nome)[0],
                 'questoes': len(QUESTAO.findall(texto)),
-                **({'historias': historias} if historias else {}),
+                **({'inclui': inclui} if inclui else {}),
             })
+    # em quais arquivos cada história está incluída (o site mostra "no Simulado 3" no Comece aqui)
+    for it in itens:
+        m = re.match(r'estudar/historia-([ivxlcdm]+)\.md$', it['arquivo'])
+        if m:
+            usos = [o['titulo'].split(' — ')[0] for o in itens if m.group(1).upper() in o.get('inclui', [])]
+            if usos:
+                it['usada_em'] = usos
     saida = os.path.join(base, 'index.json')
     with open(saida, 'w', encoding='utf-8') as f:
         json.dump({'arquivos': itens, 'secoes': secoes}, f, ensure_ascii=False, indent=1)
