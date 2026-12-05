@@ -1,7 +1,7 @@
 # História IV — O quadro NO-TRA-RAR
 
 > Lei 10.261/1968, **arts. 1º a 45** (conceitos e provimento), com eixo no **art. 11**: as **7 formas de provimento**. Mnemônico: **NO-TRA-RAR**.
-> Leia a história em voz alta e repita as palavras em maiúsculas; depois responda as 20 questões e confira. As regras vêm do quadro 1 do flash card de Direito Administrativo (arts. 1º a 45) e do art. 86.
+> Leia a história em voz alta e repita as palavras em maiúsculas; depois responda as 21 questões e confira. As regras vêm do quadro 1 do flash card de Direito Administrativo (arts. 1º a 45) e dos arts. 52 e 86.
 > Personagens e lugares são fictícios (Fórum de Vila Esperança).
 <!--Para usar em uma prova, simulado ou aula, ponha numa linha do arquivo: `<- historia: IV ->`. -->
 
@@ -24,6 +24,8 @@
 > (17) Na semana seguinte, Seu Zé, o chefe da seção, entrou em férias, e Marta, funcionária pública, o substituiu na chefia. (18) No mesmo dia, ela recusou o pedido de um colega para que um escrevente fizesse serviços de motorista.
 >
 > (19) A pasta de remoção era de Ivo, que mudaria, a pedido, para outra repartição da mesma Secretaria. (20) A de readaptação era de Joana, que, depois de inspeção médica, iria para um cargo mais compatível com sua capacidade, sem ganhar nem perder vencimento. (21) Por fim, Marta escreveu no canto do quadro: "Remoção e readaptação **não são provimento**. Remoção é **deslocamento**: o servidor fica no mesmo cargo e só muda de repartição. Readaptação é **mudança de cargo por motivo de saúde**, feita por **TRANSFERÊNCIA**." (22) Logo abaixo, acrescentou um aviso, porque a lei protege o servidor nas eleições contra a mudança imposta, de lugar ou de cargo: "Ano de eleição: cuidado com remoção e **TRANSFERÊNCIA** *ex officio*."
+>
+> (23) Na capa da pasta de Bruno, Marta prendeu um lembrete: a **NOMEAÇÃO** já tinha saído no Diário Oficial, e agora corria o prazo para a posse, que Bruno poderia pedir para prorrogar se precisasse.
 
 ### Por que remoção e readaptação ficaram fora do quadro?
 
@@ -293,6 +295,20 @@ Está correto o que se afirma em
 - [ ] D) de 6 meses antes até 3 meses depois das eleições.
 - [ ] E) apenas no mês das eleições.
 
+**IV-21.** {Direito Administrativo} A nomeação de Bruno foi publicada no Diário Oficial. Pela Lei 10.261/1968, sobre o prazo para ele tomar posse, é correto afirmar que
+
+> 💡 **Lei 10.261, art. 60 — prazo do exercício:** depois da posse, o funcionário tem **30 dias** para entrar em exercício (assumir as atribuições), **prorrogável por mais 30**. Quem não entra em exercício no prazo é **exonerado** (art. 86, § 1º, 3).
+
+> 📚 Compare as duas consequências: sem **posse** no prazo, o ato de provimento fica **sem efeito** (nunca houve investidura); sem **exercício** no prazo, o funcionário já empossado é **exonerado**. Exoneração não é pena; demissão é.
+
+> 🔎 **Lei 10.261, arts. 52, 53 e 60:** leia o prazo da posse, a suspensão do prazo para a perícia médica (até 120 dias) e o prazo do exercício.
+
+- [ ] A) é de 15 dias da publicação, prorrogável por mais 15.
+- [ ] B) é de 30 dias da publicação do ato de provimento, prorrogável por mais 30 a requerimento; sem posse no prazo, o ato de provimento fica sem efeito.
+- [ ] C) é de 30 dias da publicação, sem possibilidade de prorrogação.
+- [ ] D) é de 30 dias contados da entrada em exercício.
+- [ ] E) é de 30 dias da publicação, prorrogável por mais 30; sem posse no prazo, Bruno é demitido.
+
 ## 🧠 Fixe
 
 > - **NO-TRA-RAR** = **NOMEAÇÃO**, **TRANSFERÊNCIA**, **REINTEGRAÇÃO**, **ACESSO**, **REVERSÃO**, **APROVEITAMENTO**, **READMISSÃO** (art. 11, 7 formas).
@@ -303,6 +319,7 @@ Está correto o que se afirma em
 > - **Estatuto (art. 1º):** 3 Poderes + Tribunal de Contas. **Escada (arts. 4º a 9º):** cargo → classe → carreira → quadro.
 > - **Desvio de função (art. 10):** vedado, salvo chefia, direção e comissões legais. **Substituição (arts. 23 e 24):** chefia ou direção, sempre por funcionário público.
 > - **Nomeação (arts. 13 a 20):** vitalício, em comissão ou efetivo; provas 0 a 100, títulos até 50; ordem de classificação.
+> - **Posse (art. 52):** **30 dias** da publicação do ato de provimento, **prorrogável por mais 30** a requerimento; sem posse, o ato fica **sem efeito**.
 > - **Eleições (art. 45):** sem remoção nem **TRANSFERÊNCIA** *ex officio* para fora da residência, de 6 meses antes a 3 meses depois.
 
 # ✅ Gabarito comentado
@@ -329,6 +346,7 @@ Está correto o que se afirma em
 | IV-18 | **C** | Arts. 26 a 29: a transferência é para cargo de mesmo padrão, salvo a pedido, que pode ser para cargo inferior. |
 | IV-19 | **B** | Remoção (arts. 43 e 44) e readaptação (arts. 41 e 42) não estão no art. 11. A readaptação exige inspeção médica e não aumenta nem reduz o vencimento. |
 | IV-20 | **D** | Art. 45: vedada a remoção ou transferência *ex officio* para fora da localidade de residência de 6 meses antes até 3 meses depois das eleições. |
+| IV-21 | **B** | Art. 52: posse em até 30 dias da publicação do ato de provimento, prorrogável por mais 30 a requerimento; sem posse no prazo, o ato de provimento fica sem efeito. Demissão é pena (E errada). |
 
 ## Fontes e cobertura do quadro 1
 
@@ -354,5 +372,6 @@ Flash card `flash-cards/direito-administrativo.md`, seção 1 (arts. 1º a 45) e
 | 41 e 42 Readaptação | IV-4, IV-19 |
 | 43 e 44 Remoção | IV-4, IV-19 |
 | 45 Período eleitoral | IV-20 |
+| 52 Prazo da posse (quadro 2 do flash card) | IV-21 |
 
 Complementa a História 1 de `historias/direito-administrativo.md` (provimento, posse e exercício).
