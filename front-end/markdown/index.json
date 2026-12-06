@@ -1,9 +1,51 @@
 {
  "arquivos": [
   {
+   "arquivo": "aprofundamento/cf-pares-historia-v.md",
+   "pasta": "aprofundamento",
+   "titulo": "Constituição Federal — Aprofundamento História V",
+   "questoes": 0
+  },
+  {
+   "arquivo": "aprofundamento/esferas-historia-i.md",
+   "pasta": "aprofundamento",
+   "titulo": "CP, Res. 850 e Lei 8.429 — Aprofundamento História I",
+   "questoes": 0
+  },
+  {
+   "arquivo": "aprofundamento/improbidade-jec-historia-ii.md",
+   "pasta": "aprofundamento",
+   "titulo": "Lei 8.429, CF e Lei 9.099 — Aprofundamento História II",
+   "questoes": 0
+  },
+  {
+   "arquivo": "aprofundamento/lbi-prazos-historia-iii.md",
+   "pasta": "aprofundamento",
+   "titulo": "LBI, CPC e Res. 850 — Aprofundamento História III",
+   "questoes": 0
+  },
+  {
+   "arquivo": "aprofundamento/lei-10261-8429-historia-vii.md",
+   "pasta": "aprofundamento",
+   "titulo": "Lei 10.261 e Lei 8.429 — Aprofundamento História VII",
+   "questoes": 0
+  },
+  {
    "arquivo": "aprofundamento/lei-10261-historia-iv.md",
    "pasta": "aprofundamento",
    "titulo": "Lei 10.261 — Aprofundamento História IV",
+   "questoes": 0
+  },
+  {
+   "arquivo": "aprofundamento/lei-10261-historia-vi.md",
+   "pasta": "aprofundamento",
+   "titulo": "Lei 10.261 — Aprofundamento História VI",
+   "questoes": 0
+  },
+  {
+   "arquivo": "aprofundamento/lei-8429-historia-viii.md",
+   "pasta": "aprofundamento",
+   "titulo": "Lei 8.429 — Aprofundamento História VIII",
    "questoes": 0
   },
   {
@@ -13,10 +55,24 @@
    "questoes": 0
   },
   {
+   "arquivo": "edital/notas.md",
+   "pasta": "edital",
+   "titulo": "Cálculo da nota — Edital TJ-SP 2026",
+   "questoes": 0
+  },
+  {
    "arquivo": "estudar/historia-i.md",
    "pasta": "estudar",
    "titulo": "História I — O atalho de Rui",
    "questoes": 19,
+   "tags": [
+    "Corrupção passiva",
+    "Peculato eletrônico",
+    "Teletrabalho (Res. 850)",
+    "Esferas independentes",
+    "Improbidade",
+    "Citação por edital"
+   ],
    "usada_em": [
     "Simulado 3"
    ]
@@ -26,6 +82,13 @@
    "pasta": "estudar",
    "titulo": "História II — O caminhão de Vila Serena",
    "questoes": 17,
+   "tags": [
+    "Improbidade: lesão ao erário",
+    "Funcionário público por equiparação",
+    "Responsabilidade civil do Estado",
+    "Juizados Especiais",
+    "Reforma tributária"
+   ],
    "usada_em": [
     "Simulado 3"
    ]
@@ -35,6 +98,13 @@
    "pasta": "estudar",
    "titulo": "História III — A senha de Dona Lurdes",
    "questoes": 14,
+   "tags": [
+    "Pessoa com deficiência (LBI)",
+    "Atendimento prioritário",
+    "Prazos no eproc",
+    "Prazos do CPC",
+    "Teletrabalho (Res. 850)"
+   ],
    "usada_em": [
     "Simulado 3"
    ]
@@ -43,25 +113,70 @@
    "arquivo": "estudar/historia-iv.md",
    "pasta": "estudar",
    "titulo": "História IV — O quadro NO-TRA-RAR",
-   "questoes": 21
+   "questoes": 21,
+   "tags": [
+    "Provimento",
+    "NO-TRA-RAR",
+    "Vacância",
+    "Posse e exercício",
+    "Lei 10.261/1968"
+   ]
+  },
+  {
+   "arquivo": "estudar/historia-v.md",
+   "pasta": "estudar",
+   "titulo": "História V — O plantão da Juíza Helena",
+   "questoes": 21,
+   "tags": [
+    "Pares da Vunesp",
+    "Direitos individuais (art. 5º)",
+    "Remédios constitucionais",
+    "Nacionalidade",
+    "Administração Pública (art. 37)",
+    "Servidores públicos",
+    "Poder Judiciário (art. 92)"
+   ]
   },
   {
    "arquivo": "estudar/historia-vi.md",
    "pasta": "estudar",
    "titulo": "História VI — O processo de Renato",
-   "questoes": 20
+   "questoes": 20,
+   "tags": [
+    "Deveres e proibições",
+    "Penalidades",
+    "Prescrição disciplinar",
+    "Processo disciplinar",
+    "TAC",
+    "Lei 10.261/1968"
+   ]
   },
   {
    "arquivo": "estudar/historia-vii.md",
    "pasta": "estudar",
    "titulo": "História VII — O recurso de Renato e a investigação do MP",
-   "questoes": 20
+   "questoes": 20,
+   "tags": [
+    "Recurso e revisão",
+    "Improbidade: dolo",
+    "Agente público",
+    "Lei 10.261/1968",
+    "Lei 8.429/1992"
+   ]
   },
   {
    "arquivo": "estudar/historia-viii.md",
    "pasta": "estudar",
    "titulo": "História VIII — Três ações de improbidade",
-   "questoes": 20
+   "questoes": 20,
+   "tags": [
+    "Improbidade: tipos de ato",
+    "Sanções 14-12-4",
+    "Indisponibilidade de bens",
+    "ANPC",
+    "Prescrição da improbidade",
+    "Lei 8.429/1992"
+   ]
   },
   {
    "arquivo": "flash-cards/direito-administrativo.md",
@@ -229,6 +344,113 @@
       "Posse e exercício",
       "Vacância",
       "História IV"
+     ]
+    },
+    "esferas-historia-i.md": {
+     "titulo": "CP, Res. 850 e Lei 8.429 — Aprofundamento História I",
+     "desc": "9 tópicos · dispositivos das questões da História I, com links para as questões e para a lei",
+     "tags": [
+      "Corrupção passiva",
+      "Peculato eletrônico",
+      "Teletrabalho (Res. 850)",
+      "Esferas independentes",
+      "Improbidade",
+      "Citação por edital",
+      "Constituição Federal",
+      "Lei 10.261/1968",
+      "Lei 8.429/1992",
+      "Código Penal",
+      "Código de Processo Penal",
+      "História I"
+     ]
+    },
+    "improbidade-jec-historia-ii.md": {
+     "titulo": "Lei 8.429, CF e Lei 9.099 — Aprofundamento História II",
+     "desc": "8 tópicos · dispositivos das questões da História II, com links para as questões e para a lei",
+     "tags": [
+      "Improbidade: lesão ao erário",
+      "Funcionário público por equiparação",
+      "Responsabilidade civil do Estado",
+      "Juizados Especiais",
+      "Reforma tributária",
+      "Constituição Federal",
+      "Lei 10.261/1968",
+      "Lei 8.429/1992",
+      "Código Penal",
+      "Lei 9.099/1995",
+      "História II"
+     ]
+    },
+    "lbi-prazos-historia-iii.md": {
+     "titulo": "LBI, CPC e Res. 850 — Aprofundamento História III",
+     "desc": "7 tópicos · dispositivos das questões da História III, com links para as questões e para a lei",
+     "tags": [
+      "Pessoa com deficiência (LBI)",
+      "Atendimento prioritário",
+      "Prazos no eproc",
+      "Prazos do CPC",
+      "Teletrabalho (Res. 850)",
+      "Lei 10.261/1968",
+      "Código de Processo Civil",
+      "Lei 13.146/2015",
+      "Lei 11.419/2006",
+      "História III"
+     ]
+    },
+    "cf-pares-historia-v.md": {
+     "titulo": "Constituição Federal — Aprofundamento História V",
+     "desc": "18 tópicos · dispositivos das questões da História V, com links para as questões e para a lei",
+     "tags": [
+      "Pares da Vunesp",
+      "Direitos individuais (art. 5º)",
+      "Remédios constitucionais",
+      "Nacionalidade",
+      "Administração Pública (art. 37)",
+      "Servidores públicos",
+      "Poder Judiciário (art. 92)",
+      "Constituição Federal",
+      "Lei 10.261/1968",
+      "História V"
+     ]
+    },
+    "lei-10261-historia-vi.md": {
+     "titulo": "Lei 10.261 — Aprofundamento História VI",
+     "desc": "17 tópicos · dispositivos das questões da História VI, com links para as questões e para a lei",
+     "tags": [
+      "Deveres e proibições",
+      "Penalidades",
+      "Prescrição disciplinar",
+      "Processo disciplinar",
+      "TAC",
+      "Lei 10.261/1968",
+      "História VI"
+     ]
+    },
+    "lei-10261-8429-historia-vii.md": {
+     "titulo": "Lei 10.261 e Lei 8.429 — Aprofundamento História VII",
+     "desc": "17 tópicos · dispositivos das questões da História VII, com links para as questões e para a lei",
+     "tags": [
+      "Recurso e revisão",
+      "Improbidade: dolo",
+      "Agente público",
+      "Lei 10.261/1968",
+      "Lei 8.429/1992",
+      "História VII"
+     ]
+    },
+    "lei-8429-historia-viii.md": {
+     "titulo": "Lei 8.429 — Aprofundamento História VIII",
+     "desc": "17 tópicos · dispositivos das questões da História VIII, com links para as questões e para a lei",
+     "tags": [
+      "Improbidade: tipos de ato",
+      "Sanções 14-12-4",
+      "Indisponibilidade de bens",
+      "ANPC",
+      "Prescrição da improbidade",
+      "Lei 8.429/1992",
+      "Lei 10.261/1968",
+      "Código de Processo Civil",
+      "História VIII"
      ]
     }
    }

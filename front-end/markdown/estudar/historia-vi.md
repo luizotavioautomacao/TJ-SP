@@ -8,6 +8,8 @@
 
 ## 📖 História VI — O processo de Renato
 
+<!-- tags: Deveres e proibições, Penalidades, Prescrição disciplinar, Processo disciplinar, TAC, Lei 10.261/1968 -->
+
 > (1) Renato, escrevente da 3ª Vara do Fórum de Vila Esperança, passou a chegar atrasado e a vender perfumes aos colegas, com uma lista de encomendas presa no mural do cartório. (2) Quando o chefe da seção, Seu Zé, mandou que ele parasse, Renato respondeu aos gritos e, dias depois, levou para casa, sem permissão, um processo físico para "terminar com calma".
 >
 > (3) Na mesma semana, Seu Zé ordenou a Paula, outra escrevente, que destruísse uma certidão que mostrava um erro do cartório. (4) Paula não cumpriu a ordem, que era manifestamente ilegal, e representou contra ela por escrito. (5) Também se descobriu que a irmã de Renato trabalhava sob as ordens imediatas dele havia um ano, numa função que não era de confiança.
@@ -264,6 +266,9 @@
 > - **Processo:** afastamento até **180 + 180** dias com vencimentos; citação **2 dias** antes (edital **10**); alegações finais **7 dias**; impedido parente até **3º grau**.
 > - **TAC:** dano sem dolo, ressarcimento integral, **mais de 5 anos** de exercício, sem punição em 5 anos, sem TAC em 3; dura **1 a 2 anos**.
 > - **Depois da demissão:** **5 anos** sem nova investidura; a bem do serviço, **10 anos**.
+
+
+<!-- aprofundamento: lei-10261-historia-vi -->
 
 ---
 

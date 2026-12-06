@@ -9,6 +9,8 @@
 
 ## 📖 História IV — O quadro NO-TRA-RAR
 
+<!-- tags: Provimento, NO-TRA-RAR, Vacância, Posse e exercício, Lei 10.261/1968 -->
+
 > (1) Na Seção de Pessoal do Fórum de Vila Esperança, a escrevente Marta recebeu sete pastas numa mesma segunda-feira, e cada uma trazia um jeito diferente de alguém ocupar um cargo público. (2) Para não se perder, ela escreveu no quadro branco a palavra **NO-TRA-RAR** e prendeu uma pasta embaixo de cada letra.
 >
 > (3) A primeira pasta era de Bruno, aprovado em concurso, cuja **NOMEAÇÃO** saíra no Diário Oficial. (4) A segunda era de Celina, escrevente que passaria, a pedido, para outro cargo efetivo: uma **TRANSFERÊNCIA**. (5) A terceira era de Davi, demitido anos antes, que ganhara na Justiça, por decisão transitada em julgado, o direito de voltar ao cargo com o ressarcimento dos prejuízos: uma **REINTEGRAÇÃO**. (6) A quarta era de Elisa, que, depois de três anos de efetivo exercício, subiria a um cargo de mesma natureza e de maior responsabilidade: um **ACESSO**.

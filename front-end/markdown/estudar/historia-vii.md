@@ -8,6 +8,8 @@
 
 ## 📖 História VII — O recurso de Renato e a investigação do MP
 
+<!-- tags: Recurso e revisão, Improbidade: dolo, Agente público, Lei 10.261/1968, Lei 8.429/1992 -->
+
 > (1) A demissão a bem do serviço público de Renato foi publicada no Diário Oficial em 5 de outubro. (2) O advogado dele recorreu à autoridade que aplicou a pena, mas Renato continuou afastado enquanto o recurso não era julgado. (3) O recurso foi negado e, anos depois, Renato pediu a revisão do processo, alegando apenas que a pena tinha sido injusta.
 >
 > (4) Enquanto isso, a Corregedoria representou ao Ministério Público, que abriu uma investigação por improbidade administrativa. (5) Descobriu-se que Fábio, sócio da Construtora Horizonte, tinha oferecido o dinheiro a Renato para atrasar um processo contra a empresa. (6) Lia, uma voluntária sem remuneração que ajudava no cartório havia dois meses, escondeu os autos a pedido de Renato, sabendo do acerto.
@@ -259,6 +261,9 @@
 > - **Prazos em dias corridos (art. 323).** **28 de outubro:** Dia do Funcionário Público Estadual (art. 322).
 > - **Improbidade:** **só dolo** (não basta a voluntariedade); agente público inclui o **transitório e sem remuneração**; particular responde se **induz ou concorre dolosamente**.
 > - **Herdeiros e sucessoras:** só a **reparação do dano**, até a herança ou o patrimônio transferido; multa não passa.
+
+
+<!-- aprofundamento: lei-10261-8429-historia-vii -->
 
 ---
 

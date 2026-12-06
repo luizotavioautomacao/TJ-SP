@@ -7,6 +7,8 @@
 
 ## 📖 História II — O caminhão de Vila Serena
 
+<!-- tags: Improbidade: lesão ao erário, Funcionário público por equiparação, Responsabilidade civil do Estado, Juizados Especiais, Reforma tributária -->
+
 > (1) Em Vila Serena, município fictício de 60 mil habitantes, a coleta de lixo era feita pela empresa Limpa Já, contratada sem licitação logo depois que o prefeito declarou "emergência" num bairro onde não havia emergência alguma. (2) O dono da empresa era seu amigo de infância. (3) O contrato custava R$ 2,4 milhões por ano, embora três empresas da região cobrassem, em média, R$ 1,8 milhão pelo mesmo serviço.
 >
 > (4) Numa manhã chuvosa, Caio, motorista da Limpa Já, dirigia o caminhão de coleta com pressa para terminar a rota e, sem querer, atingiu Marta, que atravessava na faixa. (5) Ela sofreu lesões leves e passou duas semanas sem trabalhar. (6) Na mesma semana, descobriu-se que Caio desviava parte do diesel pago pela prefeitura e o revendia a um posto. (7) Marta, que não queria "briga com o pobre do motorista", decidiu cobrar a indenização de quem tinha condições de pagar.
@@ -202,6 +204,9 @@ Q: "O peculato é infração de menor potencial ofensivo." (falsa, pois a pena m
 - [ ] C) 5%
 - [ ] D) 1,25%
 - [ ] E) 3,75%
+
+
+<!-- aprofundamento: improbidade-jec-historia-ii -->
 
 ---
 

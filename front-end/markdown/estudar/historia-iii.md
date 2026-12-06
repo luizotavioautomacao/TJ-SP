@@ -7,6 +7,8 @@
 
 ## 📖 História III — A senha de Dona Lurdes
 
+<!-- tags: Pessoa com deficiência (LBI), Atendimento prioritário, Prazos no eproc, Prazos do CPC, Teletrabalho (Res. 850) -->
+
 > (1) Dona Lurdes, de 72 anos, usa cadeira de rodas e foi ao fórum acompanhar a ação em que cobra de Seu Ivo, dono de uma oficina, o conserto malfeito de sua cadeira. (2) No balcão, ao pedir atendimento prioritário, ouviu de um servidor que "gente assim atrasa a fila" e que deveria "voltar com alguém que ande". (3) Ninguém a atendeu naquela manhã. (4) A neta, que é advogada, registrou o episódio por escrito no mesmo dia.
 >
 > (5) Semanas antes, o oficial de justiça tinha ido citar Seu Ivo no dia seguinte à morte do pai dele e voltara sem cumprir o mandado. (6) O processo tramita no eproc. (7) No último dia do prazo para recorrer, a neta tentou enviar o recurso às 23h20, mas o sistema ficou fora do ar das 23h10 às 23h50. (8) Duas semanas antes, em outro processo, uma queda das 9h às 11h no último dia do prazo já havia atrapalhado o escritório. (9) Quem explicou à neta como o prazo seria contado foi Paula, escrevente que trabalha em casa porque o filho tem deficiência.
@@ -164,6 +166,9 @@
 - [ ] C) R$ 4.800,00
 - [ ] D) R$ 5.760,00
 - [ ] E) R$ 4.152,00
+
+
+<!-- aprofundamento: lbi-prazos-historia-iii -->
 
 ---
 

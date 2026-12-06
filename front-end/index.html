@@ -303,7 +303,8 @@ const ORDEM_SECOES = ['estudar', 'flash-cards', 'historias', 'simulados', 'aprof
 // Sem entrada aqui, o id é o caminho sem .md, o título é o "# " do arquivo e a descrição é o nº de questões.
 const EXTRA = {
   'edital/edital-2026.md': { id: 'edital', titulo: 'Edital de Abertura n.º 02/2026',
-    desc: 'Texto integral: inscrições, provas, critérios de aprovação, conteúdo programático (Anexo VIII) e cronogramas' },
+    desc: 'Texto integral: inscrições, provas, critérios de aprovação, conteúdo programático (Anexo VIII) e cronogramas', ordem: 1 },
+  'edital/notas.md': { id: 'edital-notas', titulo: 'Cálculo da nota', desc: 'Objetiva (0 a 10, mínimos por bloco), corte e critérios da redação, classificação e desempate', ordem: 2 },
   'provas/TJ-SP-2025.md': { id: 'tjsp2025', desc: 'Prova oficial de 07/12/2025 · 70 questões' },
   'provas/TJ-SP-2024.md': { id: 'tjsp2024', desc: 'Prova oficial de 08/09/2024 · 100 questões' },
   'provas/TJ-SP-2024-reaplicacao.md': { id: 'tjsp2024r', desc: 'Reaplicação de 24/11/2024 (Comarca da Capital) · 100 questões' },
@@ -336,7 +337,7 @@ function montar(indice) {
   const itens = arquivos.map(e => {
     const x = EXTRA[e.arquivo] || cfgPasta[e.pasta]?.arquivos?.[e.arquivo.slice(e.pasta.length + 1)] || {};
     return { ...e, file: 'markdown/' + e.arquivo, id: x.id || e.arquivo.replace(/\.md$/i, ''),
-             titulo: x.titulo || e.titulo, desc: x.desc ?? (e.questoes ? `${e.questoes} questões` : ''), ordem: x.ordem, tipoArq: x.tipo, tags: x.tags };
+             titulo: x.titulo || e.titulo, desc: x.desc ?? (e.questoes ? `${e.questoes} questões` : ''), ordem: x.ordem, tipoArq: x.tipo, tags: x.tags || e.tags };
   });
   // Comece aqui: cada estudar/historia-<r>.md é um conjunto, na ordem do romano, com onde ele é usado.
   // Quem inclui histórias (<!-- historia: R -->) ganha "partes", para importar as respostas dadas nos conjuntos.
@@ -431,7 +432,11 @@ const etiquetasLei = ls => ls.length ? `<div class="q-leis" aria-label="Leis des
 const LEI_RE = /^>\s*🔎\s?(.*)$/;           // linhas "> 🔎 ..." = lei para aprofundar: juntadas no fim da página depois de Conferir           // linhas "> 📚 ..." = texto auxiliar de estudo, mostrado só depois de Conferir
 const ANS_RE = /^\|\s*([A-Z]+-?\d+)\s*\|\s*\*\*([A-E]|Anulada)\*\*\s*\|(.*)\|\s*$/;
 
+// <!-- tags: Provimento, Lei 10.261/1968 --> (logo abaixo do "## 📖" da história): etiquetas antes do texto
+const TAGS_RE = /^[ \t]*<!--\s*tags:\s*(.+?)\s*-->[ \t]*$/gm;
+const tagsDe = s => s.split(',').map(t => t.trim()).filter(Boolean);
 function parse(text) {
+  text = text.replace(TAGS_RE, (_, t) => `\n${etiquetas(tagsDe(t))}\n`);
   const lines = text.split(/\r?\n/);
   const gIdx = lines.findIndex(l => /^#\s.*Gabarito/i.test(l));
   const body = gIdx >= 0 ? lines.slice(0, gIdx) : lines;

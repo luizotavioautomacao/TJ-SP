@@ -7,6 +7,8 @@
 
 ## 📖 História I — O atalho de Rui
 
+<!-- tags: Corrupção passiva, Peculato eletrônico, Teletrabalho (Res. 850), Esferas independentes, Improbidade, Citação por edital -->
+
 > (1) Rui era escrevente técnico judiciário em uma vara cível de primeiro grau da capital e trabalhava em casa havia dois anos, pelo regime de teletrabalho. (2) Como a unidade tinha treze escreventes, apenas parte deles podia ficar fora do fórum, e Rui sabia que sua vaga dependia de manter a produtividade alta. (3) Quando a meta subiu, ele encontrou um atalho: pagava a um primo, estudante de Direito, para minutar certidões em seu lugar, usando o próprio login.
 >
 > (4) O atalho logo ganhou outro uso. (5) Um advogado ofereceu-lhe R$ 5.000,00 para que os processos de seus clientes passassem à frente na fila de publicação, e Rui aceitou o dinheiro. (6) Para disfarçar a inversão da ordem cronológica, inseriu no eproc a informação falsa de que aqueles atos eram urgentes por determinação do juiz.
@@ -224,6 +226,9 @@
 - [ ] C) 100%
 - [ ] D) 150%
 - [ ] E) 250%
+
+
+<!-- aprofundamento: esferas-historia-i -->
 
 ---
 

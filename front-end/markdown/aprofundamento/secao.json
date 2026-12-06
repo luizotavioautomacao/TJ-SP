@@ -14,6 +14,113 @@
     "Vacância",
     "História IV"
    ]
+  },
+  "esferas-historia-i.md": {
+   "titulo": "CP, Res. 850 e Lei 8.429 — Aprofundamento História I",
+   "desc": "9 tópicos · dispositivos das questões da História I, com links para as questões e para a lei",
+   "tags": [
+    "Corrupção passiva",
+    "Peculato eletrônico",
+    "Teletrabalho (Res. 850)",
+    "Esferas independentes",
+    "Improbidade",
+    "Citação por edital",
+    "Constituição Federal",
+    "Lei 10.261/1968",
+    "Lei 8.429/1992",
+    "Código Penal",
+    "Código de Processo Penal",
+    "História I"
+   ]
+  },
+  "improbidade-jec-historia-ii.md": {
+   "titulo": "Lei 8.429, CF e Lei 9.099 — Aprofundamento História II",
+   "desc": "8 tópicos · dispositivos das questões da História II, com links para as questões e para a lei",
+   "tags": [
+    "Improbidade: lesão ao erário",
+    "Funcionário público por equiparação",
+    "Responsabilidade civil do Estado",
+    "Juizados Especiais",
+    "Reforma tributária",
+    "Constituição Federal",
+    "Lei 10.261/1968",
+    "Lei 8.429/1992",
+    "Código Penal",
+    "Lei 9.099/1995",
+    "História II"
+   ]
+  },
+  "lbi-prazos-historia-iii.md": {
+   "titulo": "LBI, CPC e Res. 850 — Aprofundamento História III",
+   "desc": "7 tópicos · dispositivos das questões da História III, com links para as questões e para a lei",
+   "tags": [
+    "Pessoa com deficiência (LBI)",
+    "Atendimento prioritário",
+    "Prazos no eproc",
+    "Prazos do CPC",
+    "Teletrabalho (Res. 850)",
+    "Lei 10.261/1968",
+    "Código de Processo Civil",
+    "Lei 13.146/2015",
+    "Lei 11.419/2006",
+    "História III"
+   ]
+  },
+  "cf-pares-historia-v.md": {
+   "titulo": "Constituição Federal — Aprofundamento História V",
+   "desc": "18 tópicos · dispositivos das questões da História V, com links para as questões e para a lei",
+   "tags": [
+    "Pares da Vunesp",
+    "Direitos individuais (art. 5º)",
+    "Remédios constitucionais",
+    "Nacionalidade",
+    "Administração Pública (art. 37)",
+    "Servidores públicos",
+    "Poder Judiciário (art. 92)",
+    "Constituição Federal",
+    "Lei 10.261/1968",
+    "História V"
+   ]
+  },
+  "lei-10261-historia-vi.md": {
+   "titulo": "Lei 10.261 — Aprofundamento História VI",
+   "desc": "17 tópicos · dispositivos das questões da História VI, com links para as questões e para a lei",
+   "tags": [
+    "Deveres e proibições",
+    "Penalidades",
+    "Prescrição disciplinar",
+    "Processo disciplinar",
+    "TAC",
+    "Lei 10.261/1968",
+    "História VI"
+   ]
+  },
+  "lei-10261-8429-historia-vii.md": {
+   "titulo": "Lei 10.261 e Lei 8.429 — Aprofundamento História VII",
+   "desc": "17 tópicos · dispositivos das questões da História VII, com links para as questões e para a lei",
+   "tags": [
+    "Recurso e revisão",
+    "Improbidade: dolo",
+    "Agente público",
+    "Lei 10.261/1968",
+    "Lei 8.429/1992",
+    "História VII"
+   ]
+  },
+  "lei-8429-historia-viii.md": {
+   "titulo": "Lei 8.429 — Aprofundamento História VIII",
+   "desc": "17 tópicos · dispositivos das questões da História VIII, com links para as questões e para a lei",
+   "tags": [
+    "Improbidade: tipos de ato",
+    "Sanções 14-12-4",
+    "Indisponibilidade de bens",
+    "ANPC",
+    "Prescrição da improbidade",
+    "Lei 8.429/1992",
+    "Lei 10.261/1968",
+    "Código de Processo Civil",
+    "História VIII"
+   ]
   }
  }
 }

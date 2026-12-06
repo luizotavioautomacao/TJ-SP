@@ -86,6 +86,8 @@ def main():
             rel = os.path.relpath(caminho, base).replace(os.sep, '/')
             m = TITULO.search(texto)
             inclui = list(dict.fromkeys(INC.findall(texto)))
+            # <!-- tags: A, B --> da própria história (não das incluídas): etiquetas do cartão
+            tags = [t.strip() for m2 in re.findall(r'<!--\s*tags:\s*(.+?)\s*-->', texto) for t in m2.split(',') if t.strip()]
             texto = compor(texto, base)
             itens.append({
                 'arquivo': rel,
@@ -94,6 +96,7 @@ def main():
                 'titulo': re.sub(r'\[([^\]]*)\]\([^)]*\)', r'\1', m.group(1)).replace('**', '') if m else os.path.splitext(nome)[0],
                 'questoes': len(QUESTAO.findall(texto)),
                 **({'inclui': inclui} if inclui else {}),
+                **({'tags': list(dict.fromkeys(tags))} if tags else {}),
             })
     # em quais arquivos cada história está incluída (o site mostra "no Simulado 3" no Comece aqui)
     for it in itens:

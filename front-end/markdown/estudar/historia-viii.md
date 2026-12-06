@@ -8,6 +8,8 @@
 
 ## 📖 História VIII — Três ações de improbidade
 
+<!-- tags: Improbidade: tipos de ato, Sanções 14-12-4, Indisponibilidade de bens, ANPC, Prescrição da improbidade, Lei 8.429/1992 -->
+
 > (1) Terminada a investigação, o Ministério Público ajuizou três ações de improbidade. (2) A primeira foi contra Renato, que recebera dinheiro de Fábio para atrasar um processo. (3) A segunda foi contra Sérgio, diretor administrativo do fórum, que dispensou indevidamente a licitação na compra de cadeiras e causou perda comprovada de dinheiro público. (4) A terceira foi contra Carla, diretora de outro setor, que nomeou a sobrinha de um vereador para um cargo em comissão em troca da nomeação do sobrinho dela na Câmara.
 >
 > (5) No processo de Renato, o juiz decretou a indisponibilidade de bens para garantir o ressarcimento, mas preservou a poupança dele, de valor inferior a 40 salários mínimos, e a casa onde morava com a família. (6) Sérgio foi afastado do cargo para não atrapalhar a coleta de provas e, depois, propôs ao MP um acordo para devolver todo o valor. (7) Houve ainda uma surpresa: descobriu-se que alguém tinha representado contra Jonas por improbidade sabendo que ele era inocente.
@@ -258,6 +260,9 @@
 > - **Prescrição:** **8 anos**; interrompida, **4**; inquérito civil suspende por **180 dias**.
 > - **ANPC:** ressarcimento integral + oitiva do ente + homologação judicial.
 > - **Crime (art. 19):** representar sabendo da inocência, **6 a 10 meses**.
+
+
+<!-- aprofundamento: lei-8429-historia-viii -->
 
 ---
 
