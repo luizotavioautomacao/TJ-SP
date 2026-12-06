@@ -1,0 +1,21 @@
+{
+ "titulo": "🔁 Revisão",
+ "tipo": "doc",
+ "arquivos": {
+  "revisao-historias-i-a-ix.md": {
+   "titulo": "Revisão — Histórias I a IX",
+   "desc": "176 questões revistas por matéria e lei, com links para cada questão, mapa de cobertura e o que ainda não caiu",
+   "tags": [
+    "Revisão",
+    "Lei 10.261/1968",
+    "Lei 8.429/1992",
+    "CF/1988",
+    "Código Penal",
+    "Português",
+    "Raciocínio Lógico",
+    "Histórias I a IX"
+   ],
+   "ordem": 1
+  }
+ }
+}

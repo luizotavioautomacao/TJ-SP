@@ -291,7 +291,7 @@
 
 ## Fontes e cobertura
 
-Flash card `flash-cards/direito-administrativo.md`, seções 4, 5 e 6. Linhas ⭐ com questão própria; as demais em alternativa ou 📚; o que ficou de fora está no backlog (`docs/backlog-historias.md`).
+Flash card `flash-cards/direito-administrativo.md`, seções 4, 5 e 6. Linhas ⭐ com questão própria; as demais em alternativa ou 📚; o que ficou de fora está no backlog (`recursos/docs/backlog-historias.md`).
 
 | Art. | Onde |
 |---|---|

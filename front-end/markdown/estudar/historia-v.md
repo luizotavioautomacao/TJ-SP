@@ -302,7 +302,7 @@
 
 ## Fontes e cobertura
 
-Flash card `flash-cards/direito-constitucional.md`, quadro "Pares que a Vunesp adora confundir" (18 pares), com as linhas dos artigos de cada lado. O que ficou de fora está no backlog (`docs/backlog-historias.md`).
+Flash card `flash-cards/direito-constitucional.md`, quadro "Pares que a Vunesp adora confundir" (18 pares), com as linhas dos artigos de cada lado. O que ficou de fora está no backlog (`recursos/docs/backlog-historias.md`).
 
 | Par | Onde |
 |---|---|

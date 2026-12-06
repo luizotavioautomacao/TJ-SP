@@ -49,6 +49,12 @@
    "questoes": 0
   },
   {
+   "arquivo": "aprofundamento/posse-crimes-historia-ix.md",
+   "pasta": "aprofundamento",
+   "titulo": "Lei 10.261, CF e CP — Aprofundamento História IX",
+   "questoes": 0
+  },
+  {
    "arquivo": "edital/edital-2026.md",
    "pasta": "edital",
    "titulo": "Edital de Abertura n.º 02/2026 – Concurso Público",
@@ -120,6 +126,22 @@
     "Vacância",
     "Posse e exercício",
     "Lei 10.261/1968"
+   ]
+  },
+  {
+   "arquivo": "estudar/historia-ix.md",
+   "pasta": "estudar",
+   "titulo": "História IX — A posse de Bruno",
+   "questoes": 24,
+   "tags": [
+    "Posse e exercício",
+    "Tempo de serviço",
+    "Acumulação de cargos",
+    "Direito de petição",
+    "Crimes contra a Administração",
+    "Lei 10.261/1968",
+    "CF/1988",
+    "Código Penal"
    ]
   },
   {
@@ -200,6 +222,12 @@
    "arquivo": "fixacao/historia-iv.md",
    "pasta": "fixacao",
    "titulo": "Fixação — História IV — O quadro NO-TRA-RAR",
+   "questoes": 0
+  },
+  {
+   "arquivo": "fixacao/historia-ix.md",
+   "pasta": "fixacao",
+   "titulo": "Fixação — História IX — A posse de Bruno",
    "questoes": 0
   },
   {
@@ -353,6 +381,12 @@
    "questoes": 70
   },
   {
+   "arquivo": "revisao/revisao-historias-i-a-ix.md",
+   "pasta": "revisao",
+   "titulo": "Revisão — o que já caiu nas Histórias I a IX",
+   "questoes": 0
+  },
+  {
    "arquivo": "simulados/simulado1.md",
    "pasta": "simulados",
    "titulo": "Simulado 1 — TJ-SP Escrevente",
@@ -500,6 +534,23 @@
       "Código de Processo Civil",
       "História VIII"
      ]
+    },
+    "posse-crimes-historia-ix.md": {
+     "titulo": "Lei 10.261, CF e CP — Aprofundamento História IX",
+     "desc": "21 tópicos · dispositivos das questões da História IX, com links para as questões e para a lei",
+     "tags": [
+      "Posse e exercício",
+      "Tempo de serviço",
+      "Acumulação de cargos",
+      "Direito de petição",
+      "Crimes contra a Administração",
+      "Lei 10.261/1968",
+      "CF/1988",
+      "Código Penal",
+      "Constituição Federal",
+      "Lei 8.429/1992",
+      "História IX"
+     ]
     }
    }
   },
@@ -615,6 +666,22 @@
       "História VIII"
      ],
      "ordem": 8
+    },
+    "historia-ix.md": {
+     "titulo": "Fixação — História IX",
+     "desc": "9 itens · A posse de Bruno",
+     "tags": [
+      "Posse e exercício",
+      "Tempo de serviço",
+      "Acumulação de cargos",
+      "Direito de petição",
+      "Crimes contra a Administração",
+      "Lei 10.261/1968",
+      "CF/1988",
+      "Código Penal",
+      "História IX"
+     ],
+     "ordem": 9
     }
    }
   },
@@ -649,6 +716,27 @@
     "direito.md": {
      "titulo": "Direito integrado (todas as matérias)",
      "desc": "5 casos · desacato e JECrim, senha do eproc e improbidade, intérprete e falso testemunho, Juizado da Fazenda, tráfico de influência e concurso PcD"
+    }
+   }
+  },
+  "revisao": {
+   "titulo": "🔁 Revisão",
+   "tipo": "doc",
+   "arquivos": {
+    "revisao-historias-i-a-ix.md": {
+     "titulo": "Revisão — Histórias I a IX",
+     "desc": "176 questões revistas por matéria e lei, com links para cada questão, mapa de cobertura e o que ainda não caiu",
+     "tags": [
+      "Revisão",
+      "Lei 10.261/1968",
+      "Lei 8.429/1992",
+      "CF/1988",
+      "Código Penal",
+      "Português",
+      "Raciocínio Lógico",
+      "Histórias I a IX"
+     ],
+     "ordem": 1
     }
    }
   }

@@ -285,7 +285,7 @@
 
 ## Fontes e cobertura
 
-Flash card `flash-cards/direito-administrativo.md`, seção 8 (três tipos de ato; processo, prazos e prescrição). O que ficou de fora está no backlog (`docs/backlog-historias.md`).
+Flash card `flash-cards/direito-administrativo.md`, seção 8 (três tipos de ato; processo, prazos e prescrição). O que ficou de fora está no backlog (`recursos/docs/backlog-historias.md`).
 
 | Art. | Onde |
 |---|---|

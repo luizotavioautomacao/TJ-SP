@@ -287,7 +287,7 @@
 
 ## Fontes e cobertura
 
-Flash card `flash-cards/direito-administrativo.md`, seção 7 inteira e as regras gerais da seção 8. O que ficou de fora está no backlog (`docs/backlog-historias.md`).
+Flash card `flash-cards/direito-administrativo.md`, seção 7 inteira e as regras gerais da seção 8. O que ficou de fora está no backlog (`recursos/docs/backlog-historias.md`).
 
 | Art. | Onde |
 |---|---|
