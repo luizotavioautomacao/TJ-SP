@@ -206,6 +206,10 @@ Q: "O peculato é infração de menor potencial ofensivo." (falsa, pois a pena m
 - [ ] E) 3,75%
 
 
+## 🧠 Fixe
+
+<!-- fixacao: historia-ii -->
+
 <!-- aprofundamento: improbidade-jec-historia-ii -->
 
 ---

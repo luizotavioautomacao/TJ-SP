@@ -168,6 +168,10 @@
 - [ ] E) R$ 4.152,00
 
 
+## 🧠 Fixe
+
+<!-- fixacao: historia-iii -->
+
 <!-- aprofundamento: lbi-prazos-historia-iii -->
 
 ---

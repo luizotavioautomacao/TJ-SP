@@ -318,16 +318,7 @@ Está correto o que se afirma em
 
 ## 🧠 Fixe
 
-> - **NO-TRA-RAR** = **NOMEAÇÃO**, **TRANSFERÊNCIA**, **REINTEGRAÇÃO**, **ACESSO**, **REVERSÃO**, **APROVEITAMENTO**, **READMISSÃO** (art. 11, 7 formas).
-> - **REINTEGRAÇÃO** = decisão judicial transitada em julgado, **com** ressarcimento. **READMISSÃO** = **sem** ressarcimento.
-> - **REVERSÃO** = aposentado. **APROVEITAMENTO** = disponibilidade (obrigatório). **ACESSO** = 3 anos, maior responsabilidade.
-> - **Fora da lista:** remoção e readaptação.
-> - **Nas duas listas** (provimento e vacância): **TRANSFERÊNCIA** e **ACESSO**.
-> - **Estatuto (art. 1º):** 3 Poderes + Tribunal de Contas. **Escada (arts. 4º a 9º):** cargo → classe → carreira → quadro.
-> - **Desvio de função (art. 10):** vedado, salvo chefia, direção e comissões legais. **Substituição (arts. 23 e 24):** chefia ou direção, sempre por funcionário público.
-> - **Nomeação (arts. 13 a 20):** vitalício, em comissão ou efetivo; provas 0 a 100, títulos até 50; ordem de classificação.
-> - **Posse (art. 52):** **30 dias** da publicação do ato de provimento, **prorrogável por mais 30** a requerimento; sem posse, o ato fica **sem efeito**.
-> - **Eleições (art. 45):** sem remoção nem **TRANSFERÊNCIA** *ex officio* para fora da residência, de 6 meses antes a 3 meses depois.
+<!-- fixacao: historia-iv -->
 
 <!-- aprofundamento: lei-10261-historia-iv -->
 

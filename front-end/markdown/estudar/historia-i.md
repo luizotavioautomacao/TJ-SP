@@ -228,6 +228,10 @@
 - [ ] E) 250%
 
 
+## 🧠 Fixe
+
+<!-- fixacao: historia-i -->
+
 <!-- aprofundamento: esferas-historia-i -->
 
 ---

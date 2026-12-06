@@ -179,6 +179,54 @@
    ]
   },
   {
+   "arquivo": "fixacao/historia-i.md",
+   "pasta": "fixacao",
+   "titulo": "Fixação — História I — O atalho de Rui",
+   "questoes": 0
+  },
+  {
+   "arquivo": "fixacao/historia-ii.md",
+   "pasta": "fixacao",
+   "titulo": "Fixação — História II — O caminhão de Vila Serena",
+   "questoes": 0
+  },
+  {
+   "arquivo": "fixacao/historia-iii.md",
+   "pasta": "fixacao",
+   "titulo": "Fixação — História III — A senha de Dona Lurdes",
+   "questoes": 0
+  },
+  {
+   "arquivo": "fixacao/historia-iv.md",
+   "pasta": "fixacao",
+   "titulo": "Fixação — História IV — O quadro NO-TRA-RAR",
+   "questoes": 0
+  },
+  {
+   "arquivo": "fixacao/historia-v.md",
+   "pasta": "fixacao",
+   "titulo": "Fixação — História V — O plantão da Juíza Helena",
+   "questoes": 0
+  },
+  {
+   "arquivo": "fixacao/historia-vi.md",
+   "pasta": "fixacao",
+   "titulo": "Fixação — História VI — O processo de Renato",
+   "questoes": 0
+  },
+  {
+   "arquivo": "fixacao/historia-vii.md",
+   "pasta": "fixacao",
+   "titulo": "Fixação — História VII — O recurso de Renato e a investigação do MP",
+   "questoes": 0
+  },
+  {
+   "arquivo": "fixacao/historia-viii.md",
+   "pasta": "fixacao",
+   "titulo": "Fixação — História VIII — Três ações de improbidade",
+   "questoes": 0
+  },
+  {
    "arquivo": "flash-cards/direito-administrativo.md",
    "pasta": "flash-cards",
    "titulo": "Direito Administrativo — TJ-SP Escrevente (Vunesp) — Tabela de revisão",
@@ -452,6 +500,121 @@
       "Código de Processo Civil",
       "História VIII"
      ]
+    }
+   }
+  },
+  "fixacao": {
+   "titulo": "🧠 Fixação",
+   "tipo": "doc",
+   "arquivos": {
+    "historia-i.md": {
+     "titulo": "Fixação — História I",
+     "desc": "11 itens · O atalho de Rui",
+     "tags": [
+      "Corrupção passiva",
+      "Peculato eletrônico",
+      "Teletrabalho (Res. 850)",
+      "Esferas independentes",
+      "Improbidade",
+      "Citação por edital",
+      "História I"
+     ],
+     "ordem": 1
+    },
+    "historia-ii.md": {
+     "titulo": "Fixação — História II",
+     "desc": "11 itens · O caminhão de Vila Serena",
+     "tags": [
+      "Improbidade: lesão ao erário",
+      "Funcionário público por equiparação",
+      "Responsabilidade civil do Estado",
+      "Juizados Especiais",
+      "Reforma tributária",
+      "História II"
+     ],
+     "ordem": 2
+    },
+    "historia-iii.md": {
+     "titulo": "Fixação — História III",
+     "desc": "9 itens · A senha de Dona Lurdes",
+     "tags": [
+      "Pessoa com deficiência (LBI)",
+      "Atendimento prioritário",
+      "Prazos no eproc",
+      "Prazos do CPC",
+      "Teletrabalho (Res. 850)",
+      "História III"
+     ],
+     "ordem": 3
+    },
+    "historia-iv.md": {
+     "titulo": "Fixação — História IV",
+     "desc": "10 itens · O quadro NO-TRA-RAR",
+     "tags": [
+      "Provimento",
+      "NO-TRA-RAR",
+      "Vacância",
+      "Posse e exercício",
+      "Lei 10.261/1968",
+      "História IV"
+     ],
+     "ordem": 4
+    },
+    "historia-v.md": {
+     "titulo": "Fixação — História V",
+     "desc": "12 itens · O plantão da Juíza Helena",
+     "tags": [
+      "Pares da Vunesp",
+      "Direitos individuais (art. 5º)",
+      "Remédios constitucionais",
+      "Nacionalidade",
+      "Administração Pública (art. 37)",
+      "Servidores públicos",
+      "Poder Judiciário (art. 92)",
+      "História V"
+     ],
+     "ordem": 5
+    },
+    "historia-vi.md": {
+     "titulo": "Fixação — História VI",
+     "desc": "8 itens · O processo de Renato",
+     "tags": [
+      "Deveres e proibições",
+      "Penalidades",
+      "Prescrição disciplinar",
+      "Processo disciplinar",
+      "TAC",
+      "Lei 10.261/1968",
+      "História VI"
+     ],
+     "ordem": 6
+    },
+    "historia-vii.md": {
+     "titulo": "Fixação — História VII",
+     "desc": "7 itens · O recurso de Renato e a investigação do MP",
+     "tags": [
+      "Recurso e revisão",
+      "Improbidade: dolo",
+      "Agente público",
+      "Lei 10.261/1968",
+      "Lei 8.429/1992",
+      "História VII"
+     ],
+     "ordem": 7
+    },
+    "historia-viii.md": {
+     "titulo": "Fixação — História VIII",
+     "desc": "8 itens · Três ações de improbidade",
+     "tags": [
+      "Improbidade: tipos de ato",
+      "Sanções 14-12-4",
+      "Indisponibilidade de bens",
+      "ANPC",
+      "Prescrição da improbidade",
+      "Lei 8.429/1992",
+      "História VIII"
+     ],
+     "ordem": 8
     }
    }
   },

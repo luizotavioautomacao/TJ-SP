@@ -73,6 +73,8 @@ blockquote p { margin: 0 0 10px; } blockquote p:last-child { margin: 0; }
 hr { display: none; }
 .back { display: inline-block; margin-bottom: 20px; font-size: .9rem; text-decoration: none; }
 .back:hover { text-decoration: underline; }
+.nav-topo { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; flex-wrap: wrap; }
+.nav-topo .proximo { margin-left: auto; text-align: right; }
 
 /* Lista de simulados */
 .list { display: grid; gap: 12px; margin-top: 24px; }
@@ -296,7 +298,7 @@ const SECOES = [
 ];
 const OUTROS = { pasta: '', titulo: 'Outros', tipo: 'auto' };
 // Ordem das seções na página inicial (vale também para as de secao.json); as não listadas vêm depois, e "Outros" por último
-const ORDEM_SECOES = ['estudar', 'flash-cards', 'historias', 'simulados', 'aprofundamento', 'provas', 'edital'];
+const ORDEM_SECOES = ['estudar', 'fixacao', 'flash-cards', 'historias', 'simulados', 'aprofundamento', 'provas', 'edital'];
 
 // Opcional, por arquivo: id (mantém links ?s=... antigos e as respostas salvas), título e descrição.
 // Uma pasta também pode trazer essa configuração num secao.json próprio (ver .github/scripts/indice_markdown.py).
@@ -386,6 +388,22 @@ function partesHistoria(s) {
   const f = gab.search(/^##\s+Fontes/m); gab = (f >= 0 ? gab.slice(0, f) : gab).trim();
   return { corpo, titulo: corpo.split('\n')[0].replace('## 📖', '').trim(), gab };
 }
+// <!-- fixacao: historia-iv --> (na história): embute o quadro "## 🧠 Fixe" de fixacao/historia-iv.md, a fonte única,
+// com um link para a página da seção Fixação
+const FIX_RE = /^[ \t]*<!--\s*fixacao:\s*([\w-]+)\s*-->[ \t]*$/gm;
+async function comporFixacao(texto) {
+  const ids = [...new Set([...texto.matchAll(FIX_RE)].map(m => m[1]))], mapa = {};
+  await Promise.all(ids.map(async id => {
+    const link = `[🧠 Abrir na seção Fixação →](?doc=fixacao/${id})`;
+    try {
+      const r = await fetch(`markdown/fixacao/${id}.md`, { cache: 'no-cache' }); if (!r.ok) throw 0;
+      const linhas = (await r.text()).split(/\r?\n/), i = linhas.findIndex(l => /^##\s+🧠\s*Fixe/.test(l));
+      const bloco = []; for (const l of linhas.slice(i + 1)) { if (l.startsWith('>')) bloco.push(l); else if (bloco.length) break; }
+      mapa[id] = i >= 0 && bloco.length ? `${bloco.join('\n')}\n\n${link}` : link;
+    } catch { mapa[id] = link; }
+  }));
+  return texto.replace(FIX_RE, (_, id) => mapa[id]);
+}
 async function comporHistorias(texto) {
   const rs = [...new Set([...texto.matchAll(INC_RE)].map(m => m[1]))];
   if (!rs.length) return texto;
@@ -425,6 +443,16 @@ const LEIS = [
   [/\bEC\s*(?:n[º°o.]?\s*)?132\b/, 'EC 132/2023', 'Reforma Tributária'],
   [/\b(?:LC|Lei Complementar)\s*(?:n[º°o.]?\s*)?214\b/, 'LC 214/2025', 'IBS e CBS (Reforma Tributária)'],
 ];
+// Barra do topo: "← Estudos TJ-SP" à esquerda e, espelhado à direita, o próximo arquivo na ordem da página inicial
+// (o seguinte na mesma seção; no último, o primeiro da seção seguinte)
+let SEQ = [], ATUAL = null;
+const hrefItem = i => `?${i.tipo === 'simulado' ? 's' : 'doc'}=${encodeURIComponent(i.id)}`;
+const curto = t => t.length > 34 ? t.slice(0, 32) + '…' : t;
+function topo() {
+  const k = ATUAL ? SEQ.indexOf(ATUAL) : -1, prox = k >= 0 ? SEQ[k + 1] : null;
+  const tit = prox && prox.titulo.replace(/\*\*/g, '');
+  return `<nav class="nav-topo"><a class="back" href="./">← Estudos TJ-SP</a>${prox ? `<a class="back proximo" href="${hrefItem(prox)}" title="${tit.replace(/"/g, '&quot;')}">Próximo: ${curto(tit)} →</a>` : ''}</nav>`;
+}
 let ITENS = []; // itens do índice, para achar título e tags pelo id (ex.: link do aprofundamento)
 const etiquetas = tags => `<div class="tags">${tags.map(t => `<span class="tag-chip">${mdi(t)}</span>`).join('')}</div>`;
 const leisDa = (...textos) => { const t = textos.flat().filter(Boolean).join('\n'); return LEIS.filter(([re]) => re.test(t)); };
@@ -515,8 +543,8 @@ const ajustaImagens = (text, file) => {
 
 async function renderSimulado(sim) {
   let text;
-  try { const r = await fetch(sim.file, { cache: 'no-cache' }); if (!r.ok) throw 0; text = await comporHistorias(await r.text()); }
-  catch { app.innerHTML = `<a class="back" href="./">← Estudos TJ-SP</a><p class="err">Não foi possível carregar o simulado.</p>`; return; }
+  try { const r = await fetch(sim.file, { cache: 'no-cache' }); if (!r.ok) throw 0; text = await comporFixacao(await comporHistorias(await r.text())); }
+  catch { app.innerHTML = `${topo()}<p class="err">Não foi possível carregar o simulado.</p>`; return; }
 
   text = ajustaImagens(text, sim.file);
   const data = parse(text);
@@ -529,7 +557,7 @@ async function renderSimulado(sim) {
   document.title = data.title || sim.id;
 
   app.innerHTML = `
-    <a class="back" href="./">← Estudos TJ-SP</a>
+    ${topo()}
     <h1>${mdi(data.title)}</h1>
     <div id="importar"></div>
     <div class="intro">${md(data.intro)}</div>
@@ -844,14 +872,14 @@ async function renderDoc(doc) {
   document.title = doc.titulo;
   let text;
   let bruto;
-  try { const r = await fetch(doc.file, { cache: 'no-cache' }); if (!r.ok) throw 0; bruto = await comporHistorias(await r.text()); text = ajustaImagens(bruto, doc.file); }
-  catch { app.innerHTML = `<a class="back" href="./">← Estudos TJ-SP</a><p class="err">Não foi possível carregar o documento.</p>`; return; }
+  try { const r = await fetch(doc.file, { cache: 'no-cache' }); if (!r.ok) throw 0; bruto = await comporFixacao(await comporHistorias(await r.text())); text = ajustaImagens(bruto, doc.file); }
+  catch { app.innerHTML = `${topo()}<p class="err">Não foi possível carregar o documento.</p>`; return; }
 
   // <!-- copiar-tudo --> no Markdown vira um botão que copia o arquivo inteiro (Markdown cru, sem o marcador)
   const COPIAR_RE = /^[ \t]*<!--\s*copiar-tudo\s*-->[ \t]*$/m;
   const temCopiar = COPIAR_RE.test(text);
   if (temCopiar) text = text.replace(COPIAR_RE, '<div class="copiar-slot"></div>');
-  app.innerHTML = `<a class="back" href="./">← Estudos TJ-SP</a><article class="doc">${md(text)}</article>`;
+  app.innerHTML = `${topo()}<article class="doc${/^fixacao\//.test(doc.id) ? ' fixacao' : ''}">${md(text)}</article>`;
   const art = app.querySelector('.doc');
   if (temCopiar) botaoCopiar(art.querySelector('.copiar-slot'), bruto.replace(new RegExp(COPIAR_RE.source + '\\n?', 'gm'), ''));
 
@@ -907,6 +935,7 @@ async function renderDoc(doc) {
   }
   const { secoes, itens } = montar(indice);
   ITENS = itens;
+  SEQ = secoes.flatMap(sec => sec.itens);
   const params = new URLSearchParams(location.search);
   const id = params.get('s') || params.get('doc');
   // Endereços antigos (antes de cada história virar um arquivo em estudar/): redireciona e leva as respostas salvas
@@ -920,6 +949,7 @@ async function renderDoc(doc) {
   }
   const item = id && itens.find(i => i.id === (ANTIGOS[id] || id));
   if (!item) return renderList(secoes);
+  ATUAL = item;
   item.tipo === 'simulado' ? renderSimulado(item) : renderDoc(item);
 })();
 </script>
