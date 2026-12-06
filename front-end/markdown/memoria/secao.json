@@ -1,0 +1,12 @@
+{
+ "titulo": "🃏 Jogo da Memória",
+ "tipo": "doc",
+ "arquivos": {
+  "cf-resumo-de-numeros.md": {
+   "titulo": "Números da Constituição",
+   "desc": "17 pares, cada um com uma questão · número × onde aparece (tabela \"Resumo de números\" do flash card de Constitucional)",
+   "tags": ["Jogo da Memória", "CF/1988", "Números que caem muito"],
+   "ordem": 1
+  }
+ }
+}

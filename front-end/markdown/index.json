@@ -339,6 +339,12 @@
    "questoes": 0
   },
   {
+   "arquivo": "memoria/cf-resumo-de-numeros.md",
+   "pasta": "memoria",
+   "titulo": "Jogo da Memória — Números da Constituição",
+   "questoes": 0
+  },
+  {
    "arquivo": "provas/TJ-SP-2017.md",
    "pasta": "provas",
    "titulo": "TJ-SP 2017 — Escrevente Técnico Judiciário (prova oficial)",
@@ -716,6 +722,22 @@
     "direito.md": {
      "titulo": "Direito integrado (todas as matérias)",
      "desc": "5 casos · desacato e JECrim, senha do eproc e improbidade, intérprete e falso testemunho, Juizado da Fazenda, tráfico de influência e concurso PcD"
+    }
+   }
+  },
+  "memoria": {
+   "titulo": "🃏 Jogo da Memória",
+   "tipo": "doc",
+   "arquivos": {
+    "cf-resumo-de-numeros.md": {
+     "titulo": "Números da Constituição",
+     "desc": "17 pares, cada um com uma questão · número × onde aparece (tabela \"Resumo de números\" do flash card de Constitucional)",
+     "tags": [
+      "Jogo da Memória",
+      "CF/1988",
+      "Números que caem muito"
+     ],
+     "ordem": 1
     }
    }
   },
