@@ -7,7 +7,7 @@
  *     titulos : rótulos das duas metades, ex.: ['Número', 'Onde']
  *
  *     questoes: { 'texto da carta A': questão } (opcional) — ao formar o par, a questão dele aparece embaixo do tabuleiro,
- *               com o markup comum de assets/questao.js (mesmo visual das Histórias e Simulados), corrigida no clique
+ *               com o markup e o comportamento comuns de assets/questao.js (marcar, F, Conferir — como nas Histórias)
  *
  *   Memoria.paresDaTabela(markdown, tituloDaSecao)
  *     lê a primeira tabela de 2+ colunas depois do título (## ...) e devolve os pares (coluna 1 × coluna 2).
@@ -116,7 +116,7 @@
     const recorde = () => (guarda.get(chave) || {})[n];
     const pinta = () => {
       const r = recorde();
-      placar.textContent = `Pares: ${achados}/${n} · Jogadas: ${jogadas}${temQ ? ` · Questões: ${certas}/${respondidas}` : ''} · Tempo: ${mmss(tempo())}${r ? ` · Melhor: ${r.jogadas} jogadas` : ''}`;
+      placar.textContent = `Pares: ${achados}/${n} · Jogadas: ${jogadas}${temQ ? ` · Questões: ${certas}/${respondidas}` : ''} · Tempo: ${mmss(tempo())}${r ? ` · Melhor: ${r.jogadas} ${r.jogadas === 1 ? 'jogada' : 'jogadas'}` : ''}`;
     };
 
     function novo() {
@@ -156,21 +156,19 @@
       pinta();
     }
 
-    // Questão do par: aparece embaixo do tabuleiro, no layout comum das questões (assets/questao.js); corrige no clique
+    // Questão do par: aparece embaixo do tabuleiro, com layout e comportamento comuns (assets/questao.js)
     function pergunta(q, chave) {
       if (!window.Questao) return;
       if (!blocoQ.children.length) blocoQ.insertAdjacentHTML('beforeend', '<h3>Questões dos pares formados</h3>');
       const id = 'P' + (blocoQ.querySelectorAll('.q').length + 1);
       blocoQ.insertAdjacentHTML('beforeend', Questao.html({
-        id, tag: `Par: ${esc(chave)}`, stem: `<p>${inline(q.enunciado)}</p>`, riscar: false,
+        id, tag: `Par: ${esc(chave)}`, stem: `<p>${inline(q.enunciado)}</p>`,
         options: q.alts.map(a => ({ letter: a.l, html: inline(a.t) }))
       }));
       const qEl = blocoQ.lastElementChild;
-      qEl.addEventListener('click', e => {
-        const b = e.target.closest('.opt'); if (!b || b.disabled) return;
-        respondidas++; if (Questao.corrige(qEl, b.dataset.l, { letter: q.correta, why: inline(q.comentario) })) certas++;
-        pinta(); if (terminou) fimTexto();
-      });
+      Questao.ativa(qEl, { letter: q.correta, why: inline(q.comentario), aoConferir: ok => {
+        respondidas++; if (ok) certas++; pinta(); if (terminou) fimTexto();
+      } });
       qEl.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
     }
 
@@ -183,7 +181,7 @@
     function fimTexto() {
       const { s, r, melhor } = terminou, pend = n - respondidas;
       fim.hidden = false;
-      fim.innerHTML = `🎉 <b>Completo!</b> ${n} ${n === 1 ? 'par' : 'pares'} em <b>${jogadas}</b> ${jogadas === 1 ? 'jogada' : 'jogadas'} e ${mmss(s)}${melhor ? ' — <b>novo recorde</b> nesta rodada.' : `. Melhor: ${r.jogadas} jogadas.`} (O mínimo possível é ${n}.)${temQ ? ` Questões: <b>${certas}</b> de ${respondidas} certas${pend > 0 ? ` · ${pend} para responder abaixo` : ''}.` : ''}`;
+      fim.innerHTML = `🎉 <b>Completo!</b> ${n} ${n === 1 ? 'par' : 'pares'} em <b>${jogadas}</b> ${jogadas === 1 ? 'jogada' : 'jogadas'} e ${mmss(s)}${melhor ? ' — <b>novo recorde</b> nesta rodada.' : `. Melhor: ${r.jogadas} ${r.jogadas === 1 ? 'jogada' : 'jogadas'}.`} (O mínimo possível é ${n}.)${temQ ? ` Questões: <b>${certas}</b> de ${respondidas} certas${pend > 0 ? ` · ${pend} para responder abaixo` : ''}.` : ''}`;
     }
 
     grade.addEventListener('click', e => { const b = e.target.closest('.mem-carta'); if (b) vira(b); });

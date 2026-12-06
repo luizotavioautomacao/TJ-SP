@@ -9,7 +9,11 @@
  *     → { cls, html } da faixa de gabarito: "Correta." / "Errada. Resposta: X." / "Não respondida. Resposta: X.".
  *
  *   Questao.corrige(elQuestao, mine, { letter, why })
- *     corrige uma questão na hora (sem o botão Conferir): marca correct/wrong, trava as alternativas, mostra why e aux.
+ *     corrige a questão: marca correct/wrong, trava as alternativas e o F, mostra why e aux. Devolve true se acertou.
+ *
+ *   Questao.ativa(elQuestao, { letter, why, aoConferir(ok) })
+ *     questão avulsa com o mesmo comportamento das Histórias: clicar marca (clicar de novo desmarca, outra troca),
+ *     F risca e bloqueia a alternativa, e o botão Conferir (habilitado com uma alternativa marcada) corrige.
  */
 (function () {
   function html({ id, tag = '', stem = '', dica = '', options = [], aux = '', leis = '', riscar = true }) {
@@ -42,9 +46,39 @@
     });
     const w = el.querySelector('.why'), p = porque({ ok, mine, letter, why });
     w.className = p.cls; w.innerHTML = p.html; w.hidden = false;
+    el.querySelectorAll('.riscar').forEach(f => { f.disabled = true; });
     const aux = el.querySelector('.aux'); if (aux) aux.hidden = false;
     return ok;
   }
 
-  window.Questao = { html, porque, corrige };
+  function ativa(el, { letter, why, aoConferir }) {
+    let mine = null, feita = false; const riscadas = new Set();
+    el.querySelector('.opts').insertAdjacentHTML('afterend', '<div class="q-acoes"><button type="button" class="btn primary q-conferir" disabled>Conferir</button></div>');
+    const btn = el.querySelector('.q-conferir');
+    const pinta = () => {
+      el.querySelectorAll('.opt').forEach(b => {
+        const l = b.dataset.l, r = riscadas.has(l);
+        b.disabled = r; b.setAttribute('aria-checked', l === mine);
+        b.className = 'opt' + (l === mine ? ' selected' : '') + (r ? ' riscada' : '');
+        const f = b.nextElementSibling;
+        if (f?.classList.contains('riscar')) { f.classList.toggle('on', r); f.setAttribute('aria-pressed', r); f.hidden = l === mine; }
+      });
+      btn.disabled = !mine;
+    };
+    el.addEventListener('click', e => {
+      if (feita) return;
+      const f = e.target.closest('.riscar');
+      if (f) { const l = f.dataset.l; riscadas.has(l) ? riscadas.delete(l) : riscadas.add(l); if (mine === l) mine = null; pinta(); return; }
+      if (e.target.closest('.q-conferir')) {
+        if (!mine) return; feita = true; btn.closest('.q-acoes').remove();
+        const ok = corrige(el, mine, { letter, why }); el.querySelectorAll('.opt').forEach(b => b.classList.toggle('riscada', riscadas.has(b.dataset.l)));
+        aoConferir?.(ok); return;
+      }
+      const b = e.target.closest('.opt'); if (!b || b.disabled) return;
+      mine = mine === b.dataset.l ? null : b.dataset.l; pinta();
+    });
+    pinta();
+  }
+
+  window.Questao = { html, porque, corrige, ativa };
 })();
