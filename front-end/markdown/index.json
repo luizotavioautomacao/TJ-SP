@@ -1,6 +1,12 @@
 {
  "arquivos": [
   {
+   "arquivo": "aprofundamento/lei-10261-historia-iv.md",
+   "pasta": "aprofundamento",
+   "titulo": "Lei 10.261 — Aprofundamento História IV",
+   "questoes": 0
+  },
+  {
    "arquivo": "edital/edital-2026.md",
    "pasta": "edital",
    "titulo": "Edital de Abertura n.º 02/2026 – Concurso Público",
@@ -37,6 +43,24 @@
    "arquivo": "estudar/historia-iv.md",
    "pasta": "estudar",
    "titulo": "História IV — O quadro NO-TRA-RAR",
+   "questoes": 21
+  },
+  {
+   "arquivo": "estudar/historia-vi.md",
+   "pasta": "estudar",
+   "titulo": "História VI — O processo de Renato",
+   "questoes": 20
+  },
+  {
+   "arquivo": "estudar/historia-vii.md",
+   "pasta": "estudar",
+   "titulo": "História VII — O recurso de Renato e a investigação do MP",
+   "questoes": 20
+  },
+  {
+   "arquivo": "estudar/historia-viii.md",
+   "pasta": "estudar",
+   "titulo": "História VIII — Três ações de improbidade",
    "questoes": 20
   },
   {
@@ -190,6 +214,25 @@
   }
  ],
  "secoes": {
+  "aprofundamento": {
+   "titulo": "🔬 Aprofundamento",
+   "tipo": "doc",
+   "arquivos": {
+    "lei-10261-historia-iv.md": {
+     "titulo": "Lei 10.261 — Aprofundamento História IV",
+     "desc": "13 tópicos · arts. 1º a 60, 86, 251 e 256, com links para as questões e para a lei na ALESP",
+     "tags": [
+      "Lei 10.261/1968",
+      "Direito Administrativo",
+      "Estatuto do servidor SP",
+      "Provimento",
+      "Posse e exercício",
+      "Vacância",
+      "História IV"
+     ]
+    }
+   }
+  },
   "historias": {
    "titulo": "Histórias de fixação (Direito + Português Vunesp)",
    "tipo": "doc",

@@ -299,7 +299,12 @@ Está correto o que se afirma em
 
 > 💡 **Lei 10.261, art. 60 — prazo do exercício:** depois da posse, o funcionário tem **30 dias** para entrar em exercício (assumir as atribuições), **prorrogável por mais 30**. Quem não entra em exercício no prazo é **exonerado** (art. 86, § 1º, 3).
 
-> 📚 Compare as duas consequências: sem **posse** no prazo, o ato de provimento fica **sem efeito** (nunca houve investidura); sem **exercício** no prazo, o funcionário já empossado é **exonerado**. Exoneração não é pena; demissão é.
+> 📚 Compare as duas consequências: sem **posse** no prazo, o ato de provimento fica **sem efeito** (nunca houve investidura); sem **exercício** no prazo, o funcionário já empossado é **exonerado**.
+> 📚
+> 📚 **Exoneração × demissão** (as duas deixam o cargo vago, art. 86):
+> 📚 - **Exoneração não é pena.** Acontece a pedido do funcionário, a critério do Governo (cargo em comissão) ou quando ele não entra em exercício no prazo (art. 86, § 1º).
+> 📚 - **Demissão é pena disciplinar** (art. 251), aplicada por falta grave: procedimento irregular de natureza grave, ineficiência, aplicação indevida de dinheiro público ou inassiduidade, como faltar mais de 15 dias seguidos ou 20 dias úteis intercalados em 1 ano (art. 256).
+> 📚 - Na história: Hugo saiu por **exoneração** e voltou por readmissão; Davi saiu por **demissão** e voltou por reintegração, porque ganhou na Justiça, com ressarcimento.
 
 > 🔎 **Lei 10.261, arts. 52, 53 e 60:** leia o prazo da posse, a suspensão do prazo para a perícia médica (até 120 dias) e o prazo do exercício.
 
@@ -321,6 +326,10 @@ Está correto o que se afirma em
 > - **Nomeação (arts. 13 a 20):** vitalício, em comissão ou efetivo; provas 0 a 100, títulos até 50; ordem de classificação.
 > - **Posse (art. 52):** **30 dias** da publicação do ato de provimento, **prorrogável por mais 30** a requerimento; sem posse, o ato fica **sem efeito**.
 > - **Eleições (art. 45):** sem remoção nem **TRANSFERÊNCIA** *ex officio* para fora da residência, de 6 meses antes a 3 meses depois.
+
+<!-- aprofundamento: lei-10261-historia-iv -->
+
+---
 
 # ✅ Gabarito comentado
 

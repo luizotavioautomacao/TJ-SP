@@ -129,6 +129,8 @@ hr { display: none; }
 .leis { margin: 28px 0 8px; padding: 18px 20px; border-radius: 12px; background: var(--surface); border: 1px solid var(--border); border-top: 4px solid var(--accent); scroll-margin-top: 16px; }
 .leis h2 { margin: 0 0 4px; }
 .leis h3 { margin: 16px 0 6px; font-size: 1rem; }
+.aprof ul { display: grid; gap: 10px; } .aprof-link { font-weight: 600; }
+.tags { display: flex; flex-wrap: wrap; gap: 6px; margin: 8px 0 2px; } .tag-chip { font-size: .74rem; padding: 2px 9px; border-radius: 999px; background: var(--accent-soft); color: var(--accent); font-weight: 500; }
 .leis ul { margin: 0; padding-left: 0; list-style: none; display: grid; gap: 8px; }
 .leis li { font-size: .93rem; line-height: 1.5; }
 .leis-q { display: inline-block; min-width: 44px; margin-right: 6px; padding: 1px 6px; border-radius: 6px; font: 700 .78rem Inter, sans-serif; text-align: center; text-decoration: none; color: var(--accent); background: var(--accent-soft); }
@@ -294,7 +296,7 @@ const SECOES = [
 ];
 const OUTROS = { pasta: '', titulo: 'Outros', tipo: 'auto' };
 // Ordem das seções na página inicial (vale também para as de secao.json); as não listadas vêm depois, e "Outros" por último
-const ORDEM_SECOES = ['estudar', 'flash-cards', 'historias', 'simulados', 'provas', 'edital'];
+const ORDEM_SECOES = ['estudar', 'flash-cards', 'historias', 'simulados', 'aprofundamento', 'provas', 'edital'];
 
 // Opcional, por arquivo: id (mantém links ?s=... antigos e as respostas salvas), título e descrição.
 // Uma pasta também pode trazer essa configuração num secao.json próprio (ver .github/scripts/indice_markdown.py).
@@ -334,7 +336,7 @@ function montar(indice) {
   const itens = arquivos.map(e => {
     const x = EXTRA[e.arquivo] || cfgPasta[e.pasta]?.arquivos?.[e.arquivo.slice(e.pasta.length + 1)] || {};
     return { ...e, file: 'markdown/' + e.arquivo, id: x.id || e.arquivo.replace(/\.md$/i, ''),
-             titulo: x.titulo || e.titulo, desc: x.desc ?? (e.questoes ? `${e.questoes} questões` : ''), ordem: x.ordem, tipoArq: x.tipo };
+             titulo: x.titulo || e.titulo, desc: x.desc ?? (e.questoes ? `${e.questoes} questões` : ''), ordem: x.ordem, tipoArq: x.tipo, tags: x.tags };
   });
   // Comece aqui: cada estudar/historia-<r>.md é um conjunto, na ordem do romano, com onde ele é usado.
   // Quem inclui histórias (<!-- historia: R -->) ganha "partes", para importar as respostas dadas nos conjuntos.
@@ -422,6 +424,8 @@ const LEIS = [
   [/\bEC\s*(?:n[º°o.]?\s*)?132\b/, 'EC 132/2023', 'Reforma Tributária'],
   [/\b(?:LC|Lei Complementar)\s*(?:n[º°o.]?\s*)?214\b/, 'LC 214/2025', 'IBS e CBS (Reforma Tributária)'],
 ];
+let ITENS = []; // itens do índice, para achar título e tags pelo id (ex.: link do aprofundamento)
+const etiquetas = tags => `<div class="tags">${tags.map(t => `<span class="tag-chip">${mdi(t)}</span>`).join('')}</div>`;
 const leisDa = (...textos) => { const t = textos.flat().filter(Boolean).join('\n'); return LEIS.filter(([re]) => re.test(t)); };
 const etiquetasLei = ls => ls.length ? `<div class="q-leis" aria-label="Leis desta questão">${ls.map(([, n, nome]) => `<span class="lei-tag" title="${nome}">⚖️ <b>${n}</b> · ${nome}</span>`).join('')}</div>` : '';
 const LEI_RE = /^>\s*🔎\s?(.*)$/;           // linhas "> 🔎 ..." = lei para aprofundar: juntadas no fim da página depois de Conferir           // linhas "> 📚 ..." = texto auxiliar de estudo, mostrado só depois de Conferir
@@ -437,6 +441,8 @@ function parse(text) {
   for (const l of gab) { const m = l.match(ANS_RE); if (m) answers[m[1]] = { letter: m[2], anulada: m[2] === 'Anulada', why: m[3].trim() }; }
   const fIdx = gab.findIndex(l => /^##\s+Fontes/i.test(l));
   const footer = fIdx >= 0 ? gab.slice(fIdx).join('\n') : '';
+  // <!-- aprofundamento: nome --> (no arquivo da história; vai junto quando ela é incluída): link para aprofundamento/nome.md
+  const aprof = [...new Set([...text.matchAll(/<!--\s*aprofundamento:\s*([\w-]+)\s*-->/g)].map(m => 'aprofundamento/' + m[1]))];
 
   let title = '', intro = [];
   const segs = []; let buf = []; let q = null; let section = '';
@@ -474,7 +480,7 @@ function parse(text) {
   }
   if (q && q.options.length) segs.push(q);
   flush();
-  return { title, intro: intro.join('\n'), segs, answers, footer };
+  return { title, intro: intro.join('\n'), segs, answers, footer, aprof };
 }
 
 function renderList(secoes) {
@@ -491,7 +497,7 @@ function renderList(secoes) {
       <summary><span>${sec.titulo}</span><span class="exp-qtd">${sec.itens.length}</span>
         <svg class="exp-seta" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 8l5 5 5-5"/></svg></summary>
       <div class="list">${sec.itens.map(i => `
-        <a class="card-link" href="?${i.tipo === 'simulado' ? 's' : 'doc'}=${encodeURIComponent(i.id)}"><strong>${mdi(i.titulo)}</strong>${i.desc ? `<span>${i.desc}</span>` : ''}</a>`).join('')}
+        <a class="card-link" href="?${i.tipo === 'simulado' ? 's' : 'doc'}=${encodeURIComponent(i.id)}"><strong>${mdi(i.titulo)}</strong>${i.desc ? `<span>${i.desc}</span>` : ''}${i.tags ? etiquetas(i.tags) : ''}</a>`).join('')}
       </div>
     </details>`).join('')}`;
 }
@@ -524,7 +530,10 @@ async function renderSimulado(sim) {
     <div class="intro">${md(data.intro)}</div>
     <div id="result"></div>
     <div id="qs"></div>
-    ${blocoLeis(qs)}
+    ${data.aprof.length ? `<section class="leis aprof" id="aprof" hidden><h2>🔬 Aprofundamento</h2>
+      <p class="hint">Os artigos destas questões explicados a fundo, com o link para a lei.</p>
+      <ul>${data.aprof.map(id => { const it = ITENS.find(i => i.id === id); return `<li><a class="aprof-link" href="?doc=${encodeURIComponent(id)}">🔬 ${mdi(it ? it.titulo : id)}</a>${it?.tags ? etiquetas(it.tags) : ''}</li>`; }).join('')}</ul>
+    </section>` : blocoLeis(qs)}
     ${data.footer ? `<div class="md">${md(data.footer)}</div>` : ''}`;
 
   const qsEl = document.getElementById('qs');
@@ -668,6 +677,7 @@ async function renderSimulado(sim) {
 
     const res = document.getElementById('result');
     const leisEl = document.getElementById('leis'); if (leisEl) leisEl.hidden = !state.checked;
+    const aprofEl = document.getElementById('aprof'); if (aprofEl) aprofEl.hidden = !state.checked;
     if (!state.checked) {
       // Antes de conferir: sumário das matérias para ir direto às questões (âncoras #sec-...)
       res.innerHTML = `<nav class="sumario" aria-label="Matérias da prova">
@@ -686,7 +696,7 @@ async function renderSimulado(sim) {
         <span><b>${certas}</b> ${certas === 1 ? 'certa' : 'certas'}</span><span><b>${erradas}</b> ${erradas === 1 ? 'errada' : 'erradas'}</span><span><b>${branco}</b> em branco</span>
         ${anuladas ? `<span><b>${anuladas}</b> ${anuladas === 1 ? 'anulada' : 'anuladas'} (ponto para todos, mesmo em branco)</span>` : ''}
       </div>
-      ${leisEl ? `<p class="hint leis-link">🔎 No fim da página: <a href="#leis">leis para aprofundar</a> (${leisEl.querySelectorAll('li').length} questões).</p>` : ''}
+      ${leisEl ? `<p class="hint leis-link">🔎 No fim da página: <a href="#leis">leis para aprofundar</a> (${leisEl.querySelectorAll('li').length} questões).</p>` : aprofEl ? `<p class="hint leis-link">🔬 No fim da página: <a href="#aprof">aprofundamento</a> dos artigos destas questões.</p>` : ''}
       ${Object.keys(byTag).length ? `<div class="sumario-t">Por matéria</div>` : ''}
       <table>${(Object.keys(byTag).length ? Object.entries(byTag) : Object.entries(bySec)).map(([s, v]) => `<tr><td>${byTag[s] ? `<a href="#q-${v.primeira}" title="Ir para a primeira questão de ${s.replace(/"/g, '&quot;')}">${mdi(s)}</a>` : secId[s] ? `<a href="#${secId[s]}" title="Ir para as questões de ${s.replace(/"/g, '&quot;')}">${mdi(s)}</a>` : mdi(s)}</td><td>${v.anul ? `<span class="anul" title="Questões anuladas contam como acerto">${plural(v.anul, 'anulada', 'anuladas')}</span>` : ''}${v.ok}/${v.n}</td></tr>`).join('')}</table>
       <p class="hint">Clique numa matéria para ir às questões dela. As explicações aparecem embaixo de cada questão. Clique em <b>Continuar</b> para esconder o gabarito e seguir respondendo (as respostas marcadas ficam) ou em <b>Zerar</b> para recomeçar do zero.</p>
@@ -869,6 +879,7 @@ async function renderDoc(doc) {
     .map(([t, re]) => [t, achar(re)]).filter(([, h]) => h);
   const nav = document.createElement('div');
   nav.innerHTML = `
+    ${doc.tags ? etiquetas(doc.tags) : ''}
     <div class="chips">${atalhos.map(([t, h]) => `<a class="chip" href="#${h.id}">${t}</a>`).join('')}</div>
     <details class="toc" ${matchMedia('(min-width: 720px)').matches ? 'open' : ''}>
       <summary>Sumário</summary>
@@ -890,6 +901,7 @@ async function renderDoc(doc) {
     return;
   }
   const { secoes, itens } = montar(indice);
+  ITENS = itens;
   const params = new URLSearchParams(location.search);
   const id = params.get('s') || params.get('doc');
   // Endereços antigos (antes de cada história virar um arquivo em estudar/): redireciona e leva as respostas salvas
