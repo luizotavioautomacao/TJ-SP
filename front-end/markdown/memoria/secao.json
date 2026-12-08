@@ -4,9 +4,33 @@
  "arquivos": {
   "cf-resumo-de-numeros.md": {
    "titulo": "Números da Constituição",
-   "desc": "17 pares, cada um com uma questão · número × onde aparece (tabela \"Resumo de números\" do flash card de Constitucional)",
-   "tags": ["Jogo da Memória", "CF/1988", "Números que caem muito"],
+   "desc": "17 pares, 22 questões (uma por uso do número)",
+   "tags": [
+    "Jogo da Memória",
+    "CF/1988",
+    "Números que caem muito"
+   ],
    "ordem": 1
+  },
+  "adm-resumo-de-numeros.md": {
+   "titulo": "Números do Administrativo",
+   "desc": "20 pares, 46 questões (uma por uso do número)",
+   "tags": [
+    "Jogo da Memória",
+    "Lei 10.261/1968",
+    "Números que caem muito"
+   ],
+   "ordem": 2
+  },
+  "legislacao-interna-resumo-de-numeros.md": {
+   "titulo": "Números da Legislação Interna",
+   "desc": "17 pares, 27 questões (uma por uso do número)",
+   "tags": [
+    "Jogo da Memória",
+    "Normas do TJSP",
+    "Números que caem muito"
+   ],
+   "ordem": 3
   }
  }
 }

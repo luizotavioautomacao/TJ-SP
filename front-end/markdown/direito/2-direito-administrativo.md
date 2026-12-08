@@ -1,5 +1,7 @@
 # Direito Administrativo
 
+> **Marcas:** ⭐ já caiu (provas de 2017 a 2025; ×2 = duas questões) · **80/20** núcleo do plano de Pareto · 🔥 alta probabilidade.
+
 > Texto legal dos artigos do programa, extraído da publicação da Assembleia Legislativa de São Paulo e Câmara dos Deputados em 08/12/2026. Em caso de dúvida, vale o texto oficial. [✏️ Exercícios](?s=exercicios/2-direito-administrativo)
 
 > **Confira no texto oficial:** o art. 318 da Lei 10.261 (revisão) não aparece com redação vigente na página consultada e ficou de fora.
@@ -8,7 +10,7 @@
 
 <a id="lia-art-1"></a>
 
-### Art. 1º
+### Art. 1º ⟨80/20 🔥⟩
 
 O sistema de responsabilização por atos de improbidade administrativa tutelará a probidade na organização do Estado e no exercício de suas funções, como forma de assegurar a integridade do patrimônio público e social, nos termos desta Lei.
 
@@ -46,7 +48,9 @@ O sistema de responsabilização por atos de improbidade administrativa tutelar�
 
 <a id="lia-art-2"></a>
 
-### Art. 2º
+### Art. 2º ⟨⭐×2⟩
+
+> ⭐ Caiu: [2023 · Q52](?s=tjsp2023#q-Q52) · [2025 · Q40](?s=tjsp2025#q-Q40)
 
 Para os efeitos desta Lei, consideram-se agente público o agente político, o servidor público e todo aquele que exerce, ainda que transitoriamente ou sem remuneração, por eleição, nomeação, designação, contratação ou qualquer outra forma de investidura ou vínculo, mandato, cargo, emprego ou função nas entidades referidas no [art. 1º](#lia-art-1) desta Lei.
 
@@ -56,7 +60,9 @@ Parágrafo único. No que se refere a recursos de origem pública, sujeita-se à
 
 <a id="lia-art-3"></a>
 
-### Art. 3º
+### Art. 3º ⟨⭐⟩
+
+> ⭐ Caiu: [2018 · Q56](?s=tjsp2018#q-Q56)
 
 As disposições desta Lei são aplicáveis, no que couber, àquele que, mesmo não sendo agente público, induza ou concorra dolosamente para a prática do ato de improbidade.
 
@@ -70,13 +76,17 @@ As disposições desta Lei são aplicáveis, no que couber, àquele que, mesmo n
 
 <a id="lia-art-7"></a>
 
-### Art. 7º · Arts. 4º a 6º
+### Art. 7º · Arts. 4º a 6º ⟨⭐×2⟩
+
+> ⭐ Caiu: [2021 · Q57](?s=tjsp2021#q-Q57) · [2024 · Q57](?s=tjsp2024#q-Q57)
 
 Se houver indícios de ato de improbidade, a autoridade que conhecer dos fatos representará ao Ministério Público competente, para as providências necessárias.
 
 <a id="lia-art-8"></a>
 
-### Art. 8º
+### Art. 8º ⟨⭐×2⟩
+
+> ⭐ Caiu: [2021 · Q58](?s=tjsp2021#q-Q58) · [2024 · Q57](?s=tjsp2024#q-Q57)
 
 O sucessor ou o herdeiro daquele que causar dano ao erário ou que se enriquecer ilicitamente estão sujeitos apenas à obrigação de repará-lo até o limite do valor da herança ou do patrimônio transferido.
 
@@ -92,7 +102,9 @@ Parágrafo único. Nas hipóteses de fusão e de incorporação, a responsabilid
 
 <a id="lia-art-9"></a>
 
-### Art. 9º · Dos Atos de Improbidade Administrativa que Importam Enriquecimento Ilícito
+### Art. 9º · Dos Atos de Improbidade Administrativa que Importam Enriquecimento Ilícito ⟨⭐×3 80/20 🔥⟩
+
+> ⭐ Caiu: [2017 · Q56](?s=tjsp2017#q-Q56) · [2018 · Q57](?s=tjsp2018#q-Q57) · [2025 · Q41](?s=tjsp2025#q-Q41)
 
 Constitui ato de improbidade administrativa importando em enriquecimento ilícito auferir, mediante a prática de ato doloso, qualquer tipo de vantagem patrimonial indevida em razão do exercício de cargo, de mandato, de função, de emprego ou de atividade nas entidades referidas no [art. 1º](#lia-art-1) desta Lei, e notadamente:
 
@@ -146,7 +158,7 @@ Constitui ato de improbidade administrativa importando em enriquecimento ilícit
 
 <a id="lia-art-10"></a>
 
-### Art. 10 · Dos Atos de Improbidade Administrativa que Causam Prejuízo ao Erário
+### Art. 10 · Dos Atos de Improbidade Administrativa que Causam Prejuízo ao Erário ⟨80/20 🔥⟩
 
 Constitui ato de improbidade administrativa que causa lesão ao erário qualquer ação ou omissão dolosa, que enseje, efetiva e comprovadamente, perda patrimonial, desvio, apropriação, malbaratamento ou dilapidação dos bens ou haveres das entidades referidas no [art. 1º](#lia-art-1) desta Lei, e notadamente:
 
@@ -232,17 +244,21 @@ Constitui ato de improbidade administrativa que causa lesão ao erário qualquer
 
 <a id="lia-art-10-a"></a>
 
-### Art. 10-A
+### Art. 10-A ⟨80/20 🔥⟩
 
 <a id="lia-art-11"></a>
 
-### Art. 11 · Dos Atos de Improbidade Administrativa que Atentam Contra os Princípios da Administração Pública
+### Art. 11 · Dos Atos de Improbidade Administrativa que Atentam Contra os Princípios da Administração Pública ⟨⭐×2 80/20 🔥⟩
+
+> ⭐ Caiu: [2018 · Q58](?s=tjsp2018#q-Q58) · [2024 (reaplicação) · Q57](?s=tjsp2024r#q-Q57)
 
 Constitui ato de improbidade administrativa que atenta contra os princípios da administração pública a ação ou omissão dolosa que viole os deveres de honestidade, de imparcialidade e de legalidade, caracterizada por uma das seguintes condutas:
 
 <a id="lia-art-12"></a>
 
-### Art. 12
+### Art. 12 ⟨⭐×6 80/20 🔥⟩
+
+> ⭐ Caiu: [2017 · Q57](?s=tjsp2017#q-Q57) · [2021 · Q59](?s=tjsp2021#q-Q59) · [2024 · Q58](?s=tjsp2024#q-Q58) · [2024 (reaplicação) · Q59](?s=tjsp2024r#q-Q59) · [2025 · Q39](?s=tjsp2025#q-Q39) · [2025 · Q41](?s=tjsp2025#q-Q41)
 
 **Independentemente** do ressarcimento integral do dano patrimonial, se efetivo, e das sanções penais comuns e de responsabilidade, civis e administrativas previstas na legislação específica, está o responsável pelo ato de improbidade sujeito às seguintes cominações, que podem ser aplicadas isolada ou cumulativamente, de acordo com a gravidade do fato:
 
@@ -292,7 +308,9 @@ Qualquer pessoa poderá representar à autoridade administrativa competente para
 
 <a id="lia-art-15"></a>
 
-### Art. 15
+### Art. 15 ⟨⭐⟩
+
+> ⭐ Caiu: [2017 · Q58](?s=tjsp2017#q-Q58)
 
 A comissão processante dará conhecimento ao Ministério Público e ao Tribunal ou Conselho de Contas da existência de procedimento administrativo para apurar a prática de ato de improbidade.
 
@@ -302,7 +320,9 @@ Parágrafo único. O Ministério Público ou Tribunal ou Conselho de Contas pode
 
 <a id="lia-art-16"></a>
 
-### Art. 16
+### Art. 16 ⟨⭐×2⟩
+
+> ⭐ Caiu: [2023 · Q53](?s=tjsp2023#q-Q53) · [2024 (reaplicação) · Q58](?s=tjsp2024r#q-Q58)
 
 Na ação por improbidade administrativa poderá ser formulado, em caráter antecedente ou incidente, pedido de indisponibilidade de bens dos réus, a fim de garantir a integral recomposição do erário ou do acréscimo patrimonial resultante de enriquecimento ilícito.
 
@@ -364,7 +384,9 @@ Na ação por improbidade administrativa poderá ser formulado, em caráter ante
 
 <a id="lia-art-17"></a>
 
-### Art. 17
+### Art. 17 ⟨⭐×3⟩
+
+> ⭐ Caiu: [2017 · Q59](?s=tjsp2017#q-Q59) · [2018 · Q59](?s=tjsp2018#q-Q59) · [2024 · Q59](?s=tjsp2024#q-Q59)
 
 A ação para a aplicação das sanções de que trata esta Lei será proposta pelo Ministério Público e seguirá o procedimento comum previsto na Lei nº 13.105, de 16 de março de 2015 (Código de Processo Civil), **salvo** o disposto nesta Lei.
 
@@ -736,7 +758,9 @@ Parágrafo único. Na apuração dos ilícitos previstos nesta Lei, será garant
 
 <a id="lia-art-23"></a>
 
-### Art. 23
+### Art. 23 ⟨⭐⟩
+
+> ⭐ Caiu: [2023 · Q54](?s=tjsp2023#q-Q54)
 
 A ação para a aplicação das sanções previstas nesta Lei prescreve em **8 (oito) anos**, contados a partir da ocorrência do fato ou, no caso de infrações permanentes, do dia em que cessou a permanência.
 
@@ -856,7 +880,7 @@ Quadro é o conjunto de carreiras e de cargos isolados.
 
 <a id="est-art-11"></a>
 
-### Art. 11 · Do Provimento
+### Art. 11 · Do Provimento ⟨80/20 🔥⟩
 
 Os cargos públicos serão providos por:
 
@@ -890,13 +914,13 @@ Os cargos públicos serão providos por:
 
 <a id="est-art-12"></a>
 
-### Art. 12
+### Art. 12 ⟨80/20 🔥⟩
 
 Não havendo candidato habilitado em concurso, os cargos vagos, isolados ou de carreira, só poderão ser ocupados no regime da legislação trabalhista, até o prazo máximo de **2 (dois) anos**, considerando-se findo o contrato após esse período, **vedada** a recondução.
 
 <a id="est-art-13"></a>
 
-### Art. 13 · Das Formas de Nomeação
+### Art. 13 · Das Formas de Nomeação ⟨80/20 🔥⟩
 
 As nomeações serão feitas:
 
@@ -914,7 +938,7 @@ As nomeações serão feitas:
 
 <a id="est-art-14"></a>
 
-### Art. 14 · Do Concurso
+### Art. 14 · Do Concurso ⟨80/20 🔥⟩
 
 A nomeação para cargo público de provimento efetivo será precedida de concurso público de provas ou de provas e títulos.
 
@@ -924,25 +948,25 @@ Parágrafo único - As provas serão avaliadas na escala de 0 (zero) a 100 (cem)
 
 <a id="est-art-15"></a>
 
-### Art. 15
+### Art. 15 ⟨80/20 🔥⟩
 
 A realização dos concursos será centralizada num só órgão.
 
 <a id="est-art-16"></a>
 
-### Art. 16
+### Art. 16 ⟨80/20 🔥⟩
 
 As normas gerais para a realização dos concursos e para a convocação e indicação dos candidatos para o provimento dos cargos serão estabelecidas em regulamento.
 
 <a id="est-art-17"></a>
 
-### Art. 17
+### Art. 17 ⟨80/20 🔥⟩
 
 Os concursos serão regidos por instruções especiais, expedidas pelo órgão competente.
 
 <a id="est-art-18"></a>
 
-### Art. 18
+### Art. 18 ⟨80/20 🔥⟩
 
 As instruções especiais determinarão, em função da natureza do cargo:
 
@@ -982,31 +1006,31 @@ As instruções especiais determinarão, em função da natureza do cargo:
 
 <a id="est-art-19"></a>
 
-### Art. 19
+### Art. 19 ⟨80/20 🔥⟩
 
 As instruções especiais poderão determinar que a execução do concurso, bem como a classificação dos habilitados, seja feita por regiões.
 
 <a id="est-art-20"></a>
 
-### Art. 20
+### Art. 20 ⟨80/20 🔥⟩
 
 A nomeação obedecerá à ordem de classificação no concurso.
 
 <a id="est-art-21"></a>
 
-### Art. 21 · Das Provas de Habilitação
+### Art. 21 · Das Provas de Habilitação ⟨80/20 🔥⟩
 
 As provas de habilitação serão realizadas pelo órgão encarregado dos concursos, para fins de transferência e de outras formas de provimento que não impliquem em critério competitivo.
 
 <a id="est-art-22"></a>
 
-### Art. 22
+### Art. 22 ⟨80/20 🔥⟩
 
 As normas gerais para realização das provas de habilitação serão estabelecidas em regulamento, obedecendo, no que couber, ao estabelecido para os concursos.
 
 <a id="est-art-23"></a>
 
-### Art. 23 · Das Substituições
+### Art. 23 · Das Substituições ⟨80/20 🔥⟩
 
 Haverá substituição no impedimento legal e temporário do ocupante de cargo de chefia ou de direção.
 
@@ -1016,7 +1040,7 @@ Parágrafo único - Ocorrendo a vacância, o substituto passará a responder pel
 
 <a id="est-art-24"></a>
 
-### Art. 24
+### Art. 24 ⟨80/20 🔥⟩
 
 A substituição, que recairá sempre em funcionário público, quando não for automática, dependerá da expedição de ato de autoridade competente.
 
@@ -1034,7 +1058,7 @@ A substituição, que recairá sempre em funcionário público, quando não for 
 
 <a id="est-art-25"></a>
 
-### Art. 25
+### Art. 25 ⟨80/20 🔥⟩
 
 **Exclusivamente** para atender à necessidade de serviço, os tesoureiros, caixas e outros funcionários que tenham valores sob sua guarda, em caso de impedimento, serão substituídos por funcionários de sua confiança, que indicarem, respondendo a sua fiança pela gestão do substituto.
 
@@ -1044,37 +1068,39 @@ Parágrafo único - Feita a indicação, por escrito, ao chefe da repartição o
 
 <a id="est-art-26"></a>
 
-### Art. 26 · Da Transferência
+### Art. 26 · Da Transferência ⟨80/20 🔥⟩
 
 O funcionário poderá ser transferido de um para outro cargo de provimento efetivo.
 
 <a id="est-art-27"></a>
 
-### Art. 27
+### Art. 27 ⟨80/20 🔥⟩
 
 As transferências serão feitas a pedido do funcionário ou "ex-officio", atendidos sempre a conveniência do serviço e os requisitos necessários ao provimento do cargo.
 
 <a id="est-art-28"></a>
 
-### Art. 28
+### Art. 28 ⟨80/20 🔥⟩
 
 A transferência será feita para cargo do mesmo padrão de vencimento ou de igual remuneração, **ressalvados** os casos de transferência a pedido, em que o vencimento ou a remuneração poderá ser inferior.
 
 <a id="est-art-29"></a>
 
-### Art. 29
+### Art. 29 ⟨80/20 🔥⟩
 
 A transferência por permuta se processará a requerimento de ambos os interessados e de acordo com o prescrito neste capítulo.
 
 <a id="est-art-30"></a>
 
-### Art. 30 · Da Reintegração
+### Art. 30 · Da Reintegração ⟨⭐×2 80/20 🔥⟩
+
+> ⭐ Caiu: [2021 · Q52](?s=tjsp2021#q-Q52) · [2025 · Q38](?s=tjsp2025#q-Q38)
 
 A reintegração é o reingresso no serviço público, decorrente da decisão judicial passada em julgado, com ressarcimento de prejuízos resultantes do afastamento.
 
 <a id="est-art-31"></a>
 
-### Art. 31
+### Art. 31 ⟨80/20 🔥⟩
 
 A reintegração será feita no cargo anteriormente ocupado e, se este houver sido transformado, no cargo resultante.
 
@@ -1088,13 +1114,13 @@ A reintegração será feita no cargo anteriormente ocupado e, se este houver si
 
 <a id="est-art-32"></a>
 
-### Art. 32
+### Art. 32 ⟨80/20 🔥⟩
 
 Transitada em julgado a sentença, será expedido o decreto de reintegração no prazo máximo de **30 (trinta) dias**.
 
 <a id="est-art-33"></a>
 
-### Art. 33 · Do Acesso
+### Art. 33 · Do Acesso ⟨80/20 🔥⟩
 
 Acesso é a elevação do funcionário, dentro do respectivo quadro a cargo da mesma natureza de trabalho, de maior grau de responsabilidade e maior complexidade de atribuições, obedecido o interstício na classe e as exigências a serem instituídas em regulamento.
 
@@ -1108,13 +1134,13 @@ Acesso é a elevação do funcionário, dentro do respectivo quadro a cargo da m
 
 <a id="est-art-34"></a>
 
-### Art. 34
+### Art. 34 ⟨80/20 🔥⟩
 
 Será de **3 (três) anos** de efetivo exercício o interstício para concorrer ao acesso.
 
 <a id="est-art-35"></a>
 
-### Art. 35 · Da Reversão
+### Art. 35 · Da Reversão ⟨80/20 🔥⟩
 
 Reversão é o ato pelo qual o aposentado reingressa no serviço público a pedido ou ex-officio.
 
@@ -1144,7 +1170,7 @@ Reversão é o ato pelo qual o aposentado reingressa no serviço público a pedi
 
 <a id="est-art-36"></a>
 
-### Art. 36
+### Art. 36 ⟨80/20 🔥⟩
 
 A reversão far-se-á no mesmo cargo.
 
@@ -1158,13 +1184,13 @@ A reversão far-se-á no mesmo cargo.
 
 <a id="est-art-37"></a>
 
-### Art. 37 · Do Aproveitamento
+### Art. 37 · Do Aproveitamento ⟨80/20 🔥⟩
 
 Aproveitamento é o reingresso no serviço público do funcionário em disponibilidade.
 
 <a id="est-art-38"></a>
 
-### Art. 38
+### Art. 38 ⟨80/20 🔥⟩
 
 O **obrigatório** aproveitamento do funcionário em disponibilidade ocorrerá em vagas existentes ou que se verificarem nos quadros do funcionalismo.
 
@@ -1198,7 +1224,7 @@ O **obrigatório** aproveitamento do funcionário em disponibilidade ocorrerá e
 
 <a id="est-art-39"></a>
 
-### Art. 39 · Da Readmissão
+### Art. 39 · Da Readmissão ⟨80/20 🔥⟩
 
 Readmissão é o ato pelo qual o ex-funcionário, demitido ou exonerado, reingressa no serviço público, sem direito a ressarcimento de prejuízos, assegurada, apenas, a contagem de tempo de serviço em cargos anteriores, para efeito de aposentadoria e disponibilidade.
 
@@ -1212,25 +1238,25 @@ Readmissão é o ato pelo qual o ex-funcionário, demitido ou exonerado, reingre
 
 <a id="est-art-40"></a>
 
-### Art. 40
+### Art. 40 ⟨80/20 🔥⟩
 
 A readmissão será feita no cargo anteriormente exercido pelo ex-funcionário ou, se transformado, no cargo resultante da transformação.
 
 <a id="est-art-41"></a>
 
-### Art. 41 · Da Readaptação
+### Art. 41 · Da Readaptação ⟨80/20 🔥⟩
 
 Readaptação é a investidura em cargo mais compatível com a capacidade do funcionário e dependerá sempre de inspeção médica.
 
 <a id="est-art-42"></a>
 
-### Art. 42
+### Art. 42 ⟨80/20 🔥⟩
 
 A readaptação não acarretará diminuição, nem aumento de vencimento ou remuneração e será feita mediante transferência.
 
 <a id="est-art-43"></a>
 
-### Art. 43 · Da Remoção
+### Art. 43 · Da Remoção ⟨80/20 🔥⟩
 
 A remoção, que se processará a pedido do funcionário ou ex-officio, só poderá ser feita:
 
@@ -1248,13 +1274,13 @@ Parágrafo único - A remoção só poderá ser feita respeitada a lotação de 
 
 <a id="est-art-44"></a>
 
-### Art. 44
+### Art. 44 ⟨80/20 🔥⟩
 
 A remoção por permuta será processada a requerimento de ambos os interessados, com anuência dos respectivos chefes e de acordo com o prescrito neste Capítulo.
 
 <a id="est-art-45"></a>
 
-### Art. 45
+### Art. 45 ⟨80/20 🔥⟩
 
 O funcionário **não poderá** ser removido ou transferido ex-officio para cargo que deva exercer fora da localidade de sua residência, no período de **6 (seis) meses** antes e até **3 (três) meses** após a data das eleições.
 
@@ -1436,7 +1462,9 @@ Parágrafo único - É competente para dar exercício ao funcionário, com sede 
 
 <a id="est-art-60"></a>
 
-### Art. 60
+### Art. 60 ⟨⭐⟩
+
+> ⭐ Caiu: [2025 · Q37](?s=tjsp2025#q-Q37)
 
 O exercício do cargo terá início dentro do prazo de **30 (trinta) dias**, contados:
 
@@ -1580,7 +1608,9 @@ Quando não remunerada a vereança, o afastamento **somente** ocorrerá nos dias
 
 <a id="est-art-75"></a>
 
-### Art. 75
+### Art. 75 ⟨⭐⟩
+
+> ⭐ Caiu: [2025 · Q36](?s=tjsp2025#q-Q36)
 
 O funcionário, devidamente autorizado pelo Governador, poderá afastar-se do cargo para participar de provas de competições desportivas, dentro ou fora do Estado.
 
@@ -1944,7 +1974,9 @@ Parágrafo único - Revogado.
 
 <a id="est-art-241"></a>
 
-### Art. 241 · Dos Deveres
+### Art. 241 · Dos Deveres ⟨⭐ 80/20 🔥⟩
+
+> ⭐ Caiu: [2017 · Q53](?s=tjsp2017#q-Q53)
 
 São deveres do funcionário:
 
@@ -2010,7 +2042,7 @@ Parágrafo único - Será considerado cumprido o dever a que se refere o inciso 
 
 <a id="est-art-242"></a>
 
-### Art. 242 · Das Proibições
+### Art. 242 · Das Proibições ⟨80/20 🔥⟩
 
 Ao funcionário é proibido:
 
@@ -2048,7 +2080,9 @@ Ao funcionário é proibido:
 
 <a id="est-art-243"></a>
 
-### Art. 243
+### Art. 243 ⟨⭐×2 80/20 🔥⟩
+
+> ⭐ Caiu: [2017 · Q52](?s=tjsp2017#q-Q52) · [2024 · Q52](?s=tjsp2024#q-Q52)
 
 É proibido ainda, ao funcionário:
 
@@ -2106,7 +2140,7 @@ Parágrafo único - Não está compreendida na proibição dos itens 2 e 6 deste
 
 <a id="est-art-243-a"></a>
 
-### Art. 243-A
+### Art. 243-A ⟨80/20 🔥⟩
 
 O disposto no [artigo 243](#est-art-243), inciso 4, desta lei, não se aplica ao funcionário de órgão ou entidade concedente de estágio que atuar como professor orientador.
 
@@ -2124,13 +2158,15 @@ Parágrafo único - O funcionário de que trata o ‘caput’ deste artigo dever
 
 <a id="est-art-244"></a>
 
-### Art. 244
+### Art. 244 ⟨80/20 🔥⟩
 
 **É vedado** ao funcionário trabalhar sob as ordens imediatas de parentes, até segundo grau, **salvo** quando se tratar de função de confiança e livre escolha, não podendo exceder a 2 (dois) o número de auxiliares nessas condições.
 
 <a id="est-art-245"></a>
 
-### Art. 245 · Das Responsabilidades
+### Art. 245 · Das Responsabilidades ⟨⭐⟩
+
+> ⭐ Caiu: [2017 · Q54](?s=tjsp2017#q-Q54)
 
 O funcionário é responsável por todos os prejuízos que, nessa qualidade, causar à Fazenda Estadual, por dolo ou culpa, devidamente apurados.
 
@@ -2168,7 +2204,9 @@ Nos casos de indenização à Fazenda Estadual, o funcionário será obrigado a 
 
 <a id="est-art-248"></a>
 
-### Art. 248
+### Art. 248 ⟨⭐⟩
+
+> ⭐ Caiu: [2017 · Q54](?s=tjsp2017#q-Q54)
 
 Fora dos casos incluídos no artigo anterior, a importância da indenização poderá ser descontada do vencimento ou remuneração não excedendo o desconto à 10ª (décima) parte do valor destes.
 
@@ -2184,7 +2222,9 @@ Será igualmente responsabilizado o funcionário que, fora dos casos expressamen
 
 <a id="est-art-250"></a>
 
-### Art. 250
+### Art. 250 ⟨⭐×2⟩
+
+> ⭐ Caiu: [2018 · Q52](?s=tjsp2018#q-Q52) · [2024 · Q53](?s=tjsp2024#q-Q53)
 
 A responsabilidade administrativa não exime o funcionário da responsabilidade civil ou criminal que no caso couber, nem o pagamento da indenização a que ficar obrigado, na forma dos arts. [247](#est-art-247) e [248](#est-art-248), o exame da pena disciplinar em que incorrer.
 
@@ -2204,7 +2244,7 @@ A responsabilidade administrativa não exime o funcionário da responsabilidade 
 
 <a id="est-art-251"></a>
 
-### Art. 251 · Das Penalidades e de sua Aplicação
+### Art. 251 · Das Penalidades e de sua Aplicação ⟨80/20 🔥⟩
 
 São penas disciplinares:
 
@@ -2234,19 +2274,21 @@ São penas disciplinares:
 
 <a id="est-art-252"></a>
 
-### Art. 252
+### Art. 252 ⟨80/20 🔥⟩
 
 Na aplicação das penas disciplinares serão consideradas a natureza e a gravidade da infração e os danos que dela provierem para o serviço público.
 
 <a id="est-art-253"></a>
 
-### Art. 253
+### Art. 253 ⟨80/20 🔥⟩
 
 A pena de repreensão será aplicada por escrito, nos casos de indisciplina ou falta de cumprimento dos deveres.
 
 <a id="est-art-254"></a>
 
-### Art. 254
+### Art. 254 ⟨⭐ 80/20 🔥⟩
+
+> ⭐ Caiu: [2024 · Q54](?s=tjsp2024#q-Q54)
 
 A pena de suspensão, que não excederá de **90 (noventa) dias**, será aplicada em caso de falta grave ou de reincidência.
 
@@ -2260,13 +2302,15 @@ A pena de suspensão, que não excederá de **90 (noventa) dias**, será aplicad
 
 <a id="est-art-255"></a>
 
-### Art. 255
+### Art. 255 ⟨80/20 🔥⟩
 
 A pena de **multa** será aplicada na forma e nos casos expressamente previstos em lei ou regulamento.
 
 <a id="est-art-256"></a>
 
-### Art. 256
+### Art. 256 ⟨⭐ 80/20 🔥⟩
+
+> ⭐ Caiu: [2018 · Q53](?s=tjsp2018#q-Q53)
 
 Será aplicada a pena de demissão nos casos de:
 
@@ -2312,7 +2356,9 @@ Será aplicada a pena de demissão nos casos de:
 
 <a id="est-art-257"></a>
 
-### Art. 257
+### Art. 257 ⟨⭐×2 80/20 🔥⟩
+
+> ⭐ Caiu: [2023 · Q55](?s=tjsp2023#q-Q55) · [2023 · Q56](?s=tjsp2023#q-Q56)
 
 Será aplicada a pena de demissão a bem do serviço público ao funcionário que:
 
@@ -2370,13 +2416,15 @@ Será aplicada a pena de demissão a bem do serviço público ao funcionário qu
 
 <a id="est-art-258"></a>
 
-### Art. 258
+### Art. 258 ⟨80/20 🔥⟩
 
 O ato que demitir o funcionário mencionará sempre a disposição legal em que se fundamenta.
 
 <a id="est-art-259"></a>
 
-### Art. 259
+### Art. 259 ⟨⭐ 80/20 🔥⟩
+
+> ⭐ Caiu: [2021 · Q53](?s=tjsp2021#q-Q53)
 
 Será aplicada a pena de cassação de aposentadoria ou disponibilidade, se ficar provado que o inativo:
 
@@ -2398,7 +2446,7 @@ Será aplicada a pena de cassação de aposentadoria ou disponibilidade, se fica
 
 <a id="est-art-260"></a>
 
-### Art. 260
+### Art. 260 ⟨80/20 🔥⟩
 
 Para aplicação das penalidades previstas no [artigo 251](#est-art-251), são competentes:
 
@@ -2428,7 +2476,7 @@ Parágrafo único - Havendo mais de um infrator e diversidade de sanções, a co
 
 <a id="est-art-261"></a>
 
-### Art. 261
+### Art. 261 ⟨80/20 🔥⟩
 
 Extingue-se a punibilidade pela prescrição:
 
@@ -2506,7 +2554,9 @@ Extingue-se a punibilidade pela prescrição:
 
 <a id="est-art-262"></a>
 
-### Art. 262
+### Art. 262 ⟨⭐ 80/20 🔥⟩
+
+> ⭐ Caiu: [2024 (reaplicação) · Q54](?s=tjsp2024r#q-Q54)
 
 O funcionário que, sem justa causa, deixar de atender a qualquer exigência para cujo cumprimento seja marcado prazo certo, terá suspenso o pagamento de seu vencimento ou remuneração até que satisfaça essa exigência.
 
@@ -2516,7 +2566,7 @@ Parágrafo único - Aplica-se aos aposentados ou em disponibilidade o disposto n
 
 <a id="est-art-263"></a>
 
-### Art. 263
+### Art. 263 ⟨80/20 🔥⟩
 
 Deverão constar do assentamento individual do funcionário todas as penas que lhe forem impostas.
 
@@ -2552,7 +2602,9 @@ A autoridade realizará apuração preliminar, de natureza simplesmente investig
 
 <a id="est-art-266"></a>
 
-### Art. 266
+### Art. 266 ⟨⭐×2⟩
+
+> ⭐ Caiu: [2017 · Q55](?s=tjsp2017#q-Q55) · [2024 · Q55](?s=tjsp2024#q-Q55)
 
 Determinada a instauração de sindicância ou processo administrativo, ou no seu curso, havendo conveniência para a instrução ou para o serviço, poderá o Chefe de Gabinete, por despacho fundamentado, ordenar as seguintes providências:
 
@@ -2600,7 +2652,9 @@ A autoridade competente para determinar a apuração de irregularidade e a insta
 
 <a id="est-art-267-b"></a>
 
-### Art. 267-B
+### Art. 267-B ⟨⭐⟩
+
+> ⭐ Caiu: [2023 · Q57](?s=tjsp2023#q-Q57)
 
 As práticas autocompositivas, a serem regulamentadas por decreto, serão orientadas pelos princípios da voluntariedade, corresponsabilidade, reparação do dano, confidencialidade, informalidade, consensualidade e celeridade, observado o seguinte:
 
@@ -2970,7 +3024,9 @@ Autuada a portaria e demais peças preexistentes, designará o presidente dia e 
 
 <a id="est-art-279"></a>
 
-### Art. 279
+### Art. 279 ⟨⭐⟩
+
+> ⭐ Caiu: [2024 (reaplicação) · Q56](?s=tjsp2024r#q-Q56)
 
 Havendo denunciante, este deverá prestar declarações, no interregno entre a data da citação e a fixada para o interrogatório do acusado, sendo notificado para tal fim.
 
@@ -3004,7 +3060,9 @@ Parágrafo único - Revogado.
 
 <a id="est-art-282"></a>
 
-### Art. 282
+### Art. 282 ⟨⭐⟩
+
+> ⭐ Caiu: [2021 · Q54](?s=tjsp2021#q-Q54)
 
 O acusado poderá constituir advogado que o representará em todos os atos e termos do processo.
 
@@ -3026,7 +3084,9 @@ O acusado poderá constituir advogado que o representará em todos os atos e ter
 
 <a id="est-art-283"></a>
 
-### Art. 283
+### Art. 283 ⟨⭐×2⟩
+
+> ⭐ Caiu: [2021 · Q55](?s=tjsp2021#q-Q55) · [2023 · Q58](?s=tjsp2023#q-Q58)
 
 Comparecendo ou não o acusado ao interrogatório, inicia-se o prazo de **3 (três) dias** para requerer a produção de provas, ou apresentá-las.
 
@@ -3094,7 +3154,9 @@ A testemunha que morar em comarca diversa poderá ser inquirida pela autoridade 
 
 <a id="est-art-287"></a>
 
-### Art. 287
+### Art. 287 ⟨⭐⟩
+
+> ⭐ Caiu: [2018 · Q54](?s=tjsp2018#q-Q54)
 
 As testemunhas arroladas pelo acusado comparecerão à audiência designada independente de notificação.
 
@@ -3156,7 +3218,9 @@ Quando, no curso do procedimento, surgirem fatos novos imputáveis ao acusado, p
 
 <a id="est-art-292"></a>
 
-### Art. 292
+### Art. 292 ⟨⭐⟩
+
+> ⭐ Caiu: [2024 (reaplicação) · Q53](?s=tjsp2024r#q-Q53)
 
 Encerrada a fase probatória, dar-se-á vista dos autos à defesa, que poderá apresentar alegações finais, no prazo de **7 (sete) dias**.
 
@@ -3320,7 +3384,9 @@ Extingue-se o processo instaurado **exclusivamente** para apurar inassiduidade s
 
 <a id="est-art-311"></a>
 
-### Art. 311
+### Art. 311 ⟨⭐⟩
+
+> ⭐ Caiu: [2024 (reaplicação) · Q52](?s=tjsp2024r#q-Q52)
 
 A defesa **somente** poderá versar sobre força maior, coação ilegal ou motivo legalmente justificável que impeça o comparecimento ao trabalho.
 
@@ -3328,7 +3394,9 @@ A defesa **somente** poderá versar sobre força maior, coação ilegal ou motiv
 
 <a id="est-art-312"></a>
 
-### Art. 312 · Dos Recursos
+### Art. 312 · Dos Recursos ⟨⭐⟩
+
+> ⭐ Caiu: [2018 · Q55](?s=tjsp2018#q-Q55)
 
 Caberá recurso, por uma única vez, da decisão que aplicar penalidade.
 
@@ -3370,7 +3438,9 @@ Os recursos de que trata esta lei complementar não têm efeito suspensivo; os q
 
 <a id="est-art-315"></a>
 
-### Art. 315 · Da Revisão
+### Art. 315 · Da Revisão ⟨⭐⟩
+
+> ⭐ Caiu: [2024 (reaplicação) · Q55](?s=tjsp2024r#q-Q55)
 
 Admitir-se-á, a qualquer tempo, a revisão de punição disciplinar de que não caiba mais recurso, se surgirem fatos ou circunstâncias ainda não apreciados, ou vícios insanáveis de procedimento, que possam justificar redução ou anulação da pena aplicada.
 
@@ -3392,7 +3462,9 @@ Admitir-se-á, a qualquer tempo, a revisão de punição disciplinar de que não
 
 <a id="est-art-316"></a>
 
-### Art. 316
+### Art. 316 ⟨⭐⟩
+
+> ⭐ Caiu: [2023 · Q59](?s=tjsp2023#q-Q59)
 
 A pena imposta **não poderá** ser agravada pela revisão.
 
@@ -3426,7 +3498,9 @@ Parágrafo único - No processamento da revisão serão observadas as normas pre
 
 <a id="est-art-321"></a>
 
-### Art. 321
+### Art. 321 ⟨⭐⟩
+
+> ⭐ Caiu: [2021 · Q56](?s=tjsp2021#q-Q56)
 
 A decisão que julgar procedente a revisão poderá alterar a classificação da infração, absolver o punido, modificar a pena ou anular o processo, restabelecendo os direitos atingidos pela decisão reformada.
 

@@ -105,6 +105,12 @@ hr { display: none; }
 .card-link:hover { border-color: var(--accent); }
 .card-link strong { display: block; font-size: 1.05rem; }
 .card-link span { color: var(--muted); font-size: .9rem; }
+.tarjas { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 8px; }
+.card-link .tarja { font: 700 .72rem/1 Inter, system-ui, sans-serif; text-transform: uppercase; letter-spacing: .03em; border-radius: 99px; padding: 5px 10px; }
+.card-link .tarja-obrigatorio { background: #b42318; color: #fff; }
+.card-link .tarja-sobra { border: 1px dashed var(--muted); color: var(--muted); }
+.card-link .tarja-peso { background: var(--accent-soft); color: var(--accent); }
+.exp-nota { margin: 0 0 4px; font-size: .9rem; color: var(--muted); grid-column: 1 / -1; }
 
 /* Questões */
 .q { background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 18px 20px; margin: 14px 0; box-shadow: var(--shadow); scroll-margin-top: 16px; }
@@ -347,7 +353,7 @@ function montar(indice) {
   const itens = arquivos.map(e => {
     const x = EXTRA[e.arquivo] || cfgPasta[e.pasta]?.arquivos?.[e.arquivo.slice(e.pasta.length + 1)] || {};
     return { ...e, file: e.file || 'markdown/' + e.arquivo, id: x.id || e.arquivo.replace(/\.md$/i, '').replace(/^estudar\/\d+-/, 'estudar/'), // o nº do nome só ordena a pasta
-             titulo: x.titulo || e.titulo, desc: x.desc ?? (e.questoes ? `${e.questoes} questões` : ''), ordem: x.ordem, tipoArq: x.tipo, tags: x.tags || e.tags };
+             titulo: x.titulo || e.titulo, desc: x.desc ?? (e.questoes ? `${e.questoes} questões` : ''), ordem: x.ordem, tipoArq: x.tipo, tarja: x.tarja, peso: x.peso, tags: x.tags || e.tags };
   });
   // Comece aqui: cada estudar/historia-<r>.md é um conjunto, na ordem do romano, com onde ele é usado.
   // Quem inclui histórias (<!-- historia: R -->) ganha "partes", para importar as respostas dadas nos conjuntos.
@@ -357,7 +363,7 @@ function montar(indice) {
     if (it.inclui) it.partes = it.inclui.map(h => ({ id: `estudar/historia-${h.toLowerCase()}`, titulo: `História ${h}` }));
   }
   const configuradas = Object.entries(cfgPasta).filter(([p]) => !SECOES.some(s => s.pasta === p))
-    .map(([p, c]) => ({ pasta: p, titulo: c.titulo || titulo(p), tipo: c.tipo || 'auto', ordem: c.ordem }));
+    .map(([p, c]) => ({ pasta: p, titulo: c.titulo || titulo(p), tipo: c.tipo || 'auto', ordem: c.ordem, nota: c.nota }));
   const novas = [...new Set(itens.map(i => i.pasta))].filter(p => p && !SECOES.some(s => s.pasta === p) && !cfgPasta[p])
     .sort().map(p => ({ pasta: p, titulo: titulo(p), tipo: 'auto' }));
   const secoes = [...SECOES, ...configuradas, ...novas, OUTROS].map(sec => {
@@ -464,6 +470,9 @@ function topo() {
   return `<nav class="nav-topo"><a class="back" href="./">← Estudos TJ-SP</a>${prox ? `<a class="back proximo" href="${hrefItem(prox)}" title="${tit.replace(/"/g, '&quot;')}">Próximo: ${curto(tit)} →</a>` : ''}</nav>`;
 }
 let ITENS = []; // itens do índice, para achar título e tags pelo id (ex.: link do aprofundamento)
+// "tarja" e "peso" no secao.json: faixa de prioridade e quantas questões a matéria tem na prova
+const TARJAS = { obrigatorio: 'Obrigatório', sobra: 'Se sobrar tempo' };
+const tarjas = i => i.tarja || i.peso ? `<div class="tarjas">${TARJAS[i.tarja] ? `<span class="tarja tarja-${i.tarja}">${TARJAS[i.tarja]}</span>` : ''}${i.peso ? `<span class="tarja tarja-peso">${i.peso}</span>` : ''}</div>` : '';
 const etiquetas = tags => `<div class="tags">${tags.map(t => `<span class="tag-chip">${mdi(t)}</span>`).join('')}</div>`;
 const leisDa = (...textos) => { const t = textos.flat().filter(Boolean).join('\n'); return LEIS.filter(([re]) => re.test(t)); };
 const etiquetasLei = ls => ls.length ? `<div class="q-leis" aria-label="Leis desta questão">${ls.map(([, n, nome]) => `<span class="lei-tag" title="${nome}">⚖️ <b>${n}</b> · ${nome}</span>`).join('')}</div>` : '';
@@ -541,8 +550,8 @@ function renderList(secoes) {
     <details class="exp" id="sec-${sec.pasta || 'outros'}" data-sec="${sec.pasta || 'outros'}">
       <summary><span>${sec.titulo}</span><span class="exp-qtd">${sec.itens.length}</span>
         <svg class="exp-seta" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 8l5 5 5-5"/></svg></summary>
-      <div class="list">${sec.itens.map(i => `
-        <a class="card-link" href="?${i.tipo === 'simulado' ? 's' : 'doc'}=${encodeURIComponent(i.id)}"><strong>${mdi(i.titulo)}</strong>${i.desc ? `<span>${i.desc}</span>` : ''}${i.tags ? etiquetas(i.tags) : ''}</a>`).join('')}
+      <div class="list">${sec.nota ? `<p class="exp-nota">${mdi(sec.nota)}</p>` : ''}${sec.itens.map(i => `
+        <a class="card-link" href="?${i.tipo === 'simulado' ? 's' : 'doc'}=${encodeURIComponent(i.id)}">${tarjas(i)}<strong>${mdi(i.titulo)}</strong>${i.desc ? `<span>${i.desc}</span>` : ''}${i.tags ? etiquetas(i.tags) : ''}</a>`).join('')}
       </div>
     </details>`).join('')}`;
   const abre = (sec, rolar) => {

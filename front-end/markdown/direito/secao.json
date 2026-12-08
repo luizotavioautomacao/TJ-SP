@@ -4,38 +4,88 @@
  "arquivos": {
   "1-direito-constitucional.md": {
    "titulo": "Direito Constitucional",
-   "desc": "17 artigos",
-   "ordem": 1
+   "desc": "15 artigos",
+   "ordem": 1,
+   "tarja": "obrigatorio",
+   "peso": "5 questões"
   },
   "2-direito-administrativo.md": {
    "titulo": "Direito Administrativo",
    "desc": "224 artigos",
-   "ordem": 2
+   "ordem": 2,
+   "tarja": "obrigatorio",
+   "peso": "6 questões"
   },
   "3-direito-penal.md": {
    "titulo": "Direito Penal",
    "desc": "53 artigos",
-   "ordem": 3
+   "ordem": 3,
+   "tarja": "obrigatorio",
+   "peso": "4 questões"
   },
   "4-direito-processual-penal.md": {
    "titulo": "Direito Processual Penal",
    "desc": "278 artigos",
-   "ordem": 4
+   "ordem": 4,
+   "tarja": "obrigatorio",
+   "peso": "5 questões"
   },
   "5-direito-processual-civil.md": {
    "titulo": "Direito Processual Civil",
    "desc": "418 artigos",
-   "ordem": 5
+   "ordem": 5,
+   "tarja": "obrigatorio",
+   "peso": "5 questões"
   },
   "7-direito-pessoas-com-deficiencia.md": {
    "titulo": "Direito das Pessoas com Deficiência",
    "desc": "19 artigos",
-   "ordem": 6
+   "ordem": 6,
+   "tarja": "obrigatorio",
+   "peso": "1 a 2 questões"
   },
   "6-legislacao-interna.md": {
    "titulo": "Legislação Interna",
    "desc": "Resumo das normas do TJSP",
-   "ordem": 6
+   "ordem": 6,
+   "tarja": "obrigatorio",
+   "peso": "5 questões"
+  },
+  "6-1-resolucao-850.md": {
+   "titulo": "Resolução 850/2021 — Teletrabalho",
+   "desc": "40 artigos",
+   "ordem": 6.1,
+   "tarja": "obrigatorio",
+   "peso": "1 em 2025"
+  },
+  "6-2-resolucao-963.md": {
+   "titulo": "Resolução 963/2025 — eproc",
+   "desc": "43 artigos",
+   "ordem": 6.2,
+   "tarja": "obrigatorio",
+   "peso": "1 em 2025"
+  },
+  "6-3-lc-1111.md": {
+   "titulo": "LC 1.111/2010 — Plano de Cargos e Carreiras",
+   "desc": "53 artigos",
+   "ordem": 6.3,
+   "tarja": "obrigatorio",
+   "peso": "1 em 2025"
+  },
+  "6-4-regimento-interno.md": {
+   "titulo": "Regimento Interno do TJSP",
+   "desc": "299 artigos",
+   "ordem": 6.4,
+   "tarja": "sobra",
+   "peso": "1 em 2025"
+  },
+  "6-5-normas-corregedoria.md": {
+   "titulo": "Normas da Corregedoria — Tomo 1",
+   "desc": "299 artigos",
+   "ordem": 6.5,
+   "tarja": "sobra",
+   "peso": "1 em 2025"
   }
- }
+ },
+ "nota": "**Questões na prova (2025):** Administrativo 6 · Constitucional 5 · Processo Penal 5 · Processo Civil 5 · Legislação Interna 5 · Penal 4 = **30 de Direito**. Pessoas com Deficiência cai em Conhecimentos Gerais (1 a 2). O edital não fixa a divisão."
 }

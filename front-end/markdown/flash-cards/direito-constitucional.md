@@ -135,7 +135,7 @@ Edital: **Constituição Federal — Título II, Capítulos I, II e III** (direi
 | 7º, II, VII, IX, X e XX | Outras garantias | **Seguro-desemprego** no desemprego **involuntário**; salário **nunca inferior ao mínimo** para quem tem remuneração variável; trabalho **noturno** pago **acima** do diurno; **retenção dolosa** do salário é **crime**; proteção do mercado de trabalho da **mulher** por incentivos específicos | — |
 | 7º, IV | **Salário mínimo** | Fixado em lei, **nacionalmente unificado**, **vedada a vinculação** para qualquer fim | — |
 | 7º, VI | Irredutibilidade | Salário irredutível, **salvo convenção ou acordo coletivo** | — |
-| 7º, XIII e XIV | **Jornada** | Até **8 horas diárias e 44 semanais**, facultada compensação. **Turno ininterrupto de revezamento: 6 horas**, salvo negociação coletiva | — |
+| 7º, XIII e XIV | **Jornada** | Até **8 horas diárias e 40 semanais** (EC 141/2026, com transição por 42), facultada compensação. **Turno ininterrupto de revezamento: 6 horas**, salvo negociação coletiva | — |
 | 7º, XV e XVI | Descanso e hora extra | Repouso semanal remunerado, **preferencialmente aos domingos**. Hora extra **no mínimo 50%** superior | — |
 | 7º, XVII | **Férias** | Remuneradas com **pelo menos 1/3** a mais | — |
 | 7º, XVIII e XIX | **Licenças** | **Gestante: 120 dias**, sem prejuízo do emprego e do salário. **Paternidade: nos termos da lei** (a CF não fixa prazo; o ADCT prevê 5 dias) | — |
@@ -285,7 +285,7 @@ Edital: **Constituição Federal — Título II, Capítulos I, II e III** (direi
 | **3/5, 2 turnos** | Tratado de direitos humanos com força de emenda |
 | **5 anos** | Prescrição trabalhista; creche até 5 anos; redução da idade mínima do professor |
 | **6 horas** | Turno ininterrupto de revezamento |
-| **8 / 44 horas** | Jornada diária / semanal |
+| **8 / 40 horas** | Jornada diária / semanal (EC 141/2026, com transição) |
 | **14 / 16 / 18 anos** | Aprendiz / qualquer trabalho / noturno, perigoso ou insalubre |
 | **15 anos** | Residência para a naturalização extraordinária |
 | **30 dias** | Aviso prévio mínimo |

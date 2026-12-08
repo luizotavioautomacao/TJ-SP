@@ -1,5 +1,7 @@
 # Direito Constitucional
 
+> **Marcas:** ⭐ já caiu (provas de 2017 a 2025; ×2 = duas questões) · **80/20** núcleo do plano de Pareto · 🔥 alta probabilidade.
+
 > Texto legal dos artigos do programa, extraído da publicação da Câmara dos Deputados em 08/12/2026. Em caso de dúvida, vale o texto oficial. [✏️ Exercícios](?s=exercicios/1-direito-constitucional)
 
 > **Atenção:** a EC 141/2026 reduz a jornada aos poucos (art. 7º, 13 e 15): 42 horas dois meses após a publicação e 40 horas um ano depois; o repouso de dois dias vale a partir do primeiro prazo.
@@ -8,7 +10,9 @@
 
 <a id="cf-art-5"></a>
 
-### Art. 5º
+### Art. 5º ⟨⭐×16 80/20 🔥⟩
+
+> ⭐ Caiu: [2017 · Q45](?s=tjsp2017#q-Q45) · [2018 · Q45](?s=tjsp2018#q-Q45) · [2018 · Q46](?s=tjsp2018#q-Q46) · [2018 · Q50](?s=tjsp2018#q-Q50) · [2018 · Q51](?s=tjsp2018#q-Q51) · [2021 · Q45](?s=tjsp2021#q-Q45) · [2021 · Q46](?s=tjsp2021#q-Q46) · [2023 · Q45](?s=tjsp2023#q-Q45) · [2023 · Q46](?s=tjsp2023#q-Q46) · [2023 · Q47](?s=tjsp2023#q-Q47) · [2024 · Q45](?s=tjsp2024#q-Q45) · [2024 (reaplicação) · Q45](?s=tjsp2024r#q-Q45) · [2024 (reaplicação) · Q46](?s=tjsp2024r#q-Q46) · [2024 (reaplicação) · Q47](?s=tjsp2024r#q-Q47) · [2025 · Q31](?s=tjsp2025#q-Q31) · [2025 · Q32](?s=tjsp2025#q-Q32)
 
 Todos são iguais perante a lei, sem distinção de qualquer natureza, garantindo-se aos brasileiros e aos estrangeiros residentes no País a inviolabilidade do direito à vida, à liberdade, à igualdade, à segurança e à propriedade, nos termos seguintes:
 
@@ -422,7 +426,7 @@ b) a certidão de óbito;
 
 <a id="cf-art-6"></a>
 
-### Art. 6º
+### Art. 6º ⟨🔥⟩
 
 São direitos sociais a educação, a saúde, a alimentação, o trabalho, a moradia, o transporte, o lazer, a segurança, a previdência social, a proteção à maternidade e à infância, a assistência aos desamparados, na forma desta Constituição.
 
@@ -432,7 +436,9 @@ Parágrafo único. Todo brasileiro em situação de vulnerabilidade social terá
 
 <a id="cf-art-7"></a>
 
-### Art. 7º
+### Art. 7º ⟨⭐×6 🔥⟩
+
+> ⭐ Caiu: [2017 · Q46](?s=tjsp2017#q-Q46) · [2018 · Q49](?s=tjsp2018#q-Q49) · [2021 · Q47](?s=tjsp2021#q-Q47) · [2024 · Q46](?s=tjsp2024#q-Q46) · [2024 (reaplicação) · Q48](?s=tjsp2024r#q-Q48) · [2025 · Q35](?s=tjsp2025#q-Q35)
 
 São direitos dos trabalhadores urbanos e rurais, além de outros que visem à melhoria de sua condição social:
 
@@ -586,7 +592,9 @@ São direitos dos trabalhadores urbanos e rurais, além de outros que visem à m
 
 <a id="cf-art-8"></a>
 
-### Art. 8º
+### Art. 8º ⟨⭐ 🔥⟩
+
+> ⭐ Caiu: [2024 · Q48](?s=tjsp2024#q-Q48)
 
 É livre a associação profissional ou sindical, observado o seguinte:
 
@@ -628,7 +636,7 @@ Parágrafo único. As disposições deste artigo aplicam-se à organização de 
 
 <a id="cf-art-9"></a>
 
-### Art. 9º
+### Art. 9º ⟨🔥⟩
 
 É assegurado o direito de greve, competindo aos trabalhadores decidir sobre a oportunidade de exercê-lo e sobre os interesses que devam por meio dele defender.
 
@@ -642,13 +650,13 @@ Parágrafo único. As disposições deste artigo aplicam-se à organização de 
 
 <a id="cf-art-10"></a>
 
-### Art. 10
+### Art. 10 ⟨🔥⟩
 
 É assegurada a participação dos trabalhadores e empregadores nos colegiados dos órgãos públicos em que seus interesses profissionais ou previdenciários sejam objeto de discussão e deliberação.
 
 <a id="cf-art-11"></a>
 
-### Art. 11
+### Art. 11 ⟨🔥⟩
 
 Nas empresas de mais de duzentos empregados, é assegurada a eleição de um representante destes com a finalidade exclusiva de promover-lhes o entendimento direto com os empregadores.
 
@@ -656,7 +664,9 @@ Nas empresas de mais de duzentos empregados, é assegurada a eleição de um rep
 
 <a id="cf-art-12"></a>
 
-### Art. 12
+### Art. 12 ⟨⭐×7 🔥⟩
+
+> ⭐ Caiu: [2017 · Q47](?s=tjsp2017#q-Q47) · [2018 · Q47](?s=tjsp2018#q-Q47) · [2021 · Q48](?s=tjsp2021#q-Q48) · [2021 · Q49](?s=tjsp2021#q-Q49) · [2023 · Q51](?s=tjsp2023#q-Q51) · [2024 · Q47](?s=tjsp2024#q-Q47) · [2025 · Q33](?s=tjsp2025#q-Q33)
 
 São brasileiros:
 
@@ -736,7 +746,7 @@ b) os estrangeiros de qualquer nacionalidade residentes na República Federativa
 
 <a id="cf-art-13"></a>
 
-### Art. 13
+### Art. 13 ⟨🔥⟩
 
 A língua portuguesa é o idioma oficial da República Federativa do Brasil.
 
@@ -752,7 +762,9 @@ A língua portuguesa é o idioma oficial da República Federativa do Brasil.
 
 <a id="cf-art-37"></a>
 
-### Art. 37 · Disposições Gerais
+### Art. 37 · Disposições Gerais ⟨⭐×6 80/20 🔥⟩
+
+> ⭐ Caiu: [2017 · Q48](?s=tjsp2017#q-Q48) · [2021 · Q50](?s=tjsp2021#q-Q50) · [2024 · Q49](?s=tjsp2024#q-Q49) · [2024 (reaplicação) · Q49](?s=tjsp2024r#q-Q49) · [2024 (reaplicação) · Q50](?s=tjsp2024r#q-Q50) · [2025 · Q34](?s=tjsp2025#q-Q34)
 
 A administração pública direta e indireta de qualquer dos Poderes da União, dos Estados, do Distrito Federal e dos Municípios obedecerá aos princípios de legalidade, impessoalidade, moralidade, publicidade e eficiência e, também, ao seguinte:
 
@@ -942,7 +954,9 @@ c) a de dois cargos ou empregos **privativos** de profissionais de saúde, com p
 
 <a id="cf-art-38"></a>
 
-### Art. 38
+### Art. 38 ⟨⭐ 80/20 🔥⟩
+
+> ⭐ Caiu: [2024 · Q50](?s=tjsp2024#q-Q50)
 
 Ao servidor público da administração direta, autárquica e fundacional, no exercício de mandato eletivo, aplicam-se as seguintes disposições:
 
@@ -968,7 +982,9 @@ Ao servidor público da administração direta, autárquica e fundacional, no ex
 
 <a id="cf-art-39"></a>
 
-### Art. 39 · Dos Servidores Públicos
+### Art. 39 · Dos Servidores Públicos ⟨⭐×2 80/20 🔥⟩
+
+> ⭐ Caiu: [2017 · Q50](?s=tjsp2017#q-Q50) · [2021 · Q51](?s=tjsp2021#q-Q51)
 
 A União, os Estados, o Distrito Federal e os Municípios instituirão, no âmbito de sua competência, regime jurídico único e planos de carreira para os servidores da administração pública direta, das autarquias e das fundações públicas.
 
@@ -1022,7 +1038,9 @@ A União, os Estados, o Distrito Federal e os Municípios instituirão, no âmbi
 
 <a id="cf-art-40"></a>
 
-### Art. 40
+### Art. 40 ⟨⭐×4 80/20 🔥⟩
+
+> ⭐ Caiu: [2018 · Q48](?s=tjsp2018#q-Q48) · [2023 · Q49](?s=tjsp2023#q-Q49) · [2024 · Q51](?s=tjsp2024#q-Q51) · [2024 (reaplicação) · Q51](?s=tjsp2024r#q-Q51)
 
 O regime próprio de previdência social dos servidores titulares de cargos efetivos terá caráter contributivo e solidário, mediante contribuição do respectivo ente federativo, de servidores ativos, de aposentados e de pensionistas, observados critérios que preservem o equilíbrio financeiro e atuarial.
 
@@ -1180,7 +1198,9 @@ O regime próprio de previdência social dos servidores titulares de cargos efet
 
 <a id="cf-art-41"></a>
 
-### Art. 41
+### Art. 41 ⟨⭐×2 80/20 🔥⟩
+
+> ⭐ Caiu: [2017 · Q49](?s=tjsp2017#q-Q49) · [2023 · Q48](?s=tjsp2023#q-Q48)
 
 São estáveis após **três anos** de efetivo exercício os servidores nomeados para cargo de provimento efetivo em virtude de concurso público.
 
@@ -1216,7 +1236,9 @@ São estáveis após **três anos** de efetivo exercício os servidores nomeados
 
 <a id="cf-art-92"></a>
 
-### Art. 92 · Disposições Gerais
+### Art. 92 · Disposições Gerais ⟨⭐ 80/20 🔥⟩
+
+> ⭐ Caiu: [2023 · Q50](?s=tjsp2023#q-Q50)
 
 São órgãos do Poder Judiciário:
 
@@ -1263,51 +1285,3 @@ São órgãos do Poder Judiciário:
 <a id="cf-art-92-p-2"></a>
 
 § 2º O Supremo Tribunal Federal e os Tribunais Superiores têm jurisdição em todo o território nacional.
-
-<a id="cf-art-92-a"></a>
-
-### Art. 92-A
-
-São acrescidos **50 (cinquenta) anos** ao prazo fixado pelo [art. 92](#cf-art-92) deste Ato das Disposições Constitucionais Transitórias.
-
-<a id="cf-art-92-b"></a>
-
-### Art. 92-B
-
-As leis instituidoras dos tributos previstos nos arts. 156-A e 195, [5](#cf-art-5), da Constituição Federal estabelecerão os mecanismos necessários, com ou sem contrapartidas, para manter, em caráter geral, o diferencial competitivo assegurado à Zona Franca de Manaus pelos arts. [40](#cf-art-40) e [92-A](#cf-art-92-a) e às áreas de livre comércio existentes em 31 de maio de 2023, nos níveis estabelecidos pela legislação relativa aos tributos extintos a que se referem os arts. 126 a 129, todos deste Ato das Disposições Constitucionais Transitórias.
-
-<a id="cf-art-92-b-p-1"></a>
-
-§ 1º Para assegurar o disposto no caput, serão utilizados, isolada ou cumulativamente, instrumentos fiscais, econômicos ou financeiros.
-
-<a id="cf-art-92-b-p-2"></a>
-
-§ 2º Lei complementar instituirá Fundo de Sustentabilidade e Diversificação Econômica do Estado do Amazonas, que será constituído com recursos da União e por ela gerido, com a efetiva participação do Estado do Amazonas na definição das políticas, com o objetivo de fomentar o desenvolvimento e a diversificação das atividades econômicas no Estado.
-
-<a id="cf-art-92-b-p-3"></a>
-
-§ 3º A lei complementar de que trata o § [2º](#cf-art-92-b-p-2):
-
-<a id="cf-art-92-b-p-3-inc-1"></a>
-
-1 - estabelecerá o montante mínimo de aporte anual de recursos ao Fundo, bem como os critérios para sua correção;
-
-<a id="cf-art-92-b-p-3-inc-2"></a>
-
-2 - preverá a possibilidade de utilização dos recursos do Fundo para compensar eventual perda de receita do Estado do Amazonas em função das alterações no sistema tributário decorrentes da instituição dos tributos previstos nos arts. 156-A e 195, [5](#cf-art-5), da Constituição Federal.
-
-<a id="cf-art-92-b-p-4"></a>
-
-§ 4º A União, mediante acordo com o Estado do Amazonas, poderá reduzir o alcance dos instrumentos previstos no § [1º](#cf-art-92-b-p-1), condicionado ao aporte de recursos adicionais ao Fundo de que trata o § [2º](#cf-art-92-b-p-2), asseguradas a diversificação das atividades econômicas e a antecedência mínima de **3 (três) anos**.
-
-<a id="cf-art-92-b-p-5"></a>
-
-§ 5º Não se aplica aos mecanismos previstos no caput o disposto nos incisos 3 e 4 do caput do art. 149-B da Constituição Federal.
-
-<a id="cf-art-92-b-p-6"></a>
-
-§ 6º Lei complementar instituirá Fundo de Desenvolvimento Sustentável dos Estados da Amazônia Ocidental e do Amapá, que será constituído com recursos da União e por ela gerido, com a efetiva participação desses Estados na definição das políticas, com o objetivo de fomentar o desenvolvimento e a diversificação de suas atividades econômicas.
-
-<a id="cf-art-92-b-p-7"></a>
-
-§ 7º O Fundo de que trata o § [6º](#cf-art-92-b-p-6) será integrado pelos Estados onde estão localizadas as áreas de livre comércio de que trata o caput e observará, no que couber, o disposto no § [3º](#cf-art-92-b-p-3), 1 e 2, sendo, quanto a este inciso, considerados os respectivos Estados, e no § [4º](#cf-art-92-b-p-4).

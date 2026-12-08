@@ -1,5 +1,7 @@
 # Direito das Pessoas com Deficiência
 
+> **Marcas:** ⭐ já caiu (provas de 2017 a 2025; ×2 = duas questões) · **80/20** núcleo do plano de Pareto · 🔥 alta probabilidade. Fora do núcleo 80/20.
+
 > Texto legal dos artigos do programa, extraído da publicação da Câmara dos Deputados em 08/12/2026. Em caso de dúvida, vale o texto oficial. [✏️ Exercícios](?s=exercicios/7-direito-pessoas-com-deficiencia)
 
 ## Disposições gerais e igualdade
@@ -16,7 +18,9 @@ Parágrafo único. Esta Lei tem como base a Convenção sobre os Direitos das Pe
 
 <a id="lbi-art-2"></a>
 
-### Art. 2º
+### Art. 2º ⟨⭐⟩
+
+> ⭐ Caiu: [2024 · Q69](?s=tjsp2024#q-Q69)
 
 Considera-se pessoa com deficiência aquela que tem impedimento de longo prazo de natureza física, mental, intelectual ou sensorial, o qual, em interação com uma ou mais barreiras, pode obstruir sua participação plena e efetiva na sociedade em igualdade de condições com as demais pessoas.
 
@@ -142,7 +146,9 @@ f) barreiras tecnológicas: as que dificultam ou impedem o acesso da pessoa com 
 
 <a id="lbi-art-4"></a>
 
-### Art. 4º
+### Art. 4º ⟨⭐⟩
+
+> ⭐ Caiu: [2021 · Q69](?s=tjsp2021#q-Q69)
 
 Toda pessoa com deficiência tem direito à igualdade de oportunidades com as demais pessoas e não sofrerá nenhuma espécie de discriminação.
 
@@ -166,7 +172,9 @@ Parágrafo único. Para os fins da proteção mencionada no caput deste artigo, 
 
 <a id="lbi-art-6"></a>
 
-### Art. 6º
+### Art. 6º ⟨⭐⟩
+
+> ⭐ Caiu: [2025 · Q50](?s=tjsp2025#q-Q50)
 
 A deficiência não afeta a plena capacidade civil da pessoa, inclusive para:
 
@@ -212,7 +220,9 @@ Parágrafo único. Se, no exercício de suas funções, os juízes e os tribunai
 
 <a id="lbi-art-9"></a>
 
-### Art. 9º · Do Atendimento Prioritário
+### Art. 9º · Do Atendimento Prioritário ⟨⭐×2⟩
+
+> ⭐ Caiu: [2023 · Q69](?s=tjsp2023#q-Q69) · [2024 (reaplicação) · Q69](?s=tjsp2024r#q-Q69)
 
 A pessoa com deficiência tem direito a receber atendimento prioritário, sobretudo com a finalidade de:
 
@@ -264,7 +274,9 @@ Parágrafo único. Em situações de risco, emergência ou estado de calamidade 
 
 <a id="lbi-art-11"></a>
 
-### Art. 11
+### Art. 11 ⟨⭐⟩
+
+> ⭐ Caiu: [2017 · Q69](?s=tjsp2017#q-Q69)
 
 A pessoa com deficiência **não poderá** ser obrigada a se submeter a intervenção clínica ou cirúrgica, a tratamento ou a institucionalização forçada.
 
@@ -296,7 +308,9 @@ A pessoa com deficiência **somente** será atendida sem seu consentimento prév
 
 <a id="lbi-art-34"></a>
 
-### Art. 34 · Disposições Gerais
+### Art. 34 · Disposições Gerais ⟨⭐⟩
+
+> ⭐ Caiu: [2024 · Q70](?s=tjsp2024#q-Q70)
 
 A pessoa com deficiência tem direito ao trabalho de sua livre escolha e aceitação, em ambiente acessível e inclusivo, em igualdade de oportunidades com as demais pessoas.
 
@@ -322,7 +336,9 @@ A pessoa com deficiência tem direito ao trabalho de sua livre escolha e aceita�
 
 <a id="lbi-art-35"></a>
 
-### Art. 35
+### Art. 35 ⟨⭐⟩
+
+> ⭐ Caiu: [2021 · Q70](?s=tjsp2021#q-Q70)
 
 É finalidade primordial das políticas públicas de trabalho e emprego promover e garantir condições de acesso e de permanência da pessoa com deficiência no campo de trabalho.
 
@@ -366,7 +382,9 @@ O poder público deve implementar serviços e programas completos de habilitaç�
 
 <a id="lbi-art-37"></a>
 
-### Art. 37 · Da Inclusão da Pessoa com Deficiência no Trabalho
+### Art. 37 · Da Inclusão da Pessoa com Deficiência no Trabalho ⟨⭐⟩
+
+> ⭐ Caiu: [2023 · Q70](?s=tjsp2023#q-Q70)
 
 Constitui modo de inclusão da pessoa com deficiência no trabalho a colocação competitiva, em igualdade de oportunidades com as demais pessoas, nos termos da legislação trabalhista e previdenciária, na qual devem ser atendidas as regras de acessibilidade, o fornecimento de recursos de tecnologia assistiva e a adaptação razoável no ambiente de trabalho.
 

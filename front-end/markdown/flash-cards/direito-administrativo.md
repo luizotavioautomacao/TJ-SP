@@ -252,7 +252,7 @@ Edital: **Lei 10.261/1968** (Estatuto dos Funcionários Públicos Civis de SP), 
 | **10 anos** | Nova investidura após demissão a bem do serviço público |
 | **20 anos** | Teto da soma de suspensão de direitos e proibição de contratar na unificação (art. 18-A) |
 | **8 anos** | Prescrição da improbidade |
-| **14 / 12 / 4** | Suspensão de direitos e proibição de contratar (arts. 9º / 10 / 11) |
+| **14 / 12 / 4** | Anos de proibição de contratar (arts. 9º / 10 / 11); suspensão de direitos só nos arts. 9º e 10 |
 
 ## Pares que a Vunesp adora confundir
 

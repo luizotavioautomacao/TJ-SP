@@ -6,7 +6,7 @@ Forme os pares: cada **número** com **onde ele aparece** na Constituição. As 
 
 ## Como jogar
 - Clique em duas cartas. Se forem número e lugar do mesmo par, ficam abertas; se não, viram de novo.
-- A cada par formado aparece, **embaixo do tabuleiro**, uma questão estilo Vunesp sobre ele, que funciona como nas Histórias: clique para marcar (pode trocar), use **F** para riscar as falsas e clique em **Conferir**. Você pode continuar virando cartas e responder depois; o placar conta as questões certas.
+- A cada par formado aparece, **embaixo do tabuleiro**, as questões dele (uma para cada uso do número), no estilo Vunesp, que funciona como nas Histórias: clique para marcar (pode trocar), use **F** para riscar as falsas e clique em **Conferir**. Você pode continuar virando cartas e responder depois; o placar conta as questões certas.
 - Escolha de 1 a 17 pares por rodada: comece com poucos e vá aumentando até todos. O melhor resultado de cada tamanho fica salvo neste navegador.
 - Antes da prova, tente fechar todos os pares com poucas jogadas: o mínimo possível é uma jogada por par.
 
@@ -66,15 +66,6 @@ A jornada de trabalho realizada em turnos ininterruptos de revezamento é, segun
 - D) 12 horas, com 36 de descanso.
 - E) 7 horas, salvo convenção coletiva.
 > ✅ **A** — CF, art. 7º, XIV: 6 horas para o turno ininterrupto de revezamento, salvo negociação coletiva.
-
-### 8 / 44 horas
-A duração do trabalho normal, segundo a Constituição Federal, não pode ser superior a
-- A) 6 horas diárias e 36 semanais.
-- B) 10 horas diárias e 48 semanais.
-- C) 8 horas diárias e 44 semanais, facultada a compensação de horários.
-- D) 8 horas diárias e 40 semanais, vedada a compensação.
-- E) 9 horas diárias e 45 semanais.
-> ✅ **C** — CF, art. 7º, XIII: 8 horas diárias e 44 semanais, facultadas a compensação e a redução por acordo ou convenção coletiva.
 
 ### 14 / 16 / 18 anos
 Sobre o trabalho do menor, a Constituição Federal estabelece que é proibido
@@ -165,4 +156,58 @@ Nas empresas com mais de 200 empregados, a Constituição Federal assegura
 - D) a eleição de uma comissão de 5 representantes com estabilidade de 2 anos.
 - E) a negociação coletiva sem participação do sindicato.
 > ✅ **C** — CF, art. 11: empresas com mais de 200 empregados elegem 1 representante para entendimento direto com o empregador.
+### 1 ano
+Para se naturalizar, o originário de país de língua portuguesa, além de idoneidade moral, precisa de residência ininterrupta por
+- A) 1 ano.
+- B) 15 anos.
+- C) 4 anos.
+- D) 2 anos.
+- E) 10 anos.
+> ✅ **A** — CF, art. 12, 2, a.
+
+### 1 ano
+O dirigente sindical eleito, ainda que suplente, não pode ser dispensado, salvo falta grave, desde o registro da candidatura até quanto tempo após o mandato?
+- A) 2 anos.
+- B) 1 ano.
+- C) 3 anos.
+- D) 5 anos.
+- E) 6 meses.
+> ✅ **B** — CF, art. 8º, 8.
+
+### 2 anos
+A ação sobre créditos trabalhistas pode ser proposta, depois de extinto o contrato, até o limite de
+- A) 3 anos.
+- B) 1 ano.
+- C) 2 anos.
+- D) 6 meses.
+- E) 5 anos.
+> ✅ **C** — CF, art. 7º, 29.
+
+### 5 anos
+A assistência gratuita em creches e pré-escolas aos filhos e dependentes do trabalhador vai do nascimento até
+- A) 7 anos.
+- B) 6 anos.
+- C) 3 anos.
+- D) 5 anos.
+- E) 4 anos.
+> ✅ **D** — CF, art. 7º, 25.
+
+### 5 anos
+A idade mínima de aposentadoria do professor com tempo exclusivo de magistério na educação infantil, fundamental e média é reduzida em
+- A) 7 anos.
+- B) 2 anos.
+- C) 3 anos.
+- D) 10 anos.
+- E) 5 anos.
+> ✅ **E** — CF, art. 40, § 5º.
+
+### 8 / 40 horas
+A duração do trabalho normal, na redação do art. 7º, 13, dada pela EC 141/2026, não pode ser superior a
+- A) 8 horas diárias e 40 semanais.
+- B) 10 horas diárias e 40 semanais.
+- C) 8 horas diárias e 36 semanais.
+- D) 8 horas diárias e 44 semanais.
+- E) 6 horas diárias e 36 semanais.
+> ✅ **A** — A EC 141/2026 reduz aos poucos: 42 horas dois meses após a publicação e 40 horas um ano depois.
+
 <!-- /memoria-questoes -->

@@ -1,6 +1,10 @@
 # Legislação Interna
 
+> **Marcas:** ⭐ já caiu (provas de 2017 a 2025; ×2 = duas questões) · **80/20** núcleo do plano de Pareto · 🔥 alta probabilidade.
+
 > Resumo próprio das normas do TJSP (não é o texto integral). [✏️ Exercícios](?s=exercicios/6-legislacao-interna)
+
+> **Texto integral:** [Res. 850](?doc=direito/6-1-resolucao-850) · [Res. 963](?doc=direito/6-2-resolucao-963) · [LC 1.111](?doc=direito/6-3-lc-1111) · [Regimento Interno](?doc=direito/6-4-regimento-interno) · [Normas da Corregedoria](?doc=direito/6-5-normas-corregedoria)
 
 ## Regras gerais
 

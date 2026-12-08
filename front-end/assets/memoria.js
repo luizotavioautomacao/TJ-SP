@@ -6,14 +6,14 @@
  *     id      : chave para guardar o melhor resultado no navegador (localStorage)
  *     titulos : rótulos das duas metades, ex.: ['Número', 'Onde']
  *
- *     questoes: { 'texto da carta A': questão } (opcional) — ao formar o par, a questão dele aparece embaixo do tabuleiro,
+ *     questoes: { 'texto da carta A': [questões] } (opcional) — ao formar o par, as questões dele aparecem embaixo do tabuleiro,
  *               com o markup e o comportamento comuns de assets/questao.js (marcar, F, Conferir — como nas Histórias)
  *
  *   Memoria.paresDaTabela(markdown, tituloDaSecao)
  *     lê a primeira tabela de 2+ colunas depois do título (## ...) e devolve os pares (coluna 1 × coluna 2).
  *
  *   Memoria.questoesDoMarkdown(markdown)
- *     lê o trecho entre <!-- memoria-questoes --> e <!-- /memoria-questoes -->: um "### <carta A>" por par,
+ *     lê o trecho entre <!-- memoria-questoes --> e <!-- /memoria-questoes -->: um ou mais blocos "### <carta A>" por par,
  *     o enunciado, as alternativas "- A) …" e a linha "> ✅ **C** — comentário".
  *
  * O CSS vem embutido e usa as variáveis de cor da página (--surface, --accent…), com valores de reserva.
@@ -82,7 +82,7 @@
         else if (g) { correta = g[1]; comentario = g[2].trim(); }
         else if (l.trim() && !alts.length) enun.push(l.trim());
       }
-      if (alts.length && correta) out[chave] = { enunciado: enun.join(' '), alts, correta, comentario };
+      if (alts.length && correta) (out[chave] ||= []).push({ enunciado: enun.join(' '), alts, correta, comentario });
     }
     return out;
   }
@@ -96,7 +96,7 @@
     const tamanhos = Array.from({ length: todos.length }, (_, k) => k + 1); // 1, 2, 3… até todos
     const questoes = op.questoes || {}, temQ = Object.keys(questoes).length > 0;
     let n = Math.min(8, todos.length), cartas = [], abertas = [], jogadas = 0, achados = 0, inicio = 0, relogio = null, travado = false;
-    let respondidas = 0, certas = 0, terminou = null;
+    let respondidas = 0, certas = 0, feitas = 0, terminou = null;
 
     el.classList.add('mem');
     el.innerHTML = `
@@ -121,7 +121,7 @@
 
     function novo() {
       clearInterval(relogio); relogio = null; inicio = 0; jogadas = 0; achados = 0; abertas = []; travado = false; fim.hidden = true;
-      respondidas = 0; certas = 0; terminou = null; blocoQ.innerHTML = '';
+      respondidas = 0; certas = 0; feitas = 0; terminou = null; blocoQ.innerHTML = '';
       const escolhidos = embaralha(todos).slice(0, n);
       cartas = embaralha(escolhidos.flatMap((p, k) => [{ par: k, lado: 0, txt: p.a }, { par: k, lado: 1, txt: p.b }]));
       grade.innerHTML = cartas.map((c, i) => `
@@ -143,8 +143,8 @@
       const [x, y] = abertas.map(b => cartas[+b.dataset.i]);
       if (x.par === y.par && x.lado !== y.lado) {
         abertas.forEach(b => b.classList.add('par')); abertas = []; achados++;
-        const chave = cartas.find(c => c.par === x.par && c.lado === 0).txt, q = questoes[chave];
-        if (q) pergunta(q, chave);
+        const chave = cartas.find(c => c.par === x.par && c.lado === 0).txt, qs = questoes[chave] || [];
+        qs.forEach((q, k) => pergunta(q, chave, k));
         if (achados === n) termina();
       } else {
         travado = true; abertas.forEach(b => b.classList.add('erro'));
@@ -157,10 +157,11 @@
     }
 
     // Questão do par: aparece embaixo do tabuleiro, com layout e comportamento comuns (assets/questao.js)
-    function pergunta(q, chave) {
+    function pergunta(q, chave, k) {
       if (!window.Questao) return;
       if (!blocoQ.children.length) blocoQ.insertAdjacentHTML('beforeend', '<h3>Questões dos pares formados</h3>');
-      const id = 'P' + (blocoQ.querySelectorAll('.q').length + 1);
+      feitas++;
+      const id = 'P' + feitas;
       blocoQ.insertAdjacentHTML('beforeend', Questao.html({
         id, tag: `Par: ${esc(chave)}`, stem: `<p>${inline(q.enunciado)}</p>`,
         options: q.alts.map(a => ({ letter: a.l, html: inline(a.t) }))
@@ -169,7 +170,7 @@
       Questao.ativa(qEl, { letter: q.correta, why: inline(q.comentario), aoConferir: ok => {
         respondidas++; if (ok) certas++; pinta(); if (terminou) fimTexto();
       } });
-      qEl.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+      if (!k) qEl.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
     }
 
     function termina() {
@@ -179,7 +180,7 @@
       terminou = { s, r, melhor }; fimTexto(); pinta();
     }
     function fimTexto() {
-      const { s, r, melhor } = terminou, pend = n - respondidas;
+      const { s, r, melhor } = terminou, pend = feitas - respondidas;
       fim.hidden = false;
       fim.innerHTML = `🎉 <b>Completo!</b> ${n} ${n === 1 ? 'par' : 'pares'} em <b>${jogadas}</b> ${jogadas === 1 ? 'jogada' : 'jogadas'} e ${mmss(s)}${melhor ? ' — <b>novo recorde</b> nesta rodada.' : `. Melhor: ${r.jogadas} ${r.jogadas === 1 ? 'jogada' : 'jogadas'}.`} (O mínimo possível é ${n}.)${temQ ? ` Questões: <b>${certas}</b> de ${respondidas} certas${pend > 0 ? ` · ${pend} para responder abaixo` : ''}.` : ''}`;
     }

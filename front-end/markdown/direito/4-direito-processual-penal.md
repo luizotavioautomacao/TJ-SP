@@ -1,5 +1,7 @@
 # Direito Processual Penal
 
+> **Marcas:** ⭐ já caiu (provas de 2017 a 2025; ×2 = duas questões) · **80/20** núcleo do plano de Pareto · 🔥 alta probabilidade.
+
 > Texto legal dos artigos do programa, extraído da publicação da Câmara dos Deputados em 08/12/2026. Em caso de dúvida, vale o texto oficial. [✏️ Exercícios](?s=exercicios/4-direito-processual-penal)
 
 ## Juiz, Ministério Público, acusado, defensor e auxiliares
@@ -12,7 +14,9 @@ Ao juiz incumbirá prover à regularidade do processo e manter a ordem no curso 
 
 <a id="cpp-art-252"></a>
 
-### Art. 252
+### Art. 252 ⟨⭐×2 80/20 🔥⟩
+
+> ⭐ Caiu: [2024 · Q31](?s=tjsp2024#q-Q31) · [2024 (reaplicação) · Q31](?s=tjsp2024r#q-Q31)
 
 O juiz **não poderá** exercer jurisdição no processo em que:
 
@@ -34,13 +38,17 @@ O juiz **não poderá** exercer jurisdição no processo em que:
 
 <a id="cpp-art-253"></a>
 
-### Art. 253
+### Art. 253 ⟨⭐×2⟩
+
+> ⭐ Caiu: [2017 · Q31](?s=tjsp2017#q-Q31) · [2023 · Q31](?s=tjsp2023#q-Q31)
 
 Nos juízos coletivos, **não poderão** servir no mesmo processo os juízes que forem entre si parentes, consangüíneos ou afins, em linha reta ou colateral até o 3º grau, inclusive.
 
 <a id="cpp-art-254"></a>
 
-### Art. 254
+### Art. 254 ⟨⭐×2 80/20 🔥⟩
+
+> ⭐ Caiu: [2024 (reaplicação) · Q33](?s=tjsp2024r#q-Q33) · [2025 · Q21](?s=tjsp2025#q-Q21)
 
 O juiz dar-se-á por suspeito, e, se não o fizer, poderá ser recusado por qualquer das partes:
 
@@ -70,7 +78,9 @@ O juiz dar-se-á por suspeito, e, se não o fizer, poderá ser recusado por qual
 
 <a id="cpp-art-255"></a>
 
-### Art. 255
+### Art. 255 ⟨⭐×2⟩
+
+> ⭐ Caiu: [2018 · Q31](?s=tjsp2018#q-Q31) · [2021 · Q31](?s=tjsp2021#q-Q31)
 
 O impedimento ou suspeição decorrente de parentesco por afinidade cessará pela dissolução do casamento que lhe tiver dado causa, **salvo** sobrevindo descendentes; mas, ainda que dissolvido o casamento sem descendentes, não funcionará como juiz o sogro, o padrasto, o cunhado, o genro ou enteado de quem for parte no processo.
 
@@ -102,7 +112,9 @@ Os órgãos do Ministério Público não funcionarão nos processos em que o jui
 
 <a id="cpp-art-261"></a>
 
-### Art. 261
+### Art. 261 ⟨⭐⟩
+
+> ⭐ Caiu: [2017 · Q32](?s=tjsp2017#q-Q32)
 
 Nenhum acusado, ainda que ausente ou foragido, será processado ou julgado sem defensor.
 
@@ -118,7 +130,9 @@ Ao acusado menor dar-se-á curador.
 
 <a id="cpp-art-263"></a>
 
-### Art. 263
+### Art. 263 ⟨⭐×2⟩
+
+> ⭐ Caiu: [2018 · Q32](?s=tjsp2018#q-Q32) · [2023 · Q32](?s=tjsp2023#q-Q32)
 
 Se o acusado não o tiver, ser-lhe-á nomeado defensor pelo juiz, **ressalvado** o seu direito de, a todo tempo, nomear outro de sua confiança, ou a si mesmo defender-se, caso tenha habilitação.
 
@@ -134,7 +148,9 @@ Parágrafo único. O acusado, que não for pobre, será obrigado a pagar os hono
 
 <a id="cpp-art-265"></a>
 
-### Art. 265
+### Art. 265 ⟨⭐⟩
+
+> ⭐ Caiu: [2024 (reaplicação) · Q32](?s=tjsp2024r#q-Q32)
 
 O defensor **não poderá** abandonar o processo sem justo motivo, previamente comunicado ao juiz, **sob pena de** responder por infração disciplinar perante o órgão correicional competente.
 
@@ -152,7 +168,9 @@ O defensor **não poderá** abandonar o processo sem justo motivo, previamente c
 
 <a id="cpp-art-266"></a>
 
-### Art. 266
+### Art. 266 ⟨⭐⟩
+
+> ⭐ Caiu: [2025 · Q22](?s=tjsp2025#q-Q22)
 
 A constituição de defensor independerá de instrumento de mandato, se o acusado o indicar por ocasião do interrogatório.
 
@@ -164,7 +182,9 @@ Nos termos do [art. 252](#cpp-art-252), não funcionarão como defensores os par
 
 <a id="cpp-art-274"></a>
 
-### Art. 274
+### Art. 274 ⟨⭐⟩
+
+> ⭐ Caiu: [2024 (reaplicação) · Q33](?s=tjsp2024r#q-Q33)
 
 As prescrições sobre suspeição dos juízes estendem-se aos serventuários e funcionários da justiça, no que lhes for aplicável.
 
@@ -212,7 +232,9 @@ O mandado de citação indicará:
 
 <a id="cpp-art-353"></a>
 
-### Art. 353
+### Art. 353 ⟨⭐⟩
+
+> ⭐ Caiu: [2017 · Q33](?s=tjsp2017#q-Q33)
 
 Quando o réu estiver fora do território da jurisdição do juiz processante, será citado mediante precatória.
 
@@ -274,7 +296,9 @@ São requisitos da citação por mandado:
 
 <a id="cpp-art-358"></a>
 
-### Art. 358
+### Art. 358 ⟨⭐×2⟩
+
+> ⭐ Caiu: [2024 · Q32](?s=tjsp2024#q-Q32) · [2025 · Q23](?s=tjsp2025#q-Q23)
 
 A citação do militar far-se-á por intermédio do chefe do respectivo serviço.
 
@@ -298,7 +322,9 @@ Se o réu não for encontrado, será citado por edital, com o prazo de **quinze 
 
 <a id="cpp-art-362"></a>
 
-### Art. 362
+### Art. 362 ⟨⭐×2⟩
+
+> ⭐ Caiu: [2018 · Q33](?s=tjsp2018#q-Q33) · [2024 (reaplicação) · Q34](?s=tjsp2024r#q-Q34)
 
 Verificando que o réu se oculta para não ser citado, o oficial de justiça certificará a ocorrência e procederá à citação com hora certa, na forma estabelecida nos arts. 227 a 229 da Lei nº 5.869, de 11 de janeiro de 1973 - Código de Processo Civil.
 
@@ -350,19 +376,25 @@ Parágrafo único. O edital será afixado à porta do edifício onde funcionar o
 
 <a id="cpp-art-366"></a>
 
-### Art. 366
+### Art. 366 ⟨⭐ 80/20 🔥⟩
+
+> ⭐ Caiu: [2024 (reaplicação) · Q34](?s=tjsp2024r#q-Q34)
 
 Se o acusado, citado por edital, não comparecer, nem constituir advogado, ficarão suspensos o processo e o curso do prazo prescricional, podendo o juiz determinar a produção antecipada das provas consideradas urgentes e, se for o caso, decretar prisão preventiva nos termos do disposto no art. 312.
 
 <a id="cpp-art-367"></a>
 
-### Art. 367
+### Art. 367 ⟨⭐×2⟩
+
+> ⭐ Caiu: [2023 · Q33](?s=tjsp2023#q-Q33) · [2024 (reaplicação) · Q35](?s=tjsp2024r#q-Q35)
 
 O processo seguirá sem a presença do acusado que, citado ou intimado pessoalmente para qualquer ato, deixar de comparecer sem motivo justificado, ou, no caso de mudança de residência, não comunicar o novo endereço ao juízo.
 
 <a id="cpp-art-368"></a>
 
-### Art. 368
+### Art. 368 ⟨⭐⟩
+
+> ⭐ Caiu: [2021 · Q32](?s=tjsp2021#q-Q32)
 
 Estando o acusado no estrangeiro, em lugar sabido, será citado mediante carta rogatória, suspendendo-se o curso do prazo de prescrição até o seu cumprimento.
 
@@ -410,7 +442,9 @@ Adiada, por qualquer motivo, a instrução criminal, o juiz marcará desde logo,
 
 <a id="cpp-art-394"></a>
 
-### Art. 394
+### Art. 394 ⟨⭐⟩
+
+> ⭐ Caiu: [2024 · Q33](?s=tjsp2024#q-Q33)
 
 O procedimento será comum ou especial.
 
@@ -462,7 +496,9 @@ Os processos que apurem a prática de crime hediondo ou violência contra a mulh
 
 <a id="cpp-art-395"></a>
 
-### Art. 395
+### Art. 395 ⟨⭐×2⟩
+
+> ⭐ Caiu: [2018 · Q34](?s=tjsp2018#q-Q34) · [2021 · Q33](?s=tjsp2021#q-Q33)
 
 A denúncia ou queixa será rejeitada quando:
 
@@ -480,7 +516,9 @@ A denúncia ou queixa será rejeitada quando:
 
 <a id="cpp-art-396"></a>
 
-### Art. 396
+### Art. 396 ⟨⭐⟩
+
+> ⭐ Caiu: [2025 · Q24](?s=tjsp2025#q-Q24)
 
 Nos procedimentos ordinário e sumário, oferecida a denúncia ou queixa, o juiz, se não a rejeitar liminarmente, recebê-la-á e ordenará a citação do acusado para responder à acusação, por escrito, no prazo de **10 (dez) dias**.
 
@@ -504,7 +542,9 @@ Na resposta, o acusado poderá argüir preliminares e alegar tudo o que interess
 
 <a id="cpp-art-397"></a>
 
-### Art. 397
+### Art. 397 ⟨⭐×3⟩
+
+> ⭐ Caiu: [2017 · Q34](?s=tjsp2017#q-Q34) · [2021 · Q33](?s=tjsp2021#q-Q33) · [2024 · Q33](?s=tjsp2024#q-Q33)
 
 Após o cumprimento do disposto no [art. 396-A](#cpp-art-396-a), e parágrafos, deste Código, o juiz deverá absolver sumariamente o acusado quando verificar:
 
@@ -592,7 +632,9 @@ Produzidas as provas, ao final da audiência, o Ministério Público, o querelan
 
 <a id="cpp-art-403"></a>
 
-### Art. 403
+### Art. 403 ⟨⭐⟩
+
+> ⭐ Caiu: [2021 · Q35](?s=tjsp2021#q-Q35)
 
 Não havendo requerimento de diligências, ou sendo indeferido, serão oferecidas alegações finais orais por 20 (vinte) minutos, respectivamente, pela acusação e pela defesa, prorrogáveis por mais 10 (dez), proferindo o juiz, a seguir, sentença.
 
@@ -636,7 +678,9 @@ Do ocorrido em audiência será lavrado termo em livro próprio, assinado pelo j
 
 <a id="cpp-art-406"></a>
 
-### Art. 406 · Da Acusação e da Instrução Preliminar
+### Art. 406 · Da Acusação e da Instrução Preliminar ⟨⭐⟩
+
+> ⭐ Caiu: [2021 · Q36](?s=tjsp2021#q-Q36)
 
 O juiz, ao receber a denúncia ou a queixa, ordenará a citação do acusado para responder a acusação, por escrito, no prazo de **10 (dez) dias**.
 
@@ -744,7 +788,9 @@ O juiz, fundamentadamente, pronunciará o acusado, se convencido da materialidad
 
 <a id="cpp-art-414"></a>
 
-### Art. 414
+### Art. 414 ⟨⭐⟩
+
+> ⭐ Caiu: [2023 · Q35](?s=tjsp2023#q-Q35)
 
 Não se convencendo da materialidade do fato ou da existência de indícios suficientes de autoria ou de participação, o juiz, fundamentadamente, impronunciará o acusado.
 
@@ -780,7 +826,7 @@ Parágrafo único. Não se aplica o disposto no inciso [4](#cpp-art-415-inc-4) d
 
 <a id="cpp-art-416"></a>
 
-### Art. 416
+### Art. 416 ⟨80/20 🔥⟩
 
 Contra a sentença de impronúncia ou de absolvição sumária caberá apelação.
 
@@ -826,7 +872,9 @@ Parágrafo único. Será intimado por edital o acusado solto que não for encont
 
 <a id="cpp-art-421"></a>
 
-### Art. 421
+### Art. 421 ⟨⭐⟩
+
+> ⭐ Caiu: [2024 (reaplicação) · Q36](?s=tjsp2024r#q-Q36)
 
 Preclusa a decisão de pronúncia, os autos serão encaminhados ao juiz presidente do Tribunal do Júri.
 
@@ -1146,7 +1194,9 @@ Aos suplentes, quando convocados, serão aplicáveis os dispositivos referentes 
 
 <a id="cpp-art-447"></a>
 
-### Art. 447 · Formação do Conselho de Sentença
+### Art. 447 · Formação do Conselho de Sentença ⟨⭐⟩
+
+> ⭐ Caiu: [2018 · Q35](?s=tjsp2018#q-Q35)
 
 O Tribunal do Júri é composto por 1 (um) juiz togado, seu presidente e por 25 (vinte e cinco) jurados que serão sorteados dentre os alistados, 7 (sete) dos quais constituirão o Conselho de Sentença em cada sessão de julgamento.
 
@@ -1220,7 +1270,9 @@ Os jurados excluídos por impedimento, suspeição ou incompatibilidade serão c
 
 <a id="cpp-art-452"></a>
 
-### Art. 452
+### Art. 452 ⟨⭐⟩
+
+> ⭐ Caiu: [2024 · Q34](?s=tjsp2024#q-Q34)
 
 O mesmo Conselho de Sentença poderá conhecer de mais de um processo, no mesmo dia, se as partes o aceitarem, hipótese em que seus integrantes deverão prestar novo compromisso.
 
@@ -1908,7 +1960,9 @@ São atribuições do juiz presidente do Tribunal do Júri, além de outras expr
 
 <a id="cpp-art-531"></a>
 
-### Art. 531
+### Art. 531 ⟨⭐⟩
+
+> ⭐ Caiu: [2024 (reaplicação) · Q35](?s=tjsp2024r#q-Q35)
 
 Na audiência de instrução e julgamento, a ser realizada no prazo máximo de **30 (trinta) dias**, proceder-se-á à tomada de declarações do ofendido, se possível, à inquirição das testemunhas arroladas pela acusação e pela defesa, nesta ordem, **ressalvado** o disposto no art. 222 deste Código, bem como aos esclarecimentos dos peritos, às acareações e ao reconhecimento de pessoas e coisas, interrogando-se, em seguida, o acusado e procedendo-se, finalmente, ao debate.
 
@@ -2050,7 +2104,9 @@ Parágrafo único. Se no curso da restauração aparecerem os autos originais, n
 
 <a id="cpp-art-548"></a>
 
-### Art. 548
+### Art. 548 ⟨⭐⟩
+
+> ⭐ Caiu: [2023 · Q36](?s=tjsp2023#q-Q36)
 
 Até à decisão que julgue restaurados os autos, a sentença condenatória em execução continuará a produzir efeito, desde que conste da respectiva guia arquivada na cadeia ou na penitenciária, onde o réu estiver cumprindo a pena, ou de registro que torne a sua existência inequívoca.
 
@@ -2128,7 +2184,9 @@ No caso de concurso de agentes (Código Penal, art. 25), a decisão do recurso i
 
 <a id="cpp-art-581"></a>
 
-### Art. 581
+### Art. 581 ⟨⭐ 80/20 🔥⟩
+
+> ⭐ Caiu: [2024 · Q35](?s=tjsp2024#q-Q35)
 
 Caberá recurso, no sentido estrito, da decisão, despacho ou sentença:
 
@@ -2354,7 +2412,9 @@ As apelações poderão ser interpostas quer em relação a todo o julgado, quer
 
 <a id="cpp-art-600"></a>
 
-### Art. 600
+### Art. 600 ⟨⭐⟩
+
+> ⭐ Caiu: [2018 · Q36](?s=tjsp2018#q-Q36)
 
 Assinado o termo de apelação, o apelante e, depois dele, o apelado terão o prazo de **oito dias** cada um para oferecer razões, **salvo** nos processos de contravenção, em que o prazo será de **três dias**.
 
@@ -2490,13 +2550,17 @@ O tribunal decidirá por maioria de votos.
 
 <a id="cpp-art-616"></a>
 
-### Art. 616
+### Art. 616 ⟨⭐⟩
+
+> ⭐ Caiu: [2017 · Q35](?s=tjsp2017#q-Q35)
 
 No julgamento das apelações poderá o tribunal, câmara ou turma proceder a novo interrogatório do acusado, reinquirir testemunhas ou determinar outras diligências.
 
 <a id="cpp-art-617"></a>
 
-### Art. 617
+### Art. 617 ⟨⭐⟩
+
+> ⭐ Caiu: [2017 · Q35](?s=tjsp2017#q-Q35)
 
 O tribunal, câmara ou turma atenderá nas suas decisões ao disposto nos arts. 383, 386 e 387, no que for aplicável, não podendo, porém, ser agravada a pena, quando **somente** o réu houver apelado da sentença.
 
@@ -2528,7 +2592,9 @@ Os embargos de declaração serão deduzidos em requerimento de que constem os p
 
 <a id="cpp-art-621"></a>
 
-### Art. 621
+### Art. 621 ⟨⭐×2⟩
+
+> ⭐ Caiu: [2017 · Q36](?s=tjsp2017#q-Q36) · [2021 · Q34](?s=tjsp2021#q-Q34)
 
 A revisão dos processos findos será admitida:
 
@@ -2546,7 +2612,9 @@ A revisão dos processos findos será admitida:
 
 <a id="cpp-art-622"></a>
 
-### Art. 622
+### Art. 622 ⟨⭐⟩
+
+> ⭐ Caiu: [2017 · Q36](?s=tjsp2017#q-Q36)
 
 A revisão poderá ser requerida em qualquer tempo, antes da extinção da pena ou após.
 
@@ -2642,7 +2710,9 @@ Os regimentos internos dos Tribunais de Apelação estabelecerão as normas comp
 
 <a id="cpp-art-630"></a>
 
-### Art. 630
+### Art. 630 ⟨⭐⟩
+
+> ⭐ Caiu: [2023 · Q37](?s=tjsp2023#q-Q37)
 
 O tribunal, se o interessado o requerer, poderá reconhecer o direito a uma justa indenização pelos prejuízos sofridos.
 
@@ -2834,7 +2904,9 @@ Parágrafo único. Neste caso, será remetida ao Ministério Público cópia das
 
 <a id="cpp-art-654"></a>
 
-### Art. 654
+### Art. 654 ⟨⭐⟩
+
+> ⭐ Caiu: [2024 · Q36](?s=tjsp2024#q-Q36)
 
 O habeas corpus poderá ser impetrado por qualquer pessoa, em seu favor ou de outrem, bem como pelo Ministério Público.
 
@@ -2986,7 +3058,9 @@ No processo e julgamento do habeas corpus de competência originária do Supremo
 
 <a id="je4-art-60"></a>
 
-### Art. 60
+### Art. 60 ⟨⭐×2⟩
+
+> ⭐ Caiu: [2018 · Q37](?s=tjsp2018#q-Q37) · [2021 · Q37](?s=tjsp2021#q-Q37)
 
 O Juizado Especial Criminal, provido por juízes togados ou togados e leigos, tem competência para a conciliação, o julgamento e a execução das infrações penais de menor potencial ofensivo, respeitadas as regras de conexão e continência.
 
@@ -3002,7 +3076,9 @@ Consideram-se infrações penais de menor potencial ofensivo, para os efeitos de
 
 <a id="je4-art-62"></a>
 
-### Art. 62
+### Art. 62 ⟨⭐⟩
+
+> ⭐ Caiu: [2017 · Q37](?s=tjsp2017#q-Q37)
 
 O processo perante o Juizado Especial orientar-se-á pelos critérios da oralidade, simplicidade, informalidade, economia processual e celeridade, objetivando, sempre que possível, a reparação dos danos sofridos pela vítima e a aplicação de pena não **privativa** de liberdade.
 
@@ -3038,7 +3114,9 @@ Os atos processuais serão válidos sempre que preencherem as finalidades para a
 
 <a id="je4-art-66"></a>
 
-### Art. 66
+### Art. 66 ⟨⭐⟩
+
+> ⭐ Caiu: [2023 · Q34](?s=tjsp2023#q-Q34)
 
 A citação será pessoal e far-se-á no próprio Juizado, sempre que possível, ou por mandado.
 
@@ -3102,7 +3180,9 @@ Parágrafo único. Os conciliadores são auxiliares da Justiça, recrutados, na 
 
 <a id="je4-art-74"></a>
 
-### Art. 74
+### Art. 74 ⟨⭐⟩
+
+> ⭐ Caiu: [2024 · Q37](?s=tjsp2024#q-Q37)
 
 A composição dos danos civis será reduzida a escrito e, homologada pelo Juiz mediante sentença irrecorrível, terá eficácia de título a ser executado no juízo civil competente.
 
@@ -3242,7 +3322,9 @@ Aberta a audiência, será dada a palavra ao defensor para responder à acusaç�
 
 <a id="je4-art-82"></a>
 
-### Art. 82
+### Art. 82 ⟨⭐⟩
+
+> ⭐ Caiu: [2025 · Q25](?s=tjsp2025#q-Q25)
 
 Da decisão de rejeição da denúncia ou queixa e da sentença caberá apelação, que poderá ser julgada por turma composta de três Juízes em exercício no primeiro grau de jurisdição, reunidos na sede do Juizado.
 
@@ -3286,13 +3368,15 @@ Cabem embargos de declaração quando, em sentença ou acórdão, houver obscuri
 
 <a id="je4-art-88"></a>
 
-### Art. 88 · Disposições finais
+### Art. 88 · Disposições finais ⟨80/20 🔥⟩
 
 Além das hipóteses do Código Penal e da legislação especial, dependerá de representação a ação penal relativa aos crimes de lesões corporais leves e lesões culposas.
 
 <a id="je4-art-89"></a>
 
-### Art. 89
+### Art. 89 ⟨⭐ 80/20 🔥⟩
+
+> ⭐ Caiu: [2024 (reaplicação) · Q37](?s=tjsp2024r#q-Q37)
 
 Nos crimes em que a pena mínima cominada for igual ou inferior a **um ano**, abrangidas ou não por esta Lei, o Ministério Público, ao oferecer a denúncia, poderá propor a suspensão do processo, por **dois a quatro anos**, desde que o acusado não esteja sendo processado ou não tenha sido condenado por outro crime, presentes os demais requisitos que autorizariam a suspensão condicional da pena (art. 77 do Código Penal).
 
