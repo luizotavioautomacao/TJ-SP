@@ -47,7 +47,10 @@
 .mem-carta.erro .mem-frente { border-color: #c0392b; }
 .mem-carta:focus-visible { outline: 2px solid var(--accent, #1f4e79); outline-offset: 2px; border-radius: 12px; }
 .mem-fim { margin-top: 16px; padding: 14px 16px; border-radius: 10px; background: var(--ok-soft, #e6f4ec); border: 1px solid var(--ok, #2e7d4f); }
-.mem-lista { margin-bottom: 14px; font-size: .9rem; }
+.mem-topo { display: flex; flex-wrap: wrap; gap: 8px 16px; align-items: flex-start; justify-content: space-between; margin-bottom: 14px; font-size: .9rem; }
+.mem-lista { flex: 1 1 180px; }
+.mem-gauge { display: inline-flex; gap: 8px; align-items: center; color: var(--muted, #777); }
+.mem-gauge meter { width: 110px; height: 14px; }
 .mem-questoes:not(:empty) { margin-bottom: 18px; }
 .mem .mem-placar, .mem .mem-fim { display: none; } /* ocultos a pedido; o recorde continua sendo guardado */
 @media (prefers-reduced-motion: reduce) { .mem-face { transition: none; } .mem-dado.gira, .mem-dado.esperando { animation: none; } }
@@ -109,7 +112,10 @@
     el.classList.add('mem');
     el.innerHTML = `
       <div class="mem-questoes" aria-live="polite"></div>
-      <details class="mem-lista"><summary>Ver todos os pares (${todos.length})</summary><ul>${todos.map(p => `<li><b>${esc(p.a)}</b> — ${esc(p.b)}</li>`).join('')}</ul></details>
+      <div class="mem-topo">
+        <details class="mem-lista"><summary>Ver todos os pares (${todos.length})</summary><ul>${todos.map(p => `<li><b>${esc(p.a)}</b> — ${esc(p.b)}</li>`).join('')}</ul></details>
+        ${temQ ? '<div class="mem-gauge"><meter min="0"></meter><span></span></div>' : ''}
+      </div>
       <div class="mem-barra">
         <span class="mem-dado" aria-hidden="true">🎲</span>
         <button type="button" data-acao="novo">Novo jogo</button>
@@ -118,6 +124,20 @@
       <div class="mem-grade" role="grid"></div>
       <div class="mem-fim" hidden></div>`;
     const grade = el.querySelector('.mem-grade'), placar = el.querySelector('.mem-placar'), fim = el.querySelector('.mem-fim'), blocoQ = el.querySelector('.mem-questoes'), dado = el.querySelector('.mem-dado'), botaoNovo = el.querySelector('[data-acao="novo"]');
+
+    const chaveResolvidas = chave + ':resolvidas';
+    // Medidor: questões já conferidas neste navegador (sem contar repetidas) sobre o total do jogo
+    const idQ = (par, q) => par + '|' + q.enunciado;
+    const todasQ = todos.flatMap(p => (questoes[p.a] || []).map(q => idQ(p.a, q)));
+    const resolvidas = () => new Set(guarda.get(chaveResolvidas) || []);
+    function medidor() {
+      const g = el.querySelector('.mem-gauge'); if (!g) return;
+      const feito = resolvidas(), k = todasQ.filter(i => feito.has(i)).length, m = g.querySelector('meter');
+      m.max = todasQ.length; m.value = k;
+      g.querySelector('span').textContent = `${k} de ${todasQ.length} questões resolvidas`;
+      m.setAttribute('aria-label', g.querySelector('span').textContent);
+    }
+    medidor();
 
     const tempo = () => inicio ? Math.round((Date.now() - inicio) / 1000) : 0;
     const mmss = s => `${Math.floor(s / 60)}:${String(s % 60).padStart(2, '0')}`;
@@ -197,6 +217,7 @@
       blocoQ.append(qEl);
       Questao.ativa(qEl, { letter: q.correta, why: inline(q.comentario), aoConferir: ok => {
         respondidas++; if (ok) certas++; pinta(); fimTexto();
+        guarda.set(chaveResolvidas, [...resolvidas().add(idQ(chave, q))]); medidor();
         if (fila.length) qEl.insertAdjacentHTML('beforeend', '<button type="button" class="btn primary mem-prox">Próxima questão ▼</button>');
         qEl.querySelector('.mem-prox')?.addEventListener('click', e => { e.target.remove(); pergunta(); });
       } });

@@ -520,9 +520,27 @@
    "questoes": 0
   },
   {
+   "arquivo": "memoria/cpc-resumo-de-prazos.md",
+   "pasta": "memoria",
+   "titulo": "Jogo da Memória — Prazos do Processo Civil",
+   "questoes": 0
+  },
+  {
+   "arquivo": "memoria/cpp-resumo-de-prazos.md",
+   "pasta": "memoria",
+   "titulo": "Jogo da Memória — Prazos do Processo Penal",
+   "questoes": 0
+  },
+  {
    "arquivo": "memoria/legislacao-interna-resumo-de-numeros.md",
    "pasta": "memoria",
    "titulo": "Jogo da Memória — Números da Legislação Interna",
+   "questoes": 0
+  },
+  {
+   "arquivo": "memoria/penal-resumo-de-fracoes.md",
+   "pasta": "memoria",
+   "titulo": "Jogo da Memória — Frações de aumento do Direito Penal",
    "questoes": 0
   },
   {
@@ -1250,7 +1268,37 @@
       "Normas do TJSP",
       "Números que caem muito"
      ],
+     "ordem": 6
+    },
+    "penal-resumo-de-fracoes.md": {
+     "titulo": "Frações do Penal",
+     "desc": "7 pares, 19 questões (uma por uso)",
+     "tags": [
+      "Jogo da Memória",
+      "Código Penal",
+      "Cai muito"
+     ],
      "ordem": 3
+    },
+    "cpp-resumo-de-prazos.md": {
+     "titulo": "Prazos do Processo Penal",
+     "desc": "14 pares, 25 questões (uma por uso)",
+     "tags": [
+      "Jogo da Memória",
+      "CPP e JECrim",
+      "Cai muito"
+     ],
+     "ordem": 4
+    },
+    "cpc-resumo-de-prazos.md": {
+     "titulo": "Prazos do Processo Civil",
+     "desc": "19 pares, 50 questões (uma por uso)",
+     "tags": [
+      "Jogo da Memória",
+      "CPC e Juizados",
+      "Cai muito"
+     ],
+     "ordem": 5
     }
    }
   },

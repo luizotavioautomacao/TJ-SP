@@ -30,7 +30,37 @@
     "Normas do TJSP",
     "Números que caem muito"
    ],
+   "ordem": 6
+  },
+  "penal-resumo-de-fracoes.md": {
+   "titulo": "Frações do Penal",
+   "desc": "7 pares, 19 questões (uma por uso)",
+   "tags": [
+    "Jogo da Memória",
+    "Código Penal",
+    "Cai muito"
+   ],
    "ordem": 3
+  },
+  "cpp-resumo-de-prazos.md": {
+   "titulo": "Prazos do Processo Penal",
+   "desc": "14 pares, 25 questões (uma por uso)",
+   "tags": [
+    "Jogo da Memória",
+    "CPP e JECrim",
+    "Cai muito"
+   ],
+   "ordem": 4
+  },
+  "cpc-resumo-de-prazos.md": {
+   "titulo": "Prazos do Processo Civil",
+   "desc": "19 pares, 50 questões (uma por uso)",
+   "tags": [
+    "Jogo da Memória",
+    "CPC e Juizados",
+    "Cai muito"
+   ],
+   "ordem": 5
   }
  }
 }
