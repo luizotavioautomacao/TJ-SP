@@ -241,37 +241,37 @@
    "arquivo": "exercicios/1-direito-constitucional.md",
    "pasta": "exercicios",
    "titulo": "Direito Constitucional — Exercícios",
-   "questoes": 10
+   "questoes": 55
   },
   {
    "arquivo": "exercicios/2-direito-administrativo.md",
    "pasta": "exercicios",
    "titulo": "Direito Administrativo — Exercícios",
-   "questoes": 10
+   "questoes": 132
   },
   {
    "arquivo": "exercicios/3-direito-penal.md",
    "pasta": "exercicios",
    "titulo": "Direito Penal — Exercícios",
-   "questoes": 10
+   "questoes": 85
   },
   {
    "arquivo": "exercicios/4-direito-processual-penal.md",
    "pasta": "exercicios",
    "titulo": "Direito Processual Penal — Exercícios",
-   "questoes": 10
+   "questoes": 109
   },
   {
    "arquivo": "exercicios/5-direito-processual-civil.md",
    "pasta": "exercicios",
    "titulo": "Direito Processual Civil — Exercícios",
-   "questoes": 10
+   "questoes": 100
   },
   {
    "arquivo": "exercicios/6-legislacao-interna.md",
    "pasta": "exercicios",
    "titulo": "Legislação Interna — Exercícios",
-   "questoes": 10
+   "questoes": 81
   },
   {
    "arquivo": "exercicios/7-direito-pessoas-com-deficiencia.md",
@@ -772,37 +772,37 @@
    "arquivos": {
     "1-direito-constitucional.md": {
      "titulo": "Direito Constitucional",
-     "desc": "10 questões inéditas",
+     "desc": "55 questões de revisão",
      "ordem": 1
     },
     "2-direito-administrativo.md": {
      "titulo": "Direito Administrativo",
-     "desc": "10 questões inéditas",
+     "desc": "132 questões de revisão",
      "ordem": 2
     },
     "3-direito-penal.md": {
      "titulo": "Direito Penal",
-     "desc": "10 questões inéditas",
+     "desc": "85 questões de revisão",
      "ordem": 3
     },
     "4-direito-processual-penal.md": {
      "titulo": "Direito Processual Penal",
-     "desc": "10 questões inéditas",
+     "desc": "109 questões de revisão",
      "ordem": 4
     },
     "5-direito-processual-civil.md": {
      "titulo": "Direito Processual Civil",
-     "desc": "10 questões inéditas",
+     "desc": "100 questões de revisão",
      "ordem": 5
     },
     "6-legislacao-interna.md": {
      "titulo": "Legislação Interna",
-     "desc": "10 questões inéditas",
+     "desc": "81 questões de revisão",
      "ordem": 6
     },
     "7-direito-pessoas-com-deficiencia.md": {
      "titulo": "Direito das Pessoas com Deficiência",
-     "desc": "10 questões inéditas",
+     "desc": "10 questões de revisão",
      "ordem": 7
     }
    }

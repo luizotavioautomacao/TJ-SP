@@ -1,110 +1,1082 @@
 # Direito Administrativo — Exercícios
 
-Questões inéditas, escritas para este projeto a partir da legislação, no estilo Vunesp. Não são cópias de provas nem de apostilas. Em caso de dúvida, vale a lei.
+Questões de revisão, escritas para este projeto a partir da legislação, no estilo Vunesp. Não são cópias de provas nem de apostilas. Em caso de dúvida, vale a lei.
 
 ---
 
 ## Questões
 
-### Estatuto: posse
+### Improbidade administrativa (Lei 8.429/1992)
 
-**DA-1.** Pela Lei 10.261/1968, o prazo para a posse é de
+**DA-1.** Servidor que, dolosamente, usa em obra particular máquinas do órgão pratica ato que
 
-- [ ] A) 15 dias, improrrogável.
-- [ ] B) 30 dias, improrrogável.
-- [ ] C) 60 dias, prorrogável por mais 60.
-- [ ] D) 30 dias da publicação do ato de provimento, prorrogável por mais 30 a requerimento.
-- [ ] E) 8 dias da convocação.
-
-### Estatuto: tempo de serviço
-
-**DA-2.** O tempo prestado anteriormente a um Município conta, no serviço estadual paulista,
-
-- [ ] A) apenas para aposentadoria e disponibilidade.
-- [ ] B) para todos os efeitos.
-- [ ] C) apenas para licença-prêmio.
-- [ ] D) para nenhum efeito.
-- [ ] E) apenas para promoção.
-
-### Estatuto: petição
-
-**DA-3.** Um cidadão protocola petição contra abuso de poder. A repartição
-
-- [ ] A) pode exigir o pagamento de taxa.
-- [ ] B) pode recusar a petição mal fundamentada.
-- [ ] C) não pode recusar o protocolo em nenhuma hipótese.
-- [ ] D) só a recebe se assinada por advogado.
-- [ ] E) só a recebe de servidor.
-
-### Improbidade: tipos
-
-**DA-4.** Servidor que, dolosamente, usa em obra particular máquinas do órgão pratica ato que
-
-- [ ] A) causa apenas lesão ao erário.
-- [ ] B) só atenta contra princípios.
+- [ ] A) não é improbidade.
+- [ ] B) importa enriquecimento ilícito.
 - [ ] C) é punível apenas se houver culpa grave.
-- [ ] D) não é improbidade.
-- [ ] E) importa enriquecimento ilícito.
+- [ ] D) só atenta contra princípios.
+- [ ] E) causa apenas lesão ao erário.
 
-### Improbidade: dolo
+**DA-2.** A conduta apenas culposa que causa perda patrimonial
 
-**DA-5.** A conduta apenas culposa que causa perda patrimonial
+- [ ] A) configura o ato do art. 11.
+- [ ] B) configura improbidade se o dano for elevado.
+- [ ] C) configura o ato do art. 9º.
+- [ ] D) não configura improbidade administrativa.
+- [ ] E) configura o ato do art. 10.
 
-- [ ] A) configura o ato do art. 10.
-- [ ] B) configura o ato do art. 11.
-- [ ] C) não configura improbidade administrativa.
-- [ ] D) configura o ato do art. 9º.
-- [ ] E) configura improbidade se o dano for elevado.
+**DA-3.** No ato que atenta contra os princípios (art. 11), a lei prevê
 
-### Improbidade: sanções
+- [ ] A) apenas advertência.
+- [ ] B) cassação dos direitos políticos.
+- [ ] C) suspensão dos direitos políticos por 12 anos.
+- [ ] D) perda da função e suspensão dos direitos políticos por 14 anos.
+- [ ] E) multa civil e proibição de contratar, sem perda da função.
 
-**DA-6.** No ato que atenta contra os princípios (art. 11), a lei prevê
-
-- [ ] A) multa civil e proibição de contratar, sem perda da função.
-- [ ] B) perda da função e suspensão dos direitos políticos por 14 anos.
-- [ ] C) cassação dos direitos políticos.
-- [ ] D) suspensão dos direitos políticos por 12 anos.
-- [ ] E) apenas advertência.
-
-### Improbidade: indisponibilidade
-
-**DA-7.** A indisponibilidade de bens na ação de improbidade
+**DA-4.** A indisponibilidade de bens na ação de improbidade
 
 - [ ] A) é automática com o recebimento da inicial.
-- [ ] B) garante também a multa civil.
-- [ ] C) alcança qualquer quantia em poupança.
+- [ ] B) alcança qualquer quantia em poupança.
+- [ ] C) não alcança, em regra, o bem de família.
 - [ ] D) dispensa a demonstração de perigo de dano.
-- [ ] E) não alcança, em regra, o bem de família.
+- [ ] E) garante também a multa civil.
 
-### Improbidade: afastamento
+**DA-5.** O agente pode ser afastado cautelarmente, sem prejuízo da remuneração, por
 
-**DA-8.** O agente pode ser afastado cautelarmente, sem prejuízo da remuneração, por
-
-- [ ] A) até 180 dias, improrrogáveis.
-- [ ] B) até 90 dias, prorrogáveis uma vez.
-- [ ] C) até o trânsito em julgado.
-- [ ] D) até 30 dias, sem remuneração.
+- [ ] A) até 30 dias, sem remuneração.
+- [ ] B) até o trânsito em julgado.
+- [ ] C) até 90 dias, prorrogáveis uma vez.
+- [ ] D) até 180 dias, improrrogáveis.
 - [ ] E) tempo indeterminado.
 
-### Improbidade: prescrição
+**DA-6.** A ação para aplicar as sanções da Lei 8.429 prescreve em
 
-**DA-9.** A ação para aplicar as sanções da Lei 8.429 prescreve em
+- [ ] A) 8 anos do ajuizamento.
+- [ ] B) 4 anos da descoberta.
+- [ ] C) 10 anos do fato.
+- [ ] D) 5 anos do fim do mandato.
+- [ ] E) 8 anos, contados do fato ou, nas infrações permanentes, do fim da permanência.
 
-- [ ] A) 5 anos do fim do mandato.
-- [ ] B) 10 anos do fato.
-- [ ] C) 4 anos da descoberta.
-- [ ] D) 8 anos, contados do fato ou, nas infrações permanentes, do fim da permanência.
-- [ ] E) 8 anos do ajuizamento.
+**DA-7.** Representar por improbidade contra quem se sabe inocente é
 
-### Improbidade: crime
+- [ ] A) contravenção penal.
+- [ ] B) mero ilícito civil.
+- [ ] C) crime punido com detenção e multa.
+- [ ] D) exercício regular de direito.
+- [ ] E) ato do art. 11, apenas.
 
-**DA-10.** Representar por improbidade contra quem se sabe inocente é
+**DA-8.** Para a Lei de Improbidade, dolo é
 
-- [ ] A) mero ilícito civil.
-- [ ] B) crime punido com detenção e multa.
-- [ ] C) exercício regular de direito.
-- [ ] D) ato do art. 11, apenas.
-- [ ] E) contravenção penal.
+- [ ] A) a vontade livre e consciente de alcançar o resultado ilícito.
+- [ ] B) a imprudência reiterada.
+- [ ] C) o simples exercício da função.
+- [ ] D) a culpa grave.
+- [ ] E) a mera voluntariedade do agente.
+
+**DA-9.** É agente público, para a lei,
+
+- [ ] A) somente o agente político.
+- [ ] B) quem exerce função pública, ainda que transitoriamente ou sem remuneração.
+- [ ] C) somente o concursado.
+- [ ] D) apenas quem recebe dos cofres públicos.
+- [ ] E) apenas o servidor estável.
+
+**DA-10.** Um empresário que não é agente público induz dolosamente a prática do ato. Ele
+
+- [ ] A) só responde penalmente.
+- [ ] B) responde pela Lei de Improbidade.
+- [ ] C) não pode ser réu na ação.
+- [ ] D) responde apenas se for sócio de estatal.
+- [ ] E) responde somente por culpa.
+
+**DA-11.** O sucessor de quem causou dano ao erário está sujeito
+
+- [ ] A) à multa civil integral.
+- [ ] B) à suspensão de direitos políticos.
+- [ ] C) a todas as sanções.
+- [ ] D) à reparação do dano até o limite da herança.
+- [ ] E) a nada, em qualquer caso.
+
+**DA-12.** Na fusão de empresas, a responsabilidade da sucessora, salvo simulação ou fraude, restringe-se
+
+- [ ] A) a todas as sanções da lei.
+- [ ] B) à multa civil em dobro.
+- [ ] C) à reparação do dano até o patrimônio transferido.
+- [ ] D) à proibição de contratar.
+- [ ] E) à perda de bens dos sócios.
+
+**DA-13.** Receber dinheiro de empresa para facilitar contrato é ato que
+
+- [ ] A) é mera infração disciplinar.
+- [ ] B) causa lesão ao erário sem enriquecimento.
+- [ ] C) apenas viola princípios.
+- [ ] D) não é improbidade sem dano.
+- [ ] E) importa enriquecimento ilícito.
+
+**DA-14.** Patrimônio desproporcional à renda do agente caracteriza ato do art. 9º, cabendo
+
+- [ ] A) à lei presumir o dano ao erário.
+- [ ] B) ao juiz presumir a licitude.
+- [ ] C) ao agente apenas confessar.
+- [ ] D) ao Tribunal de Contas declarar a improbidade.
+- [ ] E) ao agente demonstrar a origem lícita dos bens.
+
+**DA-15.** Para o ato de lesão ao erário, exige-se
+
+- [ ] A) enriquecimento do agente.
+- [ ] B) dano presumido.
+- [ ] C) perda patrimonial efetiva e comprovada.
+- [ ] D) culpa simples.
+- [ ] E) apenas violação formal.
+
+**DA-16.** Dispensar indevidamente licitação, causando perda patrimonial efetiva, é ato
+
+- [ ] A) que só viola princípios.
+- [ ] B) atípico.
+- [ ] C) que causa lesão ao erário.
+- [ ] D) punível apenas penalmente.
+- [ ] E) de enriquecimento ilícito obrigatoriamente.
+
+**DA-17.** O rol de condutas do art. 11, após a Lei 14.230/2021, é
+
+- [ ] A) aberto à analogia.
+- [ ] B) taxativo.
+- [ ] C) definido por regulamento.
+- [ ] D) restrito a agentes políticos.
+- [ ] E) exemplificativo.
+
+**DA-18.** Nomear parente até o terceiro grau para cargo em comissão, em regra, é ato que
+
+- [ ] A) só é vedado para parente de 1º grau.
+- [ ] B) causa necessariamente lesão ao erário.
+- [ ] C) atenta contra os princípios da Administração.
+- [ ] D) é permitido pela lei.
+- [ ] E) importa enriquecimento ilícito.
+
+**DA-19.** No ato do art. 9º, a suspensão dos direitos políticos pode chegar a
+
+- [ ] A) 4 anos.
+- [ ] B) 8 anos.
+- [ ] C) 14 anos.
+- [ ] D) 12 anos.
+- [ ] E) 20 anos.
+
+**DA-20.** No ato do art. 10, a proibição de contratar com o poder público é de até
+
+- [ ] A) 10 anos.
+- [ ] B) 4 anos.
+- [ ] C) 5 anos.
+- [ ] D) 14 anos.
+- [ ] E) 12 anos.
+
+**DA-21.** A multa civil no ato do art. 11 pode chegar a
+
+- [ ] A) o valor do acréscimo patrimonial.
+- [ ] B) 100 vezes a remuneração.
+- [ ] C) o dobro do dano.
+- [ ] D) 24 vezes a remuneração do agente.
+- [ ] E) 12 salários mínimos.
+
+**DA-22.** As sanções da Lei de Improbidade somente podem ser executadas
+
+- [ ] A) após a sentença de primeiro grau.
+- [ ] B) após o recebimento da inicial.
+- [ ] C) após o trânsito em julgado.
+- [ ] D) após decisão do Tribunal de Contas.
+- [ ] E) imediatamente.
+
+**DA-23.** O agente que se recusa a prestar a declaração de bens está sujeito à
+
+- [ ] A) advertência.
+- [ ] B) repreensão.
+- [ ] C) demissão.
+- [ ] D) suspensão por 30 dias.
+- [ ] E) multa de um salário mínimo.
+
+**DA-24.** A representação para apurar improbidade pode ser feita por
+
+- [ ] A) apenas servidor.
+- [ ] B) qualquer pessoa.
+- [ ] C) apenas advogado.
+- [ ] D) somente cidadão eleitor.
+- [ ] E) somente o Ministério Público.
+
+**DA-25.** A indisponibilidade não pode recair sobre quantia em conta de até
+
+- [ ] A) 10 salários mínimos.
+- [ ] B) 100 salários mínimos.
+- [ ] C) 40 salários mínimos.
+- [ ] D) 60 salários mínimos.
+- [ ] E) 20 salários mínimos.
+
+**DA-26.** A contestação na ação de improbidade deve ser apresentada em
+
+- [ ] A) 10 dias.
+- [ ] B) 15 dias.
+- [ ] C) 5 dias.
+- [ ] D) 30 dias.
+- [ ] E) 20 dias.
+
+**DA-27.** Na ação de improbidade, a revelia
+
+- [ ] A) não gera presunção de veracidade dos fatos.
+- [ ] B) autoriza julgamento imediato de procedência.
+- [ ] C) extingue o processo.
+- [ ] D) gera confissão ficta.
+- [ ] E) inverte o ônus da prova.
+
+**DA-28.** O acordo de não persecução civil exige, no mínimo,
+
+- [ ] A) a confissão pública.
+- [ ] B) a prisão domiciliar.
+- [ ] C) o integral ressarcimento do dano e a reversão da vantagem indevida.
+- [ ] D) a renúncia ao cargo.
+- [ ] E) o pagamento em dobro.
+
+**DA-29.** Comprovada a incapacidade financeira, o débito pode ser parcelado em até
+
+- [ ] A) 24 parcelas.
+- [ ] B) 12 parcelas.
+- [ ] C) 36 parcelas.
+- [ ] D) 60 parcelas.
+- [ ] E) 48 parcelas mensais.
+
+**DA-30.** A absolvição criminal que impede a ação de improbidade é a que conclui
+
+- [ ] A) pela inexistência da conduta ou negativa de autoria.
+- [ ] B) pela falta de provas.
+- [ ] C) por qualquer fundamento.
+- [ ] D) pela insignificância da pena.
+- [ ] E) pela prescrição.
+
+**DA-31.** A instauração de inquérito civil suspende a prescrição por, no máximo,
+
+- [ ] A) 365 dias.
+- [ ] B) 30 dias.
+- [ ] C) 180 dias.
+- [ ] D) 1 ano e meio.
+- [ ] E) 90 dias.
+
+**DA-32.** O inquérito civil por improbidade deve ser concluído em
+
+- [ ] A) 2 anos.
+- [ ] B) 365 dias, prorrogável uma vez.
+- [ ] C) 180 dias, improrrogável.
+- [ ] D) 60 dias, prorrogável.
+- [ ] E) 90 dias, prorrogável duas vezes.
+
+**DA-33.** Interrompida a prescrição na ação de improbidade, o prazo recomeça
+
+- [ ] A) pela metade.
+- [ ] B) suspenso até o trânsito.
+- [ ] C) por um terço.
+- [ ] D) por dois terços.
+- [ ] E) por inteiro.
+
+**DA-34.** O ressarcimento ao erário, na Lei de Improbidade, diferencia o ato do art. 10 por exigir
+
+- [ ] A) condenação penal.
+- [ ] B) culpa grave.
+- [ ] C) dano efetivo, e não presumido.
+- [ ] D) enriquecimento do agente.
+- [ ] E) prévia rejeição de contas.
+
+**DA-35.** A aprovação das contas pelo Tribunal de Contas
+
+- [ ] A) não impede a aplicação das sanções de improbidade.
+- [ ] B) impede o ressarcimento.
+- [ ] C) equivale a absolvição.
+- [ ] D) extingue a ação.
+- [ ] E) suspende a prescrição indefinidamente.
+
+**DA-36.** Perda da função e suspensão dos direitos políticos efetivam-se
+
+- [ ] A) por ato administrativo.
+- [ ] B) com o recebimento da inicial.
+- [ ] C) com a indisponibilidade.
+- [ ] D) com a sentença de primeiro grau.
+- [ ] E) somente com o trânsito em julgado da sentença condenatória.
+
+**DA-37.** Somadas por unificação, a suspensão dos direitos políticos e a proibição de contratar não podem ultrapassar
+
+- [ ] A) 14 anos.
+- [ ] B) 12 anos.
+- [ ] C) 8 anos.
+- [ ] D) 30 anos.
+- [ ] E) 20 anos.
+
+### Estatuto: conceitos e provimento
+
+**DA-38.** Para o Estatuto, funcionário público é a pessoa
+
+- [ ] A) legalmente investida em cargo público.
+- [ ] B) aprovada em concurso, ainda sem posse.
+- [ ] C) ocupante de mandato.
+- [ ] D) contratada pela CLT.
+- [ ] E) que presta qualquer serviço ao Estado.
+
+**DA-39.** O conjunto de classes da mesma natureza, escalonadas, é a
+
+- [ ] A) carreira.
+- [ ] B) quadro.
+- [ ] C) função.
+- [ ] D) classe.
+- [ ] E) cargo.
+
+**DA-40.** É forma de provimento prevista no Estatuto
+
+- [ ] A) a reversão.
+- [ ] B) a remoção.
+- [ ] C) a substituição eventual.
+- [ ] D) a readaptação.
+- [ ] E) a exoneração.
+
+**DA-41.** A nota máxima atribuída aos títulos em concurso é de
+
+- [ ] A) 60 pontos.
+- [ ] B) 30 pontos.
+- [ ] C) 100 pontos.
+- [ ] D) 50 pontos.
+- [ ] E) 10 pontos.
+
+**DA-42.** A reintegração decorre de
+
+- [ ] A) liminar em mandado de segurança.
+- [ ] B) pedido do ex-servidor, sem ressarcimento.
+- [ ] C) ato discricionário do chefe.
+- [ ] D) disponibilidade encerrada.
+- [ ] E) decisão judicial transitada em julgado, com ressarcimento.
+
+**DA-43.** O decreto de reintegração deve ser expedido em até
+
+- [ ] A) 90 dias.
+- [ ] B) 30 dias do trânsito em julgado.
+- [ ] C) 8 dias.
+- [ ] D) 60 dias.
+- [ ] E) 15 dias.
+
+**DA-44.** O retorno do aposentado ao serviço público chama-se
+
+- [ ] A) reintegração.
+- [ ] B) reversão.
+- [ ] C) readmissão.
+- [ ] D) acesso.
+- [ ] E) aproveitamento.
+
+**DA-45.** O reingresso do funcionário em disponibilidade é o
+
+- [ ] A) readmissão.
+- [ ] B) remoção.
+- [ ] C) reversão.
+- [ ] D) acesso.
+- [ ] E) aproveitamento.
+
+**DA-46.** O ex-funcionário exonerado que volta sem ressarcimento é
+
+- [ ] A) readmitido.
+- [ ] B) revertido.
+- [ ] C) reintegrado.
+- [ ] D) aproveitado.
+- [ ] E) readaptado.
+
+**DA-47.** O interstício para o acesso é de
+
+- [ ] A) 4 anos.
+- [ ] B) 1 ano.
+- [ ] C) 5 anos.
+- [ ] D) 3 anos de efetivo exercício.
+- [ ] E) 2 anos.
+
+**DA-48.** A readaptação depende de
+
+- [ ] A) lei específica para cada caso.
+- [ ] B) decisão judicial.
+- [ ] C) inspeção médica.
+- [ ] D) concurso público.
+- [ ] E) permuta.
+
+**DA-49.** A readaptação
+
+- [ ] A) suspende o vencimento.
+- [ ] B) reduz o vencimento proporcionalmente.
+- [ ] C) aumenta o vencimento em um terço.
+- [ ] D) dá direito a indenização.
+- [ ] E) não aumenta nem reduz o vencimento.
+
+**DA-50.** A mudança do funcionário de uma repartição para outra da mesma Secretaria é a
+
+- [ ] A) remoção.
+- [ ] B) substituição.
+- [ ] C) transferência.
+- [ ] D) reversão.
+- [ ] E) readaptação.
+
+**DA-51.** A remoção de ofício para fora da localidade de residência é vedada no período de
+
+- [ ] A) 3 meses antes até 6 meses depois.
+- [ ] B) 6 meses antes até 3 meses depois das eleições.
+- [ ] C) 6 meses antes e 6 meses depois.
+- [ ] D) 30 dias antes e depois.
+- [ ] E) 1 ano antes das eleições.
+
+**DA-52.** O Estatuto aplica-se aos funcionários
+
+- [ ] A) dos três Poderes do Estado e do Tribunal de Contas, ressalvada legislação especial.
+- [ ] B) dos Municípios paulistas.
+- [ ] C) apenas do Poder Executivo.
+- [ ] D) da União lotados em São Paulo.
+- [ ] E) das empresas estatais regidas pela CLT.
+
+**DA-53.** É vedado atribuir ao funcionário serviços diversos dos de seu cargo, **exceto**
+
+- [ ] A) qualquer tarefa pedida pelo superior.
+- [ ] B) tarefas de outro Poder.
+- [ ] C) serviços de interesse particular.
+- [ ] D) funções de chefia e direção e comissões legais.
+- [ ] E) atribuições de classe superior sem limite.
+
+**DA-54.** A nomeação para cargo efetivo obedece
+
+- [ ] A) à ordem de classificação no concurso.
+- [ ] B) ao sorteio.
+- [ ] C) à idade dos candidatos.
+- [ ] D) à ordem de inscrição.
+- [ ] E) à escolha livre da autoridade.
+
+**DA-55.** A substituição no impedimento temporário alcança o ocupante de cargo de
+
+- [ ] A) cargo vitalício apenas.
+- [ ] B) estágio.
+- [ ] C) cargo isolado inicial.
+- [ ] D) qualquer cargo.
+- [ ] E) chefia ou direção.
+
+### Estatuto: posse, exercício e vacância
+
+**DA-56.** Pela Lei 10.261/1968, o prazo para a posse é de
+
+- [ ] A) 30 dias da publicação do ato de provimento, prorrogável por mais 30 a requerimento.
+- [ ] B) 30 dias, improrrogável.
+- [ ] C) 15 dias, improrrogável.
+- [ ] D) 8 dias da convocação.
+- [ ] E) 60 dias, prorrogável por mais 60.
+
+**DA-57.** O tempo prestado anteriormente a um Município conta, no serviço estadual paulista,
+
+- [ ] A) para nenhum efeito.
+- [ ] B) apenas para promoção.
+- [ ] C) apenas para aposentadoria e disponibilidade.
+- [ ] D) para todos os efeitos.
+- [ ] E) apenas para licença-prêmio.
+
+**DA-58.** Posse é o ato
+
+- [ ] A) que publica a nomeação.
+- [ ] B) que encerra o estágio probatório.
+- [ ] C) pelo qual o funcionário assume as atribuições.
+- [ ] D) que investe o cidadão em cargo público.
+- [ ] E) que remove o servidor.
+
+**DA-59.** É requisito para a posse ter
+
+- [ ] A) curso superior em qualquer cargo.
+- [ ] B) 18 anos completos.
+- [ ] C) 21 anos.
+- [ ] D) 16 anos.
+- [ ] E) residência no município.
+
+**DA-60.** O prazo para entrar em exercício, contado da posse, é de
+
+- [ ] A) 15 dias, prorrogável por 15.
+- [ ] B) 30 dias, improrrogável.
+- [ ] C) 8 dias.
+- [ ] D) 30 dias, prorrogável por 30.
+- [ ] E) 60 dias.
+
+**DA-61.** Em mudança de sede, o período de trânsito é de até
+
+- [ ] A) 15 dias.
+- [ ] B) 2 dias.
+- [ ] C) 30 dias.
+- [ ] D) 10 dias.
+- [ ] E) 8 dias.
+
+**DA-62.** O servidor preso preventivamente fica afastado
+
+- [ ] A) sem prejuízo da remuneração.
+- [ ] B) em disponibilidade remunerada.
+- [ ] C) apenas após a condenação.
+- [ ] D) com prejuízo da remuneração até o trânsito em julgado.
+- [ ] E) por 90 dias com metade do salário.
+
+**DA-63.** O afastamento por casamento considerado de efetivo exercício é de até
+
+- [ ] A) 15 dias.
+- [ ] B) 5 dias.
+- [ ] C) 8 dias.
+- [ ] D) 2 dias.
+- [ ] E) 3 dias.
+
+**DA-64.** Pelo falecimento de um sogro, o luto é de até
+
+- [ ] A) 2 dias.
+- [ ] B) 10 dias.
+- [ ] C) 1 dia.
+- [ ] D) 5 dias.
+- [ ] E) 8 dias.
+
+**DA-65.** Tempo de serviço gratuito
+
+- [ ] A) conta para aposentadoria.
+- [ ] B) conta para licença-prêmio.
+- [ ] C) conta em dobro.
+- [ ] D) conta pela metade.
+- [ ] E) não conta para nenhum efeito.
+
+**DA-66.** É forma de vacância do cargo
+
+- [ ] A) o aproveitamento.
+- [ ] B) o falecimento.
+- [ ] C) a remoção.
+- [ ] D) a licença.
+- [ ] E) a reintegração.
+
+**DA-67.** Quem toma posse e não entra em exercício no prazo é
+
+- [ ] A) suspenso.
+- [ ] B) posto em disponibilidade.
+- [ ] C) demitido.
+- [ ] D) repreendido.
+- [ ] E) exonerado.
+
+**DA-68.** A posse por procuração é admitida quando o funcionário estiver
+
+- [ ] A) ausente do Estado.
+- [ ] B) em qualquer situação.
+- [ ] C) em férias na própria cidade.
+- [ ] D) ocupado com outro emprego.
+- [ ] E) aguardando concurso.
+
+**DA-69.** Se a posse não ocorrer no prazo, o ato de provimento
+
+- [ ] A) gera multa.
+- [ ] B) converte-se em readmissão.
+- [ ] C) fica sem efeito.
+- [ ] D) gera demissão.
+- [ ] E) é prorrogado automaticamente.
+
+**DA-70.** O prazo da posse pode ficar suspenso para perícia médica por até
+
+- [ ] A) 30 dias.
+- [ ] B) 180 dias.
+- [ ] C) 90 dias.
+- [ ] D) 120 dias.
+- [ ] E) 60 dias.
+
+**DA-71.** Servidor estadual eleito deputado fica afastado
+
+- [ ] A) sem contagem de qualquer tempo.
+- [ ] B) com prejuízo do vencimento.
+- [ ] C) exonerado.
+- [ ] D) com vencimento integral.
+- [ ] E) podendo acumular os dois.
+
+### Estatuto: acumulação e petição
+
+**DA-72.** Um cidadão protocola petição contra abuso de poder. A repartição
+
+- [ ] A) só a recebe se assinada por advogado.
+- [ ] B) só a recebe de servidor.
+- [ ] C) pode recusar a petição mal fundamentada.
+- [ ] D) não pode recusar o protocolo em nenhuma hipótese.
+- [ ] E) pode exigir o pagamento de taxa.
+
+**DA-73.** O prazo geral para o servidor recorrer na via administrativa, salvo previsão específica, é de
+
+- [ ] A) 15 dias.
+- [ ] B) 8 dias.
+- [ ] C) 10 dias.
+- [ ] D) 30 dias.
+- [ ] E) 120 dias.
+
+**DA-74.** O funcionário efetivo nomeado para cargo em comissão
+
+- [ ] A) fica em disponibilidade.
+- [ ] B) acumula os dois vencimentos.
+- [ ] C) é exonerado do efetivo.
+- [ ] D) recebe sempre o do efetivo.
+- [ ] E) perde o vencimento do efetivo, salvo se optar por ele.
+
+### Estatuto: deveres e proibições
+
+**DA-75.** Diante de ordem superior manifestamente ilegal, o funcionário deve
+
+- [ ] A) abandonar o serviço.
+- [ ] B) representar.
+- [ ] C) cumpri-la e silenciar.
+- [ ] D) cumpri-la sem ressalvas.
+- [ ] E) denunciar à imprensa.
+
+**DA-76.** É dever do funcionário
+
+- [ ] A) referir-se depreciativamente a autoridades.
+- [ ] B) empregar parentes.
+- [ ] C) retirar documentos para estudo sem permissão.
+- [ ] D) receber presentes de partes.
+- [ ] E) guardar sigilo sobre assuntos da repartição.
+
+**DA-77.** É permitido ao funcionário
+
+- [ ] A) retirar documento sem prévia permissão.
+- [ ] B) criticar atos da Administração em trabalho assinado.
+- [ ] C) tratar de interesses particulares na repartição.
+- [ ] D) faltar sem causa.
+- [ ] E) entreter-se com atividades estranhas ao serviço.
+
+**DA-78.** O funcionário pode
+
+- [ ] A) contratar com o Governo para obter lucro.
+- [ ] B) integrar cooperativa ou associação de classe.
+- [ ] C) gerir empresa fornecedora do Estado.
+- [ ] D) trabalhar em empresa ligada à fiscalização de sua repartição.
+- [ ] E) requerer privilégio de terceiro.
+
+**DA-79.** Trabalhar sob as ordens imediatas de parente é vedado até o
+
+- [ ] A) terceiro grau, sem exceção.
+- [ ] B) quarto grau.
+- [ ] C) segundo grau, salvo função de confiança, no limite de dois auxiliares.
+- [ ] D) primeiro grau, apenas.
+- [ ] E) segundo grau, sem exceção alguma.
+
+**DA-80.** A responsabilidade do funcionário por prejuízo à Fazenda depende de
+
+- [ ] A) confissão.
+- [ ] B) dolo ou culpa devidamente apurados.
+- [ ] C) apenas dolo.
+- [ ] D) condenação criminal prévia.
+- [ ] E) qualquer dano, sem apuração.
+
+**DA-81.** Nos casos de alcance ou desfalque, a reposição é feita
+
+- [ ] A) ao fim do vínculo.
+- [ ] B) de uma só vez.
+- [ ] C) com desconto de um décimo.
+- [ ] D) em até 10 parcelas.
+- [ ] E) em 48 parcelas.
+
+**DA-82.** Fora dos casos de reposição imediata, o desconto em folha para indenizar a Fazenda não excede
+
+- [ ] A) a terça parte.
+- [ ] B) a quinta parte.
+- [ ] C) a décima parte do vencimento.
+- [ ] D) a metade.
+- [ ] E) a vigésima parte.
+
+**DA-83.** As responsabilidades civil, penal e administrativa são
+
+- [ ] A) sucessivas, começando pela penal.
+- [ ] B) sempre julgadas juntas.
+- [ ] C) subsidiárias.
+- [ ] D) excludentes entre si.
+- [ ] E) independentes.
+
+**DA-84.** Demitido, o servidor é absolvido no crime por negativa de autoria. Ele deve ser
+
+- [ ] A) reintegrado.
+- [ ] B) aposentado.
+- [ ] C) mantido fora, pela independência das instâncias.
+- [ ] D) readmitido sem ressarcimento.
+- [ ] E) aproveitado.
+
+**DA-85.** Entregar a pessoa estranha à repartição um encargo próprio, salvo previsão legal,
+
+- [ ] A) gera apenas desconto de férias.
+- [ ] B) gera responsabilidade do funcionário.
+- [ ] C) é permitida em caso de urgência pessoal.
+- [ ] D) é elogiável.
+- [ ] E) não tem consequência.
+
+**DA-86.** O processo administrativo disciplinar pode ficar sobrestado aguardando a decisão criminal
+
+- [ ] A) somente para repreensão.
+- [ ] B) nunca, em nenhuma hipótese.
+- [ ] C) como exceção, pois as esferas são independentes.
+- [ ] D) até a aposentadoria do acusado.
+- [ ] E) obrigatoriamente em todo caso.
+
+**DA-87.** O erro de cálculo contra a Fazenda, sem má-fé, sujeita o funcionário a
+
+- [ ] A) cassação de aposentadoria.
+- [ ] B) repreensão e, na reincidência, suspensão.
+- [ ] C) demissão imediata.
+- [ ] D) nenhuma pena em qualquer caso.
+- [ ] E) demissão a bem do serviço público.
+
+### Estatuto: penalidades e prescrição
+
+**DA-88.** **Não** é pena disciplinar do Estatuto a
+
+- [ ] A) advertência.
+- [ ] B) cassação de aposentadoria.
+- [ ] C) repreensão.
+- [ ] D) multa.
+- [ ] E) suspensão.
+
+**DA-89.** A repreensão é aplicada
+
+- [ ] A) apenas em reincidência.
+- [ ] B) verbalmente, em qualquer falta.
+- [ ] C) por escrito, em caso de indisciplina ou falta de cumprimento de deveres.
+- [ ] D) somente pelo Governador.
+- [ ] E) para crimes funcionais.
+
+**DA-90.** A suspensão não pode exceder
+
+- [ ] A) 90 dias.
+- [ ] B) 180 dias.
+- [ ] C) 120 dias.
+- [ ] D) 30 dias.
+- [ ] E) 60 dias.
+
+**DA-91.** Convertida a suspensão em multa, o servidor
+
+- [ ] A) continua em exercício e a multa é de 50% por dia de vencimento.
+- [ ] B) paga o triplo do vencimento diário.
+- [ ] C) é exonerado.
+- [ ] D) perde as férias.
+- [ ] E) fica afastado sem receber.
+
+**DA-92.** A inassiduidade que leva à demissão pode decorrer de ausência por mais de
+
+- [ ] A) 10 dias consecutivos.
+- [ ] B) 30 dias consecutivos.
+- [ ] C) 8 dias consecutivos.
+- [ ] D) 15 dias consecutivos.
+- [ ] E) 20 dias consecutivos.
+
+**DA-93.** Considera-se também inassiduidade a ausência por mais de
+
+- [ ] A) 30 dias úteis em dois anos.
+- [ ] B) 20 dias úteis intercalados em um ano.
+- [ ] C) 45 dias em um ano.
+- [ ] D) 10 dias úteis em um ano.
+- [ ] E) 15 dias intercalados em um ano.
+
+**DA-94.** A ineficiência no serviço autoriza demissão
+
+- [ ] A) após repreensão verbal.
+- [ ] B) em nenhuma hipótese.
+- [ ] C) na primeira ocorrência.
+- [ ] D) quando impossível a readaptação.
+- [ ] E) somente com condenação criminal.
+
+**DA-95.** Revelar segredo dolosamente e com prejuízo ao Estado enseja
+
+- [ ] A) suspensão de 30 dias.
+- [ ] B) repreensão.
+- [ ] C) demissão a bem do serviço público.
+- [ ] D) multa.
+- [ ] E) apenas processo penal.
+
+**DA-96.** O ato de demissão deve mencionar
+
+- [ ] A) sempre a disposição legal em que se fundamenta.
+- [ ] B) nada, por ser discricionário.
+- [ ] C) o parecer do Tribunal de Contas.
+- [ ] D) apenas o nome do servidor.
+- [ ] E) a sentença penal.
+
+**DA-97.** Aposentado que praticou, em atividade, falta punível com demissão está sujeito a
+
+- [ ] A) suspensão de proventos por 90 dias.
+- [ ] B) nenhuma pena.
+- [ ] C) reversão obrigatória.
+- [ ] D) cassação da aposentadoria.
+- [ ] E) multa apenas.
+
+**DA-98.** A suspensão prescreve em
+
+- [ ] A) 3 anos.
+- [ ] B) 1 ano.
+- [ ] C) 2 anos.
+- [ ] D) 5 anos.
+- [ ] E) 8 anos.
+
+**DA-99.** A demissão prescreve em
+
+- [ ] A) 8 anos.
+- [ ] B) 5 anos.
+- [ ] C) 2 anos.
+- [ ] D) 4 anos.
+- [ ] E) 10 anos.
+
+**DA-100.** Servidor que, sem justa causa, não atende exigência com prazo certo terá
+
+- [ ] A) o pagamento suspenso até cumpri-la.
+- [ ] B) pena de demissão.
+- [ ] C) o cargo declarado vago.
+- [ ] D) repreensão automática.
+- [ ] E) multa de 40 salários.
+
+### Estatuto: apuração, sindicância e processo
+
+**DA-101.** Quando a infração não está suficientemente caracterizada ou a autoria é indefinida, instaura-se
+
+- [ ] A) revisão.
+- [ ] B) processo administrativo.
+- [ ] C) inquérito judicial.
+- [ ] D) apuração preliminar.
+- [ ] E) sindicância punitiva.
+
+**DA-102.** A apuração preliminar deve ser concluída em
+
+- [ ] A) 180 dias.
+- [ ] B) 90 dias.
+- [ ] C) 15 dias.
+- [ ] D) 60 dias.
+- [ ] E) 30 dias.
+
+**DA-103.** O afastamento preventivo do servidor pode ser de até
+
+- [ ] A) 30 dias, prorrogáveis duas vezes.
+- [ ] B) 60 dias improrrogáveis.
+- [ ] C) 90 dias, sem vencimentos.
+- [ ] D) 180 dias, prorrogáveis uma vez, sem prejuízo dos vencimentos.
+- [ ] E) 1 ano, com metade dos vencimentos.
+
+**DA-104.** A sindicância é cabível para falta punível com
+
+- [ ] A) demissão a bem do serviço público.
+- [ ] B) demissão.
+- [ ] C) qualquer pena.
+- [ ] D) repreensão, suspensão ou multa.
+- [ ] E) cassação de aposentadoria.
+
+**DA-105.** O processo administrativo é obrigatório quando a falta puder gerar
+
+- [ ] A) multa.
+- [ ] B) repreensão.
+- [ ] C) suspensão de 30 dias.
+- [ ] D) advertência.
+- [ ] E) demissão ou cassação de aposentadoria.
+
+**DA-106.** Na sindicância, cada parte pode arrolar até
+
+- [ ] A) 5 testemunhas.
+- [ ] B) 8 testemunhas.
+- [ ] C) 2 testemunhas.
+- [ ] D) 3 testemunhas.
+- [ ] E) 10 testemunhas.
+
+**DA-107.** A portaria do processo administrativo deve ser expedida em
+
+- [ ] A) 5 dias.
+- [ ] B) 8 dias improrrogáveis.
+- [ ] C) 30 dias.
+- [ ] D) 10 dias.
+- [ ] E) 15 dias prorrogáveis.
+
+**DA-108.** O processo administrativo deve ser concluído em
+
+- [ ] A) 180 dias do fato.
+- [ ] B) 90 dias contados da citação.
+- [ ] C) 30 dias da citação.
+- [ ] D) 120 dias da denúncia.
+- [ ] E) 60 dias da portaria.
+
+**DA-109.** Não pode presidir a apuração quem for parente do acusado até o
+
+- [ ] A) sexto grau.
+- [ ] B) segundo grau.
+- [ ] C) quarto grau.
+- [ ] D) terceiro grau.
+- [ ] E) primeiro grau.
+
+**DA-110.** A citação pessoal do acusado deve ocorrer, antes do interrogatório, com antecedência mínima de
+
+- [ ] A) 10 dias.
+- [ ] B) 24 horas.
+- [ ] C) 5 dias.
+- [ ] D) 8 dias.
+- [ ] E) 2 dias.
+
+**DA-111.** O acusado não encontrado é citado por edital publicado
+
+- [ ] A) no mural da repartição por 5 dias.
+- [ ] B) uma vez no Diário Oficial, ao menos 10 dias antes do interrogatório.
+- [ ] C) apenas no portal, na véspera.
+- [ ] D) três vezes em jornal local.
+- [ ] E) duas vezes, 30 dias antes.
+
+**DA-112.** Ao acusado revel nomeia-se
+
+- [ ] A) advogado dativo.
+- [ ] B) ninguém.
+- [ ] C) o denunciante.
+- [ ] D) curador servidor sem formação.
+- [ ] E) o próprio presidente como defensor.
+
+**DA-113.** Após o interrogatório, o acusado tem para requerer provas
+
+- [ ] A) 7 dias.
+- [ ] B) 10 dias.
+- [ ] C) 3 dias.
+- [ ] D) 8 dias.
+- [ ] E) 5 dias.
+
+**DA-114.** No processo administrativo, cada acusado pode arrolar até
+
+- [ ] A) 5 testemunhas.
+- [ ] B) 8 testemunhas.
+- [ ] C) 2 testemunhas.
+- [ ] D) 3 testemunhas.
+- [ ] E) 10 testemunhas.
+
+**DA-115.** O prazo para alegações finais é de
+
+- [ ] A) 10 dias.
+- [ ] B) 3 dias.
+- [ ] C) 5 dias.
+- [ ] D) 7 dias.
+- [ ] E) 15 dias.
+
+**DA-116.** Encerrada a defesa, o relatório do presidente é apresentado em
+
+- [ ] A) 20 dias.
+- [ ] B) 5 dias.
+- [ ] C) 10 dias.
+- [ ] D) 30 dias.
+- [ ] E) 7 dias.
+
+**DA-117.** A autoridade julgadora decide o processo relatado em
+
+- [ ] A) 30 dias.
+- [ ] B) 20 dias.
+- [ ] C) 60 dias.
+- [ ] D) 10 dias.
+- [ ] E) 8 dias.
+
+**DA-118.** Não se declara nulidade de ato que
+
+- [ ] A) foi praticado pelo presidente.
+- [ ] B) ocorreu depois do interrogatório.
+- [ ] C) envolveu testemunha.
+- [ ] D) não influiu na apuração da verdade ou na decisão.
+- [ ] E) foi publicado.
+
+**DA-119.** O TAC disciplinar é cabível em caso de
+
+- [ ] A) improbidade dolosa.
+- [ ] B) inassiduidade.
+- [ ] C) crime contra a Administração.
+- [ ] D) falta punível com demissão.
+- [ ] E) extravio ou dano a bem público sem dolo, com ressarcimento integral.
+
+**DA-120.** A testemunha que é irmã do acusado
+
+- [ ] A) só depõe se o acusado exigir.
+- [ ] B) pode eximir-se de depor, salvo se não houver outro modo de obter a prova.
+- [ ] C) é substituída pelo denunciante.
+- [ ] D) está proibida de depor.
+- [ ] E) deve depor sempre com compromisso.
+
+**DA-121.** Demitido a bem do serviço público, o ex-servidor fica impedido de nova investidura por
+
+- [ ] A) 20 anos.
+- [ ] B) 10 anos.
+- [ ] C) 8 anos.
+- [ ] D) 2 anos.
+- [ ] E) 5 anos.
+
+**DA-122.** Quem pede exoneração antes de instaurado o processo apenas por inassiduidade
+
+- [ ] A) fica proibido de pedir exoneração.
+- [ ] B) é reintegrado.
+- [ ] C) será demitido de qualquer modo.
+- [ ] D) responderá por abandono em sindicância.
+- [ ] E) não terá o processo instaurado.
+
+### Estatuto: recursos, revisão e prazos
+
+**DA-123.** O recurso contra a decisão que aplica pena cabe
+
+- [ ] A) duas vezes, em 15 dias.
+- [ ] B) uma vez, em 8 dias.
+- [ ] C) a qualquer tempo.
+- [ ] D) uma única vez, em 30 dias.
+- [ ] E) três vezes, em 30 dias.
+
+**DA-124.** Contra decisão do Governador em instância única cabe
+
+- [ ] A) revisão obrigatória.
+- [ ] B) agravo.
+- [ ] C) apelação.
+- [ ] D) pedido de reconsideração.
+- [ ] E) recurso hierárquico.
+
+**DA-125.** Os recursos disciplinares, em regra,
+
+- [ ] A) não têm efeito suspensivo.
+- [ ] B) suspendem sempre a pena.
+- [ ] C) dependem de caução.
+- [ ] D) não retroagem se providos.
+- [ ] E) interrompem a remuneração.
+
+**DA-126.** A revisão da punição pode ser requerida
+
+- [ ] A) a qualquer tempo, com fatos novos ou vícios insanáveis.
+- [ ] B) apenas em 30 dias.
+- [ ] C) só alegando injustiça.
+- [ ] D) quantas vezes se quiser pelo mesmo fundamento.
+- [ ] E) em até 2 anos.
+
+**DA-127.** Na revisão, a pena
+
+- [ ] A) é suspensa automaticamente.
+- [ ] B) pode ser agravada com novas provas.
+- [ ] C) é convertida em multa.
+- [ ] D) só pode ser mantida.
+- [ ] E) não pode ser agravada.
+
+**DA-128.** No Estatuto, os prazos são contados em
+
+- [ ] A) meses fechados.
+- [ ] B) horas.
+- [ ] C) dias de expediente.
+- [ ] D) dias corridos.
+- [ ] E) dias úteis.
+
+**DA-129.** O ônus da prova na revisão cabe
+
+- [ ] A) ao requerente.
+- [ ] B) ao antigo presidente.
+- [ ] C) ao denunciante.
+- [ ] D) ao Ministério Público.
+- [ ] E) à Administração.
+
+**DA-130.** Os efeitos da reabilitação, para não prejudicar o servidor, exigem
+
+- [ ] A) 3 anos de estágio.
+- [ ] B) 2 anos sem infração.
+- [ ] C) 1 ano sem faltas.
+- [ ] D) 10 anos após a aposentadoria.
+- [ ] E) 5 anos de efetivo exercício sem nova infração.
+
+**DA-131.** O recurso disciplinar é dirigido à autoridade que
+
+- [ ] A) exerce o controle externo.
+- [ ] B) presidiu a sindicância, em 30 dias.
+- [ ] C) chefia o Poder Judiciário, em 5 dias.
+- [ ] D) nomeou o servidor, sem prazo.
+- [ ] E) aplicou a pena, que tem 10 dias para mantê-la ou reformá-la.
+
+**DA-132.** A revisão pode ser pedida, se o punido tiver falecido,
+
+- [ ] A) pelo cônjuge, companheiro, ascendente, descendente ou irmão, por advogado.
+- [ ] B) por ninguém.
+- [ ] C) apenas pelo Ministério Público.
+- [ ] D) somente pelo sindicato, sem advogado.
+- [ ] E) por qualquer colega.
 
 ---
 
@@ -112,13 +1084,135 @@ Questões inéditas, escritas para este projeto a partir da legislação, no est
 
 | Questão | Resposta | Comentário |
 |---|---|---|
-| DA-1 | **D** | Art. 52. |
-| DA-2 | **A** | Arts. 76 e 77. |
-| DA-3 | **C** | Art. 239, §2º. |
-| DA-4 | **E** | Lei 8.429, art. 9º. |
-| DA-5 | **C** | Art. 1º, §1º: só condutas dolosas. |
-| DA-6 | **A** | Art. 12, III. |
-| DA-7 | **E** | Art. 16. |
-| DA-8 | **B** | Art. 20. |
-| DA-9 | **D** | Art. 23. |
-| DA-10 | **B** | Art. 19: detenção de 6 a 10 meses e multa. |
+| DA-1 | **B** | Lei 8.429, art. 9º. |
+| DA-2 | **D** | Art. 1º, §1º: só condutas dolosas. |
+| DA-3 | **E** | Art. 12, III. |
+| DA-4 | **C** | Art. 16. |
+| DA-5 | **C** | Art. 20. |
+| DA-6 | **E** | Art. 23. |
+| DA-7 | **C** | Art. 19: detenção de 6 a 10 meses e multa. |
+| DA-8 | **A** | Art. 1º, §§2º e 3º. |
+| DA-9 | **B** | Art. 2º. |
+| DA-10 | **B** | Art. 3º. |
+| DA-11 | **D** | Art. 8º. |
+| DA-12 | **C** | Art. 8º-A, parágrafo único. |
+| DA-13 | **E** | Art. 9º. |
+| DA-14 | **E** | Art. 9º, VII. |
+| DA-15 | **C** | Art. 10. |
+| DA-16 | **C** | Art. 10, VIII. |
+| DA-17 | **B** | Art. 11. |
+| DA-18 | **C** | Art. 11, XI. |
+| DA-19 | **C** | Art. 12, I. |
+| DA-20 | **E** | Art. 12, II. |
+| DA-21 | **D** | Art. 12, III. |
+| DA-22 | **C** | Art. 12, §9º. |
+| DA-23 | **C** | Art. 13, §3º. |
+| DA-24 | **B** | Art. 14. |
+| DA-25 | **C** | Art. 16, §13. |
+| DA-26 | **D** | Art. 17, §7º. |
+| DA-27 | **A** | Art. 17, §19, I. |
+| DA-28 | **C** | Art. 17-B. |
+| DA-29 | **E** | Art. 18, §4º. |
+| DA-30 | **A** | Art. 21, §3º. |
+| DA-31 | **C** | Art. 23, §1º. |
+| DA-32 | **B** | Art. 23, §2º. |
+| DA-33 | **A** | Art. 23, §5º. |
+| DA-34 | **C** | Arts. 10 e 21, I. |
+| DA-35 | **A** | Art. 21, II. |
+| DA-36 | **E** | Art. 20. |
+| DA-37 | **E** | Art. 18-A, parágrafo único. |
+| DA-38 | **A** | Art. 3º. |
+| DA-39 | **A** | Arts. 7º a 9º. |
+| DA-40 | **A** | Art. 11. |
+| DA-41 | **D** | Art. 14. |
+| DA-42 | **E** | Art. 30. |
+| DA-43 | **B** | Art. 30. |
+| DA-44 | **B** | Art. 35. |
+| DA-45 | **E** | Art. 37. |
+| DA-46 | **A** | Art. 39. |
+| DA-47 | **D** | Art. 33. |
+| DA-48 | **C** | Art. 41. |
+| DA-49 | **E** | Art. 42. |
+| DA-50 | **A** | Art. 43. |
+| DA-51 | **B** | Art. 45. |
+| DA-52 | **A** | Art. 1º. |
+| DA-53 | **D** | Art. 10. |
+| DA-54 | **A** | Art. 20. |
+| DA-55 | **E** | Art. 23. |
+| DA-56 | **A** | Art. 52. |
+| DA-57 | **C** | Arts. 76 e 77. |
+| DA-58 | **D** | Art. 46. |
+| DA-59 | **B** | Art. 47. |
+| DA-60 | **D** | Art. 60. |
+| DA-61 | **E** | Art. 61. |
+| DA-62 | **D** | Art. 70. |
+| DA-63 | **C** | Art. 78, II. |
+| DA-64 | **A** | Art. 78, IV. |
+| DA-65 | **E** | Art. 85. |
+| DA-66 | **B** | Art. 86. |
+| DA-67 | **E** | Art. 86, §1º. |
+| DA-68 | **A** | Art. 50. |
+| DA-69 | **C** | Art. 52. |
+| DA-70 | **D** | Art. 53. |
+| DA-71 | **B** | Art. 72. |
+| DA-72 | **D** | Art. 239, §2º. |
+| DA-73 | **D** | Art. 240. |
+| DA-74 | **E** | Art. 172. |
+| DA-75 | **B** | Art. 241, II. |
+| DA-76 | **E** | Art. 241, IV. |
+| DA-77 | **B** | Art. 242. |
+| DA-78 | **B** | Art. 243, parágrafo único. |
+| DA-79 | **C** | Art. 244. |
+| DA-80 | **B** | Art. 245. |
+| DA-81 | **B** | Art. 247. |
+| DA-82 | **C** | Art. 248. |
+| DA-83 | **E** | Art. 250, §1º. |
+| DA-84 | **A** | Art. 250, §2º. |
+| DA-85 | **B** | Art. 249. |
+| DA-86 | **C** | Art. 250, §3º. |
+| DA-87 | **B** | Art. 248, parágrafo único. |
+| DA-88 | **A** | Art. 251. |
+| DA-89 | **C** | Art. 253. |
+| DA-90 | **A** | Art. 254. |
+| DA-91 | **A** | Art. 254, §2º. |
+| DA-92 | **D** | Art. 256, §1º. |
+| DA-93 | **B** | Art. 256, §1º. |
+| DA-94 | **D** | Art. 256, II. |
+| DA-95 | **C** | Art. 257. |
+| DA-96 | **A** | Art. 258. |
+| DA-97 | **D** | Art. 259. |
+| DA-98 | **C** | Art. 261, I. |
+| DA-99 | **B** | Art. 261, II. |
+| DA-100 | **A** | Art. 262. |
+| DA-101 | **D** | Art. 265. |
+| DA-102 | **E** | Art. 265, §2º. |
+| DA-103 | **D** | Art. 266. |
+| DA-104 | **D** | Art. 269. |
+| DA-105 | **E** | Art. 270. |
+| DA-106 | **D** | Art. 273. |
+| DA-107 | **B** | Art. 277. |
+| DA-108 | **B** | Art. 277. |
+| DA-109 | **D** | Art. 275. |
+| DA-110 | **E** | Art. 278. |
+| DA-111 | **B** | Art. 278, §2º. |
+| DA-112 | **A** | Art. 280. |
+| DA-113 | **C** | Art. 283. |
+| DA-114 | **A** | Art. 283, §1º. |
+| DA-115 | **D** | Art. 292. |
+| DA-116 | **C** | Art. 293. |
+| DA-117 | **B** | Art. 295. |
+| DA-118 | **D** | Art. 305. |
+| DA-119 | **E** | Arts. 267-E e seguintes. |
+| DA-120 | **B** | Art. 285. |
+| DA-121 | **B** | Art. 307, parágrafo único. |
+| DA-122 | **E** | Art. 309. |
+| DA-123 | **D** | Art. 312. |
+| DA-124 | **D** | Art. 313. |
+| DA-125 | **A** | Art. 314. |
+| DA-126 | **A** | Art. 315. |
+| DA-127 | **E** | Art. 316. |
+| DA-128 | **D** | Art. 323. |
+| DA-129 | **A** | Art. 315, §4º. |
+| DA-130 | **E** | Art. 307. |
+| DA-131 | **E** | Art. 312, §3º. |
+| DA-132 | **A** | Art. 317. |

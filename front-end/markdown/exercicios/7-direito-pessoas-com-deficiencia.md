@@ -1,6 +1,6 @@
 # Direito das Pessoas com Deficiência — Exercícios
 
-Questões inéditas, escritas para este projeto a partir da legislação, no estilo Vunesp. Não são cópias de provas nem de apostilas. Em caso de dúvida, vale a lei.
+Questões de revisão, escritas para este projeto a partir da legislação, no estilo Vunesp. Não são cópias de provas nem de apostilas. Em caso de dúvida, vale a lei.
 
 ---
 

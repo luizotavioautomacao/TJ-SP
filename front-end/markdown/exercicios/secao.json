@@ -4,37 +4,37 @@
  "arquivos": {
   "1-direito-constitucional.md": {
    "titulo": "Direito Constitucional",
-   "desc": "10 questões inéditas",
+   "desc": "55 questões de revisão",
    "ordem": 1
   },
   "2-direito-administrativo.md": {
    "titulo": "Direito Administrativo",
-   "desc": "10 questões inéditas",
+   "desc": "132 questões de revisão",
    "ordem": 2
   },
   "3-direito-penal.md": {
    "titulo": "Direito Penal",
-   "desc": "10 questões inéditas",
+   "desc": "85 questões de revisão",
    "ordem": 3
   },
   "4-direito-processual-penal.md": {
    "titulo": "Direito Processual Penal",
-   "desc": "10 questões inéditas",
+   "desc": "109 questões de revisão",
    "ordem": 4
   },
   "5-direito-processual-civil.md": {
    "titulo": "Direito Processual Civil",
-   "desc": "10 questões inéditas",
+   "desc": "100 questões de revisão",
    "ordem": 5
   },
   "6-legislacao-interna.md": {
    "titulo": "Legislação Interna",
-   "desc": "10 questões inéditas",
+   "desc": "81 questões de revisão",
    "ordem": 6
   },
   "7-direito-pessoas-com-deficiencia.md": {
    "titulo": "Direito das Pessoas com Deficiência",
-   "desc": "10 questões inéditas",
+   "desc": "10 questões de revisão",
    "ordem": 7
   }
  }

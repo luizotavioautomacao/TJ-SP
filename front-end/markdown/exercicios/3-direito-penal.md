@@ -1,102 +1,698 @@
 # Direito Penal — Exercícios
 
-Questões inéditas, escritas para este projeto a partir da legislação, no estilo Vunesp. Não são cópias de provas nem de apostilas. Em caso de dúvida, vale a lei.
+Questões de revisão, escritas para este projeto a partir da legislação, no estilo Vunesp. Não são cópias de provas nem de apostilas. Em caso de dúvida, vale a lei.
 
 ---
 
 ## Questões
 
-### Peculato
+### Fé pública
 
-**DP-1.** Escrevente sem a posse de um notebook do fórum o subtrai, valendo-se da facilidade do cargo. Pratica
+**DP-1.** Alterar o valor escrito em um documento público verdadeiro configura
 
-- [ ] A) furto qualificado.
-- [ ] B) apropriação indébita.
-- [ ] C) peculato culposo.
-- [ ] D) peculato mediante erro de outrem.
-- [ ] E) peculato-furto.
+- [ ] A) falsidade ideológica.
+- [ ] B) uso de documento falso.
+- [ ] C) falsidade de atestado.
+- [ ] D) supressão de documento.
+- [ ] E) falsificação de documento público.
 
-**DP-2.** No peculato culposo, a reparação do dano antes da sentença irrecorrível
+**DP-2.** Escrivão insere em certidão que ele próprio lavra uma informação falsa sobre fato juridicamente relevante. A forma do documento é autêntica. O crime é
 
-- [ ] A) reduz a pena pela metade.
-- [ ] B) não produz efeito.
-- [ ] C) extingue a punibilidade.
-- [ ] D) exclui a tipicidade.
-- [ ] E) converte a pena em multa.
+- [ ] A) falsidade ideológica.
+- [ ] B) supressão de documento.
+- [ ] C) falsificação de documento público.
+- [ ] D) falsificação de documento particular.
+- [ ] E) falso reconhecimento de firma.
 
-### Concussão
+**DP-3.** Para o Código Penal, o cartão de crédito é equiparado a documento
 
-**DP-3.** Fiscal exige para si vantagem indevida em razão da função. O crime é
+- [ ] A) particular.
+- [ ] B) sigiloso.
+- [ ] C) oficial de entidade paraestatal.
+- [ ] D) público.
+- [ ] E) de identidade.
 
-- [ ] A) concussão.
-- [ ] B) corrupção passiva.
-- [ ] C) excesso de exação.
-- [ ] D) prevaricação.
-- [ ] E) corrupção ativa.
+**DP-4.** Equipara-se a documento público, para os efeitos penais,
 
-### Prevaricação
+- [ ] A) o contrato particular de aluguel.
+- [ ] B) o título ao portador ou transmissível por endosso.
+- [ ] C) a carta pessoal.
+- [ ] D) o recibo entre particulares.
+- [ ] E) o cartão de débito.
 
-**DP-4.** Retardar ato de ofício para satisfazer sentimento pessoal é
+**DP-5.** Quem usa um documento que sabe falsificado por outra pessoa recebe a pena
 
-- [ ] A) condescendência criminosa.
-- [ ] B) corrupção passiva privilegiada.
-- [ ] C) advocacia administrativa.
-- [ ] D) abandono de função.
-- [ ] E) prevaricação.
+- [ ] A) aumentada de um terço.
+- [ ] B) do estelionato.
+- [ ] C) cominada à falsificação ou alteração.
+- [ ] D) reduzida de metade.
+- [ ] E) de detenção de 1 a 6 meses.
 
-### Condescendência
+**DP-6.** Quem falsifica um documento e depois o utiliza responde, em regra,
 
-**DP-5.** Chefe que, por indulgência, deixa de responsabilizar subordinado infrator comete
+- [ ] A) por estelionato privilegiado.
+- [ ] B) pelos dois crimes em concurso material.
+- [ ] C) apenas pela falsificação.
+- [ ] D) apenas pelo uso.
+- [ ] E) por falsa identidade.
+
+**DP-7.** O funcionário que falsifica documento público prevalecendo-se do cargo tem a pena aumentada de
+
+- [ ] A) um terço.
+- [ ] B) o dobro.
+- [ ] C) um sexto.
+- [ ] D) dois terços.
+- [ ] E) metade.
+
+**DP-8.** O tabelião que reconhece como verdadeira firma que não o é comete
+
+- [ ] A) certidão ideologicamente falsa.
+- [ ] B) falsidade ideológica.
+- [ ] C) prevaricação.
+- [ ] D) falsificação de selo público.
+- [ ] E) falso reconhecimento de firma ou letra.
+
+**DP-9.** Médico que, no exercício da profissão, dá atestado falso comete crime que, havendo fim de lucro,
+
+- [ ] A) torna-se estelionato.
+- [ ] B) passa a incluir também multa.
+- [ ] C) deixa de exigir dolo.
+- [ ] D) tem a pena dobrada.
+- [ ] E) passa a ser punido com reclusão de 2 a 6 anos.
+
+**DP-10.** Funcionário certifica falsamente, em razão da função, fato que habilita alguém a obter cargo público. Trata-se de
+
+- [ ] A) certidão ou atestado ideologicamente falso.
+- [ ] B) advocacia administrativa.
+- [ ] C) falsificação de documento particular.
+- [ ] D) falsificação de papéis públicos.
+- [ ] E) falsa identidade.
+
+**DP-11.** Candidato esconde um documento público verdadeiro, de que não podia dispor, para prejudicar um concorrente. Pratica
+
+- [ ] A) falsificação de documento público.
+- [ ] B) falsidade ideológica.
+- [ ] C) supressão de documento.
+- [ ] D) uso de documento falso.
+- [ ] E) petrechos de falsificação.
+
+**DP-12.** Abordado, o homem diz ser seu irmão para evitar uma anotação, sem exibir documento algum. Configura-se
+
+- [ ] A) usurpação de função pública.
+- [ ] B) autoacusação falsa.
+- [ ] C) uso de documento de identidade alheio.
+- [ ] D) falsa identidade.
+- [ ] E) falsidade ideológica.
+
+**DP-13.** Usar como próprio o título de eleitor de outra pessoa é crime de
+
+- [ ] A) supressão de documento.
+- [ ] B) uso de documento falso.
+- [ ] C) falsa identidade.
+- [ ] D) falsificação de documento público.
+- [ ] E) uso de documento de identidade alheio.
+
+**DP-14.** Guardar objeto especialmente destinado à falsificação de papéis públicos é
+
+- [ ] A) tentativa de falsificação.
+- [ ] B) contravenção penal.
+- [ ] C) crime de supressão de documento.
+- [ ] D) crime autônomo de petrechos de falsificação.
+- [ ] E) ato preparatório impunível.
+
+**DP-15.** Divulgar indevidamente, para beneficiar candidato, o conteúdo sigiloso de concurso público é
 
 - [ ] A) prevaricação.
+- [ ] B) fraude em certame de interesse público.
+- [ ] C) inserção de dados falsos.
+- [ ] D) violação de sigilo de proposta.
+- [ ] E) falsidade ideológica.
+
+**DP-16.** Falsificar selo público destinado a autenticar atos oficiais da União é
+
+- [ ] A) falsificação de selo ou sinal público.
+- [ ] B) reprodução de selo filatélico.
+- [ ] C) falsificação de documento particular.
+- [ ] D) inutilização de sinal.
+- [ ] E) falsificação de papéis públicos.
+
+**DP-17.** O médico dá um atestado falso e o paciente o apresenta ao empregador sabendo da falsidade. O paciente responde por
+
+- [ ] A) falsidade ideológica.
+- [ ] B) uso de documento falso.
+- [ ] C) falsa identidade.
+- [ ] D) falsidade de atestado médico.
+- [ ] E) supressão de documento.
+
+**DP-18.** Trocar uma data em certidão verdadeira para obter vantagem de natureza pública é
+
+- [ ] A) supressão de documento.
+- [ ] B) falso reconhecimento de firma.
+- [ ] C) falsidade de atestado médico.
+- [ ] D) falsidade material de certidão.
+- [ ] E) certidão ideologicamente falsa.
+
+**DP-19.** Segundo o STJ, a competência para julgar o uso de documento falso é definida
+
+- [ ] A) pelo local da falsificação.
+- [ ] B) pelo órgão expedidor do documento verdadeiro.
+- [ ] C) pela entidade ou órgão a quem o documento é apresentado.
+- [ ] D) pelo valor da vantagem.
+- [ ] E) pelo domicílio do agente.
+
+**DP-20.** Reproduzir selo filatélico de coleção sem anotar visivelmente que se trata de reprodução
+
+- [ ] A) é apenas ilícito civil.
+- [ ] B) é estelionato.
+- [ ] C) é falsificação de selo público.
+- [ ] D) é fato atípico.
+- [ ] E) é crime contra a fé pública.
+
+### Crimes de funcionário contra a Administração
+
+**DP-21.** Escrevente sem a posse de um notebook do fórum o subtrai, valendo-se da facilidade do cargo. Pratica
+
+- [ ] A) apropriação indébita.
+- [ ] B) peculato culposo.
+- [ ] C) peculato mediante erro de outrem.
+- [ ] D) furto qualificado.
+- [ ] E) peculato-furto.
+
+**DP-22.** No peculato culposo, a reparação do dano antes da sentença irrecorrível
+
+- [ ] A) não produz efeito.
+- [ ] B) converte a pena em multa.
+- [ ] C) reduz a pena pela metade.
+- [ ] D) extingue a punibilidade.
+- [ ] E) exclui a tipicidade.
+
+**DP-23.** Fiscal exige para si vantagem indevida em razão da função. O crime é
+
+- [ ] A) prevaricação.
+- [ ] B) excesso de exação.
+- [ ] C) corrupção ativa.
+- [ ] D) concussão.
+- [ ] E) corrupção passiva.
+
+**DP-24.** Retardar ato de ofício para satisfazer sentimento pessoal é
+
+- [ ] A) advocacia administrativa.
+- [ ] B) abandono de função.
+- [ ] C) condescendência criminosa.
+- [ ] D) corrupção passiva privilegiada.
+- [ ] E) prevaricação.
+
+**DP-25.** Chefe que, por indulgência, deixa de responsabilizar subordinado infrator comete
+
+- [ ] A) omissão de socorro.
+- [ ] B) prevaricação.
+- [ ] C) fraude processual.
+- [ ] D) favorecimento pessoal.
+- [ ] E) condescendência criminosa.
+
+**DP-26.** Escrevente que tem a posse de bem apreendido em razão do cargo e passa a usá-lo como dono, sem intenção de devolver, pratica
+
+- [ ] A) emprego irregular de rendas.
+- [ ] B) peculato-apropriação.
+- [ ] C) apropriação indébita.
+- [ ] D) peculato-furto.
+- [ ] E) peculato culposo.
+
+**DP-27.** Por descuido, um servidor deixa a sala destrancada e terceiro subtrai um equipamento. O servidor responde por
+
+- [ ] A) peculato culposo.
+- [ ] B) extravio de documento.
+- [ ] C) furto em coautoria.
+- [ ] D) peculato-furto.
+- [ ] E) prevaricação.
+
+**DP-28.** Reparado o dano depois da sentença irrecorrível, no peculato culposo, a pena imposta é
+
+- [ ] A) reduzida de um terço.
+- [ ] B) substituída por advertência.
+- [ ] C) reduzida de metade.
+- [ ] D) extinta.
+- [ ] E) mantida integralmente.
+
+**DP-29.** Um contribuinte entrega por engano dinheiro a mais ao servidor, que, percebendo depois, fica com a quantia. O crime é
+
+- [ ] A) excesso de exação.
+- [ ] B) corrupção passiva.
+- [ ] C) peculato mediante erro de outrem.
+- [ ] D) apropriação de coisa achada.
+- [ ] E) concussão.
+
+**DP-30.** Funcionário autorizado insere dados falsos no sistema da Administração para obter vantagem. Trata-se de
+
+- [ ] A) falsidade de atestado.
+- [ ] B) estelionato.
+- [ ] C) inserção de dados falsos em sistema de informações.
+- [ ] D) modificação não autorizada de sistema.
+- [ ] E) violação de sigilo funcional.
+
+**DP-31.** Modificar programa de informática da repartição sem autorização da autoridade competente é crime cuja pena aumenta se
+
+- [ ] A) o programa for importado.
+- [ ] B) resultar dano para a Administração ou para o administrado.
+- [ ] C) o ato for praticado à noite.
+- [ ] D) houver arrependimento posterior.
+- [ ] E) o agente for estagiário.
+
+**DP-32.** Servidor que tem a guarda de processo o inutiliza intencionalmente, sem crime mais grave, comete
+
+- [ ] A) peculato culposo.
+- [ ] B) extravio, sonegação ou inutilização de livro ou documento.
+- [ ] C) subtração de documento do art. 337.
+- [ ] D) fraude processual.
+- [ ] E) prevaricação.
+
+**DP-33.** Dar a uma verba pública destino diferente do fixado em lei, mantendo-a em favor da própria Administração, é
+
+- [ ] A) excesso de exação.
+- [ ] B) concussão.
+- [ ] C) emprego irregular de verbas públicas.
+- [ ] D) corrupção passiva.
+- [ ] E) peculato-desvio.
+
+**DP-34.** Cobrar tributo que sabe indevido caracteriza
+
+- [ ] A) estelionato.
+- [ ] B) concussão simples.
+- [ ] C) corrupção passiva.
+- [ ] D) excesso de exação.
+- [ ] E) prevaricação.
+
+**DP-35.** A concussão consuma-se
+
+- [ ] A) com o dano ao erário.
+- [ ] B) com a exigência da vantagem indevida.
+- [ ] C) apenas se a vítima registrar queixa.
+- [ ] D) com a prática do ato de ofício.
+- [ ] E) somente com o recebimento.
+
+**DP-36.** Candidato já nomeado, mas ainda não empossado, exige vantagem em razão da futura função. Ele
+
+- [ ] A) não comete crime por não ser funcionário.
+- [ ] B) pode responder por concussão.
+- [ ] C) responde por usurpação de função.
+- [ ] D) responde só por extorsão.
+- [ ] E) comete apenas ilícito civil.
+
+**DP-37.** Aceitar promessa de vantagem indevida em razão da função configura
+
+- [ ] A) corrupção ativa.
 - [ ] B) condescendência criminosa.
-- [ ] C) favorecimento pessoal.
-- [ ] D) omissão de socorro.
-- [ ] E) fraude processual.
+- [ ] C) tentativa de corrupção.
+- [ ] D) corrupção passiva.
+- [ ] E) concussão.
+
+**DP-38.** Na corrupção passiva, se em consequência da vantagem o servidor retarda ato de ofício, a pena é
+
+- [ ] A) dobrada.
+- [ ] B) aumentada de metade.
+- [ ] C) aumentada de um terço.
+- [ ] D) reduzida de um terço.
+- [ ] E) a mesma do caput.
+
+**DP-39.** Sem receber nada, o servidor deixa de lavrar um ato a pedido de um amigo, infringindo dever funcional. Comete
+
+- [ ] A) prevaricação.
+- [ ] B) corrupção passiva privilegiada.
+- [ ] C) condescendência criminosa.
+- [ ] D) concussão.
+- [ ] E) advocacia administrativa.
+
+**DP-40.** Diretor de presídio que deixa de cumprir o dever de vedar ao preso o acesso a telefone celular pratica
+
+- [ ] A) violação de sigilo funcional.
+- [ ] B) favorecimento pessoal.
+- [ ] C) apenas falta disciplinar.
+- [ ] D) condescendência criminosa.
+- [ ] E) o crime do art. 319-A.
+
+**DP-41.** Servidor usa seu cargo para defender, junto a outra repartição, interesse privado legítimo de um parente. Há
+
+- [ ] A) corrupção passiva.
+- [ ] B) tráfico de influência.
+- [ ] C) advocacia administrativa.
+- [ ] D) fato atípico, pois o interesse é legítimo.
+- [ ] E) exploração de prestígio.
+
+**DP-42.** O abandono de função é qualificado quando
+
+- [ ] A) dura mais de 15 dias.
+- [ ] B) ocorre em lugar compreendido na faixa de fronteira.
+- [ ] C) envolve servidor estável.
+- [ ] D) é praticado por chefe.
+- [ ] E) ocorre em período eleitoral.
+
+**DP-43.** Continuar a exercer função pública, sem autorização, depois de saber oficialmente que foi exonerado é
+
+- [ ] A) exercício funcional ilegalmente prolongado.
+- [ ] B) usurpação de função pública.
+- [ ] C) abandono de função.
+- [ ] D) prevaricação.
+- [ ] E) desobediência.
+
+**DP-44.** Revelar fato sigiloso conhecido em razão do cargo constitui
+
+- [ ] A) condescendência criminosa.
+- [ ] B) violação de sigilo funcional.
+- [ ] C) fraude em certame.
+- [ ] D) prevaricação.
+- [ ] E) violação de correspondência.
+
+**DP-45.** Emprestar a senha para que pessoa não autorizada acesse sistema de informações da Administração é forma de
+
+- [ ] A) falsa identidade.
+- [ ] B) usurpação de função.
+- [ ] C) violação de sigilo funcional.
+- [ ] D) inserção de dados falsos.
+- [ ] E) modificação de sistema.
+
+**DP-46.** Para fins penais, é funcionário público
+
+- [ ] A) somente quem recebe dos cofres públicos.
+- [ ] B) quem exerce função pública, ainda que transitoriamente ou sem remuneração.
+- [ ] C) somente o estável.
+- [ ] D) apenas o ocupante de cargo em comissão.
+- [ ] E) somente o efetivo.
+
+**DP-47.** É equiparado a funcionário público quem trabalha para
+
+- [ ] A) partido político.
+- [ ] B) empresa contratada para executar atividade típica da Administração.
+- [ ] C) entidade religiosa.
+- [ ] D) qualquer empresa privada.
+- [ ] E) empresa que apenas vende material ao Estado.
+
+**DP-48.** A pena do funcionário ocupante de função de direção em órgão da administração direta que comete peculato é aumentada de
+
+- [ ] A) um terço.
+- [ ] B) metade.
+- [ ] C) dois terços.
+- [ ] D) o dobro.
+- [ ] E) um sexto.
+
+**DP-49.** Praticar violência no exercício da função é
+
+- [ ] A) desacato.
+- [ ] B) exercício arbitrário das próprias razões.
+- [ ] C) violência arbitrária, sem prejuízo da pena pela violência.
+- [ ] D) coação no curso do processo.
+- [ ] E) resistência.
+
+**DP-50.** Usar um veículo da repartição por algumas horas e devolvê-lo, no caso de servidor que não é prefeito,
+
+- [ ] A) não é crime de peculato no Código Penal, podendo ser improbidade.
+- [ ] B) é peculato culposo.
+- [ ] C) é peculato-furto.
+- [ ] D) é emprego irregular de rendas.
+- [ ] E) é peculato-desvio consumado.
+
+**DP-51.** No excesso de exação qualificado, o funcionário
+
+- [ ] A) cobra tributo devido de forma regular.
+- [ ] B) deixa de cobrar por indulgência.
+- [ ] C) desvia o que recebeu indevidamente para recolher aos cofres públicos.
+- [ ] D) aceita promessa de vantagem.
+- [ ] E) exige vantagem para si fora da função.
 
 ### Particular contra a Administração
 
-**DP-6.** Opor-se, com ameaça, à execução de ato legal por funcionário competente é
+**DP-52.** Opor-se, com ameaça, à execução de ato legal por funcionário competente é
 
-- [ ] A) desobediência.
+- [ ] A) coação no curso do processo.
 - [ ] B) desacato.
-- [ ] C) coação no curso do processo.
-- [ ] D) resistência.
-- [ ] E) usurpação de função.
+- [ ] C) resistência.
+- [ ] D) usurpação de função.
+- [ ] E) desobediência.
 
-**DP-7.** Na corrupção ativa, **não** é verbo do tipo
+**DP-53.** Na corrupção ativa, **não** é verbo do tipo
 
-- [ ] A) oferecer.
-- [ ] B) dar.
-- [ ] C) prometer.
-- [ ] D) oferecer para determinar a omissão de ato de ofício.
-- [ ] E) prometer para determinar o retardamento de ato de ofício.
+- [ ] A) prometer para determinar o retardamento de ato de ofício.
+- [ ] B) oferecer.
+- [ ] C) dar.
+- [ ] D) prometer.
+- [ ] E) oferecer para determinar a omissão de ato de ofício.
+
+**DP-54.** Alguém se apresenta como fiscal, lavra autuações e recebe dinheiro. O crime é
+
+- [ ] A) excesso de exação.
+- [ ] B) usurpação de função pública, qualificada pela vantagem.
+- [ ] C) falsa identidade apenas.
+- [ ] D) concussão.
+- [ ] E) corrupção passiva.
+
+**DP-55.** Se, em razão da resistência, o ato legal não se executa, a pena passa a ser de
+
+- [ ] A) multa apenas.
+- [ ] B) detenção reduzida.
+- [ ] C) advertência.
+- [ ] D) reclusão.
+- [ ] E) prisão simples.
+
+**DP-56.** Descumprir, sem violência ou ameaça, ordem legal de funcionário público é
+
+- [ ] A) fraude processual.
+- [ ] B) prevaricação.
+- [ ] C) desacato.
+- [ ] D) desobediência.
+- [ ] E) resistência.
+
+**DP-57.** Ofender servidor, na presença dele, em razão da função, configura
+
+- [ ] A) desacato.
+- [ ] B) desobediência.
+- [ ] C) coação.
+- [ ] D) denunciação caluniosa.
+- [ ] E) resistência.
+
+**DP-58.** Solicitar dinheiro a pretexto de influir em ato de um fiscal é
+
+- [ ] A) exploração de prestígio.
+- [ ] B) tráfico de influência.
+- [ ] C) corrupção ativa.
+- [ ] D) advocacia administrativa.
+- [ ] E) concussão.
+
+**DP-59.** No tráfico de influência, a pena aumenta de metade se o agente
+
+- [ ] A) consegue o ato pretendido.
+- [ ] B) é reincidente.
+- [ ] C) recebe em dinheiro.
+- [ ] D) é servidor público.
+- [ ] E) insinua que a vantagem também se destina ao funcionário.
+
+**DP-60.** Motorista oferece dinheiro a um agente para que não lavre a multa, e o agente recusa. O motorista
+
+- [ ] A) responde por tráfico de influência.
+- [ ] B) responde por tentativa de concussão.
+- [ ] C) responde por desobediência.
+- [ ] D) cometeu corrupção ativa consumada.
+- [ ] E) não cometeu crime, pois houve recusa.
+
+**DP-61.** Se o funcionário, em razão da promessa, omite ato de ofício, a pena do corruptor é
+
+- [ ] A) aumentada de um terço.
+- [ ] B) dobrada.
+- [ ] C) inalterada.
+- [ ] D) aumentada de metade.
+- [ ] E) reduzida de metade.
+
+**DP-62.** Rasgar edital afixado por ordem de funcionário público é
+
+- [ ] A) inutilização de edital ou de sinal.
+- [ ] B) fraude processual.
+- [ ] C) desacato.
+- [ ] D) supressão de documento.
+- [ ] E) desobediência.
+
+**DP-63.** Um advogado subtrai processo confiado à custódia do cartório. O crime é o de
+
+- [ ] A) extravio de documento por funcionário.
+- [ ] B) falsidade ideológica.
+- [ ] C) favorecimento real.
+- [ ] D) peculato-furto.
+- [ ] E) subtração ou inutilização de livro ou documento.
+
+**DP-64.** As penas da resistência são aplicadas
+
+- [ ] A) com redução se houver violência.
+- [ ] B) absorvendo sempre a violência.
+- [ ] C) sem prejuízo das correspondentes à violência.
+- [ ] D) somente em dobro.
+- [ ] E) apenas se não houver lesão.
+
+**DP-65.** Opor-se com violência à execução de ato manifestamente ilegal
+
+- [ ] A) não configura resistência.
+- [ ] B) configura desacato.
+- [ ] C) configura coação no curso do processo.
+- [ ] D) configura resistência.
+- [ ] E) configura resistência qualificada.
 
 ### Administração da Justiça
 
-**DP-8.** Inventar para a polícia um roubo que não ocorreu, sem apontar autor, é
+**DP-66.** Inventar para a polícia um roubo que não ocorreu, sem apontar autor, é
 
 - [ ] A) denunciação caluniosa.
 - [ ] B) autoacusação falsa.
 - [ ] C) falso testemunho.
-- [ ] D) comunicação falsa de crime.
-- [ ] E) fraude processual.
+- [ ] D) fraude processual.
+- [ ] E) comunicação falsa de crime.
 
-**DP-9.** O falso testemunho deixa de ser punível se o agente se retrata
+**DP-67.** O falso testemunho deixa de ser punível se o agente se retrata
 
-- [ ] A) antes da sentença no processo em que mentiu.
-- [ ] B) antes do trânsito em julgado da ação penal contra ele.
-- [ ] C) a qualquer tempo.
-- [ ] D) antes do oferecimento da denúncia contra ele, apenas.
-- [ ] E) antes do cumprimento da pena.
+- [ ] A) antes do trânsito em julgado da ação penal contra ele.
+- [ ] B) a qualquer tempo.
+- [ ] C) antes do oferecimento da denúncia contra ele, apenas.
+- [ ] D) antes do cumprimento da pena.
+- [ ] E) antes da sentença no processo em que mentiu.
 
-**DP-10.** Quem pede dinheiro a pretexto de influir em juiz comete
+**DP-68.** Quem pede dinheiro a pretexto de influir em juiz comete
 
-- [ ] A) tráfico de influência.
-- [ ] B) corrupção ativa.
-- [ ] C) exploração de prestígio.
+- [ ] A) exploração de prestígio.
+- [ ] B) advocacia administrativa.
+- [ ] C) tráfico de influência.
 - [ ] D) concussão.
-- [ ] E) advocacia administrativa.
+- [ ] E) corrupção ativa.
+
+**DP-69.** Dar causa a inquérito policial contra pessoa que se sabe inocente, imputando-lhe crime, é
+
+- [ ] A) denunciação caluniosa.
+- [ ] B) calúnia apenas.
+- [ ] C) comunicação falsa de crime.
+- [ ] D) falso testemunho.
+- [ ] E) autoacusação falsa.
+
+**DP-70.** Na denunciação caluniosa, usar nome suposto para se esconder
+
+- [ ] A) aumenta a pena de um sexto.
+- [ ] B) transforma o fato em contravenção.
+- [ ] C) dobra a pena.
+- [ ] D) reduz a pena de metade.
+- [ ] E) não interfere na pena.
+
+**DP-71.** Se a falsa imputação for de contravenção, a pena da denunciação caluniosa é
+
+- [ ] A) aumentada de um terço.
+- [ ] B) extinta.
+- [ ] C) a mesma.
+- [ ] D) diminuída de metade.
+- [ ] E) substituída por multa.
+
+**DP-72.** Para proteger o filho, a mãe declara à autoridade ter cometido o crime que ele praticou. Há
+
+- [ ] A) autoacusação falsa.
+- [ ] B) favorecimento real.
+- [ ] C) falso testemunho.
+- [ ] D) denunciação caluniosa.
+- [ ] E) comunicação falsa de crime.
+
+**DP-73.** O falso testemunho tem a pena aumentada quando
+
+- [ ] A) cometido em processo administrativo.
+- [ ] B) o depoente é parente do réu.
+- [ ] C) o processo é cível entre particulares.
+- [ ] D) praticado mediante suborno.
+- [ ] E) há retratação tardia.
+
+**DP-74.** É sujeito ativo possível do crime de falso testemunho ou falsa perícia o
+
+- [ ] A) advogado da parte, como regra.
+- [ ] B) juiz.
+- [ ] C) promotor.
+- [ ] D) intérprete.
+- [ ] E) réu em seu interrogatório.
+
+**DP-75.** Prometer vantagem a um perito para que negue a verdade é
+
+- [ ] A) exploração de prestígio.
+- [ ] B) corrupção ativa do art. 333.
+- [ ] C) coação no curso do processo.
+- [ ] D) corrupção de testemunha ou perito.
+- [ ] E) falsa perícia em autoria própria.
+
+**DP-76.** Ameaçar gravemente uma testemunha para favorecer interesse próprio em processo é
+
+- [ ] A) exercício arbitrário das próprias razões.
+- [ ] B) resistência.
+- [ ] C) fraude processual.
+- [ ] D) corrupção de testemunha.
+- [ ] E) coação no curso do processo.
+
+**DP-77.** Credor toma à força, sem ordem judicial, um bem do devedor para pagar dívida verdadeira. Comete
+
+- [ ] A) fato atípico, pois a dívida existe.
+- [ ] B) fraude processual.
+- [ ] C) apropriação indébita.
+- [ ] D) coação no curso do processo.
+- [ ] E) exercício arbitrário das próprias razões.
+
+**DP-78.** No exercício arbitrário das próprias razões sem emprego de violência, a ação penal é
+
+- [ ] A) pública condicionada à requisição.
+- [ ] B) pública condicionada à representação.
+- [ ] C) pública incondicionada.
+- [ ] D) de iniciativa do juiz.
+- [ ] E) privada, mediante queixa.
+
+**DP-79.** O dono que destrói coisa sua, em poder de terceiro por determinação judicial,
+
+- [ ] A) responde por desacato.
+- [ ] B) responde por dano qualificado.
+- [ ] C) responde por peculato.
+- [ ] D) não comete crime, pois a coisa é sua.
+- [ ] E) comete o crime do art. 346.
+
+**DP-80.** Modificar o local de um fato, na pendência de processo civil, para enganar o perito é
+
+- [ ] A) falsidade ideológica.
+- [ ] B) denunciação caluniosa.
+- [ ] C) falsa perícia.
+- [ ] D) fraude processual.
+- [ ] E) favorecimento pessoal.
+
+**DP-81.** Se a inovação artificiosa se destina a produzir efeito em processo penal, as penas
+
+- [ ] A) aumentam de um terço.
+- [ ] B) convertem-se em multa.
+- [ ] C) permanecem iguais.
+- [ ] D) reduzem-se de metade.
+- [ ] E) aplicam-se em dobro.
+
+**DP-82.** Advogado suspenso do exercício por decisão judicial continua a exercer a atividade. Pratica
+
+- [ ] A) usurpação de função pública.
+- [ ] B) desobediência a decisão judicial sobre perda ou suspensão de direito.
+- [ ] C) exercício arbitrário das próprias razões.
+- [ ] D) desacato.
+- [ ] E) prevaricação.
+
+**DP-83.** A exploração de prestígio tem a pena aumentada de um terço se o agente
+
+- [ ] A) age em processo penal.
+- [ ] B) consegue a decisão favorável.
+- [ ] C) recebe o valor antecipadamente.
+- [ ] D) insinua que o dinheiro também se destina às pessoas citadas no tipo.
+- [ ] E) é advogado.
+
+**DP-84.** Provocar a ação da polícia comunicando contravenção que sabe não ter ocorrido é
+
+- [ ] A) autoacusação falsa.
+- [ ] B) fraude processual.
+- [ ] C) denunciação caluniosa.
+- [ ] D) comunicação falsa de crime ou contravenção.
+- [ ] E) falso testemunho.
+
+**DP-85.** Quem se acusa falsamente de uma contravenção perante a autoridade
+
+- [ ] A) não pratica autoacusação falsa, que exige crime.
+- [ ] B) pratica comunicação falsa.
+- [ ] C) pratica falso testemunho.
+- [ ] D) pratica autoacusação falsa.
+- [ ] E) pratica denunciação caluniosa.
 
 ---
 
@@ -104,13 +700,88 @@ Questões inéditas, escritas para este projeto a partir da legislação, no est
 
 | Questão | Resposta | Comentário |
 |---|---|---|
-| DP-1 | **E** | CP, art. 312, §1º. |
-| DP-2 | **C** | Art. 312, §3º. Depois da sentença, reduz pela metade. |
-| DP-3 | **A** | Art. 316: o verbo é exigir. |
-| DP-4 | **E** | Art. 319. Na privilegiada (317, §2º), cede-se a pedido de outrem. |
-| DP-5 | **B** | Art. 320. |
-| DP-6 | **D** | Art. 329. Sem violência ou ameaça, pode ser desobediência. |
-| DP-7 | **B** | Art. 333: oferecer ou prometer. |
-| DP-8 | **D** | Art. 340. A denunciação caluniosa aponta pessoa que se sabe inocente. |
-| DP-9 | **A** | Art. 342, §2º. |
-| DP-10 | **C** | Art. 357. No 332 o pretexto é influir em funcionário em geral. |
+| DP-1 | **E** | CP, art. 297: falsidade material. |
+| DP-2 | **A** | Art. 299: o falso está no conteúdo. |
+| DP-3 | **A** | Art. 298, parágrafo único. |
+| DP-4 | **B** | Art. 297, §2º. |
+| DP-5 | **C** | Art. 304. |
+| DP-6 | **C** | O uso é pós-fato impunível (arts. 297 e 304). |
+| DP-7 | **C** | Art. 297, §1º. |
+| DP-8 | **E** | Art. 300. |
+| DP-9 | **B** | Art. 302, parágrafo único. |
+| DP-10 | **A** | Art. 301, caput. |
+| DP-11 | **C** | Art. 305. |
+| DP-12 | **D** | Art. 307 e Súmula 522 do STJ. |
+| DP-13 | **E** | Art. 308: o documento é verdadeiro. |
+| DP-14 | **D** | Art. 294. |
+| DP-15 | **B** | Art. 311-A. |
+| DP-16 | **A** | Art. 296, I. |
+| DP-17 | **B** | Arts. 302 e 304: o 302 é próprio do médico. |
+| DP-18 | **D** | Art. 301, §1º. |
+| DP-19 | **C** | Súmula 546 do STJ. |
+| DP-20 | **E** | Art. 303. |
+| DP-21 | **E** | CP, art. 312, §1º. |
+| DP-22 | **D** | Art. 312, §3º. Depois da sentença, reduz pela metade. |
+| DP-23 | **D** | Art. 316: o verbo é exigir. |
+| DP-24 | **E** | Art. 319. Na privilegiada (317, §2º), cede-se a pedido de outrem. |
+| DP-25 | **E** | Art. 320. |
+| DP-26 | **B** | Art. 312, caput. |
+| DP-27 | **A** | Art. 312, §2º. |
+| DP-28 | **C** | Art. 312, §3º. |
+| DP-29 | **C** | Art. 313. |
+| DP-30 | **C** | Art. 313-A. |
+| DP-31 | **B** | Art. 313-B, parágrafo único. |
+| DP-32 | **B** | Art. 314. |
+| DP-33 | **C** | Art. 315. |
+| DP-34 | **D** | Art. 316, §1º. |
+| DP-35 | **B** | Crime formal (art. 316). |
+| DP-36 | **B** | Art. 316: "antes de assumi-la, mas em razão dela". |
+| DP-37 | **D** | Art. 317. |
+| DP-38 | **C** | Art. 317, §1º. |
+| DP-39 | **B** | Art. 317, §2º. |
+| DP-40 | **E** | Art. 319-A. |
+| DP-41 | **C** | Art. 321: a legitimidade não afasta o crime. |
+| DP-42 | **B** | Art. 323, §2º. |
+| DP-43 | **A** | Art. 324. |
+| DP-44 | **B** | Art. 325. |
+| DP-45 | **C** | Art. 325, §1º, I. |
+| DP-46 | **B** | Art. 327. |
+| DP-47 | **B** | Art. 327, §1º. |
+| DP-48 | **A** | Art. 327, §2º. |
+| DP-49 | **C** | Art. 322. |
+| DP-50 | **A** | Peculato de uso (art. 312; DL 201 só alcança prefeito). |
+| DP-51 | **C** | Art. 316, §2º. |
+| DP-52 | **C** | Art. 329. Sem violência ou ameaça, pode ser desobediência. |
+| DP-53 | **C** | Art. 333: oferecer ou prometer. |
+| DP-54 | **B** | Art. 328, parágrafo único. |
+| DP-55 | **D** | Art. 329, §1º. |
+| DP-56 | **D** | Art. 330. |
+| DP-57 | **A** | Art. 331. |
+| DP-58 | **B** | Art. 332. |
+| DP-59 | **E** | Art. 332, parágrafo único. |
+| DP-60 | **D** | Art. 333: consuma-se com a oferta. |
+| DP-61 | **A** | Art. 333, parágrafo único. |
+| DP-62 | **A** | Art. 336. |
+| DP-63 | **E** | Art. 337. |
+| DP-64 | **C** | Art. 329, §2º. |
+| DP-65 | **A** | Art. 329: o ato resistido precisa ser legal. |
+| DP-66 | **E** | Art. 340. A denunciação caluniosa aponta pessoa que se sabe inocente. |
+| DP-67 | **E** | Art. 342, §2º. |
+| DP-68 | **A** | Art. 357. No 332 o pretexto é influir em funcionário em geral. |
+| DP-69 | **A** | Art. 339. |
+| DP-70 | **A** | Art. 339, §1º. |
+| DP-71 | **D** | Art. 339, §2º. |
+| DP-72 | **A** | Art. 341. |
+| DP-73 | **D** | Art. 342, §1º. |
+| DP-74 | **D** | Art. 342: testemunha, perito, contador, tradutor ou intérprete. |
+| DP-75 | **D** | Art. 343. |
+| DP-76 | **E** | Art. 344. |
+| DP-77 | **E** | Art. 345. |
+| DP-78 | **E** | Art. 345, parágrafo único. |
+| DP-79 | **E** | Art. 346. |
+| DP-80 | **D** | Art. 347. |
+| DP-81 | **E** | Art. 347, parágrafo único. |
+| DP-82 | **B** | Art. 359. |
+| DP-83 | **D** | Art. 357, parágrafo único. |
+| DP-84 | **D** | Art. 340. |
+| DP-85 | **A** | Art. 341. |
