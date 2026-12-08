@@ -4,12 +4,6 @@ Forme os pares: cada **número** com **onde ele aparece** na Constituição. As 
 
 <!-- memoria: flash-cards/direito-constitucional.md | Resumo de números | Número, Onde -->
 
-## Como jogar
-- Clique em duas cartas. Se forem número e lugar do mesmo par, ficam abertas; se não, viram de novo.
-- A cada par formado aparece, **embaixo do tabuleiro**, as questões dele (uma para cada uso do número), no estilo Vunesp, que funciona como nas Histórias: clique para marcar (pode trocar), use **F** para riscar as falsas e clique em **Conferir**. Você pode continuar virando cartas e responder depois; o placar conta as questões certas.
-- Escolha de 1 a 17 pares por rodada: comece com poucos e vá aumentando até todos. O melhor resultado de cada tamanho fica salvo neste navegador.
-- Antes da prova, tente fechar todos os pares com poucas jogadas: o mínimo possível é uma jogada por par.
-
 <!-- memoria-questoes -->
 ## Questões do jogo
 

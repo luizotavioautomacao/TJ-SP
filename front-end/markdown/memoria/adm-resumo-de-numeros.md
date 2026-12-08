@@ -4,11 +4,6 @@ Forme os pares: cada **número** com **onde ele aparece**. As cartas vêm da tab
 
 <!-- memoria: flash-cards/direito-administrativo.md | Resumo de números | Número, Onde -->
 
-## Como jogar
-- Clique em duas cartas. Se forem número e lugar do mesmo par, ficam abertas; se não, viram de novo.
-- A cada par formado aparecem, **embaixo do tabuleiro**, as questões dele, uma para cada uso do número: marque, use **F** para riscar as falsas e clique em **Conferir**.
-- Comece com poucos pares e vá aumentando até todos.
-
 <!-- memoria-questoes -->
 ## Questões do jogo
 

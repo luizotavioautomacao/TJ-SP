@@ -1,12 +1,13 @@
 /*
  * Jogo da Memória — módulo independente do leitor.
  *
- *   Memoria.montar(elemento, pares, { id, titulos })
+ *   Memoria.montar(elemento, pares, { id, titulos })   — cada jogo sorteia 3 pares (tabuleiro 3 x 2)
  *     pares   : [{ a: 'texto da carta A', b: 'texto da carta B' }, ...]  (um par = carta A + carta B)
  *     id      : chave para guardar o melhor resultado no navegador (localStorage)
  *     titulos : rótulos das duas metades, ex.: ['Número', 'Onde']
  *
- *     questoes: { 'texto da carta A': [questões] } (opcional) — ao formar o par, as questões dele aparecem embaixo do tabuleiro,
+ *     questoes: { 'texto da carta A': [questões] } (opcional) — 3 s depois de fechar o tabuleiro, as questões dos pares aparecem uma
+ *               por vez no alto do jogo (a nova entra embaixo),
  *               com o markup e o comportamento comuns de assets/questao.js (marcar, F, Conferir — como nas Histórias)
  *
  *   Memoria.paresDaTabela(markdown, tituloDaSecao)
@@ -22,14 +23,19 @@
   const CSS = `
 .mem { margin: 16px 0 28px; }
 .mem-barra { display: flex; flex-wrap: wrap; gap: 10px 16px; align-items: center; margin-bottom: 14px; font-size: .92rem; }
-.mem-barra label { display: inline-flex; gap: 6px; align-items: center; }
-.mem-barra select, .mem-barra button { font: inherit; padding: 6px 12px; border-radius: 8px; border: 1px solid var(--border, #ddd);
+.mem-barra button { font: inherit; padding: 6px 12px; border-radius: 8px; border: 1px solid var(--border, #ddd);
   background: var(--surface, #fff); color: inherit; cursor: pointer; }
 .mem-barra button:hover { border-color: var(--accent, #1f4e79); color: var(--accent, #1f4e79); }
 .mem-placar { margin-left: auto; color: var(--muted, #777); }
-.mem-grade { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 10px; }
-.mem-carta { position: relative; min-height: 112px; border: 0; padding: 0; background: none; cursor: pointer; perspective: 800px; font: inherit; color: inherit; }
-.mem-face { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; text-align: center; padding: 10px;
+.mem-dado { display: inline-block; font-size: 1.8rem; line-height: 1; }
+.mem-dado.gira { animation: mem-gira .8s ease-in-out; }
+.mem-dado.esperando { animation: mem-gira .8s linear infinite; }
+.mem-barra button:disabled { opacity: .45; cursor: default; }
+@keyframes mem-gira { to { transform: rotate(720deg); } }
+.mem-grade { display: grid; grid-template-columns: repeat(3, 1fr); grid-auto-rows: 1fr; gap: 10px; }
+.mem-prox { display: block; margin: 14px auto; }
+.mem-carta { display: grid; min-width: 0; min-height: 130px; border: 0; padding: 0; background: none; cursor: pointer; perspective: 800px; font: inherit; color: inherit; }
+.mem-face { grid-area: 1 / 1; min-width: 0; overflow-wrap: anywhere; display: flex; align-items: center; justify-content: center; text-align: center; padding: 10px;
   border-radius: 12px; border: 1px solid var(--border, #ddd); backface-visibility: hidden; transition: transform .35s ease; line-height: 1.3; }
 .mem-verso { background: var(--accent, #1f4e79); color: #fff; font-size: 1.6rem; }
 .mem-frente { background: var(--surface, #fff); transform: rotateY(180deg); font-size: .82rem; flex-direction: column; gap: 4px; }
@@ -41,8 +47,10 @@
 .mem-carta.erro .mem-frente { border-color: #c0392b; }
 .mem-carta:focus-visible { outline: 2px solid var(--accent, #1f4e79); outline-offset: 2px; border-radius: 12px; }
 .mem-fim { margin-top: 16px; padding: 14px 16px; border-radius: 10px; background: var(--ok-soft, #e6f4ec); border: 1px solid var(--ok, #2e7d4f); }
-.mem-lista { margin-top: 18px; font-size: .9rem; }
-@media (prefers-reduced-motion: reduce) { .mem-face { transition: none; } }
+.mem-lista { margin-bottom: 14px; font-size: .9rem; }
+.mem-questoes:not(:empty) { margin-bottom: 18px; }
+.mem .mem-placar, .mem .mem-fim { display: none; } /* ocultos a pedido; o recorde continua sendo guardado */
+@media (prefers-reduced-motion: reduce) { .mem-face { transition: none; } .mem-dado.gira, .mem-dado.esperando { animation: none; } }
 `;
   let cssPosto = false;
   const poeCss = () => { if (cssPosto) return; const s = document.createElement('style'); s.textContent = CSS; document.head.appendChild(s); cssPosto = true; };
@@ -93,23 +101,23 @@
     poeCss();
     const titulos = op.titulos || ['A', 'B'];
     const chave = 'tjsp:memoria:' + (op.id || 'jogo');
-    const tamanhos = Array.from({ length: todos.length }, (_, k) => k + 1); // 1, 2, 3… até todos
     const questoes = op.questoes || {}, temQ = Object.keys(questoes).length > 0;
-    let n = Math.min(8, todos.length), cartas = [], abertas = [], jogadas = 0, achados = 0, inicio = 0, relogio = null, travado = false;
-    let respondidas = 0, certas = 0, feitas = 0, terminou = null;
+    const n = Math.min(3, todos.length);
+    let cartas = [], abertas = [], jogadas = 0, achados = 0, inicio = 0, relogio = null, travado = false;
+    let respondidas = 0, certas = 0, feitas = 0, terminou = null, fila = [], espera = null, volta = null, rodada = 0;
 
     el.classList.add('mem');
     el.innerHTML = `
+      <div class="mem-questoes" aria-live="polite"></div>
+      <details class="mem-lista"><summary>Ver todos os pares (${todos.length})</summary><ul>${todos.map(p => `<li><b>${esc(p.a)}</b> — ${esc(p.b)}</li>`).join('')}</ul></details>
       <div class="mem-barra">
-        <label>Pares por rodada <select>${tamanhos.map(t => `<option value="${t}"${t === n ? ' selected' : ''}>${t === todos.length ? `${t} (todos)` : t}</option>`).join('')}</select></label>
-        <button type="button" data-acao="novo">🔀 Novo jogo</button>
+        <span class="mem-dado" aria-hidden="true">🎲</span>
+        <button type="button" data-acao="novo">Novo jogo</button>
         <span class="mem-placar" aria-live="polite"></span>
       </div>
       <div class="mem-grade" role="grid"></div>
-      <div class="mem-fim" hidden></div>
-      <div class="mem-questoes" aria-live="polite"></div>
-      <details class="mem-lista"><summary>Ver todos os pares (${todos.length})</summary><ul>${todos.map(p => `<li><b>${esc(p.a)}</b> — ${esc(p.b)}</li>`).join('')}</ul></details>`;
-    const grade = el.querySelector('.mem-grade'), placar = el.querySelector('.mem-placar'), fim = el.querySelector('.mem-fim'), blocoQ = el.querySelector('.mem-questoes');
+      <div class="mem-fim" hidden></div>`;
+    const grade = el.querySelector('.mem-grade'), placar = el.querySelector('.mem-placar'), fim = el.querySelector('.mem-fim'), blocoQ = el.querySelector('.mem-questoes'), dado = el.querySelector('.mem-dado'), botaoNovo = el.querySelector('[data-acao="novo"]');
 
     const tempo = () => inicio ? Math.round((Date.now() - inicio) / 1000) : 0;
     const mmss = s => `${Math.floor(s / 60)}:${String(s % 60).padStart(2, '0')}`;
@@ -121,7 +129,15 @@
 
     function novo() {
       clearInterval(relogio); relogio = null; inicio = 0; jogadas = 0; achados = 0; abertas = []; travado = false; fim.hidden = true;
-      respondidas = 0; certas = 0; feitas = 0; terminou = null; blocoQ.innerHTML = '';
+      respondidas = 0; certas = 0; feitas = 0; terminou = null; fila = []; blocoQ.innerHTML = '';
+      clearTimeout(espera); clearTimeout(volta); travado = true; grade.innerHTML = '';
+      dado.classList.remove('gira'); void dado.offsetWidth; dado.classList.add('gira'); pinta();
+      const esta = ++rodada;
+      setTimeout(() => { if (esta === rodada) sorteia(); }, 800);
+    }
+
+    function sorteia() {
+      travado = false;
       const escolhidos = embaralha(todos).slice(0, n);
       cartas = embaralha(escolhidos.flatMap((p, k) => [{ par: k, lado: 0, txt: p.a }, { par: k, lado: 1, txt: p.b }]));
       grade.innerHTML = cartas.map((c, i) => `
@@ -132,7 +148,18 @@
       pinta();
     }
 
+    function fechaErradas() {
+      clearTimeout(volta);
+      abertas.forEach(b => { b.classList.remove('virada', 'erro'); b.setAttribute('aria-label', 'Carta virada para baixo'); });
+      abertas = [];
+    }
+
     function vira(btn) {
+      if (abertas.length === 2) { // havia um par errado à mostra: o clique fecha; em outra carta, já a abre
+        const eraErrada = abertas.includes(btn);
+        fechaErradas();
+        if (eraErrada) return;
+      }
       const i = +btn.dataset.i, c = cartas[i];
       if (travado || btn.classList.contains('virada')) return;
       if (!inicio) { inicio = Date.now(); relogio = setInterval(pinta, 1000); }
@@ -144,33 +171,36 @@
       if (x.par === y.par && x.lado !== y.lado) {
         abertas.forEach(b => b.classList.add('par')); abertas = []; achados++;
         const chave = cartas.find(c => c.par === x.par && c.lado === 0).txt, qs = questoes[chave] || [];
-        qs.forEach((q, k) => pergunta(q, chave, k));
+        fila.push(...qs.map(q => ({ q, chave })));
         if (achados === n) termina();
       } else {
-        travado = true; abertas.forEach(b => b.classList.add('erro'));
-        setTimeout(() => {
-          abertas.forEach(b => { b.classList.remove('virada', 'erro'); b.setAttribute('aria-label', 'Carta virada para baixo'); });
-          abertas = []; travado = false;
-        }, 1100);
+        // par errado: fica aberto até o próximo clique no tabuleiro ou por 10 s
+        abertas.forEach(b => b.classList.add('erro'));
+        volta = setTimeout(fechaErradas, 10000);
       }
       pinta();
     }
 
-    // Questão do par: aparece embaixo do tabuleiro, com layout e comportamento comuns (assets/questao.js)
-    function pergunta(q, chave, k) {
-      if (!window.Questao) return;
-      if (!blocoQ.children.length) blocoQ.insertAdjacentHTML('beforeend', '<h3>Questões dos pares formados</h3>');
-      feitas++;
-      const id = 'P' + feitas;
-      blocoQ.insertAdjacentHTML('beforeend', Questao.html({
+    // Questões dos pares: uma por vez, com layout e comportamento comuns (assets/questao.js). A nova entra embaixo da anterior.
+    // Enquanto as questões não aparecem: dado girando e "Novo jogo" desativado
+    function aguarda(sim) { botaoNovo.disabled = sim; dado.classList.remove('gira'); dado.classList.toggle('esperando', sim); }
+    function pergunta() {
+      aguarda(false);
+      if (!window.Questao || !fila.length) return;
+      const { q, chave } = fila.shift();
+      const id = 'P' + (++feitas), caixa = document.createElement('div');
+      caixa.innerHTML = Questao.html({
         id, tag: `Par: ${esc(chave)}`, stem: `<p>${inline(q.enunciado)}</p>`,
         options: q.alts.map(a => ({ letter: a.l, html: inline(a.t) }))
-      }));
-      const qEl = blocoQ.lastElementChild;
+      });
+      const qEl = caixa.firstElementChild;
+      blocoQ.append(qEl);
       Questao.ativa(qEl, { letter: q.correta, why: inline(q.comentario), aoConferir: ok => {
-        respondidas++; if (ok) certas++; pinta(); if (terminou) fimTexto();
+        respondidas++; if (ok) certas++; pinta(); fimTexto();
+        if (fila.length) qEl.insertAdjacentHTML('beforeend', '<button type="button" class="btn primary mem-prox">Próxima questão ▼</button>');
+        qEl.querySelector('.mem-prox')?.addEventListener('click', e => { e.target.remove(); pergunta(); });
       } });
-      if (!k) qEl.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+      qEl.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
     }
 
     function termina() {
@@ -178,16 +208,16 @@
       const s = tempo(), r = recorde(), melhor = !r || jogadas < r.jogadas;
       if (melhor) { const g = guarda.get(chave) || {}; g[n] = { jogadas, tempo: s }; guarda.set(chave, g); }
       terminou = { s, r, melhor }; fimTexto(); pinta();
+      if (fila.length) { aguarda(true); espera = setTimeout(pergunta, 3000); }
     }
     function fimTexto() {
-      const { s, r, melhor } = terminou, pend = feitas - respondidas;
+      const { s, r, melhor } = terminou, pend = feitas - respondidas + fila.length;
       fim.hidden = false;
-      fim.innerHTML = `🎉 <b>Completo!</b> ${n} ${n === 1 ? 'par' : 'pares'} em <b>${jogadas}</b> ${jogadas === 1 ? 'jogada' : 'jogadas'} e ${mmss(s)}${melhor ? ' — <b>novo recorde</b> nesta rodada.' : `. Melhor: ${r.jogadas} ${r.jogadas === 1 ? 'jogada' : 'jogadas'}.`} (O mínimo possível é ${n}.)${temQ ? ` Questões: <b>${certas}</b> de ${respondidas} certas${pend > 0 ? ` · ${pend} para responder abaixo` : ''}.` : ''}`;
+      fim.innerHTML = `🎉 <b>Completo!</b> ${n} ${n === 1 ? 'par' : 'pares'} em <b>${jogadas}</b> ${jogadas === 1 ? 'jogada' : 'jogadas'} e ${mmss(s)}${melhor ? ' — <b>novo recorde</b> nesta rodada.' : `. Melhor: ${r.jogadas} ${r.jogadas === 1 ? 'jogada' : 'jogadas'}.`} (O mínimo possível é ${n}.)${temQ ? ` Questões: <b>${certas}</b> de ${respondidas} certas${pend > 0 ? ` · faltam ${pend}` : ''}.` : ''}`;
     }
 
     grade.addEventListener('click', e => { const b = e.target.closest('.mem-carta'); if (b) vira(b); });
     el.querySelector('[data-acao="novo"]').addEventListener('click', novo);
-    el.querySelector('select').addEventListener('change', e => { n = +e.target.value; novo(); });
     novo();
     return { novo };
   }
