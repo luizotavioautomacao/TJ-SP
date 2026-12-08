@@ -28,6 +28,8 @@ PADRAO = os.path.join(RAIZ, 'front-end', 'markdown')
 QUESTAO = re.compile(r'^\*\*[A-Z]+-?\d+\.\*\*', re.M)
 TITULO = re.compile(r'^#\s+(.+?)\s*$', re.M)
 IGNORAR = {'img'}  # pastas de figuras
+# Seções que moram no submódulo privado `recursos/`: só entram no índice quando ele está baixado (no deploy, não está)
+EXTERNAS = {'material': 'recursos/markdown/material/tjsp-esquematizada-especificas'}
 
 # Histórias reutilizáveis: uma linha "<!-- historia: R -->" em qualquer .md (prova, simulado, aula) inclui
 # estudar/historia-r.md (texto + linhas do gabarito). O leitor (front-end/index.html) faz a mesma composição.
@@ -77,29 +79,46 @@ def main():
         if os.path.isfile(cfg):
             with open(cfg, encoding='utf-8') as f:
                 secoes[nome] = json.load(f)
+    achados = []  # (caminho no disco, caminho no índice, endereço para o leitor se estiver fora de markdown/)
     for pasta, subpastas, arquivos in os.walk(base):
         subpastas[:] = sorted(d for d in subpastas if d not in IGNORAR and not d.startswith('.'))
         for nome in sorted(arquivos):
-            if not nome.lower().endswith('.md') or nome.lower() == 'readme.md':
-                continue
             caminho = os.path.join(pasta, nome)
-            with open(caminho, encoding='utf-8') as f:
-                texto = f.read()
-            rel = os.path.relpath(caminho, base).replace(os.sep, '/')
-            m = TITULO.search(texto)
-            inclui = list(dict.fromkeys(INC.findall(texto)))
-            # <!-- tags: A, B --> da própria história (não das incluídas): etiquetas do cartão
-            tags = [t.strip() for m2 in re.findall(r'<!--\s*tags:\s*(.+?)\s*-->', texto) for t in m2.split(',') if t.strip()]
-            texto = compor(texto, base)
-            itens.append({
-                'arquivo': rel,
-                'pasta': rel.split('/')[0] if '/' in rel else '',
-                # o título vira o texto de um link no site: tira links e ênfase do Markdown
-                'titulo': re.sub(r'\[([^\]]*)\]\([^)]*\)', r'\1', m.group(1)).replace('**', '') if m else os.path.splitext(nome)[0],
-                'questoes': len(QUESTAO.findall(texto)),
-                **({'inclui': inclui} if inclui else {}),
-                **({'tags': list(dict.fromkeys(tags))} if tags else {}),
-            })
+            achados.append((caminho, os.path.relpath(caminho, base).replace(os.sep, '/'), None))
+    for secao, origem in EXTERNAS.items() if base == PADRAO else []:
+        pasta = os.path.join(RAIZ, origem)
+        if not os.path.isdir(pasta):
+            continue
+        cfg = os.path.join(pasta, 'secao.json')
+        if os.path.isfile(cfg):
+            with open(cfg, encoding='utf-8') as f:
+                secoes[secao] = json.load(f)
+        for dentro, subpastas, arquivos in os.walk(pasta):  # uma pasta por matéria
+            subpastas[:] = sorted(d for d in subpastas if d not in IGNORAR)
+            for n in sorted(arquivos):
+                r = os.path.relpath(os.path.join(dentro, n), pasta).replace(os.sep, '/')
+                achados.append((os.path.join(dentro, n), f'{secao}/{r}', f'../{origem}/{r}'))
+    for caminho, rel, endereco in achados:
+        nome = os.path.basename(caminho)
+        if not nome.lower().endswith('.md') or nome.lower() == 'readme.md':
+            continue
+        with open(caminho, encoding='utf-8') as f:
+            texto = f.read()
+        m = TITULO.search(texto)
+        inclui = list(dict.fromkeys(INC.findall(texto)))
+        # <!-- tags: A, B --> da própria história (não das incluídas): etiquetas do cartão
+        tags = [t.strip() for m2 in re.findall(r'<!--\s*tags:\s*(.+?)\s*-->', texto) for t in m2.split(',') if t.strip()]
+        texto = compor(texto, base)
+        itens.append({
+            'arquivo': rel,
+            **({'file': endereco} if endereco else {}),
+            'pasta': rel.split('/')[0] if '/' in rel else '',
+            # o título vira o texto de um link no site: tira links e ênfase do Markdown
+            'titulo': re.sub(r'\[([^\]]*)\]\([^)]*\)', r'\1', m.group(1)).replace('**', '') if m else os.path.splitext(nome)[0],
+            'questoes': len(QUESTAO.findall(texto)),
+            **({'inclui': inclui} if inclui else {}),
+            **({'tags': list(dict.fromkeys(tags))} if tags else {}),
+        })
     # em quais arquivos cada história está incluída (o site mostra "no Simulado 3" no Comece aqui)
     for it in itens:
         m = re.match(r'estudar/(?:\d+-)?historia-([ivxlcdm]+)\.md$', it['arquivo'])

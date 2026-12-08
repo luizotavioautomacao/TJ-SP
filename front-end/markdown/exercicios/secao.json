@@ -1,0 +1,41 @@
+{
+ "titulo": "✏️ Exercícios por matéria",
+ "tipo": "simulado",
+ "arquivos": {
+  "1-direito-constitucional.md": {
+   "titulo": "Direito Constitucional",
+   "desc": "10 questões inéditas",
+   "ordem": 1
+  },
+  "2-direito-administrativo.md": {
+   "titulo": "Direito Administrativo",
+   "desc": "10 questões inéditas",
+   "ordem": 2
+  },
+  "3-direito-penal.md": {
+   "titulo": "Direito Penal",
+   "desc": "10 questões inéditas",
+   "ordem": 3
+  },
+  "4-direito-processual-penal.md": {
+   "titulo": "Direito Processual Penal",
+   "desc": "10 questões inéditas",
+   "ordem": 4
+  },
+  "5-direito-processual-civil.md": {
+   "titulo": "Direito Processual Civil",
+   "desc": "10 questões inéditas",
+   "ordem": 5
+  },
+  "6-legislacao-interna.md": {
+   "titulo": "Legislação Interna",
+   "desc": "10 questões inéditas",
+   "ordem": 6
+  },
+  "7-direito-pessoas-com-deficiencia.md": {
+   "titulo": "Direito das Pessoas com Deficiência",
+   "desc": "10 questões inéditas",
+   "ordem": 7
+  }
+ }
+}

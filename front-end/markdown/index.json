@@ -238,6 +238,48 @@
    ]
   },
   {
+   "arquivo": "exercicios/1-direito-constitucional.md",
+   "pasta": "exercicios",
+   "titulo": "Direito Constitucional — Exercícios",
+   "questoes": 10
+  },
+  {
+   "arquivo": "exercicios/2-direito-administrativo.md",
+   "pasta": "exercicios",
+   "titulo": "Direito Administrativo — Exercícios",
+   "questoes": 10
+  },
+  {
+   "arquivo": "exercicios/3-direito-penal.md",
+   "pasta": "exercicios",
+   "titulo": "Direito Penal — Exercícios",
+   "questoes": 10
+  },
+  {
+   "arquivo": "exercicios/4-direito-processual-penal.md",
+   "pasta": "exercicios",
+   "titulo": "Direito Processual Penal — Exercícios",
+   "questoes": 10
+  },
+  {
+   "arquivo": "exercicios/5-direito-processual-civil.md",
+   "pasta": "exercicios",
+   "titulo": "Direito Processual Civil — Exercícios",
+   "questoes": 10
+  },
+  {
+   "arquivo": "exercicios/6-legislacao-interna.md",
+   "pasta": "exercicios",
+   "titulo": "Legislação Interna — Exercícios",
+   "questoes": 10
+  },
+  {
+   "arquivo": "exercicios/7-direito-pessoas-com-deficiencia.md",
+   "pasta": "exercicios",
+   "titulo": "Direito das Pessoas com Deficiência — Exercícios",
+   "questoes": 10
+  },
+  {
    "arquivo": "fixacao/historia-i.md",
    "pasta": "fixacao",
    "titulo": "Fixação — História I — O atalho de Rui",
@@ -480,6 +522,104 @@
     "X",
     "XI"
    ]
+  },
+  {
+   "arquivo": "material/1-direito-constitucional/conteudo.md",
+   "file": "../recursos/markdown/material/tjsp-esquematizada-especificas/1-direito-constitucional/conteudo.md",
+   "pasta": "material",
+   "titulo": "Direito Constitucional — Apostila esquematizada",
+   "questoes": 0
+  },
+  {
+   "arquivo": "material/1-direito-constitucional/exercicios.md",
+   "file": "../recursos/markdown/material/tjsp-esquematizada-especificas/1-direito-constitucional/exercicios.md",
+   "pasta": "material",
+   "titulo": "Direito Constitucional — Exercícios",
+   "questoes": 0
+  },
+  {
+   "arquivo": "material/2-direito-administrativo/conteudo.md",
+   "file": "../recursos/markdown/material/tjsp-esquematizada-especificas/2-direito-administrativo/conteudo.md",
+   "pasta": "material",
+   "titulo": "Direito Administrativo — Apostila esquematizada",
+   "questoes": 0
+  },
+  {
+   "arquivo": "material/2-direito-administrativo/exercicios.md",
+   "file": "../recursos/markdown/material/tjsp-esquematizada-especificas/2-direito-administrativo/exercicios.md",
+   "pasta": "material",
+   "titulo": "Direito Administrativo — Exercícios",
+   "questoes": 0
+  },
+  {
+   "arquivo": "material/3-direito-penal/conteudo.md",
+   "file": "../recursos/markdown/material/tjsp-esquematizada-especificas/3-direito-penal/conteudo.md",
+   "pasta": "material",
+   "titulo": "Direito Penal — Apostila esquematizada",
+   "questoes": 0
+  },
+  {
+   "arquivo": "material/3-direito-penal/exercicios.md",
+   "file": "../recursos/markdown/material/tjsp-esquematizada-especificas/3-direito-penal/exercicios.md",
+   "pasta": "material",
+   "titulo": "Direito Penal — Exercícios",
+   "questoes": 0
+  },
+  {
+   "arquivo": "material/4-direito-processual-penal/conteudo.md",
+   "file": "../recursos/markdown/material/tjsp-esquematizada-especificas/4-direito-processual-penal/conteudo.md",
+   "pasta": "material",
+   "titulo": "Direito Processual Penal — Apostila esquematizada",
+   "questoes": 0
+  },
+  {
+   "arquivo": "material/4-direito-processual-penal/exercicios.md",
+   "file": "../recursos/markdown/material/tjsp-esquematizada-especificas/4-direito-processual-penal/exercicios.md",
+   "pasta": "material",
+   "titulo": "Direito Processual Penal — Exercícios",
+   "questoes": 0
+  },
+  {
+   "arquivo": "material/5-direito-processual-civil/conteudo.md",
+   "file": "../recursos/markdown/material/tjsp-esquematizada-especificas/5-direito-processual-civil/conteudo.md",
+   "pasta": "material",
+   "titulo": "Direito Processual Civil — Apostila esquematizada",
+   "questoes": 0
+  },
+  {
+   "arquivo": "material/5-direito-processual-civil/exercicios.md",
+   "file": "../recursos/markdown/material/tjsp-esquematizada-especificas/5-direito-processual-civil/exercicios.md",
+   "pasta": "material",
+   "titulo": "Direito Processual Civil — Exercícios",
+   "questoes": 0
+  },
+  {
+   "arquivo": "material/6-legislacao-interna/conteudo.md",
+   "file": "../recursos/markdown/material/tjsp-esquematizada-especificas/6-legislacao-interna/conteudo.md",
+   "pasta": "material",
+   "titulo": "Legislação Interna — Apostila esquematizada",
+   "questoes": 0
+  },
+  {
+   "arquivo": "material/6-legislacao-interna/exercicios.md",
+   "file": "../recursos/markdown/material/tjsp-esquematizada-especificas/6-legislacao-interna/exercicios.md",
+   "pasta": "material",
+   "titulo": "Legislação Interna — Exercícios",
+   "questoes": 0
+  },
+  {
+   "arquivo": "material/7-direito-pessoas-com-deficiencia/conteudo.md",
+   "file": "../recursos/markdown/material/tjsp-esquematizada-especificas/7-direito-pessoas-com-deficiencia/conteudo.md",
+   "pasta": "material",
+   "titulo": "Direito das Pessoas com Deficiência — Apostila esquematizada",
+   "questoes": 0
+  },
+  {
+   "arquivo": "material/7-direito-pessoas-com-deficiencia/exercicios.md",
+   "file": "../recursos/markdown/material/tjsp-esquematizada-especificas/7-direito-pessoas-com-deficiencia/exercicios.md",
+   "pasta": "material",
+   "titulo": "Direito das Pessoas com Deficiência — Exercícios",
+   "questoes": 0
   }
  ],
  "secoes": {
@@ -623,6 +763,47 @@
       "Lei 8.429/1992",
       "História IX"
      ]
+    }
+   }
+  },
+  "exercicios": {
+   "titulo": "✏️ Exercícios por matéria",
+   "tipo": "simulado",
+   "arquivos": {
+    "1-direito-constitucional.md": {
+     "titulo": "Direito Constitucional",
+     "desc": "10 questões inéditas",
+     "ordem": 1
+    },
+    "2-direito-administrativo.md": {
+     "titulo": "Direito Administrativo",
+     "desc": "10 questões inéditas",
+     "ordem": 2
+    },
+    "3-direito-penal.md": {
+     "titulo": "Direito Penal",
+     "desc": "10 questões inéditas",
+     "ordem": 3
+    },
+    "4-direito-processual-penal.md": {
+     "titulo": "Direito Processual Penal",
+     "desc": "10 questões inéditas",
+     "ordem": 4
+    },
+    "5-direito-processual-civil.md": {
+     "titulo": "Direito Processual Civil",
+     "desc": "10 questões inéditas",
+     "ordem": 5
+    },
+    "6-legislacao-interna.md": {
+     "titulo": "Legislação Interna",
+     "desc": "10 questões inéditas",
+     "ordem": 6
+    },
+    "7-direito-pessoas-com-deficiencia.md": {
+     "titulo": "Direito das Pessoas com Deficiência",
+     "desc": "10 questões inéditas",
+     "ordem": 7
     }
    }
   },
@@ -854,6 +1035,82 @@
       "Histórias I a IX"
      ],
      "ordem": 1
+    }
+   }
+  },
+  "material": {
+   "titulo": "📚 Material (apostila esquematizada)",
+   "tipo": "doc",
+   "arquivos": {
+    "1-direito-constitucional/conteudo.md": {
+     "titulo": "Direito Constitucional",
+     "desc": "Conteúdo",
+     "ordem": 1
+    },
+    "1-direito-constitucional/exercicios.md": {
+     "titulo": "Direito Constitucional — Exercícios",
+     "desc": "6 blocos de exercícios",
+     "ordem": 2
+    },
+    "2-direito-administrativo/conteudo.md": {
+     "titulo": "Direito Administrativo",
+     "desc": "Conteúdo",
+     "ordem": 3
+    },
+    "2-direito-administrativo/exercicios.md": {
+     "titulo": "Direito Administrativo — Exercícios",
+     "desc": "23 blocos de exercícios",
+     "ordem": 4
+    },
+    "3-direito-penal/conteudo.md": {
+     "titulo": "Direito Penal",
+     "desc": "Conteúdo",
+     "ordem": 5
+    },
+    "3-direito-penal/exercicios.md": {
+     "titulo": "Direito Penal — Exercícios",
+     "desc": "24 blocos de exercícios",
+     "ordem": 6
+    },
+    "4-direito-processual-penal/conteudo.md": {
+     "titulo": "Direito Processual Penal",
+     "desc": "Conteúdo",
+     "ordem": 7
+    },
+    "4-direito-processual-penal/exercicios.md": {
+     "titulo": "Direito Processual Penal — Exercícios",
+     "desc": "28 blocos de exercícios",
+     "ordem": 8
+    },
+    "5-direito-processual-civil/conteudo.md": {
+     "titulo": "Direito Processual Civil",
+     "desc": "Conteúdo",
+     "ordem": 9
+    },
+    "5-direito-processual-civil/exercicios.md": {
+     "titulo": "Direito Processual Civil — Exercícios",
+     "desc": "10 blocos de exercícios",
+     "ordem": 10
+    },
+    "6-legislacao-interna/conteudo.md": {
+     "titulo": "Legislação Interna",
+     "desc": "Conteúdo",
+     "ordem": 11
+    },
+    "6-legislacao-interna/exercicios.md": {
+     "titulo": "Legislação Interna — Exercícios",
+     "desc": "29 blocos de exercícios",
+     "ordem": 12
+    },
+    "7-direito-pessoas-com-deficiencia/conteudo.md": {
+     "titulo": "Direito das Pessoas com Deficiência",
+     "desc": "Conteúdo",
+     "ordem": 13
+    },
+    "7-direito-pessoas-com-deficiencia/exercicios.md": {
+     "titulo": "Direito das Pessoas com Deficiência — Exercícios",
+     "desc": "1 blocos de exercícios",
+     "ordem": 14
     }
    }
   }
