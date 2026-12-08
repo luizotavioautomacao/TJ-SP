@@ -100,6 +100,13 @@ hr { display: none; }
 .exp[open] > summary { border-bottom: 1px solid var(--border); border-radius: 10px 10px 0 0; }
 .exp > .list { margin: 0; padding: 16px; }
 .exp .card-link { box-shadow: none; }
+/* âncoras da home: 🔗 copia o endereço do expander (?sec=) ou do cartão (?sec=&card=) */
+.ancora { border: 0; background: none; cursor: pointer; font-size: .85rem; line-height: 1; padding: 6px; border-radius: 6px; opacity: .45; }
+.ancora:hover, .ancora:focus-visible { opacity: 1; background: var(--surface-2); }
+.card-wrap { position: relative; display: grid; scroll-margin-top: 16px; }
+.card-wrap > .ancora { position: absolute; top: 8px; right: 8px; }
+.card-wrap > .card-link strong { padding-right: 28px; }
+.card-wrap.alvo > .card-link { border-color: var(--accent); box-shadow: 0 0 0 3px var(--accent-soft); }
 @media (prefers-reduced-motion: reduce) { .exp .exp-seta { transition: none; } }
 .card-link { display: block; padding: 18px 20px; background: var(--surface); border: 1px solid var(--border); border-radius: 12px; text-decoration: none; color: var(--text); box-shadow: var(--shadow); transition: border-color .15s; }
 .card-link:hover { border-color: var(--accent); }
@@ -473,6 +480,7 @@ let ITENS = []; // itens do índice, para achar título e tags pelo id (ex.: lin
 // "tarja" e "peso" no secao.json: faixa de prioridade e quantas questões a matéria tem na prova
 const TARJAS = { obrigatorio: 'Obrigatório', sobra: 'Se sobrar tempo' };
 const tarjas = i => i.tarja || i.peso ? `<div class="tarjas">${TARJAS[i.tarja] ? `<span class="tarja tarja-${i.tarja}">${TARJAS[i.tarja]}</span>` : ''}${i.peso ? `<span class="tarja tarja-peso">${i.peso}</span>` : ''}</div>` : '';
+const nomeCard = i => i.id.slice(i.pasta && i.id.startsWith(i.pasta + '/') ? i.pasta.length + 1 : 0).replace(/\//g, '--'); // parâmetro &card= da home
 const etiquetas = tags => `<div class="tags">${tags.map(t => `<span class="tag-chip">${mdi(t)}</span>`).join('')}</div>`;
 const leisDa = (...textos) => { const t = textos.flat().filter(Boolean).join('\n'); return LEIS.filter(([re]) => re.test(t)); };
 const etiquetasLei = ls => ls.length ? `<div class="q-leis" aria-label="Leis desta questão">${ls.map(([, n, nome]) => `<span class="lei-tag" title="${nome}">⚖️ <b>${n}</b> · ${nome}</span>`).join('')}</div>` : '';
@@ -548,22 +556,42 @@ function renderList(secoes) {
     </ol></nav>
     ${secoes.map(sec => `
     <details class="exp" id="sec-${sec.pasta || 'outros'}" data-sec="${sec.pasta || 'outros'}">
-      <summary><span>${sec.titulo}</span><span class="exp-qtd">${sec.itens.length}</span>
+      <summary><span>${sec.titulo}</span><span class="exp-qtd">${sec.itens.length}</span><button type="button" class="ancora" title="Copiar o link desta seção" aria-label="Copiar o link desta seção">🔗</button>
         <svg class="exp-seta" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 8l5 5 5-5"/></svg></summary>
       <div class="list">${sec.nota ? `<p class="exp-nota">${mdi(sec.nota)}</p>` : ''}${sec.itens.map(i => `
-        <a class="card-link" href="?${i.tipo === 'simulado' ? 's' : 'doc'}=${encodeURIComponent(i.id)}">${tarjas(i)}<strong>${mdi(i.titulo)}</strong>${i.desc ? `<span>${i.desc}</span>` : ''}${i.tags ? etiquetas(i.tags) : ''}</a>`).join('')}
+        <div class="card-wrap" data-card="${nomeCard(i)}"><a class="card-link" href="?${i.tipo === 'simulado' ? 's' : 'doc'}=${encodeURIComponent(i.id)}">${tarjas(i)}<strong>${mdi(i.titulo)}</strong>${i.desc ? `<span>${i.desc}</span>` : ''}${i.tags ? etiquetas(i.tags) : ''}</a><button type="button" class="ancora" title="Copiar o link deste cartão" aria-label="Copiar o link deste cartão">🔗</button></div>`).join('')}
       </div>
     </details>`).join('')}`;
-  const abre = (sec, rolar) => {
-    const alvo = app.querySelector(`details.exp[data-sec="${sec}"]`); if (!alvo) return;
+  const endereco = (sec, card) => '?' + new URLSearchParams(card ? { sec, card } : { sec });
+  const abre = (sec, rolar, card) => {
+    const alvo = app.querySelector(`details.exp[data-sec="${CSS.escape(sec)}"]`); if (!alvo) return;
     app.querySelectorAll('details.exp').forEach(d => { d.open = d === alvo; });
-    if (rolar) alvo.scrollIntoView({ block: 'start' });
+    app.querySelectorAll('.card-wrap.alvo').forEach(c => c.classList.remove('alvo'));
+    const c = card && alvo.querySelector(`.card-wrap[data-card="${CSS.escape(card)}"]`);
+    c?.classList.add('alvo');
+    if (rolar) (c || alvo).scrollIntoView({ block: c ? 'center' : 'start' });
   };
   app.querySelectorAll('.sumario-home a[data-abre]').forEach(a => a.addEventListener('click', e => {
-    e.preventDefault(); history.replaceState(null, '', '#sec-' + a.dataset.abre); abre(a.dataset.abre, true);
+    e.preventDefault(); history.replaceState(null, '', endereco(a.dataset.abre)); abre(a.dataset.abre, true);
   }));
-  const doHash = (location.hash.match(/^#sec-(.+)$/) || [])[1];
-  if (doHash) abre(decodeURIComponent(doHash), true);
+  app.querySelectorAll('details.exp').forEach(d => {
+    const sec = d.dataset.sec;
+    // abrir pela barra grava ?sec=; fechar tira (o clique chega antes de o estado mudar)
+    d.querySelector('summary').addEventListener('click', e => {
+      if (!e.target.closest('.ancora')) history.replaceState(null, '', d.open ? location.pathname : endereco(sec));
+    });
+    d.addEventListener('click', e => {
+      const botao = e.target.closest('.ancora'), card = e.target.closest('.card-wrap')?.dataset.card;
+      if (!botao) { if (card) history.replaceState(null, '', endereco(sec, card)); return; } // o "voltar" retorna ao cartão
+      e.preventDefault();
+      history.replaceState(null, '', endereco(sec, card)); abre(sec, false, card);
+      navigator.clipboard?.writeText(location.href).then(() => { botao.textContent = '✅'; setTimeout(() => { botao.textContent = '🔗'; }, 1500); }, () => {});
+    });
+  });
+  const params = new URLSearchParams(location.search);
+  const doHash = (location.hash.match(/^#sec-(.+)$/) || [])[1]; // endereço antigo
+  const pedido = params.get('sec') || (doHash && decodeURIComponent(doHash));
+  if (pedido) abre(pedido, true, params.get('card'));
 }
 
 // Caminhos relativos de imagens no Markdown são relativos à pasta do arquivo, não à página
