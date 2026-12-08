@@ -973,9 +973,24 @@ async function renderDoc(doc) {
   const primeiro = art.querySelector('h1');
   (primeiro ? primeiro.nextElementSibling : art.firstChild)?.before(...nav.children);
 
+  ocultaNoModoLeitura(art);
   botaoTopo();
 
   if (location.hash) document.getElementById(decodeURIComponent(location.hash.slice(1)))?.scrollIntoView({ behavior: 'instant' });
+}
+
+// Modo leitura do navegador: aria-hidden="true" marca para o leitor descartar o que é navegação ou marca de estudo
+// (sumário, atalhos, legenda, nota da fonte, "⭐ Caiu" e ⟨⭐…⟩ dos títulos). Na página normal nada muda.
+function ocultaNoModoLeitura(art) {
+  const esconde = el => el.setAttribute('aria-hidden', 'true');
+  art.querySelectorAll('.toc, .chips').forEach(esconde);
+  art.querySelectorAll('blockquote').forEach(b => { if (/^\s*(Marcas:|Texto legal|⭐ Caiu)/.test(b.textContent)) esconde(b); });
+  art.querySelectorAll('h3').forEach(h => {
+    const t = h.lastChild, m = t?.nodeType === 3 && t.data.match(/\s*⟨[^⟩]*⟩\s*$/);
+    if (!m) return;
+    const marca = document.createElement('span'); marca.textContent = m[0]; esconde(marca);
+    t.data = t.data.slice(0, m.index); h.append(marca);
+  });
 }
 
 (async () => {
