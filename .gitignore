@@ -2,8 +2,6 @@ __pycache__/
 .BK
 .changelog
 .promptlog
-front-end/markdown/historias
-## front-end/markdown/index.json
 tools
 
 *.pdf

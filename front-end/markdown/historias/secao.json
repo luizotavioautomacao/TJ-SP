@@ -1,0 +1,38 @@
+{
+ "titulo": "📖 Histórias de fixação (Direito + Português Vunesp)",
+ "tipo": "doc",
+ "arquivos": {
+  "direito-penal.md": {
+   "titulo": "Direito Penal",
+   "desc": "6 histórias · peculato, concussão e corrupção, prevaricação, falsidades, denunciação caluniosa, crimes do particular"
+  },
+  "direito-processual-penal.md": {
+   "titulo": "Direito Processual Penal",
+   "desc": "5 histórias · impedimento e suspeição, citação por edital, recursos no Júri, JECrim, procedimento comum"
+  },
+  "direito-constitucional.md": {
+   "titulo": "Direito Constitucional",
+   "desc": "6 histórias · remédios, nacionalidade e direitos sociais, artigos 37 a 41, artigo 92, prisão e penas"
+  },
+  "direito-administrativo.md": {
+   "titulo": "Direito Administrativo",
+   "desc": "6 histórias · provimento, deveres e proibições, processo disciplinar, improbidade e seu processo, tempo de serviço e petição"
+  },
+  "direito-processual-civil.md": {
+   "titulo": "Direito Processual Civil",
+   "desc": "6 histórias · prazos, atos do escrivão, citação e intimação, JEC, impedimento e suspeição, recursos"
+  },
+  "legislacao-interna.md": {
+   "titulo": "Legislação Interna do TJ-SP",
+   "desc": "5 histórias · teletrabalho, eproc, Normas da Corregedoria, Plano de Cargos, autuação e carga"
+  },
+  "informatica-matematica-logica.md": {
+   "titulo": "Informática, Matemática e Lógica",
+   "desc": "3 histórias · Excel, razão e proporção, negação, e-mail e porcentagem"
+  },
+  "direito.md": {
+   "titulo": "Direito integrado (todas as matérias)",
+   "desc": "6 casos · desacato e JECrim, senha do eproc e improbidade, intérprete e falso testemunho, Juizado da Fazenda, tráfico de influência e concurso PcD, restauração de autos"
+  }
+ }
+}
