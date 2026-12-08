@@ -42,17 +42,17 @@ Cada fato da história, as esferas que ele aciona e onde estudar:
 
 | História | Fato | Esferas e artigos | Flash card |
 |---|---|---|---|
-| A | Primo minuta com o login de Rui | Leg. Interna: Res. 850, arts. 12 e 13 · eproc: Res. 963, art. 27 | `legislacao-interna.md` |
-| A | Recebe R$ 5.000 para furar a fila | Penal: arts. 317 e 333 · Improbidade: art. 9º · Estatuto: art. 257 · CF: arts. 37, § 4º, e 41, § 1º | `direito-penal.md`, `direito-administrativo.md`, `direito-constitucional.md` |
-| A | Insere urgência falsa no eproc | Penal: art. 313-A | `direito-penal.md` |
-| A | Some e é citado por edital | Processo Penal: arts. 361 e 366 | `direito-processual-penal.md` |
-| B | Contrato sem licitação com emergência falsa | Improbidade: arts. 10, 12, II, e 18, § 4º | `direito-administrativo.md` |
-| B | Motorista desvia diesel | Penal: arts. 312 e 327, § 1º · Estatuto não se aplica | `direito-penal.md`, `mapa-direito.md` (caso 5) |
-| B | Atropelamento culposo | CF: art. 37, § 6º · JECrim: arts. 61, 69, 74 e 88 · JEC: arts. 3º, 8º e 9º | `direito-processual-penal.md`, `direito-processual-civil.md` |
+| A | Primo minuta com o login de Rui | Leg. Interna: Res. 850, artigos 12 e 13 · eproc: Res. 963, artigo 27 | `legislacao-interna.md` |
+| A | Recebe R$ 5.000 para furar a fila | Penal: artigos 317 e 333 · Improbidade: artigo 9º · Estatuto: artigo 257 · CF: artigos 37, § 4º, e 41, § 1º | `direito-penal.md`, `direito-administrativo.md`, `direito-constitucional.md` |
+| A | Insere urgência falsa no eproc | Penal: artigo 313-A | `direito-penal.md` |
+| A | Some e é citado por edital | Processo Penal: artigos 361 e 366 | `direito-processual-penal.md` |
+| B | Contrato sem licitação com emergência falsa | Improbidade: artigos 10, 12, II, e 18, § 4º | `direito-administrativo.md` |
+| B | Motorista desvia diesel | Penal: artigos 312 e 327, § 1º · Estatuto não se aplica | `direito-penal.md`, `mapa-direito.md` (caso 5) |
+| B | Atropelamento culposo | CF: artigo 37, § 6º · JECrim: artigos 61, 69, 74 e 88 · JEC: artigos 3º, 8º e 9º | `direito-processual-penal.md`, `direito-processual-civil.md` |
 | B | ISS da empresa | Atualidades: EC 132/2023 (IBS e CBS) | — |
-| C | Servidor recusa atendimento à cadeirante | PcD: LBI, arts. 9º e 88 · Estatuto: arts. 241, 250 e 253 | `direito-administrativo.md` |
-| C | Citação no luto | Processo Civil: art. 244 | `direito-processual-civil.md` |
-| C | Queda do eproc às 23h10 | Leg. Interna: Res. 963, art. 21 · CPC: arts. 219, 220 e 224 | `legislacao-interna.md`, `direito-processual-civil.md` |
-| C | Paula em teletrabalho pelo filho | Leg. Interna: Res. 850, arts. 18, 28 e 32 | `legislacao-interna.md` |
+| C | Servidor recusa atendimento à cadeirante | PcD: LBI, artigos 9º e 88 · Estatuto: artigos 241, 250 e 253 | `direito-administrativo.md` |
+| C | Citação no luto | Processo Civil: artigo 244 | `direito-processual-civil.md` |
+| C | Queda do eproc às 23h10 | Leg. Interna: Res. 963, artigo 21 · CPC: artigos 219, 220 e 224 | `legislacao-interna.md`, `direito-processual-civil.md` |
+| C | Paula em teletrabalho pelo filho | Leg. Interna: Res. 850, artigos 18, 28 e 32 | `legislacao-interna.md` |
 
-**Próximo simulado (complementar):** o núcleo 80/20 que ainda não apareceu em histórias, como Júri (pronúncia → RESE), concussão e excesso de exação, condescendência criminosa, denunciação caluniosa, fraude processual, fraude em certames, impedimento e suspeição, art. 5º (remédios e prisão), nacionalidade e art. 92.
+**Próximo simulado (complementar):** o núcleo 80/20 que ainda não apareceu em histórias, como Júri (pronúncia → RESE), concussão e excesso de exação, condescendência criminosa, denunciação caluniosa, fraude processual, fraude em certames, impedimento e suspeição, artigo 5º (remédios e prisão), nacionalidade e artigo 92.

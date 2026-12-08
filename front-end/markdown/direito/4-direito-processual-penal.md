@@ -8,13 +8,13 @@
 
 <a id="cpp-art-251"></a>
 
-### Art. 251
+### Artigo 251
 
 Ao juiz incumbirá prover à regularidade do processo e manter a ordem no curso dos respectivos atos, podendo, para tal fim, requisitar a força pública.
 
 <a id="cpp-art-252"></a>
 
-### Art. 252 ⟨⭐×2 80/20 🔥⟩
+### Artigo 252 ⟨⭐×2 80/20 🔥⟩
 
 > ⭐ Caiu: [2024 · Q31](?s=tjsp2024#q-Q31) · [2024 (reaplicação) · Q31](?s=tjsp2024r#q-Q31)
 
@@ -38,7 +38,7 @@ O juiz **não poderá** exercer jurisdição no processo em que:
 
 <a id="cpp-art-253"></a>
 
-### Art. 253 ⟨⭐×2⟩
+### Artigo 253 ⟨⭐×2⟩
 
 > ⭐ Caiu: [2017 · Q31](?s=tjsp2017#q-Q31) · [2023 · Q31](?s=tjsp2023#q-Q31)
 
@@ -46,7 +46,7 @@ Nos juízos coletivos, **não poderão** servir no mesmo processo os juízes que
 
 <a id="cpp-art-254"></a>
 
-### Art. 254 ⟨⭐×2 80/20 🔥⟩
+### Artigo 254 ⟨⭐×2 80/20 🔥⟩
 
 > ⭐ Caiu: [2024 (reaplicação) · Q33](?s=tjsp2024r#q-Q33) · [2025 · Q21](?s=tjsp2025#q-Q21)
 
@@ -78,7 +78,7 @@ O juiz dar-se-á por suspeito, e, se não o fizer, poderá ser recusado por qual
 
 <a id="cpp-art-255"></a>
 
-### Art. 255 ⟨⭐×2⟩
+### Artigo 255 ⟨⭐×2⟩
 
 > ⭐ Caiu: [2018 · Q31](?s=tjsp2018#q-Q31) · [2021 · Q31](?s=tjsp2021#q-Q31)
 
@@ -86,13 +86,13 @@ O impedimento ou suspeição decorrente de parentesco por afinidade cessará pel
 
 <a id="cpp-art-256"></a>
 
-### Art. 256
+### Artigo 256
 
 A suspeição **não poderá** ser declarada nem reconhecida, quando a parte injuriar o juiz ou de propósito der motivo para criá-la.
 
 <a id="cpp-art-257"></a>
 
-### Art. 257
+### Artigo 257
 
 Ao Ministério Público cabe:
 
@@ -106,13 +106,13 @@ Ao Ministério Público cabe:
 
 <a id="cpp-art-258"></a>
 
-### Art. 258
+### Artigo 258
 
 Os órgãos do Ministério Público não funcionarão nos processos em que o juiz ou qualquer das partes for seu cônjuge, ou parente, consangüíneo ou afim, em linha reta ou colateral, até o terceiro grau, inclusive, e a eles se estendem, no que lhes for aplicável, as prescrições relativas à suspeição e aos impedimentos dos juízes.
 
 <a id="cpp-art-261"></a>
 
-### Art. 261 ⟨⭐⟩
+### Artigo 261 ⟨⭐⟩
 
 > ⭐ Caiu: [2017 · Q32](?s=tjsp2017#q-Q32)
 
@@ -124,13 +124,13 @@ Parágrafo único. A defesa técnica, quando realizada por defensor público ou 
 
 <a id="cpp-art-262"></a>
 
-### Art. 262
+### Artigo 262
 
 Ao acusado menor dar-se-á curador.
 
 <a id="cpp-art-263"></a>
 
-### Art. 263 ⟨⭐×2⟩
+### Artigo 263 ⟨⭐×2⟩
 
 > ⭐ Caiu: [2018 · Q32](?s=tjsp2018#q-Q32) · [2023 · Q32](?s=tjsp2023#q-Q32)
 
@@ -142,13 +142,13 @@ Parágrafo único. O acusado, que não for pobre, será obrigado a pagar os hono
 
 <a id="cpp-art-264"></a>
 
-### Art. 264
+### Artigo 264
 
 **Salvo** motivo relevante, os advogados e solicitadores serão obrigados, **sob pena de** **multa** de cem a quinhentos mil-réis, a prestar seu patrocínio aos acusados, quando nomeados pelo juiz.
 
 <a id="cpp-art-265"></a>
 
-### Art. 265 ⟨⭐⟩
+### Artigo 265 ⟨⭐⟩
 
 > ⭐ Caiu: [2024 (reaplicação) · Q32](?s=tjsp2024r#q-Q32)
 
@@ -168,7 +168,7 @@ O defensor **não poderá** abandonar o processo sem justo motivo, previamente c
 
 <a id="cpp-art-266"></a>
 
-### Art. 266 ⟨⭐⟩
+### Artigo 266 ⟨⭐⟩
 
 > ⭐ Caiu: [2025 · Q22](?s=tjsp2025#q-Q22)
 
@@ -176,13 +176,13 @@ A constituição de defensor independerá de instrumento de mandato, se o acusad
 
 <a id="cpp-art-267"></a>
 
-### Art. 267
+### Artigo 267
 
-Nos termos do [art. 252](#cpp-art-252), não funcionarão como defensores os parentes do juiz.
+Nos termos do [artigo 252](#cpp-art-252), não funcionarão como defensores os parentes do juiz.
 
 <a id="cpp-art-274"></a>
 
-### Art. 274 ⟨⭐⟩
+### Artigo 274 ⟨⭐⟩
 
 > ⭐ Caiu: [2024 (reaplicação) · Q33](?s=tjsp2024r#q-Q33)
 
@@ -192,13 +192,13 @@ As prescrições sobre suspeição dos juízes estendem-se aos serventuários e 
 
 <a id="cpp-art-351"></a>
 
-### Art. 351
+### Artigo 351
 
 A citação inicial far-se-á por mandado, quando o réu estiver no território sujeito à jurisdição do juiz que a houver ordenado.
 
 <a id="cpp-art-352"></a>
 
-### Art. 352
+### Artigo 352
 
 O mandado de citação indicará:
 
@@ -232,7 +232,7 @@ O mandado de citação indicará:
 
 <a id="cpp-art-353"></a>
 
-### Art. 353 ⟨⭐⟩
+### Artigo 353 ⟨⭐⟩
 
 > ⭐ Caiu: [2017 · Q33](?s=tjsp2017#q-Q33)
 
@@ -240,7 +240,7 @@ Quando o réu estiver fora do território da jurisdição do juiz processante, s
 
 <a id="cpp-art-354"></a>
 
-### Art. 354
+### Artigo 354
 
 A precatória indicará:
 
@@ -262,7 +262,7 @@ A precatória indicará:
 
 <a id="cpp-art-355"></a>
 
-### Art. 355
+### Artigo 355
 
 A precatória será devolvida ao juiz deprecante, **independentemente** de traslado, depois de lançado o "cumpra-se" e de feita a citação por mandado do juiz deprecado.
 
@@ -272,17 +272,17 @@ A precatória será devolvida ao juiz deprecante, **independentemente** de trasl
 
 <a id="cpp-art-355-p-2"></a>
 
-§ 2º Certificado pelo oficial de justiça que o réu se oculta para não ser citado, a precatória será imediatamente devolvida, para o fim previsto no [art. 362](#cpp-art-362).
+§ 2º Certificado pelo oficial de justiça que o réu se oculta para não ser citado, a precatória será imediatamente devolvida, para o fim previsto no [artigo 362](#cpp-art-362).
 
 <a id="cpp-art-356"></a>
 
-### Art. 356
+### Artigo 356
 
-Se houver urgência, a precatória, que conterá em resumo os requisitos enumerados no [art. 354](#cpp-art-354), poderá ser expedida por via telegráfica, depois de reconhecida a firma do juiz, o que a estação expedidora mencionará.
+Se houver urgência, a precatória, que conterá em resumo os requisitos enumerados no [artigo 354](#cpp-art-354), poderá ser expedida por via telegráfica, depois de reconhecida a firma do juiz, o que a estação expedidora mencionará.
 
 <a id="cpp-art-357"></a>
 
-### Art. 357
+### Artigo 357
 
 São requisitos da citação por mandado:
 
@@ -296,7 +296,7 @@ São requisitos da citação por mandado:
 
 <a id="cpp-art-358"></a>
 
-### Art. 358 ⟨⭐×2⟩
+### Artigo 358 ⟨⭐×2⟩
 
 > ⭐ Caiu: [2024 · Q32](?s=tjsp2024#q-Q32) · [2025 · Q23](?s=tjsp2025#q-Q23)
 
@@ -304,29 +304,29 @@ A citação do militar far-se-á por intermédio do chefe do respectivo serviço
 
 <a id="cpp-art-359"></a>
 
-### Art. 359
+### Artigo 359
 
 O dia designado para funcionário público comparecer em juízo, como acusado, será notificado assim a ele como ao chefe de sua repartição.
 
 <a id="cpp-art-360"></a>
 
-### Art. 360
+### Artigo 360
 
 Se o réu estiver preso, será pessoalmente citado.
 
 <a id="cpp-art-361"></a>
 
-### Art. 361
+### Artigo 361
 
 Se o réu não for encontrado, será citado por edital, com o prazo de **quinze dias**.
 
 <a id="cpp-art-362"></a>
 
-### Art. 362 ⟨⭐×2⟩
+### Artigo 362 ⟨⭐×2⟩
 
 > ⭐ Caiu: [2018 · Q33](?s=tjsp2018#q-Q33) · [2024 (reaplicação) · Q34](?s=tjsp2024r#q-Q34)
 
-Verificando que o réu se oculta para não ser citado, o oficial de justiça certificará a ocorrência e procederá à citação com hora certa, na forma estabelecida nos arts. 227 a 229 da Lei nº 5.869, de 11 de janeiro de 1973 - Código de Processo Civil.
+Verificando que o réu se oculta para não ser citado, o oficial de justiça certificará a ocorrência e procederá à citação com hora certa, na forma estabelecida nos artigos 227 a 229 da Lei nº 5.869, de 11 de janeiro de 1973 - Código de Processo Civil.
 
 <a id="cpp-art-362-p-u"></a>
 
@@ -334,19 +334,19 @@ Parágrafo único. Completada a citação com hora certa, se o acusado não comp
 
 <a id="cpp-art-363"></a>
 
-### Art. 363
+### Artigo 363
 
 O processo terá completada a sua formação quando realizada a citação do acusado.
 
 <a id="cpp-art-364"></a>
 
-### Art. 364
+### Artigo 364
 
 No caso do artigo anterior, n. 1, o prazo será fixado pelo juiz entre quinze e noventa dias, de acordo com as circunstâncias, e, no caso do n. 2, o prazo será de **trinta dias**.
 
 <a id="cpp-art-365"></a>
 
-### Art. 365
+### Artigo 365
 
 O edital de citação indicará:
 
@@ -376,15 +376,15 @@ Parágrafo único. O edital será afixado à porta do edifício onde funcionar o
 
 <a id="cpp-art-366"></a>
 
-### Art. 366 ⟨⭐ 80/20 🔥⟩
+### Artigo 366 ⟨⭐ 80/20 🔥⟩
 
 > ⭐ Caiu: [2024 (reaplicação) · Q34](?s=tjsp2024r#q-Q34)
 
-Se o acusado, citado por edital, não comparecer, nem constituir advogado, ficarão suspensos o processo e o curso do prazo prescricional, podendo o juiz determinar a produção antecipada das provas consideradas urgentes e, se for o caso, decretar prisão preventiva nos termos do disposto no art. 312.
+Se o acusado, citado por edital, não comparecer, nem constituir advogado, ficarão suspensos o processo e o curso do prazo prescricional, podendo o juiz determinar a produção antecipada das provas consideradas urgentes e, se for o caso, decretar prisão preventiva nos termos do disposto no artigo 312.
 
 <a id="cpp-art-367"></a>
 
-### Art. 367 ⟨⭐×2⟩
+### Artigo 367 ⟨⭐×2⟩
 
 > ⭐ Caiu: [2023 · Q33](?s=tjsp2023#q-Q33) · [2024 (reaplicação) · Q35](?s=tjsp2024r#q-Q35)
 
@@ -392,7 +392,7 @@ O processo seguirá sem a presença do acusado que, citado ou intimado pessoalme
 
 <a id="cpp-art-368"></a>
 
-### Art. 368 ⟨⭐⟩
+### Artigo 368 ⟨⭐⟩
 
 > ⭐ Caiu: [2021 · Q32](?s=tjsp2021#q-Q32)
 
@@ -400,13 +400,13 @@ Estando o acusado no estrangeiro, em lugar sabido, será citado mediante carta r
 
 <a id="cpp-art-369"></a>
 
-### Art. 369
+### Artigo 369
 
 As citações que houverem de ser feitas em legações estrangeiras serão efetuadas mediante carta rogatória.
 
 <a id="cpp-art-370"></a>
 
-### Art. 370
+### Artigo 370
 
 Nas intimações dos acusados, das testemunhas e demais pessoas que devam tomar conhecimento de qualquer ato, será observado, no que for aplicável, o disposto no Capítulo anterior.
 
@@ -428,13 +428,13 @@ Nas intimações dos acusados, das testemunhas e demais pessoas que devam tomar 
 
 <a id="cpp-art-371"></a>
 
-### Art. 371
+### Artigo 371
 
-Será admissível a intimação por despacho na petição em que for requerida, observado o disposto no [art. 357](#cpp-art-357).
+Será admissível a intimação por despacho na petição em que for requerida, observado o disposto no [artigo 357](#cpp-art-357).
 
 <a id="cpp-art-372"></a>
 
-### Art. 372
+### Artigo 372
 
 Adiada, por qualquer motivo, a instrução criminal, o juiz marcará desde logo, na presença das partes e testemunhas, dia e hora para seu prosseguimento, do que se lavrará termo nos autos.
 
@@ -442,7 +442,7 @@ Adiada, por qualquer motivo, a instrução criminal, o juiz marcará desde logo,
 
 <a id="cpp-art-394"></a>
 
-### Art. 394 ⟨⭐⟩
+### Artigo 394 ⟨⭐⟩
 
 > ⭐ Caiu: [2024 · Q33](?s=tjsp2024#q-Q33)
 
@@ -470,11 +470,11 @@ O procedimento será comum ou especial.
 
 <a id="cpp-art-394-p-3"></a>
 
-§ 3º Nos processos de competência do Tribunal do Júri, o procedimento observará as disposições estabelecidas nos arts. [406](#cpp-art-406) a [497](#cpp-art-497) deste Código.
+§ 3º Nos processos de competência do Tribunal do Júri, o procedimento observará as disposições estabelecidas nos artigos [406](#cpp-art-406) a [497](#cpp-art-497) deste Código.
 
 <a id="cpp-art-394-p-4"></a>
 
-§ 4º As disposições dos arts. [395](#cpp-art-395) a [398](#cpp-art-398) deste Código aplicam-se a todos os procedimentos penais de primeiro grau, ainda que não regulados neste Código.
+§ 4º As disposições dos artigos [395](#cpp-art-395) a [398](#cpp-art-398) deste Código aplicam-se a todos os procedimentos penais de primeiro grau, ainda que não regulados neste Código.
 
 <a id="cpp-art-394-p-5"></a>
 
@@ -482,7 +482,7 @@ O procedimento será comum ou especial.
 
 <a id="cpp-art-394-a"></a>
 
-### Art. 394-A
+### Artigo 394-A
 
 Os processos que apurem a prática de crime hediondo ou violência contra a mulher terão prioridade de tramitação em todas as instâncias.
 
@@ -496,7 +496,7 @@ Os processos que apurem a prática de crime hediondo ou violência contra a mulh
 
 <a id="cpp-art-395"></a>
 
-### Art. 395 ⟨⭐×2⟩
+### Artigo 395 ⟨⭐×2⟩
 
 > ⭐ Caiu: [2018 · Q34](?s=tjsp2018#q-Q34) · [2021 · Q33](?s=tjsp2021#q-Q33)
 
@@ -516,7 +516,7 @@ A denúncia ou queixa será rejeitada quando:
 
 <a id="cpp-art-396"></a>
 
-### Art. 396 ⟨⭐⟩
+### Artigo 396 ⟨⭐⟩
 
 > ⭐ Caiu: [2025 · Q24](?s=tjsp2025#q-Q24)
 
@@ -528,13 +528,13 @@ Parágrafo único. No caso de citação por edital, o prazo para a defesa começ
 
 <a id="cpp-art-396-a"></a>
 
-### Art. 396-A
+### Artigo 396-A
 
 Na resposta, o acusado poderá argüir preliminares e alegar tudo o que interesse à sua defesa, oferecer documentos e justificações, especificar as provas pretendidas e arrolar testemunhas, qualificando-as e requerendo sua intimação, quando necessário.
 
 <a id="cpp-art-396-a-p-1"></a>
 
-§ 1º A exceção será processada em apartado, nos termos dos arts. 95 a 112 deste Código.
+§ 1º A exceção será processada em apartado, nos termos dos artigos 95 a 112 deste Código.
 
 <a id="cpp-art-396-a-p-2"></a>
 
@@ -542,11 +542,11 @@ Na resposta, o acusado poderá argüir preliminares e alegar tudo o que interess
 
 <a id="cpp-art-397"></a>
 
-### Art. 397 ⟨⭐×3⟩
+### Artigo 397 ⟨⭐×3⟩
 
 > ⭐ Caiu: [2017 · Q34](?s=tjsp2017#q-Q34) · [2021 · Q33](?s=tjsp2021#q-Q33) · [2024 · Q33](?s=tjsp2024#q-Q33)
 
-Após o cumprimento do disposto no [art. 396-A](#cpp-art-396-a), e parágrafos, deste Código, o juiz deverá absolver sumariamente o acusado quando verificar:
+Após o cumprimento do disposto no [artigo 396-A](#cpp-art-396-a), e parágrafos, deste Código, o juiz deverá absolver sumariamente o acusado quando verificar:
 
 <a id="cpp-art-397-inc-1"></a>
 
@@ -566,11 +566,11 @@ Após o cumprimento do disposto no [art. 396-A](#cpp-art-396-a), e parágrafos, 
 
 <a id="cpp-art-398"></a>
 
-### Art. 398
+### Artigo 398
 
 <a id="cpp-art-399"></a>
 
-### Art. 399
+### Artigo 399
 
 Recebida a denúncia ou queixa, o juiz designará dia e hora para a audiência, ordenando a intimação do acusado, de seu defensor, do Ministério Público e, se for o caso, do querelante e do assistente.
 
@@ -584,9 +584,9 @@ Recebida a denúncia ou queixa, o juiz designará dia e hora para a audiência, 
 
 <a id="cpp-art-400"></a>
 
-### Art. 400
+### Artigo 400
 
-Na audiência de instrução e julgamento, a ser realizada no prazo máximo de **60 (sessenta) dias**, proceder-se-á à tomada de declarações do ofendido, à inquirição das testemunhas arroladas pela acusação e pela defesa, nesta ordem, **ressalvado** o disposto no art. 222 deste Código, bem como aos esclarecimentos dos peritos, às acareações e ao reconhecimento de pessoas e coisas, interrogando-se, em seguida, o acusado.
+Na audiência de instrução e julgamento, a ser realizada no prazo máximo de **60 (sessenta) dias**, proceder-se-á à tomada de declarações do ofendido, à inquirição das testemunhas arroladas pela acusação e pela defesa, nesta ordem, **ressalvado** o disposto no artigo 222 deste Código, bem como aos esclarecimentos dos peritos, às acareações e ao reconhecimento de pessoas e coisas, interrogando-se, em seguida, o acusado.
 
 <a id="cpp-art-400-p-1"></a>
 
@@ -598,7 +598,7 @@ Na audiência de instrução e julgamento, a ser realizada no prazo máximo de *
 
 <a id="cpp-art-400-a"></a>
 
-### Art. 400-A
+### Artigo 400-A
 
 Na audiência de instrução e julgamento, e, em especial, nas que apurem crimes contra a dignidade sexual, todas as partes e demais sujeitos processuais presentes no ato deverão zelar pela integridade física e psicológica da vítima, **sob pena de** responsabilização civil, penal e administrativa, cabendo ao juiz garantir o cumprimento do disposto neste artigo, **vedadas**:
 
@@ -612,7 +612,7 @@ Na audiência de instrução e julgamento, e, em especial, nas que apurem crimes
 
 <a id="cpp-art-401"></a>
 
-### Art. 401
+### Artigo 401
 
 Na instrução poderão ser inquiridas até 8 (oito) testemunhas arroladas pela acusação e 8 (oito) pela defesa.
 
@@ -622,17 +622,17 @@ Na instrução poderão ser inquiridas até 8 (oito) testemunhas arroladas pela 
 
 <a id="cpp-art-401-p-2"></a>
 
-§ 2º A parte poderá desistir da inquirição de qualquer das testemunhas arroladas, **ressalvado** o disposto no art. 209 deste Código.
+§ 2º A parte poderá desistir da inquirição de qualquer das testemunhas arroladas, **ressalvado** o disposto no artigo 209 deste Código.
 
 <a id="cpp-art-402"></a>
 
-### Art. 402
+### Artigo 402
 
 Produzidas as provas, ao final da audiência, o Ministério Público, o querelante e o assistente e, a seguir, o acusado poderão requerer diligências cuja necessidade se origine de circunstâncias ou fatos apurados na instrução.
 
 <a id="cpp-art-403"></a>
 
-### Art. 403 ⟨⭐⟩
+### Artigo 403 ⟨⭐⟩
 
 > ⭐ Caiu: [2021 · Q35](?s=tjsp2021#q-Q35)
 
@@ -652,7 +652,7 @@ Não havendo requerimento de diligências, ou sendo indeferido, serão oferecida
 
 <a id="cpp-art-404"></a>
 
-### Art. 404
+### Artigo 404
 
 Ordenado diligência considerada imprescindível, de ofício ou a requerimento da parte, a audiência será concluída sem as alegações finais.
 
@@ -662,7 +662,7 @@ Parágrafo único. Realizada, em seguida, a diligência determinada, as partes a
 
 <a id="cpp-art-405"></a>
 
-### Art. 405
+### Artigo 405
 
 Do ocorrido em audiência será lavrado termo em livro próprio, assinado pelo juiz e pelas partes, contendo breve resumo dos fatos relevantes nela ocorridos.
 
@@ -678,7 +678,7 @@ Do ocorrido em audiência será lavrado termo em livro próprio, assinado pelo j
 
 <a id="cpp-art-406"></a>
 
-### Art. 406 · Da Acusação e da Instrução Preliminar ⟨⭐⟩
+### Artigo 406 · Da Acusação e da Instrução Preliminar ⟨⭐⟩
 
 > ⭐ Caiu: [2021 · Q36](?s=tjsp2021#q-Q36)
 
@@ -698,31 +698,31 @@ O juiz, ao receber a denúncia ou a queixa, ordenará a citação do acusado par
 
 <a id="cpp-art-407"></a>
 
-### Art. 407
+### Artigo 407
 
-As exceções serão processadas em apartado, nos termos dos arts. 95 a 112 deste Código.
+As exceções serão processadas em apartado, nos termos dos artigos 95 a 112 deste Código.
 
 <a id="cpp-art-408"></a>
 
-### Art. 408
+### Artigo 408
 
 Não apresentada a resposta no prazo legal, o juiz nomeará defensor para oferecê-la em até **10 (dez) dias**, concedendo-lhe vista dos autos.
 
 <a id="cpp-art-409"></a>
 
-### Art. 409
+### Artigo 409
 
 Apresentada a defesa, o juiz ouvirá o Ministério Público ou o querelante sobre preliminares e documentos, em **5 (cinco) dias**.
 
 <a id="cpp-art-410"></a>
 
-### Art. 410
+### Artigo 410
 
 O juiz determinará a inquirição das testemunhas e a realização das diligências requeridas pelas partes, no prazo máximo de **10 (dez) dias**.
 
 <a id="cpp-art-411"></a>
 
-### Art. 411
+### Artigo 411
 
 Na audiência de instrução, proceder-se-á à tomada de declarações do ofendido, se possível, à inquirição das testemunhas arroladas pela acusação e pela defesa, nesta ordem, bem como aos esclarecimentos dos peritos, às acareações e ao reconhecimento de pessoas e coisas, interrogando-se, em seguida, o acusado e procedendo-se o debate.
 
@@ -736,7 +736,7 @@ Na audiência de instrução, proceder-se-á à tomada de declarações do ofend
 
 <a id="cpp-art-411-p-3"></a>
 
-§ 3º Encerrada a instrução probatória, observar-se-á, se for o caso, o disposto no art. 384 deste Código.
+§ 3º Encerrada a instrução probatória, observar-se-á, se for o caso, o disposto no artigo 384 deste Código.
 
 <a id="cpp-art-411-p-4"></a>
 
@@ -764,13 +764,13 @@ Na audiência de instrução, proceder-se-á à tomada de declarações do ofend
 
 <a id="cpp-art-412"></a>
 
-### Art. 412
+### Artigo 412
 
 O procedimento será concluído no prazo máximo de **90 (noventa) dias**.
 
 <a id="cpp-art-413"></a>
 
-### Art. 413 · Da Pronúncia, da Impronúncia e da Absolvição Sumária
+### Artigo 413 · Da Pronúncia, da Impronúncia e da Absolvição Sumária
 
 O juiz, fundamentadamente, pronunciará o acusado, se convencido da materialidade do fato e da existência de indícios suficientes de autoria ou de participação.
 
@@ -788,7 +788,7 @@ O juiz, fundamentadamente, pronunciará o acusado, se convencido da materialidad
 
 <a id="cpp-art-414"></a>
 
-### Art. 414 ⟨⭐⟩
+### Artigo 414 ⟨⭐⟩
 
 > ⭐ Caiu: [2023 · Q35](?s=tjsp2023#q-Q35)
 
@@ -800,7 +800,7 @@ Parágrafo único. Enquanto não ocorrer a extinção da punibilidade, poderá s
 
 <a id="cpp-art-415"></a>
 
-### Art. 415
+### Artigo 415
 
 O juiz, fundamentadamente, absolverá desde logo o acusado, quando:
 
@@ -822,31 +822,31 @@ O juiz, fundamentadamente, absolverá desde logo o acusado, quando:
 
 <a id="cpp-art-415-p-u"></a>
 
-Parágrafo único. Não se aplica o disposto no inciso [4](#cpp-art-415-inc-4) do caput deste artigo ao caso de inimputabilidade prevista no caput do art. 26 do Decreto-Lei nº 2.848, de 7 de dezembro de 1940 - Código Penal, **salvo** quando esta for a única tese defensiva.
+Parágrafo único. Não se aplica o disposto no inciso [4](#cpp-art-415-inc-4) do caput deste artigo ao caso de inimputabilidade prevista no caput do artigo 26 do Decreto-Lei nº 2.848, de 7 de dezembro de 1940 - Código Penal, **salvo** quando esta for a única tese defensiva.
 
 <a id="cpp-art-416"></a>
 
-### Art. 416 ⟨80/20 🔥⟩
+### Artigo 416 ⟨80/20 🔥⟩
 
 Contra a sentença de impronúncia ou de absolvição sumária caberá apelação.
 
 <a id="cpp-art-417"></a>
 
-### Art. 417
+### Artigo 417
 
-Se houver indícios de autoria ou de participação de outras pessoas não incluídas na acusação, o juiz, ao pronunciar ou impronunciar o acusado, determinará o retorno dos autos ao Ministério Público, por **15 (quinze) dias**, aplicável, no que couber, o art. 80 deste Código.
+Se houver indícios de autoria ou de participação de outras pessoas não incluídas na acusação, o juiz, ao pronunciar ou impronunciar o acusado, determinará o retorno dos autos ao Ministério Público, por **15 (quinze) dias**, aplicável, no que couber, o artigo 80 deste Código.
 
 <a id="cpp-art-418"></a>
 
-### Art. 418
+### Artigo 418
 
 O juiz poderá dar ao fato definição jurídica diversa da constante da acusação, embora o acusado fique sujeito a pena mais grave.
 
 <a id="cpp-art-419"></a>
 
-### Art. 419
+### Artigo 419
 
-Quando o juiz se convencer, em discordância com a acusação, da existência de crime diverso dos referidos no § 1º do art. 74 deste Código e não for competente para o julgamento, remeterá os autos ao juiz que o seja.
+Quando o juiz se convencer, em discordância com a acusação, da existência de crime diverso dos referidos no § 1º do artigo 74 deste Código e não for competente para o julgamento, remeterá os autos ao juiz que o seja.
 
 <a id="cpp-art-419-p-u"></a>
 
@@ -854,7 +854,7 @@ Parágrafo único. Remetidos os autos do processo a outro juiz, à disposição 
 
 <a id="cpp-art-420"></a>
 
-### Art. 420
+### Artigo 420
 
 A intimação da decisão de pronúncia será feita:
 
@@ -864,7 +864,7 @@ A intimação da decisão de pronúncia será feita:
 
 <a id="cpp-art-420-inc-2"></a>
 
-2 - ao defensor constituído, ao querelante e ao assistente do Ministério Público, na forma do disposto no § [1º](#cpp-art-370-p-1) do [art. 370](#cpp-art-370) deste Código.
+2 - ao defensor constituído, ao querelante e ao assistente do Ministério Público, na forma do disposto no § [1º](#cpp-art-370-p-1) do [artigo 370](#cpp-art-370) deste Código.
 
 <a id="cpp-art-420-p-u"></a>
 
@@ -872,7 +872,7 @@ Parágrafo único. Será intimado por edital o acusado solto que não for encont
 
 <a id="cpp-art-421"></a>
 
-### Art. 421 ⟨⭐⟩
+### Artigo 421 ⟨⭐⟩
 
 > ⭐ Caiu: [2024 (reaplicação) · Q36](?s=tjsp2024r#q-Q36)
 
@@ -888,13 +888,13 @@ Preclusa a decisão de pronúncia, os autos serão encaminhados ao juiz presiden
 
 <a id="cpp-art-422"></a>
 
-### Art. 422 · Da Preparação do Processo para Julgamento em Plenário
+### Artigo 422 · Da Preparação do Processo para Julgamento em Plenário
 
 Ao receber os autos, o presidente do Tribunal do Júri determinará a intimação do órgão do Ministério Público ou do querelante, no caso de queixa, e do defensor, para, no prazo de **5 (cinco) dias**, apresentarem rol de testemunhas que irão depor em plenário, até o máximo de 5 (cinco), oportunidade em que poderão juntar documentos e requerer diligência.
 
 <a id="cpp-art-423"></a>
 
-### Art. 423
+### Artigo 423
 
 Deliberando sobre os requerimentos de provas a serem produzidas ou exibidas no plenário do júri, e adotadas as providências devidas, o juiz presidente:
 
@@ -908,9 +908,9 @@ Deliberando sobre os requerimentos de provas a serem produzidas ou exibidas no p
 
 <a id="cpp-art-424"></a>
 
-### Art. 424
+### Artigo 424
 
-Quando a lei local de organização judiciária não atribuir ao presidente do Tribunal do Júri o preparo para julgamento, o juiz competente remeter-lhe-á os autos do processo preparado até **5 (cinco) dias** antes do sorteio a que se refere o [art. 433](#cpp-art-433) deste Código.
+Quando a lei local de organização judiciária não atribuir ao presidente do Tribunal do Júri o preparo para julgamento, o juiz competente remeter-lhe-á os autos do processo preparado até **5 (cinco) dias** antes do sorteio a que se refere o [artigo 433](#cpp-art-433) deste Código.
 
 <a id="cpp-art-424-p-u"></a>
 
@@ -918,13 +918,13 @@ Parágrafo único. Deverão ser remetidos, também, os processos preparados até
 
 <a id="cpp-art-425"></a>
 
-### Art. 425 · Do Alistamento dos Jurados
+### Artigo 425 · Do Alistamento dos Jurados
 
 Anualmente, serão alistados pelo presidente do Tribunal do Júri de 800 (oitocentos) a 1.500 (um mil e quinhentos) jurados nas comarcas de mais de 1.000.000 (um milhão) de habitantes, de 300 (trezentos) a 700 (setecentos) nas comarcas de mais de 100.000 (cem mil) habitantes e de 80 (oitenta) a 400 (quatrocentos) nas comarcas de menor população.
 
 <a id="cpp-art-425-p-1"></a>
 
-§ 1º Nas comarcas onde for necessário, poderá ser aumentado o número de jurados e, ainda, organizada lista de suplentes, depositadas as cédulas em urna especial, com as cautelas mencionadas na parte final do § [3º](#cpp-art-426-p-3) do [art. 426](#cpp-art-426) deste Código.
+§ 1º Nas comarcas onde for necessário, poderá ser aumentado o número de jurados e, ainda, organizada lista de suplentes, depositadas as cédulas em urna especial, com as cautelas mencionadas na parte final do § [3º](#cpp-art-426-p-3) do [artigo 426](#cpp-art-426) deste Código.
 
 <a id="cpp-art-425-p-2"></a>
 
@@ -932,7 +932,7 @@ Anualmente, serão alistados pelo presidente do Tribunal do Júri de 800 (oitoce
 
 <a id="cpp-art-426"></a>
 
-### Art. 426
+### Artigo 426
 
 A lista geral dos jurados, com indicação das respectivas profissões, será publicada pela imprensa até o dia 10 de outubro de cada ano e divulgada em editais afixados à porta do Tribunal do Júri.
 
@@ -942,7 +942,7 @@ A lista geral dos jurados, com indicação das respectivas profissões, será pu
 
 <a id="cpp-art-426-p-2"></a>
 
-§ 2º Juntamente com a lista, serão transcritos os arts. [436](#cpp-art-436) a [446](#cpp-art-446) deste Código.
+§ 2º Juntamente com a lista, serão transcritos os artigos [436](#cpp-art-436) a [446](#cpp-art-446) deste Código.
 
 <a id="cpp-art-426-p-3"></a>
 
@@ -958,7 +958,7 @@ A lista geral dos jurados, com indicação das respectivas profissões, será pu
 
 <a id="cpp-art-427"></a>
 
-### Art. 427 · Do Desaforamento
+### Artigo 427 · Do Desaforamento
 
 Se o interesse da ordem pública o reclamar ou houver dúvida sobre a imparcialidade do júri ou a segurança pessoal do acusado, o Tribunal, a requerimento do Ministério Público, do assistente, do querelante ou do acusado ou mediante representação do juiz competente, poderá determinar o desaforamento do julgamento para outra comarca da mesma região, onde não existam aqueles motivos, preferindo-se as mais próximas.
 
@@ -980,7 +980,7 @@ Se o interesse da ordem pública o reclamar ou houver dúvida sobre a imparciali
 
 <a id="cpp-art-428"></a>
 
-### Art. 428
+### Artigo 428
 
 O desaforamento também poderá ser determinado, em razão do comprovado excesso de serviço, ouvidos o juiz presidente e a parte contrária, se o julgamento não puder ser realizado no prazo de **6 (seis) meses**, contado do trânsito em julgado da decisão de pronúncia.
 
@@ -994,7 +994,7 @@ O desaforamento também poderá ser determinado, em razão do comprovado excesso
 
 <a id="cpp-art-429"></a>
 
-### Art. 429 · Da Organização da Pauta
+### Artigo 429 · Da Organização da Pauta
 
 **Salvo** motivo relevante que autorize alteração na ordem dos julgamentos, terão preferência:
 
@@ -1020,25 +1020,25 @@ O desaforamento também poderá ser determinado, em razão do comprovado excesso
 
 <a id="cpp-art-430"></a>
 
-### Art. 430
+### Artigo 430
 
 O assistente **somente** será admitido se tiver requerido sua habilitação até **5 (cinco) dias** antes da data da sessão na qual pretenda atuar.
 
 <a id="cpp-art-431"></a>
 
-### Art. 431
+### Artigo 431
 
-Estando o processo em ordem, o juiz presidente mandará intimar as partes, o ofendido, se for possível, as testemunhas e os peritos, quando houver requerimento, para a sessão de instrução e julgamento, observando, no que couber, o disposto no [art. 420](#cpp-art-420) deste Código.
+Estando o processo em ordem, o juiz presidente mandará intimar as partes, o ofendido, se for possível, as testemunhas e os peritos, quando houver requerimento, para a sessão de instrução e julgamento, observando, no que couber, o disposto no [artigo 420](#cpp-art-420) deste Código.
 
 <a id="cpp-art-432"></a>
 
-### Art. 432 · Do Sorteio e da Convocação dos Jurados
+### Artigo 432 · Do Sorteio e da Convocação dos Jurados
 
 Em seguida à organização da pauta, o juiz presidente determinará a intimação do Ministério Público, da Ordem dos Advogados do Brasil e da Defensoria Pública para acompanharem, em dia e hora designados, o sorteio dos jurados que atuarão na reunião periódica.
 
 <a id="cpp-art-433"></a>
 
-### Art. 433
+### Artigo 433
 
 O sorteio, presidido pelo juiz, far-se-á a portas abertas, cabendo-lhe retirar as cédulas até completar o número de 25 (vinte e cinco) jurados, para a reunião periódica ou extraordinária.
 
@@ -1056,23 +1056,23 @@ O sorteio, presidido pelo juiz, far-se-á a portas abertas, cabendo-lhe retirar 
 
 <a id="cpp-art-434"></a>
 
-### Art. 434
+### Artigo 434
 
 Os jurados sorteados serão convocados pelo correio ou por qualquer outro meio hábil para comparecer no dia e hora designados para a reunião, sob as penas da lei.
 
 <a id="cpp-art-434-p-u"></a>
 
-Parágrafo único. No mesmo expediente de convocação serão transcritos os arts. [436](#cpp-art-436) a [446](#cpp-art-446) deste Código.
+Parágrafo único. No mesmo expediente de convocação serão transcritos os artigos [436](#cpp-art-436) a [446](#cpp-art-446) deste Código.
 
 <a id="cpp-art-435"></a>
 
-### Art. 435
+### Artigo 435
 
 Serão afixados na porta do edifício do Tribunal do Júri a relação dos jurados convocados, os nomes do acusado e dos procuradores das partes, além do dia, hora e local das sessões de instrução e julgamento.
 
 <a id="cpp-art-436"></a>
 
-### Art. 436 · Da Função do Jurado
+### Artigo 436 · Da Função do Jurado
 
 O serviço do júri é **obrigatório**. O alistamento compreenderá os cidadãos maiores de **18 (dezoito) anos** de notória idoneidade.
 
@@ -1086,7 +1086,7 @@ O serviço do júri é **obrigatório**. O alistamento compreenderá os cidadão
 
 <a id="cpp-art-437"></a>
 
-### Art. 437
+### Artigo 437
 
 Estão isentos do serviço do júri:
 
@@ -1132,7 +1132,7 @@ Estão isentos do serviço do júri:
 
 <a id="cpp-art-438"></a>
 
-### Art. 438
+### Artigo 438
 
 A recusa ao serviço do júri fundada em convicção religiosa, filosófica ou política importará no dever de prestar serviço alternativo, **sob pena de** suspensão dos direitos políticos, enquanto não prestar o serviço imposto.
 
@@ -1146,55 +1146,55 @@ A recusa ao serviço do júri fundada em convicção religiosa, filosófica ou p
 
 <a id="cpp-art-439"></a>
 
-### Art. 439
+### Artigo 439
 
 O exercício efetivo da função de jurado constituirá serviço público relevante e estabelecerá presunção de idoneidade moral.
 
 <a id="cpp-art-440"></a>
 
-### Art. 440
+### Artigo 440
 
-Constitui também direito do jurado, na condição do [art. 439](#cpp-art-439) deste Código, preferência, em igualdade de condições, nas licitações públicas e no provimento, mediante concurso, de cargo ou função pública, bem como nos casos de promoção funcional ou remoção voluntária.
+Constitui também direito do jurado, na condição do [artigo 439](#cpp-art-439) deste Código, preferência, em igualdade de condições, nas licitações públicas e no provimento, mediante concurso, de cargo ou função pública, bem como nos casos de promoção funcional ou remoção voluntária.
 
 <a id="cpp-art-441"></a>
 
-### Art. 441
+### Artigo 441
 
 Nenhum desconto será feito nos vencimentos ou salário do jurado sorteado que comparecer à sessão do júri.
 
 <a id="cpp-art-442"></a>
 
-### Art. 442
+### Artigo 442
 
 Ao jurado que, sem causa legítima, deixar de comparecer no dia marcado para a sessão ou retirar-se antes de ser dispensado pelo presidente será aplicada **multa** de **1 (um) a 10 (dez) salários mínimos**, a critério do juiz, de acordo com a sua condição econômica.
 
 <a id="cpp-art-443"></a>
 
-### Art. 443
+### Artigo 443
 
 **Somente** será aceita escusa fundada em motivo relevante devidamente comprovado e apresentada, **ressalvadas** as hipóteses de força maior, até o momento da chamada dos jurados.
 
 <a id="cpp-art-444"></a>
 
-### Art. 444
+### Artigo 444
 
 O jurado **somente** será dispensado por decisão motivada do juiz presidente, consignada na ata dos trabalhos.
 
 <a id="cpp-art-445"></a>
 
-### Art. 445
+### Artigo 445
 
 O jurado, no exercício da função ou a pretexto de exercê-la, será responsável criminalmente nos mesmos termos em que o são os juízes togados.
 
 <a id="cpp-art-446"></a>
 
-### Art. 446
+### Artigo 446
 
-Aos suplentes, quando convocados, serão aplicáveis os dispositivos referentes às dispensas, faltas e escusas e à equiparação de responsabilidade penal prevista no [art. 445](#cpp-art-445) deste Código.
+Aos suplentes, quando convocados, serão aplicáveis os dispositivos referentes às dispensas, faltas e escusas e à equiparação de responsabilidade penal prevista no [artigo 445](#cpp-art-445) deste Código.
 
 <a id="cpp-art-447"></a>
 
-### Art. 447 · Formação do Conselho de Sentença ⟨⭐⟩
+### Artigo 447 · Formação do Conselho de Sentença ⟨⭐⟩
 
 > ⭐ Caiu: [2018 · Q35](?s=tjsp2018#q-Q35)
 
@@ -1202,7 +1202,7 @@ O Tribunal do Júri é composto por 1 (um) juiz togado, seu presidente e por 25 
 
 <a id="cpp-art-448"></a>
 
-### Art. 448
+### Artigo 448
 
 São impedidos de servir no mesmo Conselho:
 
@@ -1240,7 +1240,7 @@ São impedidos de servir no mesmo Conselho:
 
 <a id="cpp-art-449"></a>
 
-### Art. 449
+### Artigo 449
 
 **Não poderá** servir o jurado que:
 
@@ -1258,19 +1258,19 @@ São impedidos de servir no mesmo Conselho:
 
 <a id="cpp-art-450"></a>
 
-### Art. 450
+### Artigo 450
 
 Dos impedidos entre si por parentesco ou relação de convivência, servirá o que houver sido sorteado em primeiro lugar.
 
 <a id="cpp-art-451"></a>
 
-### Art. 451
+### Artigo 451
 
 Os jurados excluídos por impedimento, suspeição ou incompatibilidade serão considerados para a constituição do número legal exigível para a realização da sessão.
 
 <a id="cpp-art-452"></a>
 
-### Art. 452 ⟨⭐⟩
+### Artigo 452 ⟨⭐⟩
 
 > ⭐ Caiu: [2024 · Q34](?s=tjsp2024#q-Q34)
 
@@ -1278,19 +1278,19 @@ O mesmo Conselho de Sentença poderá conhecer de mais de um processo, no mesmo 
 
 <a id="cpp-art-453"></a>
 
-### Art. 453 · Da reunião e das sessões do Tribunal do Júri
+### Artigo 453 · Da reunião e das sessões do Tribunal do Júri
 
 O Tribunal do Júri reunir-se-á para as sessões de instrução e julgamento nos períodos e na forma estabelecida pela lei local de organização judiciária.
 
 <a id="cpp-art-454"></a>
 
-### Art. 454
+### Artigo 454
 
 Até o momento de abertura dos trabalhos da sessão, o juiz presidente decidirá os casos de isenção e dispensa de jurados e o pedido de adiamento de julgamento, mandando consignar em ata as deliberações.
 
 <a id="cpp-art-455"></a>
 
-### Art. 455
+### Artigo 455
 
 Se o Ministério Público não comparecer, o juiz presidente adiará o julgamento para o primeiro dia desimpedido da mesma reunião, cientificadas as partes e as testemunhas.
 
@@ -1300,7 +1300,7 @@ Parágrafo único. Se a ausência não for justificada, o fato será imediatamen
 
 <a id="cpp-art-456"></a>
 
-### Art. 456
+### Artigo 456
 
 Se a falta, sem escusa legítima, for do advogado do acusado, e se outro não for por este constituído, o fato será imediatamente comunicado ao presidente da seccional da Ordem dos Advogados do Brasil, com a data designada para a nova sessão.
 
@@ -1314,7 +1314,7 @@ Se a falta, sem escusa legítima, for do advogado do acusado, e se outro não fo
 
 <a id="cpp-art-457"></a>
 
-### Art. 457
+### Artigo 457
 
 O julgamento **não será** adiado pelo não comparecimento do acusado solto, do assistente ou do advogado do querelante, que tiver sido regularmente intimado.
 
@@ -1328,27 +1328,27 @@ O julgamento **não será** adiado pelo não comparecimento do acusado solto, do
 
 <a id="cpp-art-458"></a>
 
-### Art. 458
+### Artigo 458
 
-Se a testemunha, sem justa causa, deixar de comparecer, o juiz presidente, sem prejuízo da ação penal pela desobediência, aplicar-lhe-á a **multa** prevista no § [2º](#cpp-art-436-p-2) do [art. 436](#cpp-art-436) deste Código.
+Se a testemunha, sem justa causa, deixar de comparecer, o juiz presidente, sem prejuízo da ação penal pela desobediência, aplicar-lhe-á a **multa** prevista no § [2º](#cpp-art-436-p-2) do [artigo 436](#cpp-art-436) deste Código.
 
 <a id="cpp-art-459"></a>
 
-### Art. 459
+### Artigo 459
 
-Aplicar-se-á às testemunhas a serviço do Tribunal do Júri o disposto no [art. 441](#cpp-art-441) deste Código.
+Aplicar-se-á às testemunhas a serviço do Tribunal do Júri o disposto no [artigo 441](#cpp-art-441) deste Código.
 
 <a id="cpp-art-460"></a>
 
-### Art. 460
+### Artigo 460
 
 Antes de constituído o Conselho de Sentença, as testemunhas serão recolhidas a lugar onde umas não possam ouvir os depoimentos das outras.
 
 <a id="cpp-art-461"></a>
 
-### Art. 461
+### Artigo 461
 
-O julgamento **não será** adiado se a testemunha deixar de comparecer, **salvo** se uma das partes tiver requerido a sua intimação por mandado, na oportunidade de que trata o [art. 422](#cpp-art-422) deste Código, declarando não prescindir do depoimento e indicando a sua localização.
+O julgamento **não será** adiado se a testemunha deixar de comparecer, **salvo** se uma das partes tiver requerido a sua intimação por mandado, na oportunidade de que trata o [artigo 422](#cpp-art-422) deste Código, declarando não prescindir do depoimento e indicando a sua localização.
 
 <a id="cpp-art-461-p-1"></a>
 
@@ -1360,13 +1360,13 @@ O julgamento **não será** adiado se a testemunha deixar de comparecer, **salvo
 
 <a id="cpp-art-462"></a>
 
-### Art. 462
+### Artigo 462
 
-Realizadas as diligências referidas nos arts. [454](#cpp-art-454) a [461](#cpp-art-461) deste Código, o juiz presidente verificará se a urna contém as cédulas dos 25 (vinte e cinco) jurados sorteados, mandando que o escrivão proceda à chamada deles.
+Realizadas as diligências referidas nos artigos [454](#cpp-art-454) a [461](#cpp-art-461) deste Código, o juiz presidente verificará se a urna contém as cédulas dos 25 (vinte e cinco) jurados sorteados, mandando que o escrivão proceda à chamada deles.
 
 <a id="cpp-art-463"></a>
 
-### Art. 463
+### Artigo 463
 
 Comparecendo, pelo menos, 15 (quinze) jurados, o juiz presidente declarará instalados os trabalhos, anunciando o processo que será submetido a julgamento.
 
@@ -1380,25 +1380,25 @@ Comparecendo, pelo menos, 15 (quinze) jurados, o juiz presidente declarará inst
 
 <a id="cpp-art-464"></a>
 
-### Art. 464
+### Artigo 464
 
-Não havendo o número referido no [art. 463](#cpp-art-463) deste Código, proceder-se-á ao sorteio de tantos suplentes quantos necessários, e designar-se-á nova data para a sessão do júri.
+Não havendo o número referido no [artigo 463](#cpp-art-463) deste Código, proceder-se-á ao sorteio de tantos suplentes quantos necessários, e designar-se-á nova data para a sessão do júri.
 
 <a id="cpp-art-465"></a>
 
-### Art. 465
+### Artigo 465
 
-Os nomes dos suplentes serão consignados em ata, remetendo-se o expediente de convocação, com observância do disposto nos arts. [434](#cpp-art-434) e [435](#cpp-art-435) deste Código.
+Os nomes dos suplentes serão consignados em ata, remetendo-se o expediente de convocação, com observância do disposto nos artigos [434](#cpp-art-434) e [435](#cpp-art-435) deste Código.
 
 <a id="cpp-art-466"></a>
 
-### Art. 466
+### Artigo 466
 
-Antes do sorteio dos membros do Conselho de Sentença, o juiz presidente esclarecerá sobre os impedimentos, a suspeição e as incompatibilidades constantes dos arts. [448](#cpp-art-448) e [449](#cpp-art-449) deste Código.
+Antes do sorteio dos membros do Conselho de Sentença, o juiz presidente esclarecerá sobre os impedimentos, a suspeição e as incompatibilidades constantes dos artigos [448](#cpp-art-448) e [449](#cpp-art-449) deste Código.
 
 <a id="cpp-art-466-p-1"></a>
 
-§ 1º O juiz presidente também advertirá os jurados de que, uma vez sorteados, **não poderão** comunicar-se entre si e com outrem, nem manifestar sua opinião sobre o processo, **sob pena de** exclusão do Conselho e **multa**, na forma do § [2º](#cpp-art-436-p-2) do [art. 436](#cpp-art-436) deste Código.
+§ 1º O juiz presidente também advertirá os jurados de que, uma vez sorteados, **não poderão** comunicar-se entre si e com outrem, nem manifestar sua opinião sobre o processo, **sob pena de** exclusão do Conselho e **multa**, na forma do § [2º](#cpp-art-436-p-2) do [artigo 436](#cpp-art-436) deste Código.
 
 <a id="cpp-art-466-p-2"></a>
 
@@ -1406,13 +1406,13 @@ Antes do sorteio dos membros do Conselho de Sentença, o juiz presidente esclare
 
 <a id="cpp-art-467"></a>
 
-### Art. 467
+### Artigo 467
 
 Verificando que se encontram na urna as cédulas relativas aos jurados presentes, o juiz presidente sorteará 7 (sete) dentre eles para a formação do Conselho de Sentença.
 
 <a id="cpp-art-468"></a>
 
-### Art. 468
+### Artigo 468
 
 À medida que as cédulas forem sendo retiradas da urna, o juiz presidente as lerá, e a defesa e, depois dela, o Ministério Público poderão recusar os jurados sorteados, até 3 (três) cada parte, sem motivar a recusa.
 
@@ -1422,7 +1422,7 @@ Parágrafo único. O jurado recusado imotivadamente por qualquer das partes ser�
 
 <a id="cpp-art-469"></a>
 
-### Art. 469
+### Artigo 469
 
 Se forem 2 (dois) ou mais os acusados, as recusas poderão ser feitas por um só defensor.
 
@@ -1432,23 +1432,23 @@ Se forem 2 (dois) ou mais os acusados, as recusas poderão ser feitas por um só
 
 <a id="cpp-art-469-p-2"></a>
 
-§ 2º Determinada a separação dos julgamentos, será julgado em primeiro lugar o acusado a quem foi atribuída a autoria do fato ou, em caso de co-autoria, aplicar-se-á o critério de preferência disposto no [art. 429](#cpp-art-429) deste Código.
+§ 2º Determinada a separação dos julgamentos, será julgado em primeiro lugar o acusado a quem foi atribuída a autoria do fato ou, em caso de co-autoria, aplicar-se-á o critério de preferência disposto no [artigo 429](#cpp-art-429) deste Código.
 
 <a id="cpp-art-470"></a>
 
-### Art. 470
+### Artigo 470
 
 Desacolhida a argüição de impedimento, de suspeição ou de incompatibilidade contra o juiz presidente do Tribunal do Júri, órgão do Ministério Público, jurado ou qualquer funcionário, o julgamento **não será** suspenso, devendo, entretanto, constar da ata o seu fundamento e a decisão.
 
 <a id="cpp-art-471"></a>
 
-### Art. 471
+### Artigo 471
 
-Se, em conseqüência do impedimento, suspeição, incompatibilidade, dispensa ou recusa, não houver número para a formação do Conselho, o julgamento será adiado para o primeiro dia desimpedido, após sorteados os suplentes, com observância do disposto no [art. 464](#cpp-art-464) deste Código.
+Se, em conseqüência do impedimento, suspeição, incompatibilidade, dispensa ou recusa, não houver número para a formação do Conselho, o julgamento será adiado para o primeiro dia desimpedido, após sorteados os suplentes, com observância do disposto no [artigo 464](#cpp-art-464) deste Código.
 
 <a id="cpp-art-472"></a>
 
-### Art. 472
+### Artigo 472
 
 Formado o Conselho de Sentença, o presidente, levantando-se, e, com ele, todos os presentes, fará aos jurados a seguinte exortação:
 
@@ -1464,7 +1464,7 @@ Parágrafo único. O jurado, em seguida, receberá cópias da pronúncia ou, se 
 
 <a id="cpp-art-473"></a>
 
-### Art. 473 · Da Instrução em Plenário
+### Artigo 473 · Da Instrução em Plenário
 
 Prestado o compromisso pelos jurados, será iniciada a instrução plenária quando o juiz presidente, o Ministério Público, o assistente, o querelante e o defensor do acusado tomarão, sucessiva e diretamente, as declarações do ofendido, se possível, e inquirirão as testemunhas arroladas pela acusação.
 
@@ -1482,7 +1482,7 @@ Prestado o compromisso pelos jurados, será iniciada a instrução plenária qua
 
 <a id="cpp-art-474"></a>
 
-### Art. 474
+### Artigo 474
 
 A seguir será o acusado interrogado, se estiver presente, na forma estabelecida no Capítulo 3 do Título 7 do Livro 1 deste Código, com as alterações introduzidas nesta Seção.
 
@@ -1500,7 +1500,7 @@ A seguir será o acusado interrogado, se estiver presente, na forma estabelecida
 
 <a id="cpp-art-474-a"></a>
 
-### Art. 474-A
+### Artigo 474-A
 
 Durante a instrução em plenário, todas as partes e demais sujeitos processuais presentes no ato deverão respeitar a dignidade da vítima, **sob pena de** responsabilização civil, penal e administrativa, cabendo ao juiz presidente garantir o cumprimento do disposto neste artigo, **vedadas**:
 
@@ -1514,7 +1514,7 @@ Durante a instrução em plenário, todas as partes e demais sujeitos processuai
 
 <a id="cpp-art-475"></a>
 
-### Art. 475
+### Artigo 475
 
 O registro dos depoimentos e do interrogatório será feito pelos meios ou recursos de gravação magnética, eletrônica, estenotipia ou técnica similar, destinada a obter maior fidelidade e celeridade na colheita da prova.
 
@@ -1524,7 +1524,7 @@ Parágrafo único. A transcrição do registro, após feita a degravação, cons
 
 <a id="cpp-art-476"></a>
 
-### Art. 476 · Dos Debates
+### Artigo 476 · Dos Debates
 
 Encerrada a instrução, será concedida a palavra ao Ministério Público, que fará a acusação, nos limites da pronúncia ou das decisões posteriores que julgaram admissível a acusação, sustentando, se for o caso, a existência de circunstância agravante.
 
@@ -1534,7 +1534,7 @@ Encerrada a instrução, será concedida a palavra ao Ministério Público, que 
 
 <a id="cpp-art-476-p-2"></a>
 
-§ 2º Tratando-se de ação penal de iniciativa privada, falará em primeiro lugar o querelante e, em seguida, o Ministério Público, **salvo** se este houver retomado a titularidade da ação, na forma do art. 29 deste Código.
+§ 2º Tratando-se de ação penal de iniciativa privada, falará em primeiro lugar o querelante e, em seguida, o Ministério Público, **salvo** se este houver retomado a titularidade da ação, na forma do artigo 29 deste Código.
 
 <a id="cpp-art-476-p-3"></a>
 
@@ -1546,7 +1546,7 @@ Encerrada a instrução, será concedida a palavra ao Ministério Público, que 
 
 <a id="cpp-art-477"></a>
 
-### Art. 477
+### Artigo 477
 
 O tempo destinado à acusação e à defesa será de **uma hora** e meia para cada, e de **uma hora** para a réplica e outro tanto para a tréplica.
 
@@ -1560,7 +1560,7 @@ O tempo destinado à acusação e à defesa será de **uma hora** e meia para ca
 
 <a id="cpp-art-478"></a>
 
-### Art. 478
+### Artigo 478
 
 Durante os debates as partes **não poderão**, **sob pena de** **nulidade**, fazer referências:
 
@@ -1574,7 +1574,7 @@ Durante os debates as partes **não poderão**, **sob pena de** **nulidade**, fa
 
 <a id="cpp-art-479"></a>
 
-### Art. 479
+### Artigo 479
 
 Durante o julgamento **não será** permitida a leitura de documento ou a exibição de objeto que não tiver sido juntado aos autos com a antecedência mínima de **3 (três) dias úteis**, dando-se ciência à outra parte.
 
@@ -1584,7 +1584,7 @@ Parágrafo único. Compreende-se na proibição deste artigo a leitura de jornai
 
 <a id="cpp-art-480"></a>
 
-### Art. 480
+### Artigo 480
 
 A acusação, a defesa e os jurados poderão, a qualquer momento e por intermédio do juiz presidente, pedir ao orador que indique a folha dos autos onde se encontra a peça por ele lida ou citada, facultando-se, ainda, aos jurados solicitar-lhe, pelo mesmo meio, o esclarecimento de fato por ele alegado.
 
@@ -1602,7 +1602,7 @@ A acusação, a defesa e os jurados poderão, a qualquer momento e por interméd
 
 <a id="cpp-art-481"></a>
 
-### Art. 481
+### Artigo 481
 
 Se a verificação de qualquer fato, reconhecida como essencial para o julgamento da causa, não puder ser realizada imediatamente, o juiz presidente dissolverá o Conselho, ordenando a realização das diligências entendidas necessárias.
 
@@ -1612,7 +1612,7 @@ Parágrafo único. Se a diligência consistir na produção de prova pericial, o
 
 <a id="cpp-art-482"></a>
 
-### Art. 482 · Do Questionário e sua Votação
+### Artigo 482 · Do Questionário e sua Votação
 
 O Conselho de Sentença será questionado sobre matéria de fato e se o acusado deve ser absolvido.
 
@@ -1622,7 +1622,7 @@ Parágrafo único. Os quesitos serão redigidos em proposições afirmativas, si
 
 <a id="cpp-art-483"></a>
 
-### Art. 483
+### Artigo 483
 
 Os quesitos serão formulados na seguinte ordem, indagando sobre:
 
@@ -1680,7 +1680,7 @@ Os quesitos serão formulados na seguinte ordem, indagando sobre:
 
 <a id="cpp-art-484"></a>
 
-### Art. 484
+### Artigo 484
 
 A seguir, o presidente lerá os quesitos e indagará das partes se têm requerimento ou reclamação a fazer, devendo qualquer deles, bem como a decisão, constar da ata.
 
@@ -1690,7 +1690,7 @@ Parágrafo único. Ainda em plenário, o juiz presidente explicará aos jurados 
 
 <a id="cpp-art-485"></a>
 
-### Art. 485
+### Artigo 485
 
 Não havendo dúvida a ser esclarecida, o juiz presidente, os jurados, o Ministério Público, o assistente, o querelante, o defensor do acusado, o escrivão e o oficial de justiça dirigir-se-ão à sala especial a fim de ser procedida a votação.
 
@@ -1704,19 +1704,19 @@ Não havendo dúvida a ser esclarecida, o juiz presidente, os jurados, o Minist�
 
 <a id="cpp-art-486"></a>
 
-### Art. 486
+### Artigo 486
 
 Antes de proceder-se à votação de cada quesito, o juiz presidente mandará distribuir aos jurados pequenas cédulas, feitas de papel opaco e facilmente dobráveis, contendo 7 (sete) delas a palavra sim, 7 (sete) a palavra não.
 
 <a id="cpp-art-487"></a>
 
-### Art. 487
+### Artigo 487
 
 Para assegurar o sigilo do voto, o oficial de justiça recolherá em urnas separadas as cédulas correspondentes aos votos e as não utilizadas.
 
 <a id="cpp-art-488"></a>
 
-### Art. 488
+### Artigo 488
 
 Após a resposta, verificados os votos e as cédulas não utilizadas, o presidente determinará que o escrivão registre no termo a votação de cada quesito, bem como o resultado do julgamento.
 
@@ -1726,13 +1726,13 @@ Parágrafo único. Do termo também constará a conferência das cédulas não u
 
 <a id="cpp-art-489"></a>
 
-### Art. 489
+### Artigo 489
 
 As decisões do Tribunal do Júri serão tomadas por maioria de votos.
 
 <a id="cpp-art-490"></a>
 
-### Art. 490
+### Artigo 490
 
 Se a resposta a qualquer dos quesitos estiver em contradição com outra ou outras já dadas, o presidente, explicando aos jurados em que consiste a contradição, submeterá novamente à votação os quesitos a que se referirem tais respostas.
 
@@ -1742,13 +1742,13 @@ Parágrafo único. Se, pela resposta dada a um dos quesitos, o presidente verifi
 
 <a id="cpp-art-491"></a>
 
-### Art. 491
+### Artigo 491
 
-Encerrada a votação, será o termo a que se refere o [art. 488](#cpp-art-488) deste Código assinado pelo presidente, pelos jurados e pelas partes.
+Encerrada a votação, será o termo a que se refere o [artigo 488](#cpp-art-488) deste Código assinado pelo presidente, pelos jurados e pelas partes.
 
 <a id="cpp-art-492"></a>
 
-### Art. 492 · Da sentença
+### Artigo 492 · Da sentença
 
 Em seguida, o presidente proferirá sentença que:
 
@@ -1762,7 +1762,7 @@ b) considerará as circunstâncias agravantes ou atenuantes alegadas nos debates
 
 c) imporá os aumentos ou diminuições da pena, em atenção às causas admitidas pelo júri;
 
-d) observará as demais disposições do art. 387 deste Código;
+d) observará as demais disposições do artigo 387 deste Código;
 
 e) mandará o acusado recolher-se ou recomendá-lo-á à prisão em que se encontra, se presentes os requisitos da prisão preventiva, ou, no caso de condenação a uma pena igual ou superior a **15 (quinze) anos** de **reclusão**, determinará a execução provisória das penas, com expedição do mandado de prisão, se for o caso, sem prejuízo do conhecimento de recursos que vierem a ser interpostos;
 
@@ -1780,7 +1780,7 @@ c) imporá, se for o caso, a medida de segurança cabível.
 
 <a id="cpp-art-492-p-1"></a>
 
-§ 1º Se houver desclassificação da infração para outra, de competência do juiz singular, ao presidente do Tribunal do Júri caberá proferir sentença em seguida, aplicando-se, quando o delito resultante da nova tipificação for considerado pela lei como infração penal de menor potencial ofensivo, o disposto nos arts. 69 e seguintes da Lei nº 9.099, de 26 de setembro de 1995.
+§ 1º Se houver desclassificação da infração para outra, de competência do juiz singular, ao presidente do Tribunal do Júri caberá proferir sentença em seguida, aplicando-se, quando o delito resultante da nova tipificação for considerado pela lei como infração penal de menor potencial ofensivo, o disposto nos artigos 69 e seguintes da Lei nº 9.099, de 26 de setembro de 1995.
 
 <a id="cpp-art-492-p-2"></a>
 
@@ -1812,19 +1812,19 @@ c) imporá, se for o caso, a medida de segurança cabível.
 
 <a id="cpp-art-493"></a>
 
-### Art. 493
+### Artigo 493
 
 A sentença será lida em plenário pelo presidente antes de encerrada a sessão de instrução e julgamento.
 
 <a id="cpp-art-494"></a>
 
-### Art. 494 · Da Ata dos Trabalhos
+### Artigo 494 · Da Ata dos Trabalhos
 
 De cada sessão de julgamento o escrivão lavrará ata, assinada pelo presidente e pelas partes.
 
 <a id="cpp-art-495"></a>
 
-### Art. 495
+### Artigo 495
 
 A ata descreverá fielmente todas as ocorrências, mencionando **obrigatoriamente**:
 
@@ -1898,13 +1898,13 @@ A ata descreverá fielmente todas as ocorrências, mencionando **obrigatoriament
 
 <a id="cpp-art-496"></a>
 
-### Art. 496
+### Artigo 496
 
 A falta da ata sujeitará o responsável a sanções administrativa e penal.
 
 <a id="cpp-art-497"></a>
 
-### Art. 497 · Das Atribuições do Presidente do Tribunal do Júri
+### Artigo 497 · Das Atribuições do Presidente do Tribunal do Júri
 
 São atribuições do juiz presidente do Tribunal do Júri, além de outras expressamente referidas neste Código:
 
@@ -1960,27 +1960,27 @@ São atribuições do juiz presidente do Tribunal do Júri, além de outras expr
 
 <a id="cpp-art-531"></a>
 
-### Art. 531 ⟨⭐⟩
+### Artigo 531 ⟨⭐⟩
 
 > ⭐ Caiu: [2024 (reaplicação) · Q35](?s=tjsp2024r#q-Q35)
 
-Na audiência de instrução e julgamento, a ser realizada no prazo máximo de **30 (trinta) dias**, proceder-se-á à tomada de declarações do ofendido, se possível, à inquirição das testemunhas arroladas pela acusação e pela defesa, nesta ordem, **ressalvado** o disposto no art. 222 deste Código, bem como aos esclarecimentos dos peritos, às acareações e ao reconhecimento de pessoas e coisas, interrogando-se, em seguida, o acusado e procedendo-se, finalmente, ao debate.
+Na audiência de instrução e julgamento, a ser realizada no prazo máximo de **30 (trinta) dias**, proceder-se-á à tomada de declarações do ofendido, se possível, à inquirição das testemunhas arroladas pela acusação e pela defesa, nesta ordem, **ressalvado** o disposto no artigo 222 deste Código, bem como aos esclarecimentos dos peritos, às acareações e ao reconhecimento de pessoas e coisas, interrogando-se, em seguida, o acusado e procedendo-se, finalmente, ao debate.
 
 <a id="cpp-art-532"></a>
 
-### Art. 532
+### Artigo 532
 
 Na instrução, poderão ser inquiridas até 5 (cinco) testemunhas arroladas pela acusação e 5 (cinco) pela defesa.
 
 <a id="cpp-art-533"></a>
 
-### Art. 533
+### Artigo 533
 
-Aplica-se ao procedimento sumário o disposto nos parágrafos do [art. 400](#cpp-art-400) deste Código.
+Aplica-se ao procedimento sumário o disposto nos parágrafos do [artigo 400](#cpp-art-400) deste Código.
 
 <a id="cpp-art-534"></a>
 
-### Art. 534
+### Artigo 534
 
 As alegações finais serão orais, concedendo-se a palavra, respectivamente, à acusação e à defesa, pelo prazo de 20 (vinte) minutos, prorrogáveis por mais 10 (dez), proferindo o juiz, a seguir, sentença.
 
@@ -1994,29 +1994,29 @@ As alegações finais serão orais, concedendo-se a palavra, respectivamente, à
 
 <a id="cpp-art-535"></a>
 
-### Art. 535
+### Artigo 535
 
 Nenhum ato será adiado, **salvo** quando imprescindível a prova faltante, determinando o juiz a condução coercitiva de quem deva comparecer.
 
 <a id="cpp-art-536"></a>
 
-### Art. 536
+### Artigo 536
 
-A testemunha que comparecer será inquirida, **independentemente** da suspensão da audiência, observada em qualquer caso a ordem estabelecida no [art. 531](#cpp-art-531) deste Código.
+A testemunha que comparecer será inquirida, **independentemente** da suspensão da audiência, observada em qualquer caso a ordem estabelecida no [artigo 531](#cpp-art-531) deste Código.
 
 <a id="cpp-art-537"></a>
 
-### Art. 537
+### Artigo 537
 
 <a id="cpp-art-538"></a>
 
-### Art. 538
+### Artigo 538
 
 Nas infrações penais de menor potencial ofensivo, quando o juizado especial criminal encaminhar ao juízo comum as peças existentes para a adoção de outro procedimento, observar-se-á o procedimento sumário previsto neste Capítulo.
 
 <a id="cpp-art-541"></a>
 
-### Art. 541
+### Artigo 541
 
 Os autos originais de processo penal extraviados ou destruídos, em primeira ou segunda instância, serão restaurados.
 
@@ -2040,13 +2040,13 @@ c) as partes sejam citadas pessoalmente, ou, se não forem encontradas, por edit
 
 <a id="cpp-art-542"></a>
 
-### Art. 542
+### Artigo 542
 
 No dia designado, as partes serão ouvidas, mencionando-se em termo circunstanciado os pontos em que estiverem acordes e a exibição e a conferência das certidões e mais reproduções do processo apresentadas e conferidas.
 
 <a id="cpp-art-543"></a>
 
-### Art. 543
+### Artigo 543
 
 O juiz determinará as diligências necessárias para a restauração, observando-se o seguinte:
 
@@ -2072,7 +2072,7 @@ O juiz determinará as diligências necessárias para a restauração, observand
 
 <a id="cpp-art-544"></a>
 
-### Art. 544
+### Artigo 544
 
 Realizadas as diligências que, **salvo** motivo de força maior, deverão concluir-se dentro de **vinte dias**, serão os autos conclusos para julgamento.
 
@@ -2082,19 +2082,19 @@ Parágrafo único. No curso do processo e, depois de subirem os autos conclusos 
 
 <a id="cpp-art-545"></a>
 
-### Art. 545
+### Artigo 545
 
 Os selos e as taxas judiciárias, já pagos nos autos originais, **não serão** novamente cobrados.
 
 <a id="cpp-art-546"></a>
 
-### Art. 546
+### Artigo 546
 
 Os causadores de extravio de autos responderão pelas custas, **em dobro**, sem prejuízo da responsabilidade criminal.
 
 <a id="cpp-art-547"></a>
 
-### Art. 547
+### Artigo 547
 
 Julgada a restauração, os autos respectivos valerão pelos originais.
 
@@ -2104,7 +2104,7 @@ Parágrafo único. Se no curso da restauração aparecerem os autos originais, n
 
 <a id="cpp-art-548"></a>
 
-### Art. 548 ⟨⭐⟩
+### Artigo 548 ⟨⭐⟩
 
 > ⭐ Caiu: [2023 · Q36](?s=tjsp2023#q-Q36)
 
@@ -2114,7 +2114,7 @@ Até à decisão que julgue restaurados os autos, a sentença condenatória em e
 
 <a id="cpp-art-574"></a>
 
-### Art. 574
+### Artigo 574
 
 Os recursos serão voluntários, excetuando-se os seguintes casos, em que deverão ser interpostos, de ofício, pelo juiz:
 
@@ -2124,23 +2124,23 @@ Os recursos serão voluntários, excetuando-se os seguintes casos, em que dever�
 
 <a id="cpp-art-574-inc-2"></a>
 
-2 - da que absolver desde logo o réu com fundamento na existência de circunstância que exclua o crime ou isente o réu de pena, nos termos do [art. 411](#cpp-art-411).
+2 - da que absolver desde logo o réu com fundamento na existência de circunstância que exclua o crime ou isente o réu de pena, nos termos do [artigo 411](#cpp-art-411).
 
 <a id="cpp-art-575"></a>
 
-### Art. 575
+### Artigo 575
 
 **Não serão** prejudicados os recursos que, por erro, falta ou omissão dos funcionários, não tiverem seguimento ou não forem apresentados dentro do prazo.
 
 <a id="cpp-art-576"></a>
 
-### Art. 576
+### Artigo 576
 
 O Ministério Público **não poderá** desistir de recurso que haja interposto.
 
 <a id="cpp-art-577"></a>
 
-### Art. 577
+### Artigo 577
 
 O recurso poderá ser interposto pelo Ministério Público, ou pelo querelante, ou pelo réu, seu procurador ou seu defensor.
 
@@ -2150,7 +2150,7 @@ Parágrafo único. Não se admitirá, entretanto, recurso da parte que não tive
 
 <a id="cpp-art-578"></a>
 
-### Art. 578
+### Artigo 578
 
 O recurso será interposto por petição ou por termo nos autos, assinado pelo recorrente ou por seu representante.
 
@@ -2168,7 +2168,7 @@ O recurso será interposto por petição ou por termo nos autos, assinado pelo r
 
 <a id="cpp-art-579"></a>
 
-### Art. 579
+### Artigo 579
 
 **Salvo** a hipótese de má-fé, a parte **não será** prejudicada pela interposição de um recurso por outro.
 
@@ -2178,13 +2178,13 @@ Parágrafo único. Se o juiz, desde logo, reconhecer a impropriedade do recurso 
 
 <a id="cpp-art-580"></a>
 
-### Art. 580
+### Artigo 580
 
-No caso de concurso de agentes (Código Penal, art. 25), a decisão do recurso interposto por um dos réus, se fundado em motivos que não sejam de caráter **exclusivamente** pessoal, aproveitará aos outros.
+No caso de concurso de agentes (Código Penal, artigo 25), a decisão do recurso interposto por um dos réus, se fundado em motivos que não sejam de caráter **exclusivamente** pessoal, aproveitará aos outros.
 
 <a id="cpp-art-581"></a>
 
-### Art. 581 ⟨⭐ 80/20 🔥⟩
+### Artigo 581 ⟨⭐ 80/20 🔥⟩
 
 > ⭐ Caiu: [2024 · Q35](?s=tjsp2024#q-Q35)
 
@@ -2212,7 +2212,7 @@ Caberá recurso, no sentido estrito, da decisão, despacho ou sentença:
 
 <a id="cpp-art-582"></a>
 
-### Art. 582
+### Artigo 582
 
 Os recursos serão sempre para o Tribunal de Apelação, **salvo** nos casos dos ns. 5, 10 e 14.
 
@@ -2222,7 +2222,7 @@ Parágrafo único. O recurso, no caso do nº XIV, será para o presidente do Tri
 
 <a id="cpp-art-583"></a>
 
-### Art. 583
+### Artigo 583
 
 Subirão nos próprios autos os recursos:
 
@@ -2232,7 +2232,7 @@ Subirão nos próprios autos os recursos:
 
 <a id="cpp-art-583-inc-2"></a>
 
-2 - nos casos do [art. 581](#cpp-art-581), ns. 1, 3, 4, 6, 8 e 10;
+2 - nos casos do [artigo 581](#cpp-art-581), ns. 1, 3, 4, 6, 8 e 10;
 
 <a id="cpp-art-583-inc-3"></a>
 
@@ -2244,13 +2244,13 @@ Parágrafo único. O recurso da pronúncia subirá em traslado, quando, havendo 
 
 <a id="cpp-art-584"></a>
 
-### Art. 584
+### Artigo 584
 
-Os recursos terão efeito suspensivo nos casos de perda da fiança, de concessão de livramento condicional e dos ns. 15, 17 e 24 do [art. 581](#cpp-art-581).
+Os recursos terão efeito suspensivo nos casos de perda da fiança, de concessão de livramento condicional e dos ns. 15, 17 e 24 do [artigo 581](#cpp-art-581).
 
 <a id="cpp-art-584-p-1"></a>
 
-§ 1º Ao recurso interposto de sentença de impronúncia ou no caso do nº VIII do [art. 581](#cpp-art-581), aplicar-se-á o disposto nos arts. [596](#cpp-art-596) e [598](#cpp-art-598).
+§ 1º Ao recurso interposto de sentença de impronúncia ou no caso do nº VIII do [artigo 581](#cpp-art-581), aplicar-se-á o disposto nos artigos [596](#cpp-art-596) e [598](#cpp-art-598).
 
 <a id="cpp-art-584-p-2"></a>
 
@@ -2262,27 +2262,27 @@ Os recursos terão efeito suspensivo nos casos de perda da fiança, de concessã
 
 <a id="cpp-art-584-p-4"></a>
 
-§ 4º No caso previsto no inciso [5](#cpp-art-581-inc-5) do caput do [art. 581](#cpp-art-581), sem prejuízo do disposto no [art. 589](#cpp-art-589) deste Código, a qualquer tempo, até o julgamento, o recorrente poderá pedir ao Tribunal ad quem concessão de efeito suspensivo ou ativo ao recurso interposto, demonstrando a relevância dos motivos, a plausibilidade do direito alegado e a probabilidade de dano irreparável ou de difícil reparação, durante a tramitação.
+§ 4º No caso previsto no inciso [5](#cpp-art-581-inc-5) do caput do [artigo 581](#cpp-art-581), sem prejuízo do disposto no [artigo 589](#cpp-art-589) deste Código, a qualquer tempo, até o julgamento, o recorrente poderá pedir ao Tribunal ad quem concessão de efeito suspensivo ou ativo ao recurso interposto, demonstrando a relevância dos motivos, a plausibilidade do direito alegado e a probabilidade de dano irreparável ou de difícil reparação, durante a tramitação.
 
 <a id="cpp-art-585"></a>
 
-### Art. 585
+### Artigo 585
 
 O réu **não poderá** recorrer da pronúncia senão depois de preso, **salvo** se prestar fiança, nos casos em que a lei a admitir.
 
 <a id="cpp-art-586"></a>
 
-### Art. 586
+### Artigo 586
 
 O recurso voluntário poderá ser interposto no prazo de **cinco dias**.
 
 <a id="cpp-art-586-p-u"></a>
 
-Parágrafo único. No caso do [art. 581](#cpp-art-581), 14, o prazo será de **vinte dias**, contado da data da publicação definitiva da lista de jurados.
+Parágrafo único. No caso do [artigo 581](#cpp-art-581), 14, o prazo será de **vinte dias**, contado da data da publicação definitiva da lista de jurados.
 
 <a id="cpp-art-587"></a>
 
-### Art. 587
+### Artigo 587
 
 Quando o recurso houver de subir por instrumento, a parte indicará, no respectivo termo, ou em requerimento avulso, as peças dos autos de que pretenda traslado.
 
@@ -2292,7 +2292,7 @@ Parágrafo único. O traslado será extraído, conferido e concertado no prazo d
 
 <a id="cpp-art-588"></a>
 
-### Art. 588
+### Artigo 588
 
 Dentro de **dois dias**, contados da interposição do recurso, ou do dia em que o escrivão, extraído o traslado, o fizer com vista ao recorrente, este oferecerá as razões e, em seguida, será aberta vista ao recorrido por igual prazo.
 
@@ -2302,7 +2302,7 @@ Parágrafo único. Se o recorrido for o réu, será intimado do prazo na pessoa 
 
 <a id="cpp-art-589"></a>
 
-### Art. 589
+### Artigo 589
 
 Com a resposta do recorrido ou sem ela, será o recurso concluso ao juiz, que, dentro de **dois dias**, reformará ou sustentará o seu despacho, mandando instruir o recurso com os traslados que lhe parecerem necessários.
 
@@ -2312,25 +2312,25 @@ Parágrafo único. Se o juiz reformar o despacho recorrido, a parte contrária, 
 
 <a id="cpp-art-590"></a>
 
-### Art. 590
+### Artigo 590
 
 Quando for impossível ao escrivão extrair o traslado no prazo da lei, poderá o juiz prorrogá-lo até o dobro.
 
 <a id="cpp-art-591"></a>
 
-### Art. 591
+### Artigo 591
 
 Os recursos serão apresentados ao juiz ou tribunal ad quem, dentro de **cinco dias** da publicação da resposta do juiz a quo, ou entregues ao Correio dentro do mesmo prazo.
 
 <a id="cpp-art-592"></a>
 
-### Art. 592
+### Artigo 592
 
 Publicada a decisão do juiz ou do tribunal ad quem, deverão os autos ser devolvidos, dentro de **cinco dias**, ao juiz a quo.
 
 <a id="cpp-art-593"></a>
 
-### Art. 593
+### Artigo 593
 
 Caberá apelação no prazo de **cinco dias**:
 
@@ -2372,15 +2372,15 @@ d) for a decisão dos jurados manifestamente contrária à prova dos autos.
 
 <a id="cpp-art-594"></a>
 
-### Art. 594
+### Artigo 594
 
 <a id="cpp-art-595"></a>
 
-### Art. 595
+### Artigo 595
 
 <a id="cpp-art-596"></a>
 
-### Art. 596
+### Artigo 596
 
 A apelação da sentença absolutória não impedirá que o réu seja posto imediatamente em liberdade.
 
@@ -2390,15 +2390,15 @@ Parágrafo único. A apelação não suspenderá a execução da medida de segur
 
 <a id="cpp-art-597"></a>
 
-### Art. 597
+### Artigo 597
 
-A apelação de sentença condenatória terá efeito suspensivo, **salvo** o disposto no art. 393, a aplicação provisória de interdições de direitos e de medidas de segurança (arts. 374 e 378), e o caso de suspensão condicional de pena.
+A apelação de sentença condenatória terá efeito suspensivo, **salvo** o disposto no artigo 393, a aplicação provisória de interdições de direitos e de medidas de segurança (artigos 374 e 378), e o caso de suspensão condicional de pena.
 
 <a id="cpp-art-598"></a>
 
-### Art. 598
+### Artigo 598
 
-Nos crimes de competência do Tribunal do Júri, ou do juiz singular, se da sentença não for interposta apelação pelo Ministério Público no prazo legal, o ofendido ou qualquer das pessoas enumeradas no art. 31, ainda que não se tenha habilitado como assistente, poderá interpor apelação, que não terá, porém, efeito suspensivo.
+Nos crimes de competência do Tribunal do Júri, ou do juiz singular, se da sentença não for interposta apelação pelo Ministério Público no prazo legal, o ofendido ou qualquer das pessoas enumeradas no artigo 31, ainda que não se tenha habilitado como assistente, poderá interpor apelação, que não terá, porém, efeito suspensivo.
 
 <a id="cpp-art-598-p-u"></a>
 
@@ -2406,13 +2406,13 @@ Parágrafo único. O prazo para interposição desse recurso será de **quinze d
 
 <a id="cpp-art-599"></a>
 
-### Art. 599
+### Artigo 599
 
 As apelações poderão ser interpostas quer em relação a todo o julgado, quer em relação a parte dele.
 
 <a id="cpp-art-600"></a>
 
-### Art. 600 ⟨⭐⟩
+### Artigo 600 ⟨⭐⟩
 
 > ⭐ Caiu: [2018 · Q36](?s=tjsp2018#q-Q36)
 
@@ -2436,9 +2436,9 @@ Assinado o termo de apelação, o apelante e, depois dele, o apelado terão o pr
 
 <a id="cpp-art-601"></a>
 
-### Art. 601
+### Artigo 601
 
-Findos os prazos para razões, os autos serão remetidos à instância superior, com as razões ou sem elas, no prazo de **cinco dias**, **salvo** no caso do [art. 603](#cpp-art-603), segunda parte, em que o prazo será de **trinta dias**.
+Findos os prazos para razões, os autos serão remetidos à instância superior, com as razões ou sem elas, no prazo de **cinco dias**, **salvo** no caso do [artigo 603](#cpp-art-603), segunda parte, em que o prazo será de **trinta dias**.
 
 <a id="cpp-art-601-p-1"></a>
 
@@ -2450,39 +2450,39 @@ Findos os prazos para razões, os autos serão remetidos à instância superior,
 
 <a id="cpp-art-602"></a>
 
-### Art. 602
+### Artigo 602
 
 Os autos serão, dentro dos prazos do artigo anterior, apresentados ao tribunal ad quem ou entregues ao Correio, sob registro.
 
 <a id="cpp-art-603"></a>
 
-### Art. 603
+### Artigo 603
 
-A apelação subirá nos autos originais e, a não ser no Distrito Federal e nas comarcas que forem sede de Tribunal de Apelação, ficará em cartório traslado dos termos essenciais do processo referidos no art. 564, 3.
+A apelação subirá nos autos originais e, a não ser no Distrito Federal e nas comarcas que forem sede de Tribunal de Apelação, ficará em cartório traslado dos termos essenciais do processo referidos no artigo 564, 3.
 
 <a id="cpp-art-604"></a>
 
-### Art. 604
+### Artigo 604
 
 <a id="cpp-art-605"></a>
 
-### Art. 605
+### Artigo 605
 
 <a id="cpp-art-606"></a>
 
-### Art. 606
+### Artigo 606
 
 <a id="cpp-art-607"></a>
 
-### Art. 607
+### Artigo 607
 
 <a id="cpp-art-608"></a>
 
-### Art. 608
+### Artigo 608
 
 <a id="cpp-art-609"></a>
 
-### Art. 609
+### Artigo 609
 
 Os recursos, apelações e embargos serão julgados pelos Tribunais de Justiça, Câmaras ou Turmas criminais, de acordo com a competência estabelecida nas leis de organização judiciária.
 
@@ -2492,7 +2492,7 @@ Parágrafo único. Quando não for unânime a decisão de segunda instância, de
 
 <a id="cpp-art-610"></a>
 
-### Art. 610
+### Artigo 610
 
 Nos recursos em sentido estrito, com exceção do de habeas corpus, e nas apelações interpostas das sentenças em processo de contravenção ou de crime a que a lei comine pena de **detenção**, os autos irão imediatamente com vista ao procurador-geral pelo prazo de **cinco dias**, e, em seguida, passarão, por igual prazo, ao relator, que pedirá designação de dia para o julgamento.
 
@@ -2502,19 +2502,19 @@ Parágrafo único. Anunciado o julgamento pelo presidente, e apregoadas as parte
 
 <a id="cpp-art-611"></a>
 
-### Art. 611
+### Artigo 611
 
 <a id="cpp-art-612"></a>
 
-### Art. 612
+### Artigo 612
 
 Os recursos de habeas corpus, designado o relator, serão julgados na primeira sessão.
 
 <a id="cpp-art-613"></a>
 
-### Art. 613
+### Artigo 613
 
-As apelações interpostas das sentenças proferidas em processos por crime a que a lei comine pena de **reclusão**, deverão ser processadas e julgadas pela forma estabelecida no [art. 610](#cpp-art-610), com as seguintes modificações:
+As apelações interpostas das sentenças proferidas em processos por crime a que a lei comine pena de **reclusão**, deverão ser processadas e julgadas pela forma estabelecida no [artigo 610](#cpp-art-610), com as seguintes modificações:
 
 <a id="cpp-art-613-inc-1"></a>
 
@@ -2530,13 +2530,13 @@ As apelações interpostas das sentenças proferidas em processos por crime a qu
 
 <a id="cpp-art-614"></a>
 
-### Art. 614
+### Artigo 614
 
-No caso de impossibilidade de observância de qualquer dos prazos marcados nos arts. [610](#cpp-art-610) e [613](#cpp-art-613), os motivos da demora serão declarados nos autos.
+No caso de impossibilidade de observância de qualquer dos prazos marcados nos artigos [610](#cpp-art-610) e [613](#cpp-art-613), os motivos da demora serão declarados nos autos.
 
 <a id="cpp-art-615"></a>
 
-### Art. 615
+### Artigo 615
 
 O tribunal decidirá por maioria de votos.
 
@@ -2550,7 +2550,7 @@ O tribunal decidirá por maioria de votos.
 
 <a id="cpp-art-616"></a>
 
-### Art. 616 ⟨⭐⟩
+### Artigo 616 ⟨⭐⟩
 
 > ⭐ Caiu: [2017 · Q35](?s=tjsp2017#q-Q35)
 
@@ -2558,27 +2558,27 @@ No julgamento das apelações poderá o tribunal, câmara ou turma proceder a no
 
 <a id="cpp-art-617"></a>
 
-### Art. 617 ⟨⭐⟩
+### Artigo 617 ⟨⭐⟩
 
 > ⭐ Caiu: [2017 · Q35](?s=tjsp2017#q-Q35)
 
-O tribunal, câmara ou turma atenderá nas suas decisões ao disposto nos arts. 383, 386 e 387, no que for aplicável, não podendo, porém, ser agravada a pena, quando **somente** o réu houver apelado da sentença.
+O tribunal, câmara ou turma atenderá nas suas decisões ao disposto nos artigos 383, 386 e 387, no que for aplicável, não podendo, porém, ser agravada a pena, quando **somente** o réu houver apelado da sentença.
 
 <a id="cpp-art-618"></a>
 
-### Art. 618
+### Artigo 618
 
 Os regimentos dos Tribunais de Apelação estabelecerão as normas complementares para o processo e julgamento dos recursos e apelações.
 
 <a id="cpp-art-619"></a>
 
-### Art. 619
+### Artigo 619
 
 Aos acórdãos proferidos pelos Tribunais de Apelação, câmaras ou turmas, poderão ser opostos embargos de declaração, no prazo de **dois dias** contados da sua publicação, quando houver na sentença ambigüidade, obscuridade, contradição ou omissão. (Artigo retificado no DOU de 24/10/1941)
 
 <a id="cpp-art-620"></a>
 
-### Art. 620
+### Artigo 620
 
 Os embargos de declaração serão deduzidos em requerimento de que constem os pontos em que o acórdão é ambíguo, obscuro, contraditório ou omisso.
 
@@ -2592,7 +2592,7 @@ Os embargos de declaração serão deduzidos em requerimento de que constem os p
 
 <a id="cpp-art-621"></a>
 
-### Art. 621 ⟨⭐×2⟩
+### Artigo 621 ⟨⭐×2⟩
 
 > ⭐ Caiu: [2017 · Q36](?s=tjsp2017#q-Q36) · [2021 · Q34](?s=tjsp2021#q-Q34)
 
@@ -2612,7 +2612,7 @@ A revisão dos processos findos será admitida:
 
 <a id="cpp-art-622"></a>
 
-### Art. 622 ⟨⭐⟩
+### Artigo 622 ⟨⭐⟩
 
 > ⭐ Caiu: [2017 · Q36](?s=tjsp2017#q-Q36)
 
@@ -2624,13 +2624,13 @@ Parágrafo único. **Não será** admissível a reiteração do pedido, **salvo*
 
 <a id="cpp-art-623"></a>
 
-### Art. 623
+### Artigo 623
 
 A revisão poderá ser pedida pelo próprio réu ou por procurador legalmente habilitado ou, no caso de morte do réu, pelo cônjuge, ascendente, descendente ou irmão.
 
 <a id="cpp-art-624"></a>
 
-### Art. 624
+### Artigo 624
 
 As revisões criminais serão processadas e julgadas:
 
@@ -2656,7 +2656,7 @@ As revisões criminais serão processadas e julgadas:
 
 <a id="cpp-art-625"></a>
 
-### Art. 625
+### Artigo 625
 
 O requerimento será distribuído a um relator e a um revisor, devendo funcionar como relator um desembargador que não tenha pronunciado decisão em qualquer fase do processo.
 
@@ -2670,7 +2670,7 @@ O requerimento será distribuído a um relator e a um revisor, devendo funcionar
 
 <a id="cpp-art-625-p-3"></a>
 
-§ 3º Se o relator julgar insuficientemente instruído o pedido e inconveniente ao interesse da justiça que se apensem os autos originais, indeferi-lo-á in limine, dando recurso para as câmaras reunidas ou para o tribunal, conforme o caso ([art. 624](#cpp-art-624), parágrafo único).
+§ 3º Se o relator julgar insuficientemente instruído o pedido e inconveniente ao interesse da justiça que se apensem os autos originais, indeferi-lo-á in limine, dando recurso para as câmaras reunidas ou para o tribunal, conforme o caso ([artigo 624](#cpp-art-624), parágrafo único).
 
 <a id="cpp-art-625-p-4"></a>
 
@@ -2682,7 +2682,7 @@ O requerimento será distribuído a um relator e a um revisor, devendo funcionar
 
 <a id="cpp-art-626"></a>
 
-### Art. 626
+### Artigo 626
 
 Julgando procedente a revisão, o tribunal poderá alterar a classificação da infração, absolver o réu, modificar a pena ou anular o processo.
 
@@ -2692,25 +2692,25 @@ Parágrafo único. De qualquer maneira, **não poderá** ser agravada a pena imp
 
 <a id="cpp-art-627"></a>
 
-### Art. 627
+### Artigo 627
 
 A absolvição implicará o restabelecimento de todos os direitos perdidos em virtude da condenação, devendo o tribunal, se for caso, impor a medida de segurança cabível.
 
 <a id="cpp-art-628"></a>
 
-### Art. 628
+### Artigo 628
 
 Os regimentos internos dos Tribunais de Apelação estabelecerão as normas complementares para o processo e julgamento das revisões criminais.
 
 <a id="cpp-art-629"></a>
 
-### Art. 629
+### Artigo 629
 
 À vista da certidão do acórdão que cassar a sentença condenatória, o juiz mandará juntá-la imediatamente aos autos, para inteiro cumprimento da decisão.
 
 <a id="cpp-art-630"></a>
 
-### Art. 630 ⟨⭐⟩
+### Artigo 630 ⟨⭐⟩
 
 > ⭐ Caiu: [2023 · Q37](?s=tjsp2023#q-Q37)
 
@@ -2730,25 +2730,25 @@ b) se a acusação houver sido meramente privada.
 
 <a id="cpp-art-631"></a>
 
-### Art. 631
+### Artigo 631
 
 Quando, no curso da revisão, falecer a pessoa, cuja condenação tiver de ser revista, o presidente do tribunal nomeará curador para a defesa.
 
 <a id="cpp-art-637"></a>
 
-### Art. 637
+### Artigo 637
 
 O recurso extraordinário não tem efeito suspensivo, e uma vez arrazoados pelo recorrido os autos do traslado, os originais baixarão à primeira instância, para a execução da sentença.
 
 <a id="cpp-art-638"></a>
 
-### Art. 638
+### Artigo 638
 
 O recurso extraordinário e o recurso especial serão processados e julgados no Supremo Tribunal Federal e no Superior Tribunal de Justiça na forma estabelecida por leis especiais, pela lei processual civil e pelos respectivos regimentos internos.
 
 <a id="cpp-art-639"></a>
 
-### Art. 639
+### Artigo 639
 
 Dar-se-á carta testemunhável:
 
@@ -2762,55 +2762,55 @@ Dar-se-á carta testemunhável:
 
 <a id="cpp-art-640"></a>
 
-### Art. 640
+### Artigo 640
 
 A carta testemunhável será requerida ao escrivão, ou ao secretário do tribunal, conforme o caso, nas quarenta e **oito horas** seguintes ao despacho que denegar o recurso, indicando o requerente as peças do processo que deverão ser trasladadas.
 
 <a id="cpp-art-641"></a>
 
-### Art. 641
+### Artigo 641
 
 O escrivão, ou o secretário do tribunal, dará recibo da petição à parte e, no prazo máximo de **cinco dias**, no caso de recurso no sentido estrito, ou de sessenta dias, no caso de recurso extraordinário, fará entrega da carta, devidamente conferida e concertada.
 
 <a id="cpp-art-642"></a>
 
-### Art. 642
+### Artigo 642
 
 O escrivão, ou o secretário do tribunal, que se negar a dar o recibo, ou deixar de entregar, sob qualquer pretexto, o instrumento, será suspenso por **trinta dias**. O juiz, ou o presidente do Tribunal de Apelação, em face de representação do testemunhante, imporá a pena e mandará que seja extraído o instrumento, sob a mesma sanção, pelo substituto do escrivão ou do secretário do tribunal. Se o testemunhante não for atendido, poderá reclamar ao presidente do tribunal ad quem, que avocará os autos, para o efeito do julgamento do recurso e imposição da pena.
 
 <a id="cpp-art-643"></a>
 
-### Art. 643
+### Artigo 643
 
-Extraído e autuado o instrumento, observar-se-á o disposto nos arts. [588](#cpp-art-588) a [592](#cpp-art-592), no caso de recurso em sentido estrito, ou o processo estabelecido para o recurso extraordinário, se deste se tratar.
+Extraído e autuado o instrumento, observar-se-á o disposto nos artigos [588](#cpp-art-588) a [592](#cpp-art-592), no caso de recurso em sentido estrito, ou o processo estabelecido para o recurso extraordinário, se deste se tratar.
 
 <a id="cpp-art-644"></a>
 
-### Art. 644
+### Artigo 644
 
 O tribunal, câmara ou turma a que competir o julgamento da carta, se desta tomar conhecimento, mandará processar o recurso, ou, se estiver suficientemente instruída, decidirá logo, de meritis.
 
 <a id="cpp-art-645"></a>
 
-### Art. 645
+### Artigo 645
 
 O processo da carta testemunhável na instância superior seguirá o processo do recurso denegado.
 
 <a id="cpp-art-646"></a>
 
-### Art. 646
+### Artigo 646
 
 A carta testemunhável não terá efeito suspensivo.
 
 <a id="cpp-art-647"></a>
 
-### Art. 647
+### Artigo 647
 
 Dar-se-á habeas corpus sempre que alguém sofrer ou se achar na iminência de sofrer violência ou coação ilegal na sua liberdade de ir e vir, **salvo** nos casos de punição disciplinar.
 
 <a id="cpp-art-647-a"></a>
 
-### Art. 647-A
+### Artigo 647-A
 
 No âmbito de sua competência jurisdicional, qualquer autoridade judicial poderá expedir de ofício ordem de habeas corpus, individual ou coletivo, quando, no curso de qualquer processo judicial, verificar que, por violação ao ordenamento jurídico, alguém sofre ou se acha ameaçado de sofrer violência ou coação em sua liberdade de locomoção.
 
@@ -2820,7 +2820,7 @@ Parágrafo único. A ordem de habeas corpus poderá ser concedida de ofício pel
 
 <a id="cpp-art-648"></a>
 
-### Art. 648
+### Artigo 648
 
 A coação considerar-se-á ilegal:
 
@@ -2854,19 +2854,19 @@ A coação considerar-se-á ilegal:
 
 <a id="cpp-art-649"></a>
 
-### Art. 649
+### Artigo 649
 
 O juiz ou o tribunal, dentro dos limites da sua jurisdição, fará passar imediatamente a ordem impetrada, nos casos em que tenha cabimento, seja qual for a autoridade coatora.
 
 <a id="cpp-art-650"></a>
 
-### Art. 650
+### Artigo 650
 
 Competirá conhecer, originariamente, do pedido de habeas corpus:
 
 <a id="cpp-art-650-inc-1"></a>
 
-1 - ao Supremo Tribunal Federal, nos casos previstos no art. 101, 1, g, da Constituição;
+1 - ao Supremo Tribunal Federal, nos casos previstos no artigo 101, 1, g, da Constituição;
 
 <a id="cpp-art-650-inc-2"></a>
 
@@ -2882,19 +2882,19 @@ Competirá conhecer, originariamente, do pedido de habeas corpus:
 
 <a id="cpp-art-651"></a>
 
-### Art. 651
+### Artigo 651
 
 A concessão do habeas corpus não obstará, nem porá termo ao processo, desde que este não esteja em conflito com os fundamentos daquela.
 
 <a id="cpp-art-652"></a>
 
-### Art. 652
+### Artigo 652
 
 Se o habeas corpus for concedido em virtude de **nulidade** do processo, este será renovado.
 
 <a id="cpp-art-653"></a>
 
-### Art. 653
+### Artigo 653
 
 Ordenada a soltura do paciente em virtude de habeas corpus, será condenada nas custas a autoridade que, por má-fé ou evidente abuso de poder, tiver determinado a coação.
 
@@ -2904,7 +2904,7 @@ Parágrafo único. Neste caso, será remetida ao Ministério Público cópia das
 
 <a id="cpp-art-654"></a>
 
-### Art. 654 ⟨⭐⟩
+### Artigo 654 ⟨⭐⟩
 
 > ⭐ Caiu: [2024 · Q36](?s=tjsp2024#q-Q36)
 
@@ -2926,13 +2926,13 @@ c) a assinatura do impetrante, ou de alguém a seu rogo, quando não souber ou n
 
 <a id="cpp-art-655"></a>
 
-### Art. 655
+### Artigo 655
 
 O carcereiro ou o diretor da prisão, o escrivão, o oficial de justiça ou a autoridade judiciária ou policial que embaraçar ou procrastinar a expedição de ordem de habeas corpus, as informações sobre a causa da prisão, a condução e apresentação do paciente, ou a sua soltura, será multado na quantia de duzentos mil-réis a um conto de réis, sem prejuízo das penas em que incorrer. As multas serão impostas pelo juiz do tribunal que julgar o habeas corpus, **salvo** quando se tratar de autoridade judiciária, caso em que caberá ao Supremo Tribunal Federal ou ao Tribunal de Apelação impor as multas.
 
 <a id="cpp-art-656"></a>
 
-### Art. 656
+### Artigo 656
 
 Recebida a petição de habeas corpus, o juiz, se julgar necessário, e estiver preso o paciente, mandará que este lhe seja imediatamente apresentado em dia e hora que designar.
 
@@ -2942,7 +2942,7 @@ Parágrafo único. Em caso de desobediência, será expedido mandado de prisão 
 
 <a id="cpp-art-657"></a>
 
-### Art. 657
+### Artigo 657
 
 Se o paciente estiver preso, nenhum motivo escusará a sua apresentação, **salvo**:
 
@@ -2964,19 +2964,19 @@ Parágrafo único. O juiz poderá ir ao local em que o paciente se encontrar, se
 
 <a id="cpp-art-658"></a>
 
-### Art. 658
+### Artigo 658
 
 O detentor declarará à ordem de quem o paciente estiver preso.
 
 <a id="cpp-art-659"></a>
 
-### Art. 659
+### Artigo 659
 
 Se o juiz ou o tribunal verificar que já cessou a violência ou coação ilegal, julgará prejudicado o pedido.
 
 <a id="cpp-art-660"></a>
 
-### Art. 660
+### Artigo 660
 
 Efetuadas as diligências, e interrogado o paciente, o juiz decidirá, fundamentadamente, dentro de vinte e **quatro horas**.
 
@@ -3002,29 +3002,29 @@ Efetuadas as diligências, e interrogado o paciente, o juiz decidirá, fundament
 
 <a id="cpp-art-660-p-6"></a>
 
-§ 6º Quando o paciente estiver preso em lugar que não seja o da sede do juízo ou do tribunal que conceder a ordem, o alvará de soltura será expedido pelo telégrafo, se houver, observadas as formalidades estabelecidas no art. 289, parágrafo único, in fine, ou por via postal.
+§ 6º Quando o paciente estiver preso em lugar que não seja o da sede do juízo ou do tribunal que conceder a ordem, o alvará de soltura será expedido pelo telégrafo, se houver, observadas as formalidades estabelecidas no artigo 289, parágrafo único, in fine, ou por via postal.
 
 <a id="cpp-art-661"></a>
 
-### Art. 661
+### Artigo 661
 
 Em caso de competência originária do Tribunal de Apelação, a petição de habeas corpus será apresentada ao secretário, que a enviará imediatamente ao presidente do tribunal, ou da câmara criminal, ou da turma, que estiver reunida, ou primeiro tiver de reunir-se.
 
 <a id="cpp-art-662"></a>
 
-### Art. 662
+### Artigo 662
 
-Se a petição contiver os requisitos do [art. 654](#cpp-art-654), [§ 1º](#cpp-art-654-p-1), o presidente, se necessário, requisitará da autoridade indicada como coatora informações por escrito. Faltando, porém, qualquer daqueles requisitos, o presidente mandará preenchê-lo, logo que lhe for apresentada a petição.
+Se a petição contiver os requisitos do [artigo 654](#cpp-art-654), [§ 1º](#cpp-art-654-p-1), o presidente, se necessário, requisitará da autoridade indicada como coatora informações por escrito. Faltando, porém, qualquer daqueles requisitos, o presidente mandará preenchê-lo, logo que lhe for apresentada a petição.
 
 <a id="cpp-art-663"></a>
 
-### Art. 663
+### Artigo 663
 
 As diligências do artigo anterior **não serão** ordenadas, se o presidente entender que o habeas corpus deva ser indeferido in limine. Nesse caso, levará a petição ao tribunal, câmara ou turma, para que delibere a respeito.
 
 <a id="cpp-art-664"></a>
 
-### Art. 664
+### Artigo 664
 
 Recebidas as informações, ou dispensadas, o habeas corpus será julgado na primeira sessão, podendo, entretanto, adiar-se o julgamento para a sessão seguinte.
 
@@ -3034,23 +3034,23 @@ Parágrafo único. A decisão será tomada por maioria de votos. Havendo empate,
 
 <a id="cpp-art-665"></a>
 
-### Art. 665
+### Artigo 665
 
 O secretário do tribunal lavrará a ordem que, assinada pelo presidente do tribunal, câmara ou turma, será dirigida por ofício ou telegrama, ao detentor, ao carcereiro ou autoridade que exercer ou ameaçar exercer o constrangimento.
 
 <a id="cpp-art-665-p-u"></a>
 
-Parágrafo único. A ordem transmitida por telegrama obedecerá ao disposto no art. 289, parágrafo único, in fine.
+Parágrafo único. A ordem transmitida por telegrama obedecerá ao disposto no artigo 289, parágrafo único, in fine.
 
 <a id="cpp-art-666"></a>
 
-### Art. 666
+### Artigo 666
 
 Os regimentos dos Tribunais de Apelação estabelecerão as normas complementares para o processo e julgamento do pedido de habeas corpus de sua competência originária.
 
 <a id="cpp-art-667"></a>
 
-### Art. 667
+### Artigo 667
 
 No processo e julgamento do habeas corpus de competência originária do Supremo Tribunal Federal, bem como nos de recurso das decisões de última ou única instância, denegatórias de habeas corpus, observar-se-á, no que lhes for aplicável, o disposto nos artigos anteriores, devendo o regimento interno do tribunal estabelecer as regras complementares.
 
@@ -3058,7 +3058,7 @@ No processo e julgamento do habeas corpus de competência originária do Supremo
 
 <a id="je4-art-60"></a>
 
-### Art. 60 ⟨⭐×2⟩
+### Artigo 60 ⟨⭐×2⟩
 
 > ⭐ Caiu: [2018 · Q37](?s=tjsp2018#q-Q37) · [2021 · Q37](?s=tjsp2021#q-Q37)
 
@@ -3070,13 +3070,13 @@ Parágrafo único. Na reunião de processos, perante o juízo comum ou o tribuna
 
 <a id="je4-art-61"></a>
 
-### Art. 61
+### Artigo 61
 
 Consideram-se infrações penais de menor potencial ofensivo, para os efeitos desta Lei, as contravenções penais e os crimes a que a lei comine pena máxima não superior a **2 (dois) anos**, cumulada ou não com **multa**.
 
 <a id="je4-art-62"></a>
 
-### Art. 62 ⟨⭐⟩
+### Artigo 62 ⟨⭐⟩
 
 > ⭐ Caiu: [2017 · Q37](?s=tjsp2017#q-Q37)
 
@@ -3084,21 +3084,21 @@ O processo perante o Juizado Especial orientar-se-á pelos critérios da oralida
 
 <a id="je4-art-63"></a>
 
-### Art. 63 · Da competência e dos atos processuais
+### Artigo 63 · Da competência e dos atos processuais
 
 A competência do Juizado será determinada pelo lugar em que foi praticada a infração penal.
 
 <a id="je4-art-64"></a>
 
-### Art. 64
+### Artigo 64
 
 Os atos processuais serão públicos e poderão realizar-se em horário noturno e em qualquer dia da semana, conforme dispuserem as normas de organização judiciária.
 
 <a id="je4-art-65"></a>
 
-### Art. 65
+### Artigo 65
 
-Os atos processuais serão válidos sempre que preencherem as finalidades para as quais foram realizados, atendidos os critérios indicados no [art. 62](#je4-art-62) desta Lei.
+Os atos processuais serão válidos sempre que preencherem as finalidades para as quais foram realizados, atendidos os critérios indicados no [artigo 62](#je4-art-62) desta Lei.
 
 <a id="je4-art-65-p-1"></a>
 
@@ -3114,7 +3114,7 @@ Os atos processuais serão válidos sempre que preencherem as finalidades para a
 
 <a id="je4-art-66"></a>
 
-### Art. 66 ⟨⭐⟩
+### Artigo 66 ⟨⭐⟩
 
 > ⭐ Caiu: [2023 · Q34](?s=tjsp2023#q-Q34)
 
@@ -3126,7 +3126,7 @@ Parágrafo único. Não encontrado o acusado para ser citado, o Juiz encaminhar�
 
 <a id="je4-art-67"></a>
 
-### Art. 67
+### Artigo 67
 
 A intimação far-se-á por correspondência, com aviso de recebimento pessoal ou, tratando-se de pessoa jurídica ou firma individual, mediante entrega ao encarregado da recepção, que será **obrigatoriamente** identificado, ou, sendo necessário, por oficial de justiça, **independentemente** de mandado ou carta precatória, ou ainda por qualquer meio idôneo de comunicação.
 
@@ -3136,13 +3136,13 @@ Parágrafo único. Dos atos praticados em audiência considerar-se-ão desde log
 
 <a id="je4-art-68"></a>
 
-### Art. 68
+### Artigo 68
 
 Do ato de intimação do autor do fato e do mandado de citação do acusado, constará a necessidade de seu comparecimento acompanhado de advogado, com a advertência de que, na sua falta, ser-lhe-á designado defensor público.
 
 <a id="je4-art-69"></a>
 
-### Art. 69 · Da fase preliminar
+### Artigo 69 · Da fase preliminar
 
 A autoridade policial que tomar conhecimento da ocorrência lavrará termo circunstanciado e o encaminhará imediatamente ao Juizado, com o autor do fato e a vítima, providenciando-se as requisições dos exames periciais necessários.
 
@@ -3152,25 +3152,25 @@ Parágrafo único. Ao autor do fato que, após a lavratura do termo, for imediat
 
 <a id="je4-art-70"></a>
 
-### Art. 70
+### Artigo 70
 
 Comparecendo o autor do fato e a vítima, e não sendo possível a realização imediata da audiência preliminar, será designada data próxima, da qual ambos sairão cientes.
 
 <a id="je4-art-71"></a>
 
-### Art. 71
+### Artigo 71
 
-Na falta do comparecimento de qualquer dos envolvidos, a Secretaria providenciará sua intimação e, se for o caso, a do responsável civil, na forma dos arts. [67](#je4-art-67) e [68](#je4-art-68) desta Lei.
+Na falta do comparecimento de qualquer dos envolvidos, a Secretaria providenciará sua intimação e, se for o caso, a do responsável civil, na forma dos artigos [67](#je4-art-67) e [68](#je4-art-68) desta Lei.
 
 <a id="je4-art-72"></a>
 
-### Art. 72
+### Artigo 72
 
 Na audiência preliminar, presente o representante do Ministério Público, o autor do fato e a vítima e, se possível, o responsável civil, acompanhados por seus advogados, o Juiz esclarecerá sobre a possibilidade da composição dos danos e da aceitação da proposta de aplicação imediata de pena não **privativa** de liberdade.
 
 <a id="je4-art-73"></a>
 
-### Art. 73
+### Artigo 73
 
 A conciliação será conduzida pelo Juiz ou por conciliador sob sua orientação.
 
@@ -3180,7 +3180,7 @@ Parágrafo único. Os conciliadores são auxiliares da Justiça, recrutados, na 
 
 <a id="je4-art-74"></a>
 
-### Art. 74 ⟨⭐⟩
+### Artigo 74 ⟨⭐⟩
 
 > ⭐ Caiu: [2024 · Q37](?s=tjsp2024#q-Q37)
 
@@ -3192,7 +3192,7 @@ Parágrafo único. Tratando-se de ação penal de iniciativa privada ou de açã
 
 <a id="je4-art-75"></a>
 
-### Art. 75
+### Artigo 75
 
 Não obtida a composição dos danos civis, será dada imediatamente ao ofendido a oportunidade de exercer o direito de representação verbal, que será reduzida a termo.
 
@@ -3202,7 +3202,7 @@ Parágrafo único. O não oferecimento da representação na audiência prelimin
 
 <a id="je4-art-76"></a>
 
-### Art. 76
+### Artigo 76
 
 Havendo representação ou tratando-se de crime de ação penal pública incondicionada, não sendo caso de arquivamento, o Ministério Público poderá propor a aplicação imediata de pena restritiva de direitos ou multas, a ser especificada na proposta.
 
@@ -3236,7 +3236,7 @@ Havendo representação ou tratando-se de crime de ação penal pública incondi
 
 <a id="je4-art-76-p-5"></a>
 
-§ 5º Da sentença prevista no parágrafo anterior caberá a apelação referida no [art. 82](#je4-art-82) desta Lei.
+§ 5º Da sentença prevista no parágrafo anterior caberá a apelação referida no [artigo 82](#je4-art-82) desta Lei.
 
 <a id="je4-art-76-p-6"></a>
 
@@ -3244,55 +3244,55 @@ Havendo representação ou tratando-se de crime de ação penal pública incondi
 
 <a id="je4-art-77"></a>
 
-### Art. 77 · Do procedimento sumariíssimo
+### Artigo 77 · Do procedimento sumariíssimo
 
-Na ação penal de iniciativa pública, quando não houver aplicação de pena, pela ausência do autor do fato, ou pela não ocorrência da hipótese prevista no [art. 76](#je4-art-76) desta Lei, o Ministério Público oferecerá ao Juiz, de imediato, denúncia oral, se não houver necessidade de diligências imprescindíveis.
+Na ação penal de iniciativa pública, quando não houver aplicação de pena, pela ausência do autor do fato, ou pela não ocorrência da hipótese prevista no [artigo 76](#je4-art-76) desta Lei, o Ministério Público oferecerá ao Juiz, de imediato, denúncia oral, se não houver necessidade de diligências imprescindíveis.
 
 <a id="je4-art-77-p-1"></a>
 
-§ 1º Para o oferecimento da denúncia, que será elaborada com base no termo de ocorrência referido no [art. 69](#je4-art-69) desta Lei, com dispensa do inquérito policial, prescindir-se-á do exame do corpo de delito quando a materialidade do crime estiver aferida por boletim médico ou prova equivalente.
+§ 1º Para o oferecimento da denúncia, que será elaborada com base no termo de ocorrência referido no [artigo 69](#je4-art-69) desta Lei, com dispensa do inquérito policial, prescindir-se-á do exame do corpo de delito quando a materialidade do crime estiver aferida por boletim médico ou prova equivalente.
 
 <a id="je4-art-77-p-2"></a>
 
-§ 2º Se a complexidade ou circunstâncias do caso não permitirem a formulação da denúncia, o Ministério Público poderá requerer ao Juiz o encaminhamento das peças existentes, na forma do parágrafo único do [art. 66](#je4-art-66) desta Lei.
+§ 2º Se a complexidade ou circunstâncias do caso não permitirem a formulação da denúncia, o Ministério Público poderá requerer ao Juiz o encaminhamento das peças existentes, na forma do parágrafo único do [artigo 66](#je4-art-66) desta Lei.
 
 <a id="je4-art-77-p-3"></a>
 
-§ 3º Na ação penal de iniciativa do ofendido poderá ser oferecida queixa oral, cabendo ao Juiz verificar se a complexidade e as circunstâncias do caso determinam a adoção das providências previstas no parágrafo único do [art. 66](#je4-art-66) desta Lei.
+§ 3º Na ação penal de iniciativa do ofendido poderá ser oferecida queixa oral, cabendo ao Juiz verificar se a complexidade e as circunstâncias do caso determinam a adoção das providências previstas no parágrafo único do [artigo 66](#je4-art-66) desta Lei.
 
 <a id="je4-art-78"></a>
 
-### Art. 78
+### Artigo 78
 
 Oferecida a denúncia ou queixa, será reduzida a termo, entregando-se cópia ao acusado, que com ela ficará citado e imediatamente cientificado da designação de dia e hora para a audiência de instrução e julgamento, da qual também tomarão ciência o Ministério Público, o ofendido, o responsável civil e seus advogados.
 
 <a id="je4-art-78-p-1"></a>
 
-§ 1º Se o acusado não estiver presente, será citado na forma dos arts. [66](#je4-art-66) e [68](#je4-art-68) desta Lei e cientificado da data da audiência de instrução e julgamento, devendo a ela trazer suas testemunhas ou apresentar requerimento para intimação, no mínimo **cinco dias** antes de sua realização.
+§ 1º Se o acusado não estiver presente, será citado na forma dos artigos [66](#je4-art-66) e [68](#je4-art-68) desta Lei e cientificado da data da audiência de instrução e julgamento, devendo a ela trazer suas testemunhas ou apresentar requerimento para intimação, no mínimo **cinco dias** antes de sua realização.
 
 <a id="je4-art-78-p-2"></a>
 
-§ 2º Não estando presentes o ofendido e o responsável civil, serão intimados nos termos do [art. 67](#je4-art-67) desta Lei para comparecerem à audiência de instrução e julgamento.
+§ 2º Não estando presentes o ofendido e o responsável civil, serão intimados nos termos do [artigo 67](#je4-art-67) desta Lei para comparecerem à audiência de instrução e julgamento.
 
 <a id="je4-art-78-p-3"></a>
 
-§ 3º As testemunhas arroladas serão intimadas na forma prevista no [art. 67](#je4-art-67) desta Lei.
+§ 3º As testemunhas arroladas serão intimadas na forma prevista no [artigo 67](#je4-art-67) desta Lei.
 
 <a id="je4-art-79"></a>
 
-### Art. 79
+### Artigo 79
 
-No dia e hora designados para a audiência de instrução e julgamento, se na fase preliminar não tiver havido possibilidade de tentativa de conciliação e de oferecimento de proposta pelo Ministério Público, proceder-se-á nos termos dos arts. [72](#je4-art-72), [73](#je4-art-73), [74](#je4-art-74) e [75](#je4-art-75) desta Lei.
+No dia e hora designados para a audiência de instrução e julgamento, se na fase preliminar não tiver havido possibilidade de tentativa de conciliação e de oferecimento de proposta pelo Ministério Público, proceder-se-á nos termos dos artigos [72](#je4-art-72), [73](#je4-art-73), [74](#je4-art-74) e [75](#je4-art-75) desta Lei.
 
 <a id="je4-art-80"></a>
 
-### Art. 80
+### Artigo 80
 
 Nenhum ato será adiado, determinando o Juiz, quando imprescindível, a condução coercitiva de quem deva comparecer.
 
 <a id="je4-art-81"></a>
 
-### Art. 81
+### Artigo 81
 
 Aberta a audiência, será dada a palavra ao defensor para responder à acusação, após o que o Juiz receberá, ou não, a denúncia ou queixa; havendo recebimento, serão ouvidas a vítima e as testemunhas de acusação e defesa, interrogando-se a seguir o acusado, se presente, passando-se imediatamente aos debates orais e à prolação da sentença.
 
@@ -3322,7 +3322,7 @@ Aberta a audiência, será dada a palavra ao defensor para responder à acusaç�
 
 <a id="je4-art-82"></a>
 
-### Art. 82 ⟨⭐⟩
+### Artigo 82 ⟨⭐⟩
 
 > ⭐ Caiu: [2025 · Q25](?s=tjsp2025#q-Q25)
 
@@ -3338,7 +3338,7 @@ Da decisão de rejeição da denúncia ou queixa e da sentença caberá apelaç�
 
 <a id="je4-art-82-p-3"></a>
 
-§ 3º As partes poderão requerer a transcrição da gravação da fita magnética a que alude o § [3º](#je4-art-65-p-3) do [art. 65](#je4-art-65) desta Lei.
+§ 3º As partes poderão requerer a transcrição da gravação da fita magnética a que alude o § [3º](#je4-art-65-p-3) do [artigo 65](#je4-art-65) desta Lei.
 
 <a id="je4-art-82-p-4"></a>
 
@@ -3350,7 +3350,7 @@ Da decisão de rejeição da denúncia ou queixa e da sentença caberá apelaç�
 
 <a id="je4-art-83"></a>
 
-### Art. 83
+### Artigo 83
 
 Cabem embargos de declaração quando, em sentença ou acórdão, houver obscuridade, contradição ou omissão.
 
@@ -3368,17 +3368,17 @@ Cabem embargos de declaração quando, em sentença ou acórdão, houver obscuri
 
 <a id="je4-art-88"></a>
 
-### Art. 88 · Disposições finais ⟨80/20 🔥⟩
+### Artigo 88 · Disposições finais ⟨80/20 🔥⟩
 
 Além das hipóteses do Código Penal e da legislação especial, dependerá de representação a ação penal relativa aos crimes de lesões corporais leves e lesões culposas.
 
 <a id="je4-art-89"></a>
 
-### Art. 89 ⟨⭐ 80/20 🔥⟩
+### Artigo 89 ⟨⭐ 80/20 🔥⟩
 
 > ⭐ Caiu: [2024 (reaplicação) · Q37](?s=tjsp2024r#q-Q37)
 
-Nos crimes em que a pena mínima cominada for igual ou inferior a **um ano**, abrangidas ou não por esta Lei, o Ministério Público, ao oferecer a denúncia, poderá propor a suspensão do processo, por **dois a quatro anos**, desde que o acusado não esteja sendo processado ou não tenha sido condenado por outro crime, presentes os demais requisitos que autorizariam a suspensão condicional da pena (art. 77 do Código Penal).
+Nos crimes em que a pena mínima cominada for igual ou inferior a **um ano**, abrangidas ou não por esta Lei, o Ministério Público, ao oferecer a denúncia, poderá propor a suspensão do processo, por **dois a quatro anos**, desde que o acusado não esteja sendo processado ou não tenha sido condenado por outro crime, presentes os demais requisitos que autorizariam a suspensão condicional da pena (artigo 77 do Código Penal).
 
 <a id="je4-art-89-p-1"></a>
 

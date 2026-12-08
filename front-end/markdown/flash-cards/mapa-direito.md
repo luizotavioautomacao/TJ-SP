@@ -16,7 +16,7 @@ Existe uma **lógica**, que é a mesma usada nas faculdades de Direito:
 
 ```mermaid
 flowchart LR
-    A["1. Constitucional<br/>art. 5º e arts. 37 a 41"] --> B["2. Administrativo<br/>Lei 10.261 e Improbidade"]
+    A["1. Constitucional<br/>artigo 5º e artigos 37 a 41"] --> B["2. Administrativo<br/>Lei 10.261 e Improbidade"]
     B --> C["3. Penal<br/>crimes contra a Administração"]
     C --> D["4. Processo Penal<br/>JECrim, citação, recursos"]
     A --> E["5. Processo Civil<br/>prazos, atos, citação"]
@@ -25,7 +25,7 @@ flowchart LR
 ```
 
 **Por que essa ordem funciona:**
-- Constitucional (arts. 37 a 41) já introduz servidor público, que é a base de **Administrativo**.
+- Constitucional (artigos 37 a 41) já introduz servidor público, que é a base de **Administrativo**.
 - Administrativo explica quem é funcionário público, o que prepara para os **crimes funcionais** do Penal.
 - Penal vem antes de **Processo Penal**.
 - **Legislação Interna** fica por último porque descreve a rotina do cartório, que só faz sentido depois de conhecer o processo.
@@ -95,7 +95,7 @@ flowchart TD
     class TC orgao
 ```
 
-> **Tribunal de Contas** fica no **Direito Financeiro** (como o Estado **gasta**), e não no Tributário (como o Estado **arrecada**). Ele auxilia o Poder **Legislativo** e **não faz parte do Judiciário** (art. 92 da CF).
+> **Tribunal de Contas** fica no **Direito Financeiro** (como o Estado **gasta**), e não no Tributário (como o Estado **arrecada**). Ele auxilia o Poder **Legislativo** e **não faz parte do Judiciário** (artigo 92 da CF).
 >
 > **Legislação Interna** fica abaixo das leis: são normas do próprio TJ-SP que organizam a rotina dos processos e dos servidores.
 
@@ -142,11 +142,11 @@ O município recebe verba federal para obras de infraestrutura. O prefeito, cons
 
 | Esfera | O que acontece | Base |
 |---|---|---|
-| **Penal** | Crime de responsabilidade de prefeito: aplicar verba em desacordo com o fim a que se destina | Decreto-Lei 201/1967 (ou art. 315 do CP) |
-| **Penal (se houver propina ou superfaturamento)** | Vira peculato-desvio | Art. 312 do CP |
-| **Improbidade** | Prejuízo ao erário, com dolo | Lei 8.429/1992, art. 10 |
+| **Penal** | Crime de responsabilidade de prefeito: aplicar verba em desacordo com o fim a que se destina | Decreto-Lei 201/1967 (ou artigo 315 do CP) |
+| **Penal (se houver propina ou superfaturamento)** | Vira peculato-desvio | Artigo 312 do CP |
+| **Improbidade** | Prejuízo ao erário, com dolo | Lei 8.429/1992, artigo 10 |
 | **Político-administrativa** | Cassação do mandato pela Câmara Municipal | DL 201/1967 |
-| **Contas** | Tribunal de Contas julga as contas irregulares e manda devolver | CF, arts. 70 a 75 |
+| **Contas** | Tribunal de Contas julga as contas irregulares e manda devolver | CF, artigos 70 a 75 |
 | **Eleitoral** | Contas rejeitadas podem deixá-lo inelegível | Lei da Ficha Limpa |
 
 ### Caso 2 — O notebook do cartório
@@ -155,9 +155,9 @@ Uma escrevente leva para casa um notebook que estava sob sua guarda e passa a us
 
 | Esfera | O que acontece | Base |
 |---|---|---|
-| **Penal** | Peculato-apropriação (ela tinha a posse em razão do cargo) | Art. 312 do CP |
+| **Penal** | Peculato-apropriação (ela tinha a posse em razão do cargo) | Artigo 312 do CP |
 | **Administrativa** | Processo disciplinar, com possível demissão | Lei 10.261/1968 (Estatuto SP) |
-| **Improbidade** | Enriquecimento ilícito | Lei 8.429/1992, art. 9º |
+| **Improbidade** | Enriquecimento ilícito | Lei 8.429/1992, artigo 9º |
 | **Civil** | Devolver o bem ou pagar o valor | Código Civil |
 
 ### Caso 3 — O policial que não multou
@@ -166,11 +166,11 @@ Um policial rodoviário deixa de autuar um motorista porque o motorista pediu, s
 
 | Esfera | O que acontece | Base |
 |---|---|---|
-| **Penal** | Corrupção passiva privilegiada (cedeu a pedido de outra pessoa) | Art. 317, § 2º, do CP |
+| **Penal** | Corrupção passiva privilegiada (cedeu a pedido de outra pessoa) | Artigo 317, § 2º, do CP |
 | **Administrativa** | Processo disciplinar por descumprir dever funcional | Lei 8.112/1990 (servidor federal) |
 | **Improbidade** | Possível, se houver dolo e enquadramento na lei | Lei 8.429/1992 |
 
-> **Pegadinha:** se ele deixasse de multar por **pena ou amizade** (sentimento próprio), seria **prevaricação** (art. 319). Se aceitasse **dinheiro**, seria **corrupção passiva** comum, com pena aumentada.
+> **Pegadinha:** se ele deixasse de multar por **pena ou amizade** (sentimento próprio), seria **prevaricação** (artigo 319). Se aceitasse **dinheiro**, seria **corrupção passiva** comum, com pena aumentada.
 
 ### Caso 4 — Atropelamento com embriaguez
 
@@ -178,7 +178,7 @@ Um motorista embriagado atropela e mata um pedestre.
 
 | Esfera | O que acontece | Base |
 |---|---|---|
-| **Penal** | Homicídio culposo na direção de veículo, com pena maior por embriaguez | Código de Trânsito, art. 302 |
+| **Penal** | Homicídio culposo na direção de veículo, com pena maior por embriaguez | Código de Trânsito, artigo 302 |
 | **Administrativa** | Multa e suspensão da CNH, aplicadas pelo Detran | Código de Trânsito |
 | **Civil** | Indenização à família: danos morais, materiais e pensão | Código Civil |
 
@@ -190,8 +190,8 @@ Apesar de ser **agente público**, o atropelamento **não vira crime funcional**
 
 | Situação | Penal | Civil | Administrativa |
 |---|---|---|---|
-| **Fora do serviço** (carro próprio) | O mesmo crime (art. 302 do CTB). Com embriaguez, a pena é de 5 a 8 anos; como passa de 4 anos, o juiz **pode** decretar a perda do cargo, desde que de forma motivada na sentença (CP, art. 92, I, *b*) | Ele mesmo indeniza a família, como qualquer pessoa | Em regra não há falta funcional por um fato da vida privada; a perda do cargo, se vier, vem da sentença penal |
-| **Em serviço** (viatura oficial) | O mesmo crime (art. 302 do CTB) | O **Estado** indeniza a família sem precisar provar culpa e depois cobra do servidor em ação de regresso (CF, art. 37, § 6º) | Além das medidas de trânsito, **processo disciplinar** pelo estatuto (em SP, Lei 10.261/1968) |
+| **Fora do serviço** (carro próprio) | O mesmo crime (artigo 302 do CTB). Com embriaguez, a pena é de 5 a 8 anos; como passa de 4 anos, o juiz **pode** decretar a perda do cargo, desde que de forma motivada na sentença (CP, artigo 92, I, *b*) | Ele mesmo indeniza a família, como qualquer pessoa | Em regra não há falta funcional por um fato da vida privada; a perda do cargo, se vier, vem da sentença penal |
+| **Em serviço** (viatura oficial) | O mesmo crime (artigo 302 do CTB) | O **Estado** indeniza a família sem precisar provar culpa e depois cobra do servidor em ação de regresso (CF, artigo 37, § 6º) | Além das medidas de trânsito, **processo disciplinar** pelo estatuto (em SP, Lei 10.261/1968) |
 
 > **Pegadinha:** ser servidor público não transforma todo crime em crime funcional. Só é crime contra a Administração quando o fato tem relação com o cargo (ex.: peculato, concussão, prevaricação).
 
@@ -201,14 +201,14 @@ Uma empresa privada **contratada pelo município para a coleta de lixo** (um ser
 
 | Esfera | Réu | O que acontece | Base |
 |---|---|---|---|
-| **Penal** | **A empresa** e **o diretor** | Crime ambiental (poluição). A pessoa jurídica também pode ser ré. | Lei 9.605/1998, art. 54 |
+| **Penal** | **A empresa** e **o diretor** | Crime ambiental (poluição). A pessoa jurídica também pode ser ré. | Lei 9.605/1998, artigo 54 |
 | **Administrativa (ambiental)** | A empresa | Multa e embargo aplicados pelo órgão ambiental | Lei 9.605/1998 |
-| **Administrativa (contrato)** | A empresa | O município aplica as sanções do contrato (advertência, multa, impedimento de licitar ou declaração de inidoneidade) e pode extinguir o contrato | Lei 14.133/2021, art. 156 |
-| **Civil** | A empresa (e o município, se falhou na fiscalização) | Ação civil pública do Ministério Público para reparar o dano. Como presta serviço público, a empresa responde **sem precisar provar culpa** (responsabilidade objetiva). O município responde junto se foi omisso, mas só paga se a empresa não pagar | Lei 7.347/1985 · CF, art. 37, § 6º · STJ, Súmula 652 |
+| **Administrativa (contrato)** | A empresa | O município aplica as sanções do contrato (advertência, multa, impedimento de licitar ou declaração de inidoneidade) e pode extinguir o contrato | Lei 14.133/2021, artigo 156 |
+| **Civil** | A empresa (e o município, se falhou na fiscalização) | Ação civil pública do Ministério Público para reparar o dano. Como presta serviço público, a empresa responde **sem precisar provar culpa** (responsabilidade objetiva). O município responde junto se foi omisso, mas só paga se a empresa não pagar | Lei 7.347/1985 · CF, artigo 37, § 6º · STJ, Súmula 652 |
 
 > **Repare:** este caso tem **dois réus** e mostra que **empresa pode responder por crime** quando o crime é ambiental.
 
-> **Função pública:** quem trabalha em empresa contratada para executar atividade típica da Administração é **equiparado a funcionário público para fins penais** (CP, art. 327, § 1º). Mas a equiparação só pesa nos crimes contra a Administração: se o diretor desviasse dinheiro do contrato, seria **peculato** (art. 312); a poluição continua sendo **crime ambiental**.
+> **Função pública:** quem trabalha em empresa contratada para executar atividade típica da Administração é **equiparado a funcionário público para fins penais** (CP, artigo 327, § 1º). Mas a equiparação só pesa nos crimes contra a Administração: se o diretor desviasse dinheiro do contrato, seria **peculato** (artigo 312); a poluição continua sendo **crime ambiental**.
 
 ---
 
@@ -218,5 +218,5 @@ Uma empresa privada **contratada pelo município para a coleta de lixo** (um ser
 - **Material** (o que é proibido) vem antes do **processual** (como se aplica).
 - Um mesmo fato gera processos **independentes** em várias esferas.
 - A absolvição penal só vincula as outras esferas quando **nega o fato ou a autoria**, nunca por falta de provas.
-- Ser **agente público** não torna todo crime funcional: só os ligados ao cargo. Já quem trabalha em empresa que **presta serviço público** contratado é equiparado a funcionário público para fins penais (art. 327, § 1º, do CP).
+- Ser **agente público** não torna todo crime funcional: só os ligados ao cargo. Já quem trabalha em empresa que **presta serviço público** contratado é equiparado a funcionário público para fins penais (artigo 327, § 1º, do CP).
 - **Improbidade** exige **dolo** e independe da aprovação das contas pelo Tribunal de Contas.

@@ -8,17 +8,17 @@
 
 <a id="lbi-art-1"></a>
 
-### Art. 1º
+### Artigo 1º
 
 É instituída a Lei Brasileira de Inclusão da Pessoa com Deficiência (Estatuto da Pessoa com Deficiência), destinada a assegurar e a promover, em condições de igualdade, o exercício dos direitos e das liberdades fundamentais por pessoa com deficiência, visando à sua inclusão social e cidadania.
 
 <a id="lbi-art-1-p-u"></a>
 
-Parágrafo único. Esta Lei tem como base a Convenção sobre os Direitos das Pessoas com Deficiência e seu Protocolo Facultativo, ratificados pelo Congresso Nacional por meio do Decreto Legislativo nº 186, de 9 de julho de 2008, em conformidade com o procedimento previsto no § [3º](?doc=direito/1-direito-constitucional#cf-art-5-p-3) do [art. 5º](?doc=direito/1-direito-constitucional#cf-art-5) da Constituição da República Federativa do Brasil, em vigor para o Brasil, no plano jurídico externo, desde 31 de agosto de 2008, e promulgados pelo Decreto nº 6.949, de 25 de agosto de 2009, data de início de sua vigência no plano interno.
+Parágrafo único. Esta Lei tem como base a Convenção sobre os Direitos das Pessoas com Deficiência e seu Protocolo Facultativo, ratificados pelo Congresso Nacional por meio do Decreto Legislativo nº 186, de 9 de julho de 2008, em conformidade com o procedimento previsto no § [3º](?doc=direito/1-direito-constitucional#cf-art-5-p-3) do [artigo 5º](?doc=direito/1-direito-constitucional#cf-art-5) da Constituição da República Federativa do Brasil, em vigor para o Brasil, no plano jurídico externo, desde 31 de agosto de 2008, e promulgados pelo Decreto nº 6.949, de 25 de agosto de 2009, data de início de sua vigência no plano interno.
 
 <a id="lbi-art-2"></a>
 
-### Art. 2º ⟨⭐⟩
+### Artigo 2º ⟨⭐⟩
 
 > ⭐ Caiu: [2024 · Q69](?s=tjsp2024#q-Q69)
 
@@ -54,7 +54,7 @@ Considera-se pessoa com deficiência aquela que tem impedimento de longo prazo d
 
 <a id="lbi-art-2-a"></a>
 
-### Art. 2º-A
+### Artigo 2º-A
 
 É instituído o cordão de fita com desenhos de girassóis como símbolo nacional de identificação de pessoas com deficiências ocultas.
 
@@ -68,7 +68,7 @@ Considera-se pessoa com deficiência aquela que tem impedimento de longo prazo d
 
 <a id="lbi-art-3"></a>
 
-### Art. 3º
+### Artigo 3º
 
 Para fins de aplicação desta Lei, consideram-se:
 
@@ -146,7 +146,7 @@ f) barreiras tecnológicas: as que dificultam ou impedem o acesso da pessoa com 
 
 <a id="lbi-art-4"></a>
 
-### Art. 4º ⟨⭐⟩
+### Artigo 4º ⟨⭐⟩
 
 > ⭐ Caiu: [2021 · Q69](?s=tjsp2021#q-Q69)
 
@@ -162,7 +162,7 @@ Toda pessoa com deficiência tem direito à igualdade de oportunidades com as de
 
 <a id="lbi-art-5"></a>
 
-### Art. 5º
+### Artigo 5º
 
 A pessoa com deficiência será protegida de toda forma de negligência, discriminação, exploração, violência, tortura, crueldade, opressão e tratamento desumano ou degradante.
 
@@ -172,7 +172,7 @@ Parágrafo único. Para os fins da proteção mencionada no caput deste artigo, 
 
 <a id="lbi-art-6"></a>
 
-### Art. 6º ⟨⭐⟩
+### Artigo 6º ⟨⭐⟩
 
 > ⭐ Caiu: [2025 · Q50](?s=tjsp2025#q-Q50)
 
@@ -204,7 +204,7 @@ A deficiência não afeta a plena capacidade civil da pessoa, inclusive para:
 
 <a id="lbi-art-7"></a>
 
-### Art. 7º
+### Artigo 7º
 
 É dever de todos comunicar à autoridade competente qualquer forma de ameaça ou de violação aos direitos da pessoa com deficiência.
 
@@ -214,13 +214,13 @@ Parágrafo único. Se, no exercício de suas funções, os juízes e os tribunai
 
 <a id="lbi-art-8"></a>
 
-### Art. 8º
+### Artigo 8º
 
 É dever do Estado, da sociedade e da família assegurar à pessoa com deficiência, com prioridade, a efetivação dos direitos referentes à vida, à saúde, à sexualidade, à paternidade e à maternidade, à alimentação, à habitação, à educação, à profissionalização, ao trabalho, à previdência social, à habilitação e à reabilitação, ao transporte, à acessibilidade, à cultura, ao desporto, ao turismo, ao lazer, à informação, à comunicação, aos avanços científicos e tecnológicos, à dignidade, ao respeito, à liberdade, à convivência familiar e comunitária, entre outros decorrentes da Constituição Federal, da Convenção sobre os Direitos das Pessoas com Deficiência e seu Protocolo Facultativo e das leis e de outras normas que garantam seu bem-estar pessoal, social e econômico.
 
 <a id="lbi-art-9"></a>
 
-### Art. 9º · Do Atendimento Prioritário ⟨⭐×2⟩
+### Artigo 9º · Do Atendimento Prioritário ⟨⭐×2⟩
 
 > ⭐ Caiu: [2023 · Q69](?s=tjsp2023#q-Q69) · [2024 (reaplicação) · Q69](?s=tjsp2024r#q-Q69)
 
@@ -264,7 +264,7 @@ A pessoa com deficiência tem direito a receber atendimento prioritário, sobret
 
 <a id="lbi-art-10"></a>
 
-### Art. 10
+### Artigo 10
 
 Compete ao poder público garantir a dignidade da pessoa com deficiência ao longo de toda a vida.
 
@@ -274,7 +274,7 @@ Parágrafo único. Em situações de risco, emergência ou estado de calamidade 
 
 <a id="lbi-art-11"></a>
 
-### Art. 11 ⟨⭐⟩
+### Artigo 11 ⟨⭐⟩
 
 > ⭐ Caiu: [2017 · Q69](?s=tjsp2017#q-Q69)
 
@@ -286,7 +286,7 @@ Parágrafo único. O consentimento da pessoa com deficiência em situação de c
 
 <a id="lbi-art-12"></a>
 
-### Art. 12
+### Artigo 12
 
 O consentimento prévio, livre e esclarecido da pessoa com deficiência é indispensável para a realização de tratamento, procedimento, hospitalização e pesquisa científica.
 
@@ -300,7 +300,7 @@ O consentimento prévio, livre e esclarecido da pessoa com deficiência é indis
 
 <a id="lbi-art-13"></a>
 
-### Art. 13
+### Artigo 13
 
 A pessoa com deficiência **somente** será atendida sem seu consentimento prévio, livre e esclarecido em casos de risco de morte e de emergência em saúde, resguardado seu superior interesse e adotadas as salvaguardas legais cabíveis.
 
@@ -308,7 +308,7 @@ A pessoa com deficiência **somente** será atendida sem seu consentimento prév
 
 <a id="lbi-art-34"></a>
 
-### Art. 34 · Disposições Gerais ⟨⭐⟩
+### Artigo 34 · Disposições Gerais ⟨⭐⟩
 
 > ⭐ Caiu: [2024 · Q70](?s=tjsp2024#q-Q70)
 
@@ -336,7 +336,7 @@ A pessoa com deficiência tem direito ao trabalho de sua livre escolha e aceita�
 
 <a id="lbi-art-35"></a>
 
-### Art. 35 ⟨⭐⟩
+### Artigo 35 ⟨⭐⟩
 
 > ⭐ Caiu: [2021 · Q70](?s=tjsp2021#q-Q70)
 
@@ -348,13 +348,13 @@ Parágrafo único. Os programas de estímulo ao empreendedorismo e ao trabalho a
 
 <a id="lbi-art-36"></a>
 
-### Art. 36 · Da Habilitação Profissional e Reabilitação Profissional
+### Artigo 36 · Da Habilitação Profissional e Reabilitação Profissional
 
 O poder público deve implementar serviços e programas completos de habilitação profissional e de reabilitação profissional para que a pessoa com deficiência possa ingressar, continuar ou retornar ao campo do trabalho, respeitados sua livre escolha, sua vocação e seu interesse.
 
 <a id="lbi-art-36-p-1"></a>
 
-§ 1º Equipe multidisciplinar indicará, com base em critérios previstos no § [1º](#lbi-art-2-p-1) do [art. 2º](#lbi-art-2) desta Lei, programa de habilitação ou de reabilitação que possibilite à pessoa com deficiência restaurar sua capacidade e habilidade profissional ou adquirir novas capacidades e habilidades de trabalho.
+§ 1º Equipe multidisciplinar indicará, com base em critérios previstos no § [1º](#lbi-art-2-p-1) do [artigo 2º](#lbi-art-2) desta Lei, programa de habilitação ou de reabilitação que possibilite à pessoa com deficiência restaurar sua capacidade e habilidade profissional ou adquirir novas capacidades e habilidades de trabalho.
 
 <a id="lbi-art-36-p-2"></a>
 
@@ -382,7 +382,7 @@ O poder público deve implementar serviços e programas completos de habilitaç�
 
 <a id="lbi-art-37"></a>
 
-### Art. 37 · Da Inclusão da Pessoa com Deficiência no Trabalho ⟨⭐⟩
+### Artigo 37 · Da Inclusão da Pessoa com Deficiência no Trabalho ⟨⭐⟩
 
 > ⭐ Caiu: [2023 · Q70](?s=tjsp2023#q-Q70)
 
@@ -422,6 +422,6 @@ Parágrafo único. A colocação competitiva da pessoa com deficiência pode oco
 
 <a id="lbi-art-38"></a>
 
-### Art. 38
+### Artigo 38
 
 A entidade contratada para a realização de processo seletivo público ou privado para cargo, função ou emprego está obrigada à observância do disposto nesta Lei e em outras normas de acessibilidade vigentes.

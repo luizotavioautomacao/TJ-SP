@@ -1,0 +1,28 @@
+#!/usr/bin/env bash
+# Monta _site/ para o GitHub Pages (domínio hero.gotech.education): landing na raiz, o app (front-end/)
+# em /TJ-SP/ e os endereços antigos /front-end/... encaminhados. No repositório nada muda de lugar.
+set -euo pipefail
+rm -rf _site
+mkdir -p _site/TJ-SP _site/front-end
+cp -r front-end/. _site/TJ-SP/
+cp .nojekyll _site/
+# "front-end/" vira "TJ-SP/" na landing e nos metadados de compartilhamento
+sed 's#front-end/#TJ-SP/#g' index.html > _site/index.html
+sed -i 's#hero\.gotech\.education/front-end/#hero.gotech.education/TJ-SP/#g' _site/TJ-SP/index.html
+
+cat > _site/front-end/index.html <<'HTML'
+<!doctype html><meta charset="utf-8"><title>Estudos TJ-SP</title>
+<script>location.replace('/TJ-SP/' + location.search + location.hash);</script>
+<noscript><meta http-equiv="refresh" content="0; url=/TJ-SP/"></noscript>
+<a href="/TJ-SP/">Ir para os estudos</a>
+HTML
+
+# demais endereços antigos (arquivos): o Pages serve 404.html, que troca "front-end" por "TJ-SP"
+cat > _site/404.html <<'HTML'
+<!doctype html><meta charset="utf-8"><title>Página não encontrada</title>
+<script>
+  const novo = location.pathname.replace('/front-end/', '/TJ-SP/');
+  if (novo !== location.pathname) location.replace(novo + location.search + location.hash);
+</script>
+<p>Página não encontrada. <a href="/TJ-SP/">Ir para os estudos</a></p>
+HTML

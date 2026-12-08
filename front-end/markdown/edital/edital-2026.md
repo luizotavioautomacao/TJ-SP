@@ -301,7 +301,7 @@ b) auxílio no manuseio das provas e transcrição de respostas.
 
 **1.** Às pessoas com deficiência que pretendem fazer uso das prerrogativas que lhes são facultadas no artigo 37, inciso VIII, da Constituição Federal e nas Leis Complementares n.º 683/1992 e n.º 932/2002 é assegurado o direito de inscrição, esclarecendo-se que, no momento oportuno, o(a) candidato(a) será avaliado(a) quanto a sua condição de pessoa com deficiência.
 
-**1.1.** Considera-se pessoa com deficiência aquela que tem impedimento de longo prazo de natureza física, mental, intelectual, ou sensorial, o qual, em interação com uma ou mais barreiras, pode obstruir sua participação plena e efetiva na sociedade em igualdade de condições com as demais pessoas, nos termos do art. 2º da Lei Federal n.º 13.146/2015 (Estatuto da Pessoa com Deficiência), do art. 1º da Convenção sobre os Direitos das Pessoas com Deficiência da Organização das Nações Unidas – aprovada pelo Decreto Legislativo n.º 186 de 9 de julho de 2008 e incorporada pelo Decreto Federal n.º 6.949 de 25 de agosto de 2009, da Lei Federal n.º 12.764/2012, da Lei Federal n.º 14.126/2021, da Lei Federal n.º 14.768/2023 e da Lei Federal n.º 15.176/2025, nos parâmetros estabelecidos pelo art. 4º do Decreto n.º 3.298 de 20 de dezembro de 1999, com as alterações introduzidas pelo Decreto Federal n.º 5.296/2004 e demais legislações vigentes sobre o tema.
+**1.1.** Considera-se pessoa com deficiência aquela que tem impedimento de longo prazo de natureza física, mental, intelectual, ou sensorial, o qual, em interação com uma ou mais barreiras, pode obstruir sua participação plena e efetiva na sociedade em igualdade de condições com as demais pessoas, nos termos do artigo 2º da Lei Federal n.º 13.146/2015 (Estatuto da Pessoa com Deficiência), do artigo 1º da Convenção sobre os Direitos das Pessoas com Deficiência da Organização das Nações Unidas – aprovada pelo Decreto Legislativo n.º 186 de 9 de julho de 2008 e incorporada pelo Decreto Federal n.º 6.949 de 25 de agosto de 2009, da Lei Federal n.º 12.764/2012, da Lei Federal n.º 14.126/2021, da Lei Federal n.º 14.768/2023 e da Lei Federal n.º 15.176/2025, nos parâmetros estabelecidos pelo artigo 4º do Decreto n.º 3.298 de 20 de dezembro de 1999, com as alterações introduzidas pelo Decreto Federal n.º 5.296/2004 e demais legislações vigentes sobre o tema.
 
 **2.** O(A) candidato(a) com deficiência deverá especificar, na ficha de inscrição, no campo “Deficiência”, a condição de pessoa com deficiência e declarar se deseja concorrer ao cadastro reservado para candidatos nesta condição, devendo ainda:
 
@@ -341,7 +341,7 @@ c) os documentos deverão ser enviados digitalizados com tamanho de até 2 MB e 
 
 **8.** As pessoas com deficiência concorrerão concomitantemente ao cadastro a elas reservado e ao cadastro destinado à ampla concorrência, bem como ao cadastro destinado aos(às) candidatos(as) negros(as) ou aos(às) indígenas ou aos(às) quilombolas, caso cumpridos os requisitos.
 
-**8.1.** As pessoas com deficiência aprovadas no cadastro a elas destinado e no cadastro dos candidatos negros, convocadas concomitantemente para o provimento dos cargos, deverão manifestar opção por uma delas e caso não façam a opção serão nomeadas dentro dos cargos destinados aos negros, devendo ser observado o disposto no § 5º art. 6º da Resolução CNJ 203/2015.
+**8.1.** As pessoas com deficiência aprovadas no cadastro a elas destinado e no cadastro dos candidatos negros, convocadas concomitantemente para o provimento dos cargos, deverão manifestar opção por uma delas e caso não façam a opção serão nomeadas dentro dos cargos destinados aos negros, devendo ser observado o disposto no § 5º artigo 6º da Resolução CNJ 203/2015.
 
 **8.2.** As pessoas com deficiência aprovadas no cadastro a elas destinado e no cadastro dos candidatos indígenas, convocadas concomitantemente para o provimento dos cargos, deverão manifestar opção por uma delas e, caso não se manifestem previamente, serão nomeadas dentro dos cargos destinados aos indígenas.
 
@@ -429,7 +429,7 @@ e) o descumprimento das instruções para inscrição na lista de candidatos ind
 
 **4.1.** O(A) candidato(a) que concorrer ao cadastro reservado aos indígenas participará do concurso em igualdade de condições com os(as) demais candidatos(as) no que concerne ao conteúdo das provas, à avaliação e aos critérios de aprovação, ao horário e ao local de aplicação das provas e às notas mínimas exigidas.
 
-**4.2.** O(A) candidato(a) que optar por concorrer ao cadastro reservado aos indígenas, ainda que aprovado(a) no cadastro oferecido à ampla concorrência, DEVERÁ COMPARECER, presencialmente, para apresentação de documentação junto à Comissão de Heteroidentificação de Indígenas, que será constituída para o certame nos termos do art. 8º da Resolução CNJ n° 512/2023.
+**4.2.** O(A) candidato(a) que optar por concorrer ao cadastro reservado aos indígenas, ainda que aprovado(a) no cadastro oferecido à ampla concorrência, DEVERÁ COMPARECER, presencialmente, para apresentação de documentação junto à Comissão de Heteroidentificação de Indígenas, que será constituída para o certame nos termos do artigo 8º da Resolução CNJ n° 512/2023.
 
 **5.** Os candidatos indígenas concorrerão concomitantemente ao cadastro a eles reservado e ao cadastro destinado à ampla concorrência, bem como ao de pessoas com deficiência, caso assim também se inscrevam, de acordo com a classificação no concurso.
 
@@ -878,7 +878,7 @@ i) Serão anuladas as redações em que seja identificada predominância de repr
 
 **1.** Os(as) candidatos(as) inscritos(as) como pessoas com deficiência que atenderem aos requisitos definidos no Capítulo XII, deverão realizar perícia biopsicossocial prévia devendo apresentar, no momento da perícia, relatório médico e exames recentes (últimos doze meses) e pregressos que comprovem e caracterizem sua deficiência.
 
-**1.1.** A validade exigida no caput não se aplica aos laudos que atestem o Transtorno do Espectro Autista (TEA), cujo prazo é indeterminado, conforme art. 1º da Lei nº 17.669/2023.
+**1.1.** A validade exigida no caput não se aplica aos laudos que atestem o Transtorno do Espectro Autista (TEA), cujo prazo é indeterminado, conforme artigo 1º da Lei nº 17.669/2023.
 
 **1.2.** Quando se tratar de deficiência auditiva, o(a) candidato(a) deverá apresentar exame audiométrico realizado nos últimos 12 (doze) meses, sem prejuízo de outros documentos médicos que considerar pertinentes.
 
@@ -898,11 +898,11 @@ a) Não comparecer em qualquer perícia agendada no Órgão Médico Oficial do E
 
 b) Não for considerado(a) pessoa com deficiência nos termos do item 2 deste Capítulo.
 
-**2.** A perícia para avaliação da deficiência tomará por base o art. 2º da Lei Federal n.º 13.146/2015 (Estatuto da Pessoa com Deficiência); as categorias discriminadas no art. 4º do Decreto Federal 3.298/1999, com as alterações introduzidas pelo Decreto Federal n.º 5.296/2004; o § 1º do art. 1º da Lei Federal n.º 12.764/2012; a Lei Federal n.º 14.126/2021, a Lei Federal n.º 14.768/2023, Lei Federal n.º 15.176/2025 e demais legislações vigentes sobre o tema.
+**2.** A perícia para avaliação da deficiência tomará por base o artigo 2º da Lei Federal n.º 13.146/2015 (Estatuto da Pessoa com Deficiência); as categorias discriminadas no artigo 4º do Decreto Federal 3.298/1999, com as alterações introduzidas pelo Decreto Federal n.º 5.296/2004; o § 1º do artigo 1º da Lei Federal n.º 12.764/2012; a Lei Federal n.º 14.126/2021, a Lei Federal n.º 14.768/2023, Lei Federal n.º 15.176/2025 e demais legislações vigentes sobre o tema.
 
 XIV – DO PROCEDIMENTO DE HETEROIDENTIFICAÇÃO DOS INSCRITOS NA LISTA DE CANDIDATOS NEGROS 1. Os(as) candidatos(as) inscritos(as) para o cadastro de reserva destinado aos negros que atenderem aos requisitos definidos no Capítulo XII, deverão participar do procedimento de heteroidentificação.
 
-**1.2.** Caberá à Comissão de Heteroidentificação de Candidatos Negros, composta por 5 (cinco) membros, nos termos do art. 6º da Resolução CNJ n.º 541/2023, com alterações posteriores, decidir a respeito da veracidade da autodeclaração apresentada pelo(a) candidato(a) nos termos do artigo 3º da Resolução CNJ n.º 541/2023, com alterações posteriores e proceder à primeira e à segunda etapa para verificação quanto à condição de pessoa preta ou parda com base no FENÓTIPO do(a) candidato(a).
+**1.2.** Caberá à Comissão de Heteroidentificação de Candidatos Negros, composta por 5 (cinco) membros, nos termos do artigo 6º da Resolução CNJ n.º 541/2023, com alterações posteriores, decidir a respeito da veracidade da autodeclaração apresentada pelo(a) candidato(a) nos termos do artigo 3º da Resolução CNJ n.º 541/2023, com alterações posteriores e proceder à primeira e à segunda etapa para verificação quanto à condição de pessoa preta ou parda com base no FENÓTIPO do(a) candidato(a).
 
 **1.3.** Serão consideradas as características fenotípicas da pessoa ao tempo da realização da avaliação da comissão de heteroidentificação.
 
@@ -934,7 +934,7 @@ b) a autodeclaração não for confirmada pela maioria dos membros da Comissão.
 
 **6.** O(A) candidato(a) não enquadrado(a) na condição de pessoa preta ou parda será excluído(a) do cadastro de reserva destinado aos negros.
 
-**7.** A qualquer tempo poderá ser verificada a falsidade da declaração, por provocação ou por iniciativa da Administração Pública. Se constatada a falsidade, o(a) candidato(a) será eliminado(a) do concurso e, se tiver sido nomeado(a), ficará sujeito(a) à anulação da sua nomeação, após procedimento administrativo em que lhe sejam assegurados o contraditório e a ampla defesa, sendo o resultado do procedimento encaminhado ao Ministério Público para apuração de eventual ilícito penal e à Advocacia-Geral da União, para apuração da necessidade de ressarcimento ao erário, sem prejuízo de outras sanções cabíveis, conforme disposto nos §§ 3º e 4º do art. 5º da Resolução CNJ nº 203/2015, com redação dada pela Resolução CNJ nº 657/2025.
+**7.** A qualquer tempo poderá ser verificada a falsidade da declaração, por provocação ou por iniciativa da Administração Pública. Se constatada a falsidade, o(a) candidato(a) será eliminado(a) do concurso e, se tiver sido nomeado(a), ficará sujeito(a) à anulação da sua nomeação, após procedimento administrativo em que lhe sejam assegurados o contraditório e a ampla defesa, sendo o resultado do procedimento encaminhado ao Ministério Público para apuração de eventual ilícito penal e à Advocacia-Geral da União, para apuração da necessidade de ressarcimento ao erário, sem prejuízo de outras sanções cabíveis, conforme disposto nos §§ 3º e 4º do artigo 5º da Resolução CNJ nº 203/2015, com redação dada pela Resolução CNJ nº 657/2025.
 
 ## XV – DO PROCEDIMENTO DE HETEROIDENTIFICAÇÃO DOS INSCRITOS NA LISTA DE CANDIDATOS INDÍGENAS
 
@@ -954,7 +954,7 @@ c) o pertencimento etnoterritorial calcado em memória histórica ou linguístic
 
 a) não comparecer presencialmente para apresentação de documentação junto à Comissão de Heteroidentificação de Indígenas;
 
-b) não apresentar a declaração de pertencimento ao respectivo povo indígena, conforme dispõe o art. 8º da Resolução CNJ n.º 512/2023;
+b) não apresentar a declaração de pertencimento ao respectivo povo indígena, conforme dispõe o artigo 8º da Resolução CNJ n.º 512/2023;
 
 c) a maioria dos(as) integrantes da Comissão considerar não atendido o quesito raça por parte do(a) candidato(a).
 
@@ -970,7 +970,7 @@ c) a maioria dos(as) integrantes da Comissão considerar não atendido o quesito
 
 **2.5.** O(A) candidato(a) não enquadrado(a) na condição de indígena será excluído(a) da do cadastro de reserva destinado aos indígenas.
 
-**3.** A qualquer tempo poderá ser verificada a falsidade da declaração, por provocação ou por iniciativa da Administração Pública. Se constatada a falsidade, o(a) candidato(a) será eliminado(a) do concurso e, se tiver sido nomeado(a), ficará sujeito(a) à anulação da sua nomeação, após procedimento administrativo em que lhe sejam assegurados(as) o contraditório e a ampla defesa, sendo o resultado do procedimento encaminhado ao Ministério Público para apuração de eventual ilícito penal e à Advocacia-Geral da União, para apuração da necessidade de ressarcimento ao erário, sem prejuízo de outras sanções cabíveis, conforme disposto nos § § 3º e 4º do art. 5º da Resolução CNJ nº 203/2015, com redação dada pela Resolução CNJ nº 657/2025.
+**3.** A qualquer tempo poderá ser verificada a falsidade da declaração, por provocação ou por iniciativa da Administração Pública. Se constatada a falsidade, o(a) candidato(a) será eliminado(a) do concurso e, se tiver sido nomeado(a), ficará sujeito(a) à anulação da sua nomeação, após procedimento administrativo em que lhe sejam assegurados(as) o contraditório e a ampla defesa, sendo o resultado do procedimento encaminhado ao Ministério Público para apuração de eventual ilícito penal e à Advocacia-Geral da União, para apuração da necessidade de ressarcimento ao erário, sem prejuízo de outras sanções cabíveis, conforme disposto nos § § 3º e 4º do artigo 5º da Resolução CNJ nº 203/2015, com redação dada pela Resolução CNJ nº 657/2025.
 
 ## XVI – DO PROCEDIMENTO DE HETEROIDENTIFICAÇÃO DOS INSCRITOS NA LISTA DE CANDIDATOS QUILOMBOLAS
 
@@ -1000,7 +1000,7 @@ c) verificação da certificação da Fundação Cultural Palmares que reconheç
 
 **2.5.** O(A) candidato(a) não enquadrado(a) na condição de quilombola será excluído(a) da lista destinada aos quilombolas.
 
-**3.** A qualquer tempo poderá ser verificada a falsidade da declaração, por provocação ou por iniciativa da Administração Pública. Se constatada a falsidade, o(a) candidato(a) será eliminado(a) do processo seletivo e, e se tiver sido admitido(a), ficará sujeito(a) à rescisão do Termo de Compromisso, após procedimento administrativo em que lhe sejam assegurados o contraditório e a ampla defesa, sendo o resultado do procedimento encaminhado ao Ministério Público para apuração de eventual ilícito penal e à Advocacia-Geral da União, para apuração da necessidade de ressarcimento ao erário, sem prejuízo de outras sanções cabíveis, conforme disposto nos §§ 3º e 4º do art. 5º da Resolução CNJ nº 203/2015, com redação dada pela Resolução CNJ nº 657/2025.
+**3.** A qualquer tempo poderá ser verificada a falsidade da declaração, por provocação ou por iniciativa da Administração Pública. Se constatada a falsidade, o(a) candidato(a) será eliminado(a) do processo seletivo e, e se tiver sido admitido(a), ficará sujeito(a) à rescisão do Termo de Compromisso, após procedimento administrativo em que lhe sejam assegurados o contraditório e a ampla defesa, sendo o resultado do procedimento encaminhado ao Ministério Público para apuração de eventual ilícito penal e à Advocacia-Geral da União, para apuração da necessidade de ressarcimento ao erário, sem prejuízo de outras sanções cabíveis, conforme disposto nos §§ 3º e 4º do artigo 5º da Resolução CNJ nº 203/2015, com redação dada pela Resolução CNJ nº 657/2025.
 
 ## XVII – DA CLASSIFICAÇÃO FINAL
 
@@ -1010,11 +1010,11 @@ c) verificação da certificação da Fundação Cultural Palmares que reconheç
 
 **1.2.** Lista Especial (pessoas com deficiência) de cada Circunscrição Judiciária, em ordem alfabética e em ordem de classificação, até o atingimento de no mínimo 5% (cinco por cento), considerando a Lista Geral como referência, em cumprimento ao caput do artigo 1º da Lei Complementar nº 683/1992.
 
-**1.3.** Lista de Candidatos Negros de cada Circunscrição Judiciária, em ordem alfabética e em ordem de classificação, até o atingimento de no mínimo 25% (vinte e cinco por cento), considerando a Lista Geral como referência, em cumprimento ao art. 2º-A da Resolução CNJ n.º 203/2015, incluído pela Resolução CNJ nº 657/2025, não sendo computados(as) neste percentual os(as) aprovados(as) concomitantemente na lista geral.
+**1.3.** Lista de Candidatos Negros de cada Circunscrição Judiciária, em ordem alfabética e em ordem de classificação, até o atingimento de no mínimo 25% (vinte e cinco por cento), considerando a Lista Geral como referência, em cumprimento ao artigo 2º-A da Resolução CNJ n.º 203/2015, incluído pela Resolução CNJ nº 657/2025, não sendo computados(as) neste percentual os(as) aprovados(as) concomitantemente na lista geral.
 
-**1.4.** Lista de Candidatos Indígenas de cada Circunscrição Judiciária, em ordem alfabética e em ordem de classificação, até o atingimento de no mínimo 3% (três por cento), considerando a Lista Geral como referência, em cumprimento art. 2º-A da Resolução CNJ n.º 203/2015, incluído pela Resolução CNJ nº 657/2025, não sendo computados(as) neste percentual os(as) aprovados(as) concomitantemente na lista geral.
+**1.4.** Lista de Candidatos Indígenas de cada Circunscrição Judiciária, em ordem alfabética e em ordem de classificação, até o atingimento de no mínimo 3% (três por cento), considerando a Lista Geral como referência, em cumprimento artigo 2º-A da Resolução CNJ n.º 203/2015, incluído pela Resolução CNJ nº 657/2025, não sendo computados(as) neste percentual os(as) aprovados(as) concomitantemente na lista geral.
 
-**1.5** Lista de Candidatos Quilombolas de cada Circunscrição Judiciária, em ordem alfabética e em ordem de classificação, até o atingimento de no mínimo 2% (dois por cento), considerando a Lista Geral como referência, em cumprimento art. 2º-A da Resolução CNJ n.º 203/2015, incluído pela Resolução CNJ nº 657/2025, não sendo computados(as) neste percentual os(as) aprovados(as) concomitantemente na lista geral.
+**1.5** Lista de Candidatos Quilombolas de cada Circunscrição Judiciária, em ordem alfabética e em ordem de classificação, até o atingimento de no mínimo 2% (dois por cento), considerando a Lista Geral como referência, em cumprimento artigo 2º-A da Resolução CNJ n.º 203/2015, incluído pela Resolução CNJ nº 657/2025, não sendo computados(as) neste percentual os(as) aprovados(as) concomitantemente na lista geral.
 
 **2.** As listas mencionadas no item 1 deste Capítulo observarão o disposto nos Capítulos X e XI deste edital.
 

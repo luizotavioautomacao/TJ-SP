@@ -8,13 +8,13 @@
 
 <a id="r850-art-1"></a>
 
-### Art. 1º
+### Artigo 1º
 
 Entende-se por teletrabalho a realização das atividades funcionais de servidores(as) e magistrados(as) fora das dependências físicas das unidades do Tribunal de Justiça do Estado de São Paulo, por meio de ambiente virtual.
 
 <a id="r850-art-2"></a>
 
-### Art. 2º
+### Artigo 2º
 
 São objetivos do teletrabalho:
 
@@ -52,7 +52,7 @@ São objetivos do teletrabalho:
 
 <a id="r850-art-3"></a>
 
-### Art. 3º ⟨⭐⟩
+### Artigo 3º ⟨⭐⟩
 
 > ⭐ Caiu: [2025 · Q43](?s=tjsp2025#q-Q43)
 
@@ -60,19 +60,19 @@ O regime de teletrabalho, contanto que exercido de acordo com as regras disposta
 
 <a id="r850-art-4"></a>
 
-### Art. 4º
+### Artigo 4º
 
 O regime de teletrabalho **não será** permitido se implicar qualquer despesa ao Tribunal de Justiça de São Paulo.
 
 <a id="r850-art-5"></a>
 
-### Art. 5º
+### Artigo 5º
 
 Servidores(as) e magistrados(as) em regime de teletrabalho deverão, às suas expensas e sob sua responsabilidade, providenciar o quanto necessário para integral desempenho de suas atividades funcionais, à distância, incluindo-se, exemplificativamente, mesas, cadeiras, estantes, computadores, telas, acessórios, fonte de alimentação energética, hardware, software, impressoras, digitalizadoras e provedores de internet, sempre com capacidades e características suficientes para bom e fiel desempenho da totalidade de suas atividades laborais.
 
 <a id="r850-art-6"></a>
 
-### Art. 6º
+### Artigo 6º
 
 Eventuais dissensos acerca da aplicação da presente Resolução serão decididos pela Presidência, observadas, em especial, as Resoluções CNJ nº 227/2016 e nº 343/2020 e ouvida previamente a Corregedoria Geral da Justiça nas matérias de que trata o Capítulo 3 da presente Resolução.
 
@@ -80,7 +80,7 @@ Eventuais dissensos acerca da aplicação da presente Resolução serão decidid
 
 <a id="r850-art-7"></a>
 
-### Art. 7º
+### Artigo 7º
 
 O presente capítulo aplica-se aos(às) escreventes técnicos judiciários, servidores(as) lotados(as) nos gabinetes dos(as) Juízes(as) atendidos(as) pelas Unidades de Processamento Judicial (UPJs), assistentes judiciários e assistentes jurídicos das unidades judiciais e administrativas, de primeira e segunda instâncias, da Capital e das Comarcas do Interior, bem como aos(às) psicólogos(as) e assistentes sociais do setor técnico.
 
@@ -90,7 +90,7 @@ Parágrafo único. Para os demais cargos, o pedido deverá ser formulado pelo(a)
 
 <a id="r850-art-8"></a>
 
-### Art. 8º ⟨⭐⟩
+### Artigo 8º ⟨⭐⟩
 
 > ⭐ Caiu: [2025 · Q43](?s=tjsp2025#q-Q43)
 
@@ -110,7 +110,7 @@ As atividades e atribuições dos(as) servidores(as) poderão ser executadas for
 
 <a id="r850-art-9"></a>
 
-### Art. 9º
+### Artigo 9º
 
 O teletrabalho de servidores(as) sujeita-se às seguintes regras:
 
@@ -160,7 +160,7 @@ Parágrafo único. As reuniões periódicas previstas no inciso [6](#r850-art-9-
 
 <a id="r850-art-10"></a>
 
-### Art. 10
+### Artigo 10
 
 O teletrabalho, de caráter facultativo e realizado no interesse e a critério da Administração, dependerá de apresentação de requerimento, em formulário próprio, do qual constará a autorização prévia do(a) Desembargador(a), Juiz(a) ou gestor(a) da unidade, além de compromisso do(a) interessado(a) de cumprir integralmente os parâmetros e deveres previstos neste ato e no Manual de Orientação de Teletrabalho e declaração expressa do(a) servidor(a) de que o local em que executará o teletrabalho atende às exigências do Tribunal de Justiça.
 
@@ -198,7 +198,7 @@ O teletrabalho, de caráter facultativo e realizado no interesse e a critério d
 
 <a id="r850-art-11"></a>
 
-### Art. 11
+### Artigo 11
 
 **É vedada** a participação em teletrabalho aos(às) servidores(as) que:
 
@@ -228,7 +228,7 @@ O teletrabalho, de caráter facultativo e realizado no interesse e a critério d
 
 <a id="r850-art-12"></a>
 
-### Art. 12
+### Artigo 12
 
 São deveres do(a) servidor(a) em teletrabalho:
 
@@ -282,13 +282,13 @@ São deveres do(a) servidor(a) em teletrabalho:
 
 <a id="r850-art-13"></a>
 
-### Art. 13
+### Artigo 13
 
 No caso de descumprimento dos deveres estabelecidos nesta Resolução, ou em caso de denúncia motivada e identificada, o(a) servidor(a) deverá prestar, em **2 (dois) dias úteis**, esclarecimentos ao(à) gestor(a) da unidade, que poderá, se for o caso, suspender o teletrabalho, comunicando o fato à Secretaria de Gestão de Pessoas - SGP.
 
 <a id="r850-art-14"></a>
 
-### Art. 14
+### Artigo 14
 
 São atribuições da chefia imediata, em conjunto com o(a) gestor(a) da unidade:
 
@@ -330,13 +330,13 @@ Parágrafo único. O plano de trabalho de que trata o inciso [2](#r850-art-14-in
 
 <a id="r850-art-15"></a>
 
-### Art. 15
+### Artigo 15
 
 Para atendimento ao contido nas Resoluções CNJ nº 227/2016 e nº 298/2019, compete ao(à) gestor(a) da unidade enviar relatório semestral, com nome e produtividade dos(as) servidores(as) em teletrabalho, além de comunicar eventuais desligamentos de servidores(as) à Secretaria de Gestão de Pessoas - SGP, pelo sistema Hólos.
 
 <a id="r850-art-16"></a>
 
-### Art. 16
+### Artigo 16
 
 Sempre que entender conveniente e necessário, e no interesse e a critério da Administração, o(a) servidor(a) em teletrabalho poderá prestar serviços nas dependências de sua unidade de lotação, mediante autorização do(a) gestor(a).
 
@@ -346,13 +346,13 @@ Parágrafo único. O comparecimento poderá ser substituído por reuniões virtu
 
 <a id="r850-art-17"></a>
 
-### Art. 17
+### Artigo 17
 
 O teletrabalho ficará restrito a tarefas que possibilitem mensuração objetiva do desempenho do(a) servidor(a) e aferição de sua produtividade pelo(a) gestor(a).
 
 <a id="r850-art-18"></a>
 
-### Art. 18
+### Artigo 18
 
 A produtividade do(a) servidor(a) em teletrabalho deverá ser superior à produtividade aferida na atividade presencial da unidade de trabalho.
 
@@ -366,11 +366,11 @@ A produtividade do(a) servidor(a) em teletrabalho deverá ser superior à produt
 
 <a id="r850-art-18-p-3"></a>
 
-§ 3º - Os(As) servidores(as) em teletrabalho nos termos do Capítulo 4 ficam dispensados(as) do acréscimo de produtividade de que trata o caput deste artigo ([Art. 2º](#r850-art-2), inciso 4, da Resolução CNJ nº 343/2020).
+§ 3º - Os(As) servidores(as) em teletrabalho nos termos do Capítulo 4 ficam dispensados(as) do acréscimo de produtividade de que trata o caput deste artigo ([Artigo 2º](#r850-art-2), inciso 4, da Resolução CNJ nº 343/2020).
 
 <a id="r850-art-19"></a>
 
-### Art. 19
+### Artigo 19
 
 O(A) servidor(a) será desligado(a) do teletrabalho:
 
@@ -408,7 +408,7 @@ O(A) servidor(a) será desligado(a) do teletrabalho:
 
 <a id="r850-art-20"></a>
 
-### Art. 20
+### Artigo 20
 
 O Tribunal de Justiça não arcará com nenhum custo na aquisição de bens ou serviços para o(a) servidor(a) em teletrabalho.
 
@@ -418,7 +418,7 @@ Parágrafo único. Será permitida ao(à) servidor(a) a utilização do serviço
 
 <a id="r850-art-21"></a>
 
-### Art. 21
+### Artigo 21
 
 A composição do Grupo de Acompanhamento do Teletrabalho - GA-Tel dar-se-á por ato do Presidente do Tribunal de Justiça e não implicará nenhum benefício aos seus membros.
 
@@ -432,11 +432,11 @@ Parágrafo único. Compete ao Grupo de Acompanhamento do Teletrabalho - GA-Tel:
 
 <a id="r850-art-21-p-u-inc-2"></a>
 
-2 - apresentar relatórios anuais à Presidência deste Tribunal, com descrição dos resultados auferidos e dados sobre o cumprimento dos objetivos descritos no [art. 2º](#r850-art-2) desta Resolução.
+2 - apresentar relatórios anuais à Presidência deste Tribunal, com descrição dos resultados auferidos e dados sobre o cumprimento dos objetivos descritos no [artigo 2º](#r850-art-2) desta Resolução.
 
 <a id="r850-art-22"></a>
 
-### Art. 22
+### Artigo 22
 
 A Secretaria de Gestão de Pessoas - SGP promoverá a capacitação de gestores(as) e servidores(as) envolvidos(as) com o regime de teletrabalho mediante cursos e palestras.
 
@@ -444,13 +444,13 @@ A Secretaria de Gestão de Pessoas - SGP promoverá a capacitação de gestores(
 
 <a id="r850-art-23"></a>
 
-### Art. 23
+### Artigo 23
 
 É **facultado** a magistrados(as) de primeiro grau do Tribunal de Justiça de São Paulo, atendidos os pressupostos e procedimentos deste capítulo, o regime de teletrabalho.
 
 <a id="r850-art-24"></a>
 
-### Art. 24
+### Artigo 24
 
 Os(as) magistrados(as) titulares de comarcas de entrância final e os titulares de Comarcas de entrância intermediária com mais de 3 (três) varas, que optarem pelo regime de teletrabalho, deverão comparecer ao fórum pelo menos **3 (três) dias úteis** por semana.
 
@@ -472,7 +472,7 @@ Os(as) magistrados(as) titulares de comarcas de entrância final e os titulares 
 
 <a id="r850-art-25"></a>
 
-### Art. 25
+### Artigo 25
 
 O(A) magistrado(a) diretor(a) submeterá, para fins de controle, à Presidência e à Corregedoria Geral da Justiça, escala de comparecimento presencial dos(as) magistrados(as) do respectivo fórum, bem como eventuais alterações subsequentes.
 
@@ -482,7 +482,7 @@ O(A) magistrado(a) diretor(a) submeterá, para fins de controle, à Presidência
 
 <a id="r850-art-25-p-2"></a>
 
-§ 2º. O piso de 1/3 (**um terço**) estabelecido no parágrafo anterior não se aplica às comarcas de vara única, em relação às quais deverá ser observada apenas a regra do §[1º](#r850-art-24-p-1) do [art. 24](#r850-art-24) desta Resolução.
+§ 2º. O piso de 1/3 (**um terço**) estabelecido no parágrafo anterior não se aplica às comarcas de vara única, em relação às quais deverá ser observada apenas a regra do §[1º](#r850-art-24-p-1) do [artigo 24](#r850-art-24) desta Resolução.
 
 <a id="r850-art-25-p-3"></a>
 
@@ -498,7 +498,7 @@ O(A) magistrado(a) diretor(a) submeterá, para fins de controle, à Presidência
 
 <a id="r850-art-26"></a>
 
-### Art. 26
+### Artigo 26
 
 A Corregedoria Geral da Justiça poderá determinar, a qualquer tempo, de ofício, ou por provocação, a cessação do regime de teletrabalho de qualquer magistrado(a), em casos, exemplificativamente, de produtividade insuficiente, aumento de processos conclusos há mais de cem dias, recusa a atendimento remoto de advogados(as), defensores(as) e promotores(as), prejuízo à atividade jurisdicional ligado à especialidade da unidade e problemas de gestão da unidade cartorária.
 
@@ -512,7 +512,7 @@ A Corregedoria Geral da Justiça poderá determinar, a qualquer tempo, de ofíci
 
 <a id="r850-art-27"></a>
 
-### Art. 27
+### Artigo 27
 
 O(a) magistrado(a), quer esteja ou não em regime de teletrabalho, deverá permanecer, durante o expediente forense, em condições de ser prontamente contactado, via sistema Teams ou outro que o substituir, pela Presidência, pela Corregedoria Geral da Justiça, por outros(as) magistrados(as) e pelo(a) diretor(a) da unidade que esteja assumindo ou auxiliando.
 
@@ -528,7 +528,7 @@ O(a) magistrado(a), quer esteja ou não em regime de teletrabalho, deverá perma
 
 <a id="r850-art-28"></a>
 
-### Art. 28
+### Artigo 28
 
 Será regido pelas regras do presente capítulo o regime de teletrabalho exercido por magistrados(as) e servidores(as) com deficiência, necessidades especiais ou doença grave, bem como por quem tenha filhos(as) ou dependentes legais nas mesmas condições.
 
@@ -548,7 +548,7 @@ Será regido pelas regras do presente capítulo o regime de teletrabalho exercid
 
 <a id="r850-art-29"></a>
 
-### Art. 29
+### Artigo 29
 
 Além do teletrabalho, poderão ser concedidas as seguintes modalidades de condição especial de trabalho a magistrados(as) e servidores(as) mencionados no [artigo 29](#r850-art-29) desta Resolução:
 
@@ -566,19 +566,19 @@ Além do teletrabalho, poderão ser concedidas as seguintes modalidades de condi
 
 <a id="r850-art-30"></a>
 
-### Art. 30
+### Artigo 30
 
 Para a concessão de qualquer modalidade de condição especial de trabalho, deverão ser considerados o contexto e a forma de organização da família, a necessidade do compartilhamento de responsabilidades, a participação ativa dos pais ou responsáveis legais, com o objetivo de garantir a construção de um ambiente saudável e propício ao crescimento e bem-estar de seus(suas) filhos(as) ou dependentes, bem assim de todos os membros da unidade familiar.
 
 <a id="r850-art-31"></a>
 
-### Art. 31
+### Artigo 31
 
 A existência de tratamento ou acompanhamento similar em outras localidades diversas ou mais próximas daquela indicada pelo requerente não implica necessariamente indeferimento do pleito, visto que caberá ao(à) interessado(a), no momento do pedido, explicitar as questões fáticas capazes de demonstrar a necessidade da sua permanência em determinada localidade, facultando-se ao Tribunal de Justiça a escolha de Comarca que esteja em plena harmonia com o interesse público, desde que não haja risco à saúde do(a) magistrado(a) ou servidor(a), do(a) filho(a) ou dependente legal.
 
 <a id="r850-art-32"></a>
 
-### Art. 32
+### Artigo 32
 
 Os(As) magistrados(as) e os(as) servidores(as) com deficiência, necessidades especiais ou doença grave, ou que tenham filhos(as) ou dependentes legais nessa condição, poderão requerer diretamente à Presidência do Tribunal de Justiça a concessão de condição especial de trabalho em uma ou mais das modalidades previstas neste Capítulo, **independentemente** de compensação laboral posterior e sem prejuízo da remuneração.
 
@@ -614,7 +614,7 @@ c) se a manutenção ou mudança de domicílio pleiteada terá caráter temporá
 
 <a id="r850-art-33"></a>
 
-### Art. 33
+### Artigo 33
 
 A condição especial de trabalho será revista em caso de alteração da situação fática que a motivou, mediante avaliação de perícia técnica ou de equipe multidisciplinar.
 
@@ -628,19 +628,19 @@ A condição especial de trabalho será revista em caso de alteração da situa�
 
 <a id="r850-art-34"></a>
 
-### Art. 34
+### Artigo 34
 
 O Tribunal de Justiça fomentará ações formativas, de sensibilização e de inclusão voltadas aos(às) magistrados(as) e servidores(as) com deficiência, necessidades especiais ou doença grave, ou que tenham filhos(as) ou dependentes legais na mesma condição.
 
 <a id="r850-art-35"></a>
 
-### Art. 35
+### Artigo 35
 
 A Escola Paulista da Magistratura e a Escola Judicial dos Servidores do Tribunal de Justiça de São Paulo deverão promover cursos voltados ao conhecimento e à reflexão de questões relativas às pessoas com deficiência e seus direitos.
 
 <a id="r850-art-36"></a>
 
-### Art. 36
+### Artigo 36
 
 O(A) magistrado(a) ou servidor(a) em condição especial de trabalho participará das substituições automáticas previstas em regulamento do Tribunal, **independentemente** de designação, bem como das escalas de plantão, na medida do possível.
 
@@ -650,7 +650,7 @@ Parágrafo único. A participação em substituições e plantões poderá ser a
 
 <a id="r850-art-37"></a>
 
-### Art. 37
+### Artigo 37
 
 A concessão de qualquer das condições especiais de trabalho não justifica qualquer atitude discriminatória no trabalho, inclusive no que diz respeito à concessão de vantagens de qualquer natureza, remoção ou promoção na carreira, bem como ao exercício de função de confiança ou de cargo em comissão, desde que atendidas as condicionantes de cada hipótese.
 
@@ -658,13 +658,13 @@ A concessão de qualquer das condições especiais de trabalho não justifica qu
 
 <a id="r850-art-38"></a>
 
-### Art. 38
+### Artigo 38
 
 As situações eventualmente não contempladas nesta Resolução serão apreciadas pela Presidência do Tribunal de Justiça, observadas, em especial, as Resoluções CNJ nº 227/2016 e nº 343/2020, ouvida previamente a Corregedoria Geral da Justiça nas matérias relacionadas ao Capítulo 3.
 
 <a id="r850-art-39"></a>
 
-### Art. 39
+### Artigo 39
 
 Considerando que, no curso da pandemia da COVID-19, o trabalho remoto extraordinário permanece em vigor, nas formas plena e parcial, como Sistema Remoto de Trabalho ou Sistema Escalonado de Retorno ao Trabalho Presencial, esta Resolução entrará em vigor **30 (trinta) dias** após a cessação do trabalho em tais modalidades por ato do Presidente do Tribunal de Justiça, com exceção do capítulo 4, que entra em vigor na data da sua publicação, revogadas as disposições em contrário.
 
@@ -674,7 +674,7 @@ Parágrafo único. O prazo mencionado no caput deste artigo poderá ser reduzido
 
 <a id="r850-art-40"></a>
 
-### Art. 40
+### Artigo 40
 
 Os(As) estagiários(as) em geral, funcionários(as) cedidos(as) pelas municipalidades e voluntários(as), poderão atuar em teletrabalho, considerando o interesse do serviço e sob o controle do(a) Magistrado(a) ou gestor(a), dispensada a comunicação à Secretaria de Gestão de Pessoas - SGP.
 

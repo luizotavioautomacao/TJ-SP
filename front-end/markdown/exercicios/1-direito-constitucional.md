@@ -182,7 +182,7 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 
 ### Direitos sociais
 
-**DC-22.** Entre os direitos do art. 7º que se estendem ao servidor ocupante de cargo público **não** está o
+**DC-22.** Entre os direitos do artigo 7º que se estendem ao servidor ocupante de cargo público **não** está o
 
 - [ ] A) décimo terceiro salário.
 - [ ] B) adicional noturno.
@@ -190,7 +190,7 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 - [ ] D) gozo de férias com um terço a mais.
 - [ ] E) salário-família.
 
-**DC-23.** É direito social expresso no art. 6º
+**DC-23.** É direito social expresso no artigo 6º
 
 - [ ] A) a propriedade.
 - [ ] B) a herança.
@@ -198,7 +198,7 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 - [ ] D) o sigilo de dados.
 - [ ] E) a livre iniciativa.
 
-**DC-24.** Segundo a redação do art. 7º, XIII, dada pela EC 141/2026 (fim da escala 6x1), a duração do trabalho normal não será superior a
+**DC-24.** Segundo a redação do artigo 7º, XIII, dada pela EC 141/2026 (fim da escala 6x1), a duração do trabalho normal não será superior a
 
 - [ ] A) 8 horas diárias e 44 semanais.
 - [ ] B) 8 horas diárias e 40 semanais, facultada a compensação.
@@ -306,7 +306,7 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 - [ ] D) inexistente, pois só o motorista responde.
 - [ ] E) solidária e subjetiva.
 
-**DC-37.** **Não** é princípio expresso no caput do art. 37
+**DC-37.** **Não** é princípio expresso no caput do artigo 37
 
 - [ ] A) a razoabilidade.
 - [ ] B) a legalidade.
@@ -468,58 +468,58 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 
 | Questão | Resposta | Comentário |
 |---|---|---|
-| DC-1 | **B** | CF, art. 5º, XIX: dissolver exige decisão transitada em julgado; para suspender basta decisão judicial. Suspender também exige ordem judicial: não cabe ato administrativo em nenhum dos dois casos. A associação paramilitar é vedada (XVII). |
-| DC-2 | **B** | CF, art. 5º, XI. As demais hipóteses (flagrante, desastre, socorro) permitem entrar de dia ou de noite. Só a ordem judicial fica restrita ao dia. |
-| DC-3 | **C** | CF, art. 5º, XVI. Aviso não é autorização: serve para não frustrar outra reunião marcada antes para o mesmo local. |
-| DC-4 | **E** | CF, art. 5º, XII. A exceção da ordem judicial é para as comunicações telefônicas; a Lei 9.296/1996 regula a interceptação. |
-| DC-5 | **E** | CF, art. 5º, IV. O anonimato é vedado para permitir a responsabilização; o inciso V assegura resposta proporcional ao agravo. |
-| DC-6 | **E** | CF, art. 5º, XXV. Compare com a desapropriação (XXIV): indenização justa, prévia e em dinheiro. |
-| DC-7 | **D** | CF, art. 5º, XVIII; o caráter paramilitar é vedado. Também é livre a criação de cooperativas, na forma da lei, e o Estado não pode interferir no funcionamento. |
-| DC-8 | **C** | CF, art. 5º, XXXIV, b. O direito de petição (alínea a) também independe de taxas. Negada a certidão, o remédio costuma ser o mandado de segurança, não o habeas data. |
-| DC-9 | **C** | CF, art. 5º, XLII e XLIV. Já tortura, tráfico, terrorismo e hediondos são inafiançáveis e sem graça ou anistia, mas prescrevem. |
-| DC-10 | **A** | CF, art. 5º, XLIII. Respondem os mandantes, os executores e os que, podendo evitar, se omitirem. |
-| DC-11 | **E** | CF, art. 5º, LI. O nato nunca é extraditado. O estrangeiro não é extraditado por crime político ou de opinião (LII). |
-| DC-12 | **D** | CF, art. 5º, XLVII, a. São sempre vedadas as penas perpétuas, de trabalhos forçados, de banimento e cruéis. |
-| DC-13 | **A** | CF, art. 5º, XLV. Nenhuma pena passa da pessoa do condenado: a multa não se transfere aos herdeiros. O perdimento de bens segue o mesmo limite da reparação. |
-| DC-14 | **D** | CF, art. 5º, LXVII; a SV 25 torna ilícita a prisão do depositário infiel. O depositário infiel aparece no texto constitucional, mas a prisão é ilícita em qualquer modalidade de depósito. |
-| DC-15 | **A** | CF, art. 5º, LXII. O preso também é informado de seus direitos, entre eles o de ficar calado (LXIII), e a prisão ilegal é imediatamente relaxada (LXV). |
-| DC-16 | **D** | CF, art. 5º, LVI. Vale para processos judiciais e administrativos, ao lado do contraditório e da ampla defesa (LV). |
-| DC-17 | **A** | CF, art. 5º, LXXII: conhecer ou retificar informações sobre o próprio impetrante. O habeas data não serve para obter dados de terceiros. É gratuito e exige prova da recusa administrativa (Lei 9.507/1997). |
-| DC-18 | **D** | CF, art. 5º, LXXI. Não confunda: o mandado de injunção supre a falta de norma; o mandado de segurança protege direito líquido e certo já regulado. |
-| DC-19 | **C** | CF, art. 5º, LXXIII. O autor fica isento de custas e sucumbência, salvo má-fé. Cidadão é quem está no gozo dos direitos políticos. |
-| DC-20 | **E** | CF, art. 5º, LXX. Sindicato, entidade de classe e associação também podem; da associação exige-se funcionamento há pelo menos um ano. |
-| DC-21 | **A** | CF, art. 5º, LXXVII. São igualmente gratuitos, na forma da lei, os atos necessários ao exercício da cidadania. Mandado de segurança tem custas. |
-| DC-22 | **C** | CF, art. 39, §3º: o FGTS não foi estendido ao servidor estatutário. Estendem-se ao servidor, entre outros, 13º, adicional noturno, salário-família, hora extra e férias com um terço (art. 39, §3º). |
-| DC-23 | **C** | CF, art. 6º. Também são sociais: educação, saúde, alimentação, trabalho, moradia, lazer, segurança, previdência, proteção à maternidade e à infância e assistência aos desamparados. |
-| DC-24 | **B** | CF, art. 7º, XIII, redação da EC 141/2026. A EC 141/2026 (16/10/2026) trocou 44 por 40 horas no texto, com implantação gradual (art. 6º da emenda): 42 horas dois meses após a publicação e 40 horas um ano depois disso; até começar o primeiro prazo, em dezembro de 2026, o limite aplicado é de 44. O art. 7º, XV, passa a prever dois dias de repouso semanal remunerado, um preferencialmente aos domingos, também após dois meses, o que encerra a regra do 6x1. Acordo ou convenção pode, excepcionalmente, compensar os dois dias na média do mês, com ao menos um por semana (§2º). Confira no edital qual redação será cobrada. |
-| DC-25 | **C** | CF, art. 7º, XXXIII: aprendiz a partir de 14. Dos 14 aos 16 só como aprendiz; dos 16 aos 18 pode trabalhar, exceto à noite ou em atividade perigosa ou insalubre. |
-| DC-26 | **A** | CF, art. 8º, I, II e V. O registro no órgão competente é permitido; o que se veda é a autorização estatal. O aposentado filiado pode votar e ser votado. |
-| DC-27 | **E** | CF, art. 7º, XXI. É no mínimo de 30 dias; a proporcionalidade ao tempo de serviço aumenta o período, nos termos da lei. |
-| DC-28 | **A** | CF, art. 11. O representante tem a finalidade exclusiva de promover o entendimento direto com o empregador. |
-| DC-29 | **E** | CF, art. 12, §3º. No Congresso, só os Presidentes da Câmara e do Senado. A lista inclui também Presidente e Vice da República, carreira diplomática, oficial das Forças Armadas e Ministro da Defesa. |
-| DC-30 | **A** | CF, art. 12, I, a: os pais não estavam a serviço de seu país. O critério é o do solo, com a ressalva de pais estrangeiros a serviço do próprio país. |
-| DC-31 | **D** | CF, art. 12, II, a. Aos demais estrangeiros aplicam-se os requisitos da lei de migração ou a naturalização extraordinária. |
-| DC-32 | **A** | CF, art. 12, II, b. Também é chamada de quinzenária. Exige requerimento do interessado. |
-| DC-33 | **E** | CF, art. 12, §3º. Os Ministros de Estado em geral podem ser naturalizados; só o da Defesa é privativo de nato. |
-| DC-34 | **E** | CF, art. 13, §1º. Estados, DF e Municípios podem ter símbolos próprios (art. 13, §2º). O idioma oficial é o português. |
-| DC-35 | **C** | CF, art. 37, III. O prazo da prorrogação é igual ao fixado no edital. No prazo, o aprovado tem prioridade sobre novos concursados. |
-| DC-36 | **B** | CF, art. 37, §6º. Alcança as pessoas de direito público e as privadas prestadoras de serviço público. O regresso exige dolo ou culpa. |
+| DC-1 | **B** | CF, artigo 5º, XIX: dissolver exige decisão transitada em julgado; para suspender basta decisão judicial. Suspender também exige ordem judicial: não cabe ato administrativo em nenhum dos dois casos. A associação paramilitar é vedada (XVII). |
+| DC-2 | **B** | CF, artigo 5º, XI. As demais hipóteses (flagrante, desastre, socorro) permitem entrar de dia ou de noite. Só a ordem judicial fica restrita ao dia. |
+| DC-3 | **C** | CF, artigo 5º, XVI. Aviso não é autorização: serve para não frustrar outra reunião marcada antes para o mesmo local. |
+| DC-4 | **E** | CF, artigo 5º, XII. A exceção da ordem judicial é para as comunicações telefônicas; a Lei 9.296/1996 regula a interceptação. |
+| DC-5 | **E** | CF, artigo 5º, IV. O anonimato é vedado para permitir a responsabilização; o inciso V assegura resposta proporcional ao agravo. |
+| DC-6 | **E** | CF, artigo 5º, XXV. Compare com a desapropriação (XXIV): indenização justa, prévia e em dinheiro. |
+| DC-7 | **D** | CF, artigo 5º, XVIII; o caráter paramilitar é vedado. Também é livre a criação de cooperativas, na forma da lei, e o Estado não pode interferir no funcionamento. |
+| DC-8 | **C** | CF, artigo 5º, XXXIV, b. O direito de petição (alínea a) também independe de taxas. Negada a certidão, o remédio costuma ser o mandado de segurança, não o habeas data. |
+| DC-9 | **C** | CF, artigo 5º, XLII e XLIV. Já tortura, tráfico, terrorismo e hediondos são inafiançáveis e sem graça ou anistia, mas prescrevem. |
+| DC-10 | **A** | CF, artigo 5º, XLIII. Respondem os mandantes, os executores e os que, podendo evitar, se omitirem. |
+| DC-11 | **E** | CF, artigo 5º, LI. O nato nunca é extraditado. O estrangeiro não é extraditado por crime político ou de opinião (LII). |
+| DC-12 | **D** | CF, artigo 5º, XLVII, a. São sempre vedadas as penas perpétuas, de trabalhos forçados, de banimento e cruéis. |
+| DC-13 | **A** | CF, artigo 5º, XLV. Nenhuma pena passa da pessoa do condenado: a multa não se transfere aos herdeiros. O perdimento de bens segue o mesmo limite da reparação. |
+| DC-14 | **D** | CF, artigo 5º, LXVII; a SV 25 torna ilícita a prisão do depositário infiel. O depositário infiel aparece no texto constitucional, mas a prisão é ilícita em qualquer modalidade de depósito. |
+| DC-15 | **A** | CF, artigo 5º, LXII. O preso também é informado de seus direitos, entre eles o de ficar calado (LXIII), e a prisão ilegal é imediatamente relaxada (LXV). |
+| DC-16 | **D** | CF, artigo 5º, LVI. Vale para processos judiciais e administrativos, ao lado do contraditório e da ampla defesa (LV). |
+| DC-17 | **A** | CF, artigo 5º, LXXII: conhecer ou retificar informações sobre o próprio impetrante. O habeas data não serve para obter dados de terceiros. É gratuito e exige prova da recusa administrativa (Lei 9.507/1997). |
+| DC-18 | **D** | CF, artigo 5º, LXXI. Não confunda: o mandado de injunção supre a falta de norma; o mandado de segurança protege direito líquido e certo já regulado. |
+| DC-19 | **C** | CF, artigo 5º, LXXIII. O autor fica isento de custas e sucumbência, salvo má-fé. Cidadão é quem está no gozo dos direitos políticos. |
+| DC-20 | **E** | CF, artigo 5º, LXX. Sindicato, entidade de classe e associação também podem; da associação exige-se funcionamento há pelo menos um ano. |
+| DC-21 | **A** | CF, artigo 5º, LXXVII. São igualmente gratuitos, na forma da lei, os atos necessários ao exercício da cidadania. Mandado de segurança tem custas. |
+| DC-22 | **C** | CF, artigo 39, §3º: o FGTS não foi estendido ao servidor estatutário. Estendem-se ao servidor, entre outros, 13º, adicional noturno, salário-família, hora extra e férias com um terço (artigo 39, §3º). |
+| DC-23 | **C** | CF, artigo 6º. Também são sociais: educação, saúde, alimentação, trabalho, moradia, lazer, segurança, previdência, proteção à maternidade e à infância e assistência aos desamparados. |
+| DC-24 | **B** | CF, artigo 7º, XIII, redação da EC 141/2026. A EC 141/2026 (16/10/2026) trocou 44 por 40 horas no texto, com implantação gradual (artigo 6º da emenda): 42 horas dois meses após a publicação e 40 horas um ano depois disso; até começar o primeiro prazo, em dezembro de 2026, o limite aplicado é de 44. O artigo 7º, XV, passa a prever dois dias de repouso semanal remunerado, um preferencialmente aos domingos, também após dois meses, o que encerra a regra do 6x1. Acordo ou convenção pode, excepcionalmente, compensar os dois dias na média do mês, com ao menos um por semana (§2º). Confira no edital qual redação será cobrada. |
+| DC-25 | **C** | CF, artigo 7º, XXXIII: aprendiz a partir de 14. Dos 14 aos 16 só como aprendiz; dos 16 aos 18 pode trabalhar, exceto à noite ou em atividade perigosa ou insalubre. |
+| DC-26 | **A** | CF, artigo 8º, I, II e V. O registro no órgão competente é permitido; o que se veda é a autorização estatal. O aposentado filiado pode votar e ser votado. |
+| DC-27 | **E** | CF, artigo 7º, XXI. É no mínimo de 30 dias; a proporcionalidade ao tempo de serviço aumenta o período, nos termos da lei. |
+| DC-28 | **A** | CF, artigo 11. O representante tem a finalidade exclusiva de promover o entendimento direto com o empregador. |
+| DC-29 | **E** | CF, artigo 12, §3º. No Congresso, só os Presidentes da Câmara e do Senado. A lista inclui também Presidente e Vice da República, carreira diplomática, oficial das Forças Armadas e Ministro da Defesa. |
+| DC-30 | **A** | CF, artigo 12, I, a: os pais não estavam a serviço de seu país. O critério é o do solo, com a ressalva de pais estrangeiros a serviço do próprio país. |
+| DC-31 | **D** | CF, artigo 12, II, a. Aos demais estrangeiros aplicam-se os requisitos da lei de migração ou a naturalização extraordinária. |
+| DC-32 | **A** | CF, artigo 12, II, b. Também é chamada de quinzenária. Exige requerimento do interessado. |
+| DC-33 | **E** | CF, artigo 12, §3º. Os Ministros de Estado em geral podem ser naturalizados; só o da Defesa é privativo de nato. |
+| DC-34 | **E** | CF, artigo 13, §1º. Estados, DF e Municípios podem ter símbolos próprios (artigo 13, §2º). O idioma oficial é o português. |
+| DC-35 | **C** | CF, artigo 37, III. O prazo da prorrogação é igual ao fixado no edital. No prazo, o aprovado tem prioridade sobre novos concursados. |
+| DC-36 | **B** | CF, artigo 37, §6º. Alcança as pessoas de direito público e as privadas prestadoras de serviço público. O regresso exige dolo ou culpa. |
 | DC-37 | **A** | CF, LIMPE: legalidade, impessoalidade, moralidade, publicidade e eficiência. A eficiência foi incluída pela EC 19/1998. Razoabilidade é princípio, mas implícito no texto federal. |
-| DC-38 | **C** | CF, art. 37, V. Já os cargos em comissão admitem pessoas de fora, com percentual mínimo para servidores de carreira. Ambos são só para direção, chefia e assessoramento. |
-| DC-39 | **D** | CF, art. 37, XVI. Admite-se também dois cargos de professor ou dois de profissionais de saúde com profissão regulamentada, sempre respeitado o teto. |
-| DC-40 | **B** | CF, art. 37, §1º. A publicidade deve ter caráter educativo, informativo ou de orientação social. |
-| DC-41 | **C** | CF, art. 37, §4º; a cassação é vedada (art. 15). Constam ainda a indisponibilidade dos bens e o ressarcimento, sem prejuízo da ação penal. |
-| DC-42 | **B** | CF, art. 37, XIX. A mesma lei específica autoriza sociedade de economia mista e fundação; lei complementar define as áreas de atuação da fundação. |
-| DC-43 | **D** | CF, art. 37, XI. No Legislativo, o teto é o subsídio do Deputado Estadual; no Judiciário, o do Desembargador. |
-| DC-44 | **E** | CF, art. 38, II. O mesmo vale para o Vereador sem compatibilidade de horários. Em mandato federal ou estadual não há opção. |
-| DC-45 | **B** | CF, art. 41, caput e §4º. A avaliação é feita por comissão instituída para esse fim; sem ela não se adquire a estabilidade. |
-| DC-46 | **A** | CF, art. 38, III. Sem compatibilidade, aplica-se a regra do Prefeito: afastamento com opção pela remuneração. |
-| DC-47 | **D** | CF, art. 41, §2º. O ocupante da vaga, se estável, é reconduzido ao cargo de origem sem indenização, aproveitado em outro ou posto em disponibilidade. |
-| DC-48 | **B** | CF, art. 41, §3º. A disponibilidade dura até o adequado aproveitamento em outro cargo. |
-| DC-49 | **C** | CF, art. 39, §4º. São vedados gratificação, adicional, abono, prêmio ou verba de representação. |
-| DC-50 | **B** | CF, art. 40, §13. O mesmo regime geral alcança o temporário e o empregado público. |
-| DC-51 | **E** | CF, art. 92. Tribunal de Contas auxilia o Legislativo. O Ministério Público e a Defensoria são funções essenciais à Justiça, fora do rol do art. 92. |
-| DC-52 | **D** | CF, art. 92, §1º. O CNJ tem sede em Brasília, mas não exerce jurisdição. |
-| DC-53 | **B** | CF, art. 92, §2º. O CNJ fica de fora do §2º porque seu controle é administrativo, financeiro e disciplinar. |
-| DC-54 | **B** | CF, art. 92, I-A e §1º. É órgão de controle interno do Judiciário; não julga causas. |
-| DC-55 | **D** | CF, art. 92, V. A Justiça Eleitoral compreende o TSE, os TREs, os Juízes e as Juntas Eleitorais. |
+| DC-38 | **C** | CF, artigo 37, V. Já os cargos em comissão admitem pessoas de fora, com percentual mínimo para servidores de carreira. Ambos são só para direção, chefia e assessoramento. |
+| DC-39 | **D** | CF, artigo 37, XVI. Admite-se também dois cargos de professor ou dois de profissionais de saúde com profissão regulamentada, sempre respeitado o teto. |
+| DC-40 | **B** | CF, artigo 37, §1º. A publicidade deve ter caráter educativo, informativo ou de orientação social. |
+| DC-41 | **C** | CF, artigo 37, §4º; a cassação é vedada (artigo 15). Constam ainda a indisponibilidade dos bens e o ressarcimento, sem prejuízo da ação penal. |
+| DC-42 | **B** | CF, artigo 37, XIX. A mesma lei específica autoriza sociedade de economia mista e fundação; lei complementar define as áreas de atuação da fundação. |
+| DC-43 | **D** | CF, artigo 37, XI. No Legislativo, o teto é o subsídio do Deputado Estadual; no Judiciário, o do Desembargador. |
+| DC-44 | **E** | CF, artigo 38, II. O mesmo vale para o Vereador sem compatibilidade de horários. Em mandato federal ou estadual não há opção. |
+| DC-45 | **B** | CF, artigo 41, caput e §4º. A avaliação é feita por comissão instituída para esse fim; sem ela não se adquire a estabilidade. |
+| DC-46 | **A** | CF, artigo 38, III. Sem compatibilidade, aplica-se a regra do Prefeito: afastamento com opção pela remuneração. |
+| DC-47 | **D** | CF, artigo 41, §2º. O ocupante da vaga, se estável, é reconduzido ao cargo de origem sem indenização, aproveitado em outro ou posto em disponibilidade. |
+| DC-48 | **B** | CF, artigo 41, §3º. A disponibilidade dura até o adequado aproveitamento em outro cargo. |
+| DC-49 | **C** | CF, artigo 39, §4º. São vedados gratificação, adicional, abono, prêmio ou verba de representação. |
+| DC-50 | **B** | CF, artigo 40, §13. O mesmo regime geral alcança o temporário e o empregado público. |
+| DC-51 | **E** | CF, artigo 92. Tribunal de Contas auxilia o Legislativo. O Ministério Público e a Defensoria são funções essenciais à Justiça, fora do rol do artigo 92. |
+| DC-52 | **D** | CF, artigo 92, §1º. O CNJ tem sede em Brasília, mas não exerce jurisdição. |
+| DC-53 | **B** | CF, artigo 92, §2º. O CNJ fica de fora do §2º porque seu controle é administrativo, financeiro e disciplinar. |
+| DC-54 | **B** | CF, artigo 92, I-A e §1º. É órgão de controle interno do Judiciário; não julga causas. |
+| DC-55 | **D** | CF, artigo 92, V. A Justiça Eleitoral compreende o TSE, os TREs, os Juízes e as Juntas Eleitorais. |

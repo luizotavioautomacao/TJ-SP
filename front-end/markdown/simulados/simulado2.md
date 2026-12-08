@@ -63,7 +63,7 @@ O gabarito comentado está no fim do arquivo.
 
 ## 🏛️ Direito Constitucional
 
-**C1.** Segundo o art. 5º, XII, da Constituição, é inviolável o sigilo da correspondência e das comunicações telegráficas, de dados e das comunicações telefônicas, salvo:
+**C1.** Segundo o artigo 5º, XII, da Constituição, é inviolável o sigilo da correspondência e das comunicações telegráficas, de dados e das comunicações telefônicas, salvo:
 
 - [ ] A) por ordem da autoridade policial, em qualquer caso.
 - [ ] B) no caso das comunicações telefônicas, por ordem judicial, para fins de investigação criminal ou instrução processual penal.
@@ -95,7 +95,7 @@ O gabarito comentado está no fim do arquivo.
 - [ ] D) reintegração.
 - [ ] E) readaptação.
 
-**C5.** Segundo o art. 92 da Constituição, o Supremo Tribunal Federal, o Conselho Nacional de Justiça e os Tribunais Superiores têm sede:
+**C5.** Segundo o artigo 92 da Constituição, o Supremo Tribunal Federal, o Conselho Nacional de Justiça e os Tribunais Superiores têm sede:
 
 - [ ] A) em São Paulo.
 - [ ] B) no Rio de Janeiro.
@@ -135,7 +135,7 @@ O gabarito comentado está no fim do arquivo.
 - [ ] D) depende de autorização do Tribunal de Contas.
 - [ ] E) é permitida apenas em cargos em comissão.
 
-**C10.** Segundo o art. 7º, XXXIII, da Constituição, é proibido qualquer trabalho a menores de:
+**C10.** Segundo o artigo 7º, XXXIII, da Constituição, é proibido qualquer trabalho a menores de:
 
 - [ ] A) 14 anos, salvo na condição de aprendiz, a partir dos 12 anos.
 - [ ] B) 16 anos, salvo na condição de aprendiz, a partir dos 14 anos.
@@ -450,26 +450,26 @@ Conclui-se **necessariamente** que:
 
 | Q | Resposta | Por quê |
 |---|---|---|
-| P1 | **C** | Art. 312, § 3º. **Antes** da sentença irrecorrível, a reparação extingue a punibilidade. **Depois**, reduz de metade a pena imposta. |
-| P2 | **B** | Art. 317. **Solicitar ou receber** é corrupção passiva. **Exigir** é concussão (art. 316). Corrupção ativa (art. 333) é crime do particular que **oferece** a vantagem. |
-| P3 | **B** | Art. 312, *caput*. Ele **tinha a posse** do bem em razão do cargo e o tomou para si: peculato-apropriação. No peculato-furto, o servidor **não tem** a posse. |
-| P4 | **B** | Art. 327, § 1º. Também se equipara quem exerce cargo, emprego ou função em entidade paraestatal. |
-| P5 | **C** | Art. 299. Na falsidade **ideológica**, o documento é verdadeiro na forma, mas o **conteúdo** é falso. Na falsidade material, o documento é fabricado ou alterado. |
+| P1 | **C** | Artigo 312, § 3º. **Antes** da sentença irrecorrível, a reparação extingue a punibilidade. **Depois**, reduz de metade a pena imposta. |
+| P2 | **B** | Artigo 317. **Solicitar ou receber** é corrupção passiva. **Exigir** é concussão (artigo 316). Corrupção ativa (artigo 333) é crime do particular que **oferece** a vantagem. |
+| P3 | **B** | Artigo 312, *caput*. Ele **tinha a posse** do bem em razão do cargo e o tomou para si: peculato-apropriação. No peculato-furto, o servidor **não tem** a posse. |
+| P4 | **B** | Artigo 327, § 1º. Também se equipara quem exerce cargo, emprego ou função em entidade paraestatal. |
+| P5 | **C** | Artigo 299. Na falsidade **ideológica**, o documento é verdadeiro na forma, mas o **conteúdo** é falso. Na falsidade material, o documento é fabricado ou alterado. |
 
 ## Direito Constitucional
 
 | Q | Resposta | Por quê |
 |---|---|---|
-| C1 | **B** | Art. 5º, XII. A exceção vale **só para as comunicações telefônicas**, com **ordem judicial**, e **só** para investigação criminal ou instrução processual **penal**. |
-| C2 | **C** | Art. 12, I, "a". Quem nasce no Brasil é brasileiro nato, ainda que de pais estrangeiros, **desde que estes não estejam a serviço de seu país**. |
-| C3 | **B** | Art. 37, IV. Durante a validade do concurso, o aprovado tem **prioridade** sobre os aprovados em concurso novo. |
-| C4 | **D** | Art. 41, § 2º. **Reintegração** é a volta do servidor estável cuja demissão foi invalidada. O eventual ocupante da vaga, se estável, é **reconduzido** ao cargo de origem. |
-| C5 | **C** | Art. 92, § 1º. O STF e os Tribunais Superiores também têm **jurisdição em todo o território nacional** (§ 2º). |
-| C6 | **B** | Art. 5º, LXVIII. O habeas corpus protege a **liberdade de locomoção**. |
-| C7 | **B** | Art. 5º, LXIX. O mandado de segurança é um remédio **residual**: só cabe quando não couber habeas corpus nem habeas data. |
-| C8 | **B** | Art. 5º, LXXVII. A ação popular **não** é gratuita para todos os casos: o autor fica isento de custas, **salvo má-fé**. |
-| C9 | **B** | Art. 37, XVI, "c". As três exceções são: dois de professor, um de professor com um técnico ou científico, e **dois de profissional de saúde**. |
-| C10 | **B** | Art. 7º, XXXIII. É proibido o trabalho noturno, perigoso ou insalubre a menores de **18**, e qualquer trabalho a menores de **16**, salvo como **aprendiz**, a partir dos **14**. |
+| C1 | **B** | Artigo 5º, XII. A exceção vale **só para as comunicações telefônicas**, com **ordem judicial**, e **só** para investigação criminal ou instrução processual **penal**. |
+| C2 | **C** | Artigo 12, I, "a". Quem nasce no Brasil é brasileiro nato, ainda que de pais estrangeiros, **desde que estes não estejam a serviço de seu país**. |
+| C3 | **B** | Artigo 37, IV. Durante a validade do concurso, o aprovado tem **prioridade** sobre os aprovados em concurso novo. |
+| C4 | **D** | Artigo 41, § 2º. **Reintegração** é a volta do servidor estável cuja demissão foi invalidada. O eventual ocupante da vaga, se estável, é **reconduzido** ao cargo de origem. |
+| C5 | **C** | Artigo 92, § 1º. O STF e os Tribunais Superiores também têm **jurisdição em todo o território nacional** (§ 2º). |
+| C6 | **B** | Artigo 5º, LXVIII. O habeas corpus protege a **liberdade de locomoção**. |
+| C7 | **B** | Artigo 5º, LXIX. O mandado de segurança é um remédio **residual**: só cabe quando não couber habeas corpus nem habeas data. |
+| C8 | **B** | Artigo 5º, LXXVII. A ação popular **não** é gratuita para todos os casos: o autor fica isento de custas, **salvo má-fé**. |
+| C9 | **B** | Artigo 37, XVI, "c". As três exceções são: dois de professor, um de professor com um técnico ou científico, e **dois de profissional de saúde**. |
+| C10 | **B** | Artigo 7º, XXXIII. É proibido o trabalho noturno, perigoso ou insalubre a menores de **18**, e qualquer trabalho a menores de **16**, salvo como **aprendiz**, a partir dos **14**. |
 
 ## Raciocínio Lógico
 
@@ -521,8 +521,8 @@ Conclui-se **necessariamente** que:
 |---|---|---|
 | A1 | **C** | A final foi em 19/07/2026, no **MetLife Stadium**, em Nova Jersey. A Espanha venceu a Argentina por 1 × 0 na prorrogação. |
 | A2 | **B** | A **CBS** (federal) substitui o **PIS** e a **Cofins**. O **IBS** (estadual e municipal) substitui o **ICMS** e o **ISS**. |
-| A3 | **B** | Art. 2º, § 1º, da LBI. A avaliação **biopsicossocial** considera os impedimentos, os fatores do ambiente e as limitações para atividades. |
-| A4 | **C** | Art. 3º, II, da LBI. **Tecnologia assistiva** são produtos e recursos que promovem a autonomia da pessoa com deficiência. **Desenho universal** é o projeto pensado para todos desde o início. |
+| A3 | **B** | Artigo 2º, § 1º, da LBI. A avaliação **biopsicossocial** considera os impedimentos, os fatores do ambiente e as limitações para atividades. |
+| A4 | **C** | Artigo 3º, II, da LBI. **Tecnologia assistiva** são produtos e recursos que promovem a autonomia da pessoa com deficiência. **Desenho universal** é o projeto pensado para todos desde o início. |
 
 ## Fontes (Atualidades)
 

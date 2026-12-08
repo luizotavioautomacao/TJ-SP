@@ -18,13 +18,13 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 
 **DA-2.** A conduta apenas culposa que causa perda patrimonial
 
-- [ ] A) configura o ato do art. 11.
+- [ ] A) configura o ato do artigo 11.
 - [ ] B) configura improbidade se o dano for elevado.
-- [ ] C) configura o ato do art. 9º.
+- [ ] C) configura o ato do artigo 9º.
 - [ ] D) não configura improbidade administrativa.
-- [ ] E) configura o ato do art. 10.
+- [ ] E) configura o ato do artigo 10.
 
-**DA-3.** No ato que atenta contra os princípios (art. 11), a lei prevê
+**DA-3.** No ato que atenta contra os princípios (artigo 11), a lei prevê
 
 - [ ] A) apenas advertência.
 - [ ] B) cassação dos direitos políticos.
@@ -62,7 +62,7 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 - [ ] B) mero ilícito civil.
 - [ ] C) crime punido com detenção e multa.
 - [ ] D) exercício regular de direito.
-- [ ] E) ato do art. 11, apenas.
+- [ ] E) ato do artigo 11, apenas.
 
 **DA-8.** Para a Lei de Improbidade, dolo é
 
@@ -112,7 +112,7 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 - [ ] D) não é improbidade sem dano.
 - [ ] E) importa enriquecimento ilícito.
 
-**DA-14.** Patrimônio desproporcional à renda do agente caracteriza ato do art. 9º, cabendo
+**DA-14.** Patrimônio desproporcional à renda do agente caracteriza ato do artigo 9º, cabendo
 
 - [ ] A) à lei presumir o dano ao erário.
 - [ ] B) ao juiz presumir a licitude.
@@ -136,7 +136,7 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 - [ ] D) punível apenas penalmente.
 - [ ] E) de enriquecimento ilícito obrigatoriamente.
 
-**DA-17.** O rol de condutas do art. 11, após a Lei 14.230/2021, é
+**DA-17.** O rol de condutas do artigo 11, após a Lei 14.230/2021, é
 
 - [ ] A) aberto à analogia.
 - [ ] B) taxativo.
@@ -152,7 +152,7 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 - [ ] D) é permitido pela lei.
 - [ ] E) importa enriquecimento ilícito.
 
-**DA-19.** No ato do art. 9º, a suspensão dos direitos políticos pode chegar a
+**DA-19.** No ato do artigo 9º, a suspensão dos direitos políticos pode chegar a
 
 - [ ] A) 4 anos.
 - [ ] B) 8 anos.
@@ -160,7 +160,7 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 - [ ] D) 12 anos.
 - [ ] E) 20 anos.
 
-**DA-20.** No ato do art. 10, a proibição de contratar com o poder público é de até
+**DA-20.** No ato do artigo 10, a proibição de contratar com o poder público é de até
 
 - [ ] A) 10 anos.
 - [ ] B) 4 anos.
@@ -168,7 +168,7 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 - [ ] D) 14 anos.
 - [ ] E) 12 anos.
 
-**DA-21.** A multa civil no ato do art. 11 pode chegar a
+**DA-21.** A multa civil no ato do artigo 11 pode chegar a
 
 - [ ] A) o valor do acréscimo patrimonial.
 - [ ] B) 100 vezes a remuneração.
@@ -272,7 +272,7 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 - [ ] D) por dois terços.
 - [ ] E) por inteiro.
 
-**DA-34.** O ressarcimento ao erário, na Lei de Improbidade, diferencia o ato do art. 10 por exigir
+**DA-34.** O ressarcimento ao erário, na Lei de Improbidade, diferencia o ato do artigo 10 por exigir
 
 - [ ] A) condenação penal.
 - [ ] B) culpa grave.
@@ -1084,135 +1084,135 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 
 | Questão | Resposta | Comentário |
 |---|---|---|
-| DA-1 | **B** | Lei 8.429, art. 9º. |
-| DA-2 | **D** | Art. 1º, §1º: só condutas dolosas. |
-| DA-3 | **E** | Art. 12, III. |
-| DA-4 | **C** | Art. 16. |
-| DA-5 | **C** | Art. 20. |
-| DA-6 | **E** | Art. 23. |
-| DA-7 | **C** | Art. 19: detenção de 6 a 10 meses e multa. |
-| DA-8 | **A** | Art. 1º, §§2º e 3º. |
-| DA-9 | **B** | Art. 2º. |
-| DA-10 | **B** | Art. 3º. |
-| DA-11 | **D** | Art. 8º. |
-| DA-12 | **C** | Art. 8º-A, parágrafo único. |
-| DA-13 | **E** | Art. 9º. |
-| DA-14 | **E** | Art. 9º, VII. |
-| DA-15 | **C** | Art. 10. |
-| DA-16 | **C** | Art. 10, VIII. |
-| DA-17 | **B** | Art. 11. |
-| DA-18 | **C** | Art. 11, XI. |
-| DA-19 | **C** | Art. 12, I. |
-| DA-20 | **E** | Art. 12, II. |
-| DA-21 | **D** | Art. 12, III. |
-| DA-22 | **C** | Art. 12, §9º. |
-| DA-23 | **C** | Art. 13, §3º. |
-| DA-24 | **B** | Art. 14. |
-| DA-25 | **C** | Art. 16, §13. |
-| DA-26 | **D** | Art. 17, §7º. |
-| DA-27 | **A** | Art. 17, §19, I. |
-| DA-28 | **C** | Art. 17-B. |
-| DA-29 | **E** | Art. 18, §4º. |
-| DA-30 | **A** | Art. 21, §3º. |
-| DA-31 | **C** | Art. 23, §1º. |
-| DA-32 | **B** | Art. 23, §2º. |
-| DA-33 | **A** | Art. 23, §5º. |
-| DA-34 | **C** | Arts. 10 e 21, I. |
-| DA-35 | **A** | Art. 21, II. |
-| DA-36 | **E** | Art. 20. |
-| DA-37 | **E** | Art. 18-A, parágrafo único. |
-| DA-38 | **A** | Art. 3º. |
-| DA-39 | **A** | Arts. 7º a 9º. |
-| DA-40 | **A** | Art. 11. |
-| DA-41 | **D** | Art. 14. |
-| DA-42 | **E** | Art. 30. |
-| DA-43 | **B** | Art. 30. |
-| DA-44 | **B** | Art. 35. |
-| DA-45 | **E** | Art. 37. |
-| DA-46 | **A** | Art. 39. |
-| DA-47 | **D** | Art. 33. |
-| DA-48 | **C** | Art. 41. |
-| DA-49 | **E** | Art. 42. |
-| DA-50 | **A** | Art. 43. |
-| DA-51 | **B** | Art. 45. |
-| DA-52 | **A** | Art. 1º. |
-| DA-53 | **D** | Art. 10. |
-| DA-54 | **A** | Art. 20. |
-| DA-55 | **E** | Art. 23. |
-| DA-56 | **A** | Art. 52. |
-| DA-57 | **C** | Arts. 76 e 77. |
-| DA-58 | **D** | Art. 46. |
-| DA-59 | **B** | Art. 47. |
-| DA-60 | **D** | Art. 60. |
-| DA-61 | **E** | Art. 61. |
-| DA-62 | **D** | Art. 70. |
-| DA-63 | **C** | Art. 78, II. |
-| DA-64 | **A** | Art. 78, IV. |
-| DA-65 | **E** | Art. 85. |
-| DA-66 | **B** | Art. 86. |
-| DA-67 | **E** | Art. 86, §1º. |
-| DA-68 | **A** | Art. 50. |
-| DA-69 | **C** | Art. 52. |
-| DA-70 | **D** | Art. 53. |
-| DA-71 | **B** | Art. 72. |
-| DA-72 | **D** | Art. 239, §2º. |
-| DA-73 | **D** | Art. 240. |
-| DA-74 | **E** | Art. 172. |
-| DA-75 | **B** | Art. 241, II. |
-| DA-76 | **E** | Art. 241, IV. |
-| DA-77 | **B** | Art. 242. |
-| DA-78 | **B** | Art. 243, parágrafo único. |
-| DA-79 | **C** | Art. 244. |
-| DA-80 | **B** | Art. 245. |
-| DA-81 | **B** | Art. 247. |
-| DA-82 | **C** | Art. 248. |
-| DA-83 | **E** | Art. 250, §1º. |
-| DA-84 | **A** | Art. 250, §2º. |
-| DA-85 | **B** | Art. 249. |
-| DA-86 | **C** | Art. 250, §3º. |
-| DA-87 | **B** | Art. 248, parágrafo único. |
-| DA-88 | **A** | Art. 251. |
-| DA-89 | **C** | Art. 253. |
-| DA-90 | **A** | Art. 254. |
-| DA-91 | **A** | Art. 254, §2º. |
-| DA-92 | **D** | Art. 256, §1º. |
-| DA-93 | **B** | Art. 256, §1º. |
-| DA-94 | **D** | Art. 256, II. |
-| DA-95 | **C** | Art. 257. |
-| DA-96 | **A** | Art. 258. |
-| DA-97 | **D** | Art. 259. |
-| DA-98 | **C** | Art. 261, I. |
-| DA-99 | **B** | Art. 261, II. |
-| DA-100 | **A** | Art. 262. |
-| DA-101 | **D** | Art. 265. |
-| DA-102 | **E** | Art. 265, §2º. |
-| DA-103 | **D** | Art. 266. |
-| DA-104 | **D** | Art. 269. |
-| DA-105 | **E** | Art. 270. |
-| DA-106 | **D** | Art. 273. |
-| DA-107 | **B** | Art. 277. |
-| DA-108 | **B** | Art. 277. |
-| DA-109 | **D** | Art. 275. |
-| DA-110 | **E** | Art. 278. |
-| DA-111 | **B** | Art. 278, §2º. |
-| DA-112 | **A** | Art. 280. |
-| DA-113 | **C** | Art. 283. |
-| DA-114 | **A** | Art. 283, §1º. |
-| DA-115 | **D** | Art. 292. |
-| DA-116 | **C** | Art. 293. |
-| DA-117 | **B** | Art. 295. |
-| DA-118 | **D** | Art. 305. |
-| DA-119 | **E** | Arts. 267-E e seguintes. |
-| DA-120 | **B** | Art. 285. |
-| DA-121 | **B** | Art. 307, parágrafo único. |
-| DA-122 | **E** | Art. 309. |
-| DA-123 | **D** | Art. 312. |
-| DA-124 | **D** | Art. 313. |
-| DA-125 | **A** | Art. 314. |
-| DA-126 | **A** | Art. 315. |
-| DA-127 | **E** | Art. 316. |
-| DA-128 | **D** | Art. 323. |
-| DA-129 | **A** | Art. 315, §4º. |
-| DA-130 | **E** | Art. 307. |
-| DA-131 | **E** | Art. 312, §3º. |
-| DA-132 | **A** | Art. 317. |
+| DA-1 | **B** | Lei 8.429, artigo 9º. |
+| DA-2 | **D** | Artigo 1º, §1º: só condutas dolosas. |
+| DA-3 | **E** | Artigo 12, III. |
+| DA-4 | **C** | Artigo 16. |
+| DA-5 | **C** | Artigo 20. |
+| DA-6 | **E** | Artigo 23. |
+| DA-7 | **C** | Artigo 19: detenção de 6 a 10 meses e multa. |
+| DA-8 | **A** | Artigo 1º, §§2º e 3º. |
+| DA-9 | **B** | Artigo 2º. |
+| DA-10 | **B** | Artigo 3º. |
+| DA-11 | **D** | Artigo 8º. |
+| DA-12 | **C** | Artigo 8º-A, parágrafo único. |
+| DA-13 | **E** | Artigo 9º. |
+| DA-14 | **E** | Artigo 9º, VII. |
+| DA-15 | **C** | Artigo 10. |
+| DA-16 | **C** | Artigo 10, VIII. |
+| DA-17 | **B** | Artigo 11. |
+| DA-18 | **C** | Artigo 11, XI. |
+| DA-19 | **C** | Artigo 12, I. |
+| DA-20 | **E** | Artigo 12, II. |
+| DA-21 | **D** | Artigo 12, III. |
+| DA-22 | **C** | Artigo 12, §9º. |
+| DA-23 | **C** | Artigo 13, §3º. |
+| DA-24 | **B** | Artigo 14. |
+| DA-25 | **C** | Artigo 16, §13. |
+| DA-26 | **D** | Artigo 17, §7º. |
+| DA-27 | **A** | Artigo 17, §19, I. |
+| DA-28 | **C** | Artigo 17-B. |
+| DA-29 | **E** | Artigo 18, §4º. |
+| DA-30 | **A** | Artigo 21, §3º. |
+| DA-31 | **C** | Artigo 23, §1º. |
+| DA-32 | **B** | Artigo 23, §2º. |
+| DA-33 | **A** | Artigo 23, §5º. |
+| DA-34 | **C** | Artigos 10 e 21, I. |
+| DA-35 | **A** | Artigo 21, II. |
+| DA-36 | **E** | Artigo 20. |
+| DA-37 | **E** | Artigo 18-A, parágrafo único. |
+| DA-38 | **A** | Artigo 3º. |
+| DA-39 | **A** | Artigos 7º a 9º. |
+| DA-40 | **A** | Artigo 11. |
+| DA-41 | **D** | Artigo 14. |
+| DA-42 | **E** | Artigo 30. |
+| DA-43 | **B** | Artigo 30. |
+| DA-44 | **B** | Artigo 35. |
+| DA-45 | **E** | Artigo 37. |
+| DA-46 | **A** | Artigo 39. |
+| DA-47 | **D** | Artigo 33. |
+| DA-48 | **C** | Artigo 41. |
+| DA-49 | **E** | Artigo 42. |
+| DA-50 | **A** | Artigo 43. |
+| DA-51 | **B** | Artigo 45. |
+| DA-52 | **A** | Artigo 1º. |
+| DA-53 | **D** | Artigo 10. |
+| DA-54 | **A** | Artigo 20. |
+| DA-55 | **E** | Artigo 23. |
+| DA-56 | **A** | Artigo 52. |
+| DA-57 | **C** | Artigos 76 e 77. |
+| DA-58 | **D** | Artigo 46. |
+| DA-59 | **B** | Artigo 47. |
+| DA-60 | **D** | Artigo 60. |
+| DA-61 | **E** | Artigo 61. |
+| DA-62 | **D** | Artigo 70. |
+| DA-63 | **C** | Artigo 78, II. |
+| DA-64 | **A** | Artigo 78, IV. |
+| DA-65 | **E** | Artigo 85. |
+| DA-66 | **B** | Artigo 86. |
+| DA-67 | **E** | Artigo 86, §1º. |
+| DA-68 | **A** | Artigo 50. |
+| DA-69 | **C** | Artigo 52. |
+| DA-70 | **D** | Artigo 53. |
+| DA-71 | **B** | Artigo 72. |
+| DA-72 | **D** | Artigo 239, §2º. |
+| DA-73 | **D** | Artigo 240. |
+| DA-74 | **E** | Artigo 172. |
+| DA-75 | **B** | Artigo 241, II. |
+| DA-76 | **E** | Artigo 241, IV. |
+| DA-77 | **B** | Artigo 242. |
+| DA-78 | **B** | Artigo 243, parágrafo único. |
+| DA-79 | **C** | Artigo 244. |
+| DA-80 | **B** | Artigo 245. |
+| DA-81 | **B** | Artigo 247. |
+| DA-82 | **C** | Artigo 248. |
+| DA-83 | **E** | Artigo 250, §1º. |
+| DA-84 | **A** | Artigo 250, §2º. |
+| DA-85 | **B** | Artigo 249. |
+| DA-86 | **C** | Artigo 250, §3º. |
+| DA-87 | **B** | Artigo 248, parágrafo único. |
+| DA-88 | **A** | Artigo 251. |
+| DA-89 | **C** | Artigo 253. |
+| DA-90 | **A** | Artigo 254. |
+| DA-91 | **A** | Artigo 254, §2º. |
+| DA-92 | **D** | Artigo 256, §1º. |
+| DA-93 | **B** | Artigo 256, §1º. |
+| DA-94 | **D** | Artigo 256, II. |
+| DA-95 | **C** | Artigo 257. |
+| DA-96 | **A** | Artigo 258. |
+| DA-97 | **D** | Artigo 259. |
+| DA-98 | **C** | Artigo 261, I. |
+| DA-99 | **B** | Artigo 261, II. |
+| DA-100 | **A** | Artigo 262. |
+| DA-101 | **D** | Artigo 265. |
+| DA-102 | **E** | Artigo 265, §2º. |
+| DA-103 | **D** | Artigo 266. |
+| DA-104 | **D** | Artigo 269. |
+| DA-105 | **E** | Artigo 270. |
+| DA-106 | **D** | Artigo 273. |
+| DA-107 | **B** | Artigo 277. |
+| DA-108 | **B** | Artigo 277. |
+| DA-109 | **D** | Artigo 275. |
+| DA-110 | **E** | Artigo 278. |
+| DA-111 | **B** | Artigo 278, §2º. |
+| DA-112 | **A** | Artigo 280. |
+| DA-113 | **C** | Artigo 283. |
+| DA-114 | **A** | Artigo 283, §1º. |
+| DA-115 | **D** | Artigo 292. |
+| DA-116 | **C** | Artigo 293. |
+| DA-117 | **B** | Artigo 295. |
+| DA-118 | **D** | Artigo 305. |
+| DA-119 | **E** | Artigos 267-E e seguintes. |
+| DA-120 | **B** | Artigo 285. |
+| DA-121 | **B** | Artigo 307, parágrafo único. |
+| DA-122 | **E** | Artigo 309. |
+| DA-123 | **D** | Artigo 312. |
+| DA-124 | **D** | Artigo 313. |
+| DA-125 | **A** | Artigo 314. |
+| DA-126 | **A** | Artigo 315. |
+| DA-127 | **E** | Artigo 316. |
+| DA-128 | **D** | Artigo 323. |
+| DA-129 | **A** | Artigo 315, §4º. |
+| DA-130 | **E** | Artigo 307. |
+| DA-131 | **E** | Artigo 312, §3º. |
+| DA-132 | **A** | Artigo 317. |

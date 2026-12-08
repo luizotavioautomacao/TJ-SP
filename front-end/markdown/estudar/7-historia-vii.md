@@ -1,6 +1,6 @@
 # História VII — O recurso de Renato e a investigação do MP
 
-> Lei 10.261/1968, **arts. 312 a 323** (recursos e revisão), e Lei 8.429/1992, **regras gerais** (só dolo, agente público, particular, herdeiros e sucessoras), conforme as seções 7 e 8 do flash card de Direito Administrativo, com prioridade para os artigos ⭐ e em negrito.
+> Lei 10.261/1968, **artigos 312 a 323** (recursos e revisão), e Lei 8.429/1992, **regras gerais** (só dolo, agente público, particular, herdeiros e sucessoras), conforme as seções 7 e 8 do flash card de Direito Administrativo, com prioridade para os artigos ⭐ e em negrito.
 > Continua a História VI. Leia, responda as 20 questões e confira. Personagens e lugares são fictícios (Fórum de Vila Esperança).
 > Para usar em uma prova, simulado ou aula, ponha numa linha do arquivo: `<!-- historia: VII -->`.
 
@@ -38,9 +38,9 @@
 
 **VII-3.** {Direito Administrativo} Sobre o recurso contra a decisão que demitiu Renato, a Lei 10.261/1968 estabelece que
 
-> 📚 Contra decisão do **Governador em instância única** não cabe recurso, mas **pedido de reconsideração**, também em 30 dias, que não pode ser renovado (art. 313).
+> 📚 Contra decisão do **Governador em instância única** não cabe recurso, mas **pedido de reconsideração**, também em 30 dias, que não pode ser renovado (artigo 313).
 
-> 🔎 **Lei 10.261, arts. 312 e 313:** leia os prazos, a contagem (publicação ou intimação pessoal) e a diferença entre recurso e reconsideração.
+> 🔎 **Lei 10.261, artigos 312 e 313:** leia os prazos, a contagem (publicação ou intimação pessoal) e a diferença entre recurso e reconsideração.
 
 - [ ] A) cabe uma única vez, no prazo de 30 dias da publicação ou da intimação pessoal.
 - [ ] B) cabe quantas vezes o servidor quiser, em 15 dias.
@@ -50,9 +50,9 @@
 
 **VII-4.** {Direito Administrativo} Se a pena de Renato tivesse sido aplicada pelo Governador, em instância única, a defesa poderia
 
-> 📚 No recurso comum, quem aplicou a pena tem **10 dias** para manter ou reformar a decisão (art. 312, §3º). Na reconsideração, a regra de ouro é: **não pode ser renovada**.
+> 📚 No recurso comum, quem aplicou a pena tem **10 dias** para manter ou reformar a decisão (artigo 312, §3º). Na reconsideração, a regra de ouro é: **não pode ser renovada**.
 
-> 🔎 **Lei 10.261, art. 313:** leia o cabimento da reconsideração e a vedação de renovação.
+> 🔎 **Lei 10.261, artigo 313:** leia o cabimento da reconsideração e a vedação de renovação.
 
 - [ ] A) interpor recurso ao Secretário da Justiça, em 30 dias.
 - [ ] B) pedir reconsideração quantas vezes quisesse.
@@ -62,9 +62,9 @@
 
 **VII-5.** {Direito Administrativo} Renato continuou fora do serviço enquanto o recurso era julgado. Pela Lei 10.261/1968, isso acontece porque
 
-> 📚 Pegadinha clássica: a alternativa diz que o provimento do recurso "produz efeitos a partir da decisão". Errado: **retroage à data do ato punitivo** (art. 314).
+> 📚 Pegadinha clássica: a alternativa diz que o provimento do recurso "produz efeitos a partir da decisão". Errado: **retroage à data do ato punitivo** (artigo 314).
 
-> 🔎 **Lei 10.261, art. 314:** leia o efeito dos recursos e a retroação no provimento.
+> 🔎 **Lei 10.261, artigo 314:** leia o efeito dos recursos e a retroação no provimento.
 
 - [ ] A) o recurso tem efeito suspensivo apenas para penas leves.
 - [ ] B) a autoridade escolhe, caso a caso, o efeito do recurso.
@@ -74,9 +74,9 @@
 
 **VII-6.** {Direito Administrativo} O pedido de revisão de Renato, baseado apenas na alegação de injustiça da pena, deve ser
 
-> 📚 Admitida a revisão, o requerente tem **8 dias** para o rol de testemunhas e outras provas (art. 320). O julgamento pode alterar a classificação, absolver, modificar a pena ou anular o processo (art. 321).
+> 📚 Admitida a revisão, o requerente tem **8 dias** para o rol de testemunhas e outras provas (artigo 320). O julgamento pode alterar a classificação, absolver, modificar a pena ou anular o processo (artigo 321).
 
-> 🔎 **Lei 10.261, arts. 315, 320 e 321:** leia os requisitos da revisão, o ônus da prova e o que a decisão pode fazer.
+> 🔎 **Lei 10.261, artigos 315, 320 e 321:** leia os requisitos da revisão, o ônus da prova e o que a decisão pode fazer.
 
 - [ ] A) acolhido, porque a revisão cabe a qualquer tempo e por qualquer motivo.
 - [ ] B) rejeitado, porque a revisão exige fatos novos ou vícios insanáveis, e alegar só injustiça não basta.
@@ -86,9 +86,9 @@
 
 **VII-7.** {Direito Administrativo} Suponha que a revisão de Renato fosse admitida por um fato novo. Pela Lei 10.261/1968, o resultado da revisão
 
-> 📚 Revisão não admite **reiteração pelo mesmo fundamento** (art. 315). O nome da regra em latim é *reformatio in pejus* (reforma para pior), proibida na revisão.
+> 📚 Revisão não admite **reiteração pelo mesmo fundamento** (artigo 315). O nome da regra em latim é *reformatio in pejus* (reforma para pior), proibida na revisão.
 
-> 🔎 **Lei 10.261, arts. 316 e 321:** leia a vedação de agravamento e os efeitos possíveis da revisão.
+> 🔎 **Lei 10.261, artigos 316 e 321:** leia a vedação de agravamento e os efeitos possíveis da revisão.
 
 - [ ] A) pode agravar a pena, se surgirem provas de outras faltas.
 - [ ] B) pode converter a demissão em cassação de aposentadoria.
@@ -98,9 +98,9 @@
 
 **VII-8.** {Direito Administrativo} Se Renato falecesse antes de pedir a revisão, ela poderia ser requerida
 
-> 📚 A revisão é julgada pela autoridade que **aplicou** a pena ou pela que a **confirmou em recurso** (art. 318).
+> 📚 A revisão é julgada pela autoridade que **aplicou** a pena ou pela que a **confirmou em recurso** (artigo 318).
 
-> 🔎 **Lei 10.261, arts. 317 e 318:** leia a lista de legitimados e a competência para julgar a revisão.
+> 🔎 **Lei 10.261, artigos 317 e 318:** leia a lista de legitimados e a competência para julgar a revisão.
 
 - [ ] A) pelo cônjuge, companheiro, ascendente, descendente ou irmão, sempre por advogado.
 - [ ] B) por qualquer pessoa do povo, sem advogado.
@@ -110,9 +110,9 @@
 
 **VII-9.** {Direito Administrativo} Pela Lei 10.261/1968, o pedido de revisão de uma pena disciplinar pode ser feito
 
-> 📚 Compare os três prazos: **recurso**, 30 dias e uma única vez; **reconsideração**, 30 dias e sem renovação; **revisão**, a qualquer tempo, com o ônus da prova para o requerente (art. 315, §4º).
+> 📚 Compare os três prazos: **recurso**, 30 dias e uma única vez; **reconsideração**, 30 dias e sem renovação; **revisão**, a qualquer tempo, com o ônus da prova para o requerente (artigo 315, §4º).
 
-> 🔎 **Lei 10.261, art. 315:** leia "a qualquer tempo", "da qual não caiba mais recurso" e o §4º.
+> 🔎 **Lei 10.261, artigo 315:** leia "a qualquer tempo", "da qual não caiba mais recurso" e o §4º.
 
 - [ ] A) apenas enquanto couber recurso.
 - [ ] B) em até 5 anos da publicação da pena.
@@ -122,11 +122,11 @@
 
 **VII-10.** {Matemática} A demissão de Renato foi publicada em 5 de outubro. Contando o prazo do recurso a partir do dia seguinte à publicação, o último dia para recorrer foi
 
-> 💡 **Lei 10.261, arts. 312 e 323:** recurso em **30 dias** da publicação; os prazos da lei são contados em **dias corridos**. Para os dias de cada mês, use a regra da mão: nó do dedo (alto) = mês de 31 dias, vão (baixo) = 30; fevereiro é a exceção; recomeça no indicador em agosto (outubro cai num nó).
+> 💡 **Lei 10.261, artigos 312 e 323:** recurso em **30 dias** da publicação; os prazos da lei são contados em **dias corridos**. Para os dias de cada mês, use a regra da mão: nó do dedo (alto) = mês de 31 dias, vão (baixo) = 30; fevereiro é a exceção; recomeça no indicador em agosto (outubro cai num nó).
 
-> 📚 Outubro tem 31 dias: de 6 a 31 são 26 dias; faltam 4, que caem em novembro. Curiosidade: no meio do prazo fica **28 de outubro**, Dia do Funcionário Público Estadual (art. 322), que já caiu em prova.
+> 📚 Outubro tem 31 dias: de 6 a 31 são 26 dias; faltam 4, que caem em novembro. Curiosidade: no meio do prazo fica **28 de outubro**, Dia do Funcionário Público Estadual (artigo 322), que já caiu em prova.
 
-> 🔎 **Lei 10.261, arts. 312, 322 e 323:** leia o início do prazo do recurso, a data comemorativa e a regra dos dias corridos.
+> 🔎 **Lei 10.261, artigos 312, 322 e 323:** leia o início do prazo do recurso, a data comemorativa e a regra dos dias corridos.
 
 - [ ] A) 3 de novembro.
 - [ ] B) 5 de novembro.
@@ -136,21 +136,21 @@
 
 **VII-11.** {Direito Administrativo} Jonas quebrou o notebook por descuido e não foi incluído na investigação. Pela Lei 8.429/1992, depois da Lei 14.230/2021, constitui ato de improbidade administrativa
 
-> 📚 Aplicam-se à improbidade os princípios do **direito administrativo sancionador** (art. 1º, §4º). Culpa pode gerar responsabilidade civil e disciplinar (Lei 10.261, art. 245), mas não improbidade.
+> 📚 Aplicam-se à improbidade os princípios do **direito administrativo sancionador** (artigo 1º, §4º). Culpa pode gerar responsabilidade civil e disciplinar (Lei 10.261, artigo 245), mas não improbidade.
 
-> 🔎 **Lei 8.429, art. 1º, §§1º a 4º:** leia a definição de dolo e o que afasta a improbidade.
+> 🔎 **Lei 8.429, artigo 1º, §§1º a 4º:** leia a definição de dolo e o que afasta a improbidade.
 
 - [ ] A) também a conduta culposa, se houver culpa grave.
-- [ ] B) apenas a conduta dolosa descrita nos arts. 9º, 10 e 11.
+- [ ] B) apenas a conduta dolosa descrita nos artigos 9º, 10 e 11.
 - [ ] C) qualquer conduta que cause prejuízo ao erário.
 - [ ] D) a conduta imprudente de quem tem cargo em comissão.
 - [ ] E) a conduta negligente que viole princípios.
 
 **VII-12.** {Direito Administrativo} Para a Lei 8.429/1992, o dolo que caracteriza a improbidade é
 
-> 📚 O mero exercício da função ou de competências públicas, **sem dolo com fim ilícito**, afasta a responsabilidade por improbidade (art. 1º, §3º).
+> 📚 O mero exercício da função ou de competências públicas, **sem dolo com fim ilícito**, afasta a responsabilidade por improbidade (artigo 1º, §3º).
 
-> 🔎 **Lei 8.429, art. 1º, §§2º e 3º:** leia "não basta a voluntariedade do agente".
+> 🔎 **Lei 8.429, artigo 1º, §§2º e 3º:** leia "não basta a voluntariedade do agente".
 
 - [ ] A) a simples voluntariedade da conduta.
 - [ ] B) o erro grosseiro do agente.
@@ -162,19 +162,19 @@
 
 > 📚 A lei alcança agente político, servidor e todo aquele com mandato, cargo, emprego ou função, **ainda que transitoriamente ou sem remuneração**. Vínculo curto ou gratuito não afasta a lei.
 
-> 🔎 **Lei 8.429, art. 2º:** leia o conceito amplo de agente público.
+> 🔎 **Lei 8.429, artigo 2º:** leia o conceito amplo de agente público.
 
 - [ ] A) é agente público, porque exerce função ainda que transitoriamente ou sem remuneração.
 - [ ] B) não é agente público, porque não recebe remuneração.
 - [ ] C) só seria agente público depois de seis meses de serviço.
-- [ ] D) responde apenas como particular, pelo art. 3º.
+- [ ] D) responde apenas como particular, pelo artigo 3º.
 - [ ] E) não responde por nada, porque não foi nomeada.
 
 **VII-14.** {Direito Administrativo} Fábio não era agente público, mas ofereceu o dinheiro a Renato. Pela Lei 8.429/1992,
 
-> 📚 Para sócios e diretores de pessoa jurídica, a lei exige **participação e benefício diretos**; ser sócio, sozinho, não basta (art. 3º, §1º).
+> 📚 Para sócios e diretores de pessoa jurídica, a lei exige **participação e benefício diretos**; ser sócio, sozinho, não basta (artigo 3º, §1º).
 
-> 🔎 **Lei 8.429, art. 3º:** leia "induza ou concorra dolosamente" e a regra dos sócios.
+> 🔎 **Lei 8.429, artigo 3º:** leia "induza ou concorra dolosamente" e a regra dos sócios.
 
 - [ ] A) particulares nunca respondem por improbidade.
 - [ ] B) Fábio só responderia se tivesse recebido dinheiro público.
@@ -184,9 +184,9 @@
 
 **VII-15.** {Direito Administrativo} Fábio morreu durante a investigação. Pela Lei 8.429/1992, os herdeiros dele
 
-> 📚 Na **fusão ou incorporação**, a sucessora também responde só pela **reparação do dano**, até o limite do **patrimônio transferido**, salvo simulação ou fraude (art. 8º-A).
+> 📚 Na **fusão ou incorporação**, a sucessora também responde só pela **reparação do dano**, até o limite do **patrimônio transferido**, salvo simulação ou fraude (artigo 8º-A).
 
-> 🔎 **Lei 8.429, arts. 8º e 8º-A:** compare o limite da herança com o limite do patrimônio transferido.
+> 🔎 **Lei 8.429, artigos 8º e 8º-A:** compare o limite da herança com o limite do patrimônio transferido.
 
 - [ ] A) respondem por todas as sanções, inclusive a multa civil.
 - [ ] B) não respondem por nada.
@@ -196,9 +196,9 @@
 
 **VII-16.** {Direito Administrativo} A Construtora Horizonte foi incorporada por outra empresa durante a investigação. Pela Lei 8.429/1992, a incorporadora
 
-> 📚 Havendo indícios de improbidade, a autoridade **representa ao Ministério Público** (art. 7º), como a Corregedoria fez no período (4).
+> 📚 Havendo indícios de improbidade, a autoridade **representa ao Ministério Público** (artigo 7º), como a Corregedoria fez no período (4).
 
-> 🔎 **Lei 8.429, arts. 7º e 8º-A:** leia a representação ao MP e a regra da sucessão empresarial.
+> 🔎 **Lei 8.429, artigos 7º e 8º-A:** leia a representação ao MP e a regra da sucessão empresarial.
 
 - [ ] A) fica livre de qualquer responsabilidade.
 - [ ] B) responde só pela reparação do dano, até o limite do patrimônio transferido, salvo simulação ou fraude.
@@ -208,9 +208,9 @@
 
 **VII-17.** {Direito Administrativo} A Associação Bairro Vivo, entidade privada, recebia subvenção do Estado. Pela Lei 8.429/1992,
 
-> 📚 A lei protege a Administração **direta e indireta** de **todos os Poderes** e entes, e também a entidade privada cuja criação ou custeio o erário financia (art. 1º, §§5º a 7º).
+> 📚 A lei protege a Administração **direta e indireta** de **todos os Poderes** e entes, e também a entidade privada cuja criação ou custeio o erário financia (artigo 1º, §§5º a 7º).
 
-> 🔎 **Lei 8.429, art. 1º, §§5º a 7º:** leia quem pode ser vítima de improbidade e o limite do ressarcimento.
+> 🔎 **Lei 8.429, artigo 1º, §§5º a 7º:** leia quem pode ser vítima de improbidade e o limite do ressarcimento.
 
 - [ ] A) entidade privada nunca é vítima de improbidade.
 - [ ] B) o ressarcimento alcança todo o patrimônio da associação.
@@ -230,9 +230,9 @@
 
 **VII-19.** {Direito Administrativo} Assinale a associação correta entre o instrumento da Lei 10.261/1968 e sua característica.
 
-> 📚 Todos os prazos da lei correm em **dias corridos** (art. 323); não há contagem em dias úteis no processo disciplinar do Estatuto.
+> 📚 Todos os prazos da lei correm em **dias corridos** (artigo 323); não há contagem em dias úteis no processo disciplinar do Estatuto.
 
-> 🔎 **Lei 10.261, arts. 312 a 316:** monte uma tabela com cabimento, prazo e renovação de cada instrumento.
+> 🔎 **Lei 10.261, artigos 312 a 316:** monte uma tabela com cabimento, prazo e renovação de cada instrumento.
 
 - [ ] A) Recurso: cabe várias vezes, em 10 dias.
 - [ ] B) Reconsideração: contra qualquer decisão de Secretário, renovável.
@@ -242,9 +242,9 @@
 
 **VII-20.** {Direito Administrativo} O recurso de Renato foi dirigido à autoridade que aplicou a pena. Pela Lei 10.261/1968, essa autoridade
 
-> 📚 O recurso cabe **uma única vez** e conta da publicação ou da intimação pessoal (art. 312). Se ela mantiver a decisão, o recurso segue para a instância superior.
+> 📚 O recurso cabe **uma única vez** e conta da publicação ou da intimação pessoal (artigo 312). Se ela mantiver a decisão, o recurso segue para a instância superior.
 
-> 🔎 **Lei 10.261, art. 312, §3º:** leia a quem se dirige o recurso e o prazo para reconsiderar.
+> 🔎 **Lei 10.261, artigo 312, §3º:** leia a quem se dirige o recurso e o prazo para reconsiderar.
 
 - [ ] A) deve encaminhá-lo ao Governador sem se manifestar.
 - [ ] B) não pode reformar a própria decisão.
@@ -266,30 +266,30 @@
 |---|---|---|
 | VII-1 | **B** | Período (9): Jonas quebrou o notebook por descuido, e não houve dolo. |
 | VII-2 | **D** | Recorrer (a algo ou alguém) rege a preposição "a", que se funde com o artigo feminino de "autoridade": à. |
-| VII-3 | **A** | Art. 312: o recurso cabe uma única vez, em 30 dias da publicação ou da intimação pessoal. |
-| VII-4 | **E** | Art. 313: contra decisão do Governador em instância única cabe pedido de reconsideração, em 30 dias, que não pode ser renovado. |
-| VII-5 | **C** | Art. 314: os recursos não têm efeito suspensivo; se providos, retroagem à data do ato punitivo. |
-| VII-6 | **B** | Art. 315: a revisão exige fatos novos ou vícios insanáveis; a simples alegação de injustiça não basta. |
-| VII-7 | **D** | Art. 316: a revisão não pode agravar a pena. |
-| VII-8 | **A** | Art. 317: falecido ou incapaz o interessado, pedem curador, cônjuge, companheiro, ascendente, descendente ou irmão, sempre por advogado. |
-| VII-9 | **E** | Art. 315: revisão a qualquer tempo, de punição da qual não caiba mais recurso, se surgirem fatos novos ou vícios insanáveis. |
-| VII-10 | **C** | Arts. 312 e 323: 30 dias corridos a partir de 6 de outubro; de 6 a 31 de outubro são 26 dias, mais 4 em novembro: 4 de novembro. |
-| VII-11 | **B** | Lei 8.429, art. 1º, §1º: são improbidade apenas as condutas dolosas dos arts. 9º, 10 e 11. Culpa, mesmo grave, não é. |
-| VII-12 | **D** | Lei 8.429, art. 1º, §2º: dolo é a vontade livre e consciente de alcançar o resultado ilícito; não basta a voluntariedade. |
-| VII-13 | **A** | Lei 8.429, art. 2º: agente público é todo aquele que exerce, ainda que transitoriamente ou sem remuneração, mandato, cargo, emprego ou função. |
-| VII-14 | **E** | Lei 8.429, art. 3º: responde quem, mesmo não sendo agente público, induza ou concorra dolosamente para o ato. |
-| VII-15 | **C** | Lei 8.429, art. 8º: os herdeiros respondem só pela reparação do dano, até o limite da herança; a multa não passa. |
-| VII-16 | **B** | Lei 8.429, art. 8º-A: na incorporação, a sucessora responde só pela reparação do dano, até o limite do patrimônio transferido, salvo simulação ou fraude. |
-| VII-17 | **D** | Lei 8.429, art. 1º, §§6º e 7º: a entidade privada que recebe subvenção é protegida; o ressarcimento se limita à contribuição pública. |
+| VII-3 | **A** | Artigo 312: o recurso cabe uma única vez, em 30 dias da publicação ou da intimação pessoal. |
+| VII-4 | **E** | Artigo 313: contra decisão do Governador em instância única cabe pedido de reconsideração, em 30 dias, que não pode ser renovado. |
+| VII-5 | **C** | Artigo 314: os recursos não têm efeito suspensivo; se providos, retroagem à data do ato punitivo. |
+| VII-6 | **B** | Artigo 315: a revisão exige fatos novos ou vícios insanáveis; a simples alegação de injustiça não basta. |
+| VII-7 | **D** | Artigo 316: a revisão não pode agravar a pena. |
+| VII-8 | **A** | Artigo 317: falecido ou incapaz o interessado, pedem curador, cônjuge, companheiro, ascendente, descendente ou irmão, sempre por advogado. |
+| VII-9 | **E** | Artigo 315: revisão a qualquer tempo, de punição da qual não caiba mais recurso, se surgirem fatos novos ou vícios insanáveis. |
+| VII-10 | **C** | Artigos 312 e 323: 30 dias corridos a partir de 6 de outubro; de 6 a 31 de outubro são 26 dias, mais 4 em novembro: 4 de novembro. |
+| VII-11 | **B** | Lei 8.429, artigo 1º, §1º: são improbidade apenas as condutas dolosas dos artigos 9º, 10 e 11. Culpa, mesmo grave, não é. |
+| VII-12 | **D** | Lei 8.429, artigo 1º, §2º: dolo é a vontade livre e consciente de alcançar o resultado ilícito; não basta a voluntariedade. |
+| VII-13 | **A** | Lei 8.429, artigo 2º: agente público é todo aquele que exerce, ainda que transitoriamente ou sem remuneração, mandato, cargo, emprego ou função. |
+| VII-14 | **E** | Lei 8.429, artigo 3º: responde quem, mesmo não sendo agente público, induza ou concorra dolosamente para o ato. |
+| VII-15 | **C** | Lei 8.429, artigo 8º: os herdeiros respondem só pela reparação do dano, até o limite da herança; a multa não passa. |
+| VII-16 | **B** | Lei 8.429, artigo 8º-A: na incorporação, a sucessora responde só pela reparação do dano, até o limite do patrimônio transferido, salvo simulação ou fraude. |
+| VII-17 | **D** | Lei 8.429, artigo 1º, §§6º e 7º: a entidade privada que recebe subvenção é protegida; o ressarcimento se limita à contribuição pública. |
 | VII-18 | **A** | Negação de "todo A é B": "algum A não é B". B é o contrário; C equivale a "nenhum". |
-| VII-19 | **E** | Arts. 315 e 316: revisão a qualquer tempo e sem agravar a pena. O recurso cabe uma vez, em 30 dias e sem efeito suspensivo; a reconsideração é contra o Governador e não se renova. |
-| VII-20 | **C** | Art. 312, §3º: o recurso é dirigido à autoridade que aplicou a pena, que tem 10 dias para manter ou reformar a decisão. |
+| VII-19 | **E** | Artigos 315 e 316: revisão a qualquer tempo e sem agravar a pena. O recurso cabe uma vez, em 30 dias e sem efeito suspensivo; a reconsideração é contra o Governador e não se renova. |
+| VII-20 | **C** | Artigo 312, §3º: o recurso é dirigido à autoridade que aplicou a pena, que tem 10 dias para manter ou reformar a decisão. |
 
 ## Fontes e cobertura
 
 Flash card `flash-cards/direito-administrativo.md`, seção 7 inteira e as regras gerais da seção 8. O que ficou de fora está no backlog (`recursos/docs/backlog-historias.md`).
 
-| Art. | Onde |
+| Artigo | Onde |
 |---|---|
 | 10.261, 312 ⭐ | VII-3, VII-20 |
 | 10.261, 313 ⭐ | VII-4 |

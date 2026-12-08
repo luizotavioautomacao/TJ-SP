@@ -830,103 +830,103 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 
 | Questão | Resposta | Comentário |
 |---|---|---|
-| PC-1 | **C** | CPC, art. 146. |
-| PC-2 | **B** | CPC, art. 144, I. |
-| PC-3 | **C** | Art. 144, §1º. |
-| PC-4 | **B** | Art. 145, §2º. |
-| PC-5 | **C** | Art. 147. |
-| PC-6 | **E** | Art. 148. |
-| PC-7 | **D** | Art. 153. |
-| PC-8 | **E** | Art. 149. |
-| PC-9 | **E** | Art. 151. |
-| PC-10 | **B** | Art. 152, II. |
-| PC-11 | **C** | Art. 154, I. |
-| PC-12 | **C** | Art. 155. |
-| PC-13 | **A** | Art. 192, parágrafo único. |
-| PC-14 | **A** | Art. 219. |
-| PC-15 | **D** | Art. 220. |
-| PC-16 | **E** | Art. 226: despachos 5, interlocutórias 10, sentenças 30. |
-| PC-17 | **E** | Art. 188. |
-| PC-18 | **D** | Art. 189, II. |
-| PC-19 | **E** | Art. 191. |
-| PC-20 | **B** | Art. 200, parágrafo único. |
-| PC-21 | **B** | Art. 202. |
-| PC-22 | **B** | Art. 203, §2º. |
-| PC-23 | **C** | Art. 203, §4º. |
-| PC-24 | **B** | Art. 212. |
-| PC-25 | **D** | Art. 213. |
-| PC-26 | **A** | Art. 224. |
-| PC-27 | **D** | Art. 218, §3º. |
-| PC-28 | **D** | Art. 218, §4º. |
-| PC-29 | **A** | Art. 226, II. |
-| PC-30 | **B** | Art. 228. |
-| PC-31 | **C** | Art. 229. |
-| PC-32 | **A** | Art. 231, I. |
-| PC-33 | **A** | Art. 268. |
-| PC-34 | **D** | Art. 240. |
-| PC-35 | **B** | Art. 244, I. |
-| PC-36 | **E** | Art. 246. |
-| PC-37 | **B** | Art. 247, III. |
-| PC-38 | **C** | Art. 252. |
-| PC-39 | **A** | Art. 254. |
-| PC-40 | **C** | Art. 258. |
-| PC-41 | **A** | Art. 272, §2º. |
-| PC-42 | **E** | CPC, art. 262. |
-| PC-43 | **B** | Art. 274, parágrafo único. |
-| PC-44 | **D** | Art. 300. |
-| PC-45 | **C** | Art. 300, §3º. |
-| PC-46 | **D** | Art. 296. |
-| PC-47 | **D** | Art. 304. |
-| PC-48 | **E** | Art. 308. |
-| PC-49 | **A** | Art. 306. |
-| PC-50 | **D** | Art. 311. |
-| PC-51 | **A** | Art. 321. |
-| PC-52 | **A** | Art. 334, §4º. |
-| PC-53 | **B** | Art. 334. |
-| PC-54 | **B** | Art. 335. |
-| PC-55 | **C** | Art. 343. |
-| PC-56 | **B** | Art. 345, II. |
-| PC-57 | **B** | Art. 361. |
-| PC-58 | **E** | Art. 373, I. |
-| PC-59 | **E** | Art. 485, VIII. |
-| PC-60 | **E** | Art. 486, §3º. |
-| PC-61 | **A** | Art. 523. |
-| PC-62 | **D** | Art. 523, §1º. |
-| PC-63 | **A** | Art. 528. |
-| PC-64 | **D** | Art. 535. |
-| PC-65 | **C** | Art. 494. |
-| PC-66 | **A** | Art. 502. |
-| PC-67 | **D** | Art. 374, I. |
-| PC-68 | **A** | Art. 520, I. |
-| PC-69 | **E** | Arts. 1.023 e 1.026. |
-| PC-70 | **B** | Art. 1.007, §4º. |
-| PC-71 | **C** | Art. 1.001. |
-| PC-72 | **C** | Art. 1.003, §5º. |
-| PC-73 | **C** | Art. 998. |
-| PC-74 | **C** | Art. 1.009. |
-| PC-75 | **E** | Art. 1.015, I. |
-| PC-76 | **E** | Art. 1.021. |
-| PC-77 | **B** | Art. 1.007, §2º. |
-| PC-78 | **B** | Art. 1.007, §1º. |
-| PC-79 | **E** | Art. 997, §2º, II. |
-| PC-80 | **E** | Art. 1.006. |
-| PC-81 | **C** | Lei 9.099, art. 9º. |
-| PC-82 | **B** | Lei 9.099, art. 3º. |
-| PC-83 | **C** | Art. 3º, §2º. |
-| PC-84 | **B** | Art. 8º. |
-| PC-85 | **D** | Art. 10. |
-| PC-86 | **C** | Art. 16. |
-| PC-87 | **A** | Art. 7º. |
-| PC-88 | **A** | Art. 18. |
-| PC-89 | **D** | Art. 18, §2º. |
-| PC-90 | **E** | Arts. 41 e 42. |
-| PC-91 | **E** | Art. 51, I. |
-| PC-92 | **A** | Lei 12.153, art. 2º. |
-| PC-93 | **E** | Lei 12.153, art. 2º, §4º. |
-| PC-94 | **D** | Art. 2º, §1º. |
-| PC-95 | **A** | Art. 5º, I. |
-| PC-96 | **A** | Art. 7º. |
-| PC-97 | **C** | Art. 7º. |
-| PC-98 | **D** | Art. 11. |
-| PC-99 | **D** | Art. 13, I. |
-| PC-100 | **D** | Art. 15, §1º. |
+| PC-1 | **C** | CPC, artigo 146. |
+| PC-2 | **B** | CPC, artigo 144, I. |
+| PC-3 | **C** | Artigo 144, §1º. |
+| PC-4 | **B** | Artigo 145, §2º. |
+| PC-5 | **C** | Artigo 147. |
+| PC-6 | **E** | Artigo 148. |
+| PC-7 | **D** | Artigo 153. |
+| PC-8 | **E** | Artigo 149. |
+| PC-9 | **E** | Artigo 151. |
+| PC-10 | **B** | Artigo 152, II. |
+| PC-11 | **C** | Artigo 154, I. |
+| PC-12 | **C** | Artigo 155. |
+| PC-13 | **A** | Artigo 192, parágrafo único. |
+| PC-14 | **A** | Artigo 219. |
+| PC-15 | **D** | Artigo 220. |
+| PC-16 | **E** | Artigo 226: despachos 5, interlocutórias 10, sentenças 30. |
+| PC-17 | **E** | Artigo 188. |
+| PC-18 | **D** | Artigo 189, II. |
+| PC-19 | **E** | Artigo 191. |
+| PC-20 | **B** | Artigo 200, parágrafo único. |
+| PC-21 | **B** | Artigo 202. |
+| PC-22 | **B** | Artigo 203, §2º. |
+| PC-23 | **C** | Artigo 203, §4º. |
+| PC-24 | **B** | Artigo 212. |
+| PC-25 | **D** | Artigo 213. |
+| PC-26 | **A** | Artigo 224. |
+| PC-27 | **D** | Artigo 218, §3º. |
+| PC-28 | **D** | Artigo 218, §4º. |
+| PC-29 | **A** | Artigo 226, II. |
+| PC-30 | **B** | Artigo 228. |
+| PC-31 | **C** | Artigo 229. |
+| PC-32 | **A** | Artigo 231, I. |
+| PC-33 | **A** | Artigo 268. |
+| PC-34 | **D** | Artigo 240. |
+| PC-35 | **B** | Artigo 244, I. |
+| PC-36 | **E** | Artigo 246. |
+| PC-37 | **B** | Artigo 247, III. |
+| PC-38 | **C** | Artigo 252. |
+| PC-39 | **A** | Artigo 254. |
+| PC-40 | **C** | Artigo 258. |
+| PC-41 | **A** | Artigo 272, §2º. |
+| PC-42 | **E** | CPC, artigo 262. |
+| PC-43 | **B** | Artigo 274, parágrafo único. |
+| PC-44 | **D** | Artigo 300. |
+| PC-45 | **C** | Artigo 300, §3º. |
+| PC-46 | **D** | Artigo 296. |
+| PC-47 | **D** | Artigo 304. |
+| PC-48 | **E** | Artigo 308. |
+| PC-49 | **A** | Artigo 306. |
+| PC-50 | **D** | Artigo 311. |
+| PC-51 | **A** | Artigo 321. |
+| PC-52 | **A** | Artigo 334, §4º. |
+| PC-53 | **B** | Artigo 334. |
+| PC-54 | **B** | Artigo 335. |
+| PC-55 | **C** | Artigo 343. |
+| PC-56 | **B** | Artigo 345, II. |
+| PC-57 | **B** | Artigo 361. |
+| PC-58 | **E** | Artigo 373, I. |
+| PC-59 | **E** | Artigo 485, VIII. |
+| PC-60 | **E** | Artigo 486, §3º. |
+| PC-61 | **A** | Artigo 523. |
+| PC-62 | **D** | Artigo 523, §1º. |
+| PC-63 | **A** | Artigo 528. |
+| PC-64 | **D** | Artigo 535. |
+| PC-65 | **C** | Artigo 494. |
+| PC-66 | **A** | Artigo 502. |
+| PC-67 | **D** | Artigo 374, I. |
+| PC-68 | **A** | Artigo 520, I. |
+| PC-69 | **E** | Artigos 1.023 e 1.026. |
+| PC-70 | **B** | Artigo 1.007, §4º. |
+| PC-71 | **C** | Artigo 1.001. |
+| PC-72 | **C** | Artigo 1.003, §5º. |
+| PC-73 | **C** | Artigo 998. |
+| PC-74 | **C** | Artigo 1.009. |
+| PC-75 | **E** | Artigo 1.015, I. |
+| PC-76 | **E** | Artigo 1.021. |
+| PC-77 | **B** | Artigo 1.007, §2º. |
+| PC-78 | **B** | Artigo 1.007, §1º. |
+| PC-79 | **E** | Artigo 997, §2º, II. |
+| PC-80 | **E** | Artigo 1.006. |
+| PC-81 | **C** | Lei 9.099, artigo 9º. |
+| PC-82 | **B** | Lei 9.099, artigo 3º. |
+| PC-83 | **C** | Artigo 3º, §2º. |
+| PC-84 | **B** | Artigo 8º. |
+| PC-85 | **D** | Artigo 10. |
+| PC-86 | **C** | Artigo 16. |
+| PC-87 | **A** | Artigo 7º. |
+| PC-88 | **A** | Artigo 18. |
+| PC-89 | **D** | Artigo 18, §2º. |
+| PC-90 | **E** | Artigos 41 e 42. |
+| PC-91 | **E** | Artigo 51, I. |
+| PC-92 | **A** | Lei 12.153, artigo 2º. |
+| PC-93 | **E** | Lei 12.153, artigo 2º, §4º. |
+| PC-94 | **D** | Artigo 2º, §1º. |
+| PC-95 | **A** | Artigo 5º, I. |
+| PC-96 | **A** | Artigo 7º. |
+| PC-97 | **C** | Artigo 7º. |
+| PC-98 | **D** | Artigo 11. |
+| PC-99 | **D** | Artigo 13, I. |
+| PC-100 | **D** | Artigo 15, §1º. |

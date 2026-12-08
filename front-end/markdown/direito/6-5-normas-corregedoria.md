@@ -8,7 +8,7 @@
 
 <a id="ns-art-5"></a>
 
-### Art. 5º
+### Artigo 5º
 
 A função correcional consiste na orientação, reorganização e fiscalização dos órgãos e serviços judiciários de primeira instância, bem como na fiscalização dos estabelecimentos prisionais e dos demais estabelecimentos em relação aos quais, por imposição legal, esses deveres forem atribuídos ao Poder Judiciário e é exercida, no Estado de São Paulo, pelo Corregedor Geral da Justiça e, nos limites de suas atribuições, pelos Juízes de Primeiro Grau.
 
@@ -28,7 +28,7 @@ A função correcional consiste na orientação, reorganização e fiscalizaçã
 
 <a id="ns-art-6"></a>
 
-### Art. 6º ⟨⭐×2⟩
+### Artigo 6º ⟨⭐×2⟩
 
 > ⭐ Caiu: [2017 · Q60](?s=tjsp2017#q-Q60) · [2024 · Q60](?s=tjsp2024#q-Q60)
 
@@ -64,7 +64,7 @@ A função correcional será exercida em caráter permanente e mediante correiç
 
 <a id="ns-art-7"></a>
 
-### Art. 7º
+### Artigo 7º
 
 A Corregedoria Permanente será exercida pelo juiz a que a normatividade correcional cometer tal atribuição.
 
@@ -78,7 +78,7 @@ A Corregedoria Permanente será exercida pelo juiz a que a normatividade correci
 
 <a id="ns-art-8"></a>
 
-### Art. 8º ⟨⭐⟩
+### Artigo 8º ⟨⭐⟩
 
 > ⭐ Caiu: [2023 · Q63](?s=tjsp2023#q-Q63)
 
@@ -98,7 +98,7 @@ O Juiz Corregedor Permanente efetuará, uma vez por ano, de preferência no mês
 
 <a id="ns-art-9"></a>
 
-### Art. 9º ⟨⭐⟩
+### Artigo 9º ⟨⭐⟩
 
 > ⭐ Caiu: [2021 · Q60](?s=tjsp2021#q-Q60)
 
@@ -114,19 +114,19 @@ Em até **30 (trinta) dias** depois de assumir a corregedoria permanente em car�
 
 <a id="ns-art-10"></a>
 
-### Art. 10
+### Artigo 10
 
 O escrivão auxiliará o Juiz Corregedor Permanente nas diligências correcionais, **facultada** a nomeação de escrivão ‘ad hoc’ entre os demais servidores da unidade.
 
 <a id="ns-art-11"></a>
 
-### Art. 11
+### Artigo 11
 
 Durante os serviços correcionais, todos os funcionários da unidade permanecerão à disposição do Corregedor Geral da Justiça, dos Juízes Assessores da Corregedoria Geral ou do Juiz Corregedor Permanente, sem prejuízo de requisição de auxílio externo ou de requisição de força policial.
 
 <a id="ns-art-12"></a>
 
-### Art. 12
+### Artigo 12
 
 Os livros e classificadores **obrigatórios** previstos nestas Normas de Serviço serão submetidos ao Juiz Corregedor Permanente para visto por ocasião das correições ordinárias ou extraordinárias e sempre que forem por este requisitados.
 
@@ -136,11 +136,11 @@ Parágrafo único. No caso de registros controlados **exclusivamente** pela via 
 
 <a id="ns-art-13"></a>
 
-### Art. 13 ⟨⭐⟩
+### Artigo 13 ⟨⭐⟩
 
 > ⭐ Caiu: [2024 (reaplicação) · Q60](?s=tjsp2024r#q-Q60)
 
-Os estabelecimentos prisionais e outros destinados ao recolhimento de pessoas, sujeitos à atividade correcional do juízo, serão visitados uma vez por mês ([art. 66](#ns-art-66), inciso 7, da LEP).
+Os estabelecimentos prisionais e outros destinados ao recolhimento de pessoas, sujeitos à atividade correcional do juízo, serão visitados uma vez por mês ([artigo 66](#ns-art-66), inciso 7, da LEP).
 
 <a id="ns-art-13-p-1"></a>
 
@@ -156,15 +156,15 @@ Os estabelecimentos prisionais e outros destinados ao recolhimento de pessoas, s
 
 <a id="ns-art-14"></a>
 
-### Art. 14
+### Artigo 14
 
-A sistemática prevista no [art. 13](#ns-art-13) não desobriga a visita mensal às Cadeias Públicas, sob responsabilidade tanto dos Juízes de Varas **Privativas** de Execuções Criminais como daqueles que acumulem outros serviços anexos.
+A sistemática prevista no [artigo 13](#ns-art-13) não desobriga a visita mensal às Cadeias Públicas, sob responsabilidade tanto dos Juízes de Varas **Privativas** de Execuções Criminais como daqueles que acumulem outros serviços anexos.
 
 ## Subseção 2 — Das Apurações Preliminares, Sindicâncias e Processos Administrativos
 
 <a id="ns-art-15"></a>
 
-### Art. 15 ⟨⭐×2⟩
+### Artigo 15 ⟨⭐×2⟩
 
 > ⭐ Caiu: [2021 · Q61](?s=tjsp2021#q-Q61) · [2024 · Q61](?s=tjsp2024#q-Q61)
 
@@ -208,17 +208,17 @@ As apurações preliminares, as sindicâncias e os processos administrativos rel
 
 <a id="ns-art-16"></a>
 
-### Art. 16
+### Artigo 16
 
 Os Juízes Corregedores Permanentes comunicarão à Corregedoria Geral da Justiça a instauração, a decisão final e as medidas cautelares impostas ou revogadas em qualquer procedimento administrativo de natureza disciplinar, por meio de mensagem eletrônica, com informação do número do processo (e a senha de acesso aos autos digitais derivada de sigilo simples, no caso de instauração) para processamento pela Diretoria da Corregedoria – DICOGE do expediente de acompanhamento das apurações preliminares, sindicâncias e processos administrativos.
 
 <a id="ns-art-16-p-u"></a>
 
-Parágrafo único. Qualquer decisão em apuração preliminar, sindicância ou processo administrativo que afete a folha funcional do servidor, como afastamentos e punições aplicadas ou cumpridas, será informada à Secretaria competente da área de recursos humanos (Prov. CSM nº 2.460/2017, [art. 6º](#ns-art-6), parágrafo único, com sua redação dada pelo Prov. CSM nº 2.619/2021).
+Parágrafo único. Qualquer decisão em apuração preliminar, sindicância ou processo administrativo que afete a folha funcional do servidor, como afastamentos e punições aplicadas ou cumpridas, será informada à Secretaria competente da área de recursos humanos (Prov. CSM nº 2.460/2017, [artigo 6º](#ns-art-6), parágrafo único, com sua redação dada pelo Prov. CSM nº 2.619/2021).
 
 <a id="ns-art-16-a"></a>
 
-### Art. 16-A
+### Artigo 16-A
 
 Havendo alteração do posto de trabalho dos servidores a que se refere o [artigo 15](#ns-art-15), com procedimento disciplinar digital em curso, este será redistribuído ao Juiz Corregedor respectivo, observadas as seguintes regras:
 
@@ -232,9 +232,9 @@ Havendo alteração do posto de trabalho dos servidores a que se refere o [artig
 
 <a id="ns-art-17"></a>
 
-### Art. 17
+### Artigo 17
 
-Eventuais recursos serão interpostos eletronicamente e, após mantida a decisão, ou reformada parcialmente (art. 312, § 3°, da Lei Estadual n° 10.261/68), remetidos à Corregedoria Geral da Justiça, excepcionalmente por funcionalidade de redistribuição.
+Eventuais recursos serão interpostos eletronicamente e, após mantida a decisão, ou reformada parcialmente (artigo 312, § 3°, da Lei Estadual n° 10.261/68), remetidos à Corregedoria Geral da Justiça, excepcionalmente por funcionalidade de redistribuição.
 
 <a id="ns-art-17-p-u"></a>
 
@@ -242,7 +242,7 @@ Parágrafo único. Nos casos de proposta de demissão ou dispensa, demissão ou 
 
 <a id="ns-art-18"></a>
 
-### Art. 18
+### Artigo 18
 
 Sem prejuízo da atribuição ao Juiz Corregedor Permanente, o Corregedor Geral da Justiça poderá aplicar, originariamente, as sanções cabíveis e, enquanto não prescrita a infração, reexaminar, de ofício ou mediante provocação, decisões absolutórias ou de arquivamento.
 
@@ -250,19 +250,19 @@ Sem prejuízo da atribuição ao Juiz Corregedor Permanente, o Corregedor Geral 
 
 <a id="ns-art-26"></a>
 
-### Art. 26
+### Artigo 26
 
 As disposições deste capítulo têm caráter geral e aplicam-se a todos os ofícios de justiça, no que não contrariarem as disposições específicas contidas em capítulo próprio.
 
 <a id="ns-art-27"></a>
 
-### Art. 27
+### Artigo 27
 
 Os servidores da justiça darão atendimento prioritário às pessoas portadoras de deficiência, aos idosos, às gestantes, às lactantes e às pessoas acompanhadas por crianças de colo, mediante garantia de lugar privilegiado em filas, distribuição de senhas com numeração adequada ao atendimento preferencial, alocação de espaço para atendimento exclusivo no balcão, ou implantação de qualquer outro sistema que, observadas as peculiaridades existentes, assegure a prioridade.
 
 <a id="ns-art-27-a"></a>
 
-### Art. 27-A
+### Artigo 27-A
 
 A prioridade de que trata o [artigo 27](#ns-art-27) se aplica às advogadas públicas e privadas, promotoras e procuradoras do Ministério Público gestantes ou lactantes, e a qualquer pessoa com criança de colo, inclusive para preferência nas audiências de primeiro grau de jurisdição e nas sessões de julgamento dos Colégios Recursais, desde que haja requerimento prévio, observada a ordem dos requerimentos e respeitados os demais beneficiários da Lei nº 10.048/2000 que disciplina o atendimento prioritário.
 
@@ -270,13 +270,13 @@ A prioridade de que trata o [artigo 27](#ns-art-27) se aplica às advogadas púb
 
 <a id="ns-art-28"></a>
 
-### Art. 28
+### Artigo 28
 
 Atribuir-se-ão aos ofícios de justiça os serviços inerentes à competência das respectivas varas e da Corregedoria Permanente.
 
 <a id="ns-art-29"></a>
 
-### Art. 29
+### Artigo 29
 
 Competem aos ofícios de justiça os serviços do foro judicial, atribuindo-se-lhes a numeração ordinal e a denominação da respectiva vara, onde houver mais de uma.
 
@@ -292,7 +292,7 @@ Competem aos ofícios de justiça os serviços do foro judicial, atribuindo-se-l
 
 <a id="ns-art-46"></a>
 
-### Art. 46
+### Artigo 46
 
 Os procedimentos de registro e documentação dos processos judiciais e administrativos realizar-se-ão diretamente no sistema informatizado oficial ou em livros e classificadores, conforme disciplina destas Normas de Serviço, e destinamse:
 
@@ -306,7 +306,7 @@ Os procedimentos de registro e documentação dos processos judiciais e administ
 
 <a id="ns-art-47"></a>
 
-### Art. 47 ⟨⭐⟩
+### Artigo 47 ⟨⭐⟩
 
 > ⭐ Caiu: [2017 · Q61](?s=tjsp2017#q-Q61)
 
@@ -318,7 +318,7 @@ Parágrafo único. Para efeito de divisão do trabalho entre os escreventes téc
 
 <a id="ns-art-48"></a>
 
-### Art. 48
+### Artigo 48
 
 Iniciada a operação do SAJ/PG, de utilização **obrigatória** pelas varas e ofícios de justiça, serão excluídos todos os programas eventualmente em uso.
 
@@ -326,7 +326,7 @@ Iniciada a operação do SAJ/PG, de utilização **obrigatória** pelas varas e 
 
 <a id="ns-art-49"></a>
 
-### Art. 49 ⟨⭐⟩
+### Artigo 49 ⟨⭐⟩
 
 > ⭐ Caiu: [2024 (reaplicação) · Q64](?s=tjsp2024r#q-Q64)
 
@@ -342,13 +342,13 @@ Os níveis de acesso às informações e o respectivo credenciamento (senha) dos
 
 <a id="ns-art-50"></a>
 
-### Art. 50
+### Artigo 50
 
 As alterações, exclusões e retificações feitas de modo geral nos dados registrados pelo sistema serão definidas por níveis de criticidade, cujo acesso a Corregedoria Geral da Justiça estabelecerá. Os dados retificados, alterados ou excluídos serão conservados pelo sistema e todas as operações realizadas vinculadas ao usuário que as realiza.
 
 <a id="ns-art-51"></a>
 
-### Art. 51
+### Artigo 51
 
 Os escrivães judiciais do serviço de distribuição e dos ofícios de justiça realizarão auditoria semanal no sistema, de acordo com os níveis de criticidade definidos, comunicando à Corregedoria Geral da Justiça qualquer irregularidade.
 
@@ -356,7 +356,7 @@ Os escrivães judiciais do serviço de distribuição e dos ofícios de justiça
 
 <a id="ns-art-52"></a>
 
-### Art. 52
+### Artigo 52
 
 Os distribuidores e os ofícios de justiça deverão, no sistema informatizado oficial, observadas suas respectivas atribuições:
 
@@ -374,7 +374,7 @@ Os distribuidores e os ofícios de justiça deverão, no sistema informatizado o
 
 <a id="ns-art-53"></a>
 
-### Art. 53
+### Artigo 53
 
 A inserção de dados no sistema informatizado oficial será a mais completa e abrangente possível, de modo que todas as ocorrências do processo físico constem do ambiente virtual, formando banco de dados que servirá de memória permanente.
 
@@ -392,7 +392,7 @@ A inserção de dados no sistema informatizado oficial será a mais completa e a
 
 <a id="ns-art-54"></a>
 
-### Art. 54 ⟨⭐⟩
+### Artigo 54 ⟨⭐⟩
 
 > ⭐ Caiu: [2018 · Q60](?s=tjsp2018#q-Q60)
 
@@ -404,7 +404,7 @@ Constarão do sistema informatizado:
 
 <a id="ns-art-54-inc-2"></a>
 
-2 - nos processos criminais, do júri e do juizado especial criminal: o número do processo; o nome e qualificação do réu; a data do fato; a data do recebimento ou rejeição da denúncia; o artigo de lei em que o réu foi incurso; a data da suspensão do processo (art. 366 do Código de Processo Penal e juizado especial criminal); a data da prisão; o número, livro e folhas do registro da sentença, quando adotado; o inteiro teor de pronunciamentos judiciais (despachos, decisões interlocutórias, sentenças e acórdãos); anotações sobre recursos; a data da decisão confirmatória da pronúncia; a data do trânsito em julgado; a data da expedição da guia de recolhimento, de tratamento ou de internação; o arquivamento (data e caixa) e outras observações que se entenderem relevantes;
+2 - nos processos criminais, do júri e do juizado especial criminal: o número do processo; o nome e qualificação do réu; a data do fato; a data do recebimento ou rejeição da denúncia; o artigo de lei em que o réu foi incurso; a data da suspensão do processo (artigo 366 do Código de Processo Penal e juizado especial criminal); a data da prisão; o número, livro e folhas do registro da sentença, quando adotado; o inteiro teor de pronunciamentos judiciais (despachos, decisões interlocutórias, sentenças e acórdãos); anotações sobre recursos; a data da decisão confirmatória da pronúncia; a data do trânsito em julgado; a data da expedição da guia de recolhimento, de tratamento ou de internação; o arquivamento (data e caixa) e outras observações que se entenderem relevantes;
 
 <a id="ns-art-54-inc-3"></a>
 
@@ -424,7 +424,7 @@ Constarão do sistema informatizado:
 
 <a id="ns-art-55"></a>
 
-### Art. 55 ⟨⭐⟩
+### Artigo 55 ⟨⭐⟩
 
 > ⭐ Caiu: [2024 · Q62](?s=tjsp2024#q-Q62)
 
@@ -460,9 +460,9 @@ b) se pessoa jurídica ou assemelhada, sua firma ou denominação, o número de 
 
 <a id="ns-art-56"></a>
 
-### Art. 56
+### Artigo 56
 
-Os dados **obrigatórios** previstos no [art. 55](#ns-art-55) serão apresentados pelos requerentes, na petição inicial, e pelos requeridos, na primeira oportunidade de postulação em juízo (contestação, juntada de procuração, pedido de vista, defesa preliminar, pedido de revogação de prisão preventiva etc.).
+Os dados **obrigatórios** previstos no [artigo 55](#ns-art-55) serão apresentados pelos requerentes, na petição inicial, e pelos requeridos, na primeira oportunidade de postulação em juízo (contestação, juntada de procuração, pedido de vista, defesa preliminar, pedido de revogação de prisão preventiva etc.).
 
 <a id="ns-art-56-p-1"></a>
 
@@ -482,7 +482,7 @@ Os dados **obrigatórios** previstos no [art. 55](#ns-art-55) serão apresentado
 
 <a id="ns-art-57"></a>
 
-### Art. 57
+### Artigo 57
 
 Nos ofícios de justiça, o registro e controle da movimentação dos feitos realizar-se-ão **exclusivamente** pelo sistema informatizado oficial, **vedadas** a elaboração de fichário por nome de autor e a utilização de fichas individuais materializadas em papel ou constantes de outros sistemas informatizados.
 
@@ -500,7 +500,7 @@ Nos ofícios de justiça, o registro e controle da movimentação dos feitos rea
 
 <a id="ns-art-58"></a>
 
-### Art. 58
+### Artigo 58
 
 As cartas precatórias serão cadastradas no sistema informatizado seguindo as mesmas regras dos processos comuns, consignando-se, ainda, a indicação completa do juízo deprecante, e não apenas da comarca de origem, os nomes das partes, a natureza da ação e a diligência deprecada.
 
@@ -510,25 +510,25 @@ Parágrafo único. As movimentações pertinentes, como a devolução à origem 
 
 <a id="ns-art-59"></a>
 
-### Art. 59
+### Artigo 59
 
-A extinção do processo, em caso de improcedência total da demanda, por força do acolhimento de impugnação do devedor (art. 1.015, parágrafo único, do CPC) ou em razão da estabilização da tutela (art. 304 do CPC), e a extinção do processo de execução, por força de procedência de embargos de devedor, serão cadastradas no sistema diretamente pelo ofício de justiça assim que as respectivas sentenças transitarem em julgado (ou quando retornarem de superior instância com trânsito em julgado). No mais, a extinção será cadastrada apenas quando encerrado definitivamente o processo, nada restando a ser deliberado ou cumprido pelo ofício de justiça (sentença ou acordo), considerando-se isoladamente, para tanto, a ação principal, a ação declaratória incidental, a oposição, os embargos de devedor (à execução, à execução fiscal, à adjudicação, à alienação ou à arrematação) e os embargos de terceiro.
+A extinção do processo, em caso de improcedência total da demanda, por força do acolhimento de impugnação do devedor (artigo 1.015, parágrafo único, do CPC) ou em razão da estabilização da tutela (artigo 304 do CPC), e a extinção do processo de execução, por força de procedência de embargos de devedor, serão cadastradas no sistema diretamente pelo ofício de justiça assim que as respectivas sentenças transitarem em julgado (ou quando retornarem de superior instância com trânsito em julgado). No mais, a extinção será cadastrada apenas quando encerrado definitivamente o processo, nada restando a ser deliberado ou cumprido pelo ofício de justiça (sentença ou acordo), considerando-se isoladamente, para tanto, a ação principal, a ação declaratória incidental, a oposição, os embargos de devedor (à execução, à execução fiscal, à adjudicação, à alienação ou à arrematação) e os embargos de terceiro.
 
 <a id="ns-art-60"></a>
 
-### Art. 60
+### Artigo 60
 
 A entrega definitiva dos autos de notificação, interpelação, protesto ou produção antecipada de provas, quando os processos ainda tramitarem sob a forma física, será cadastrada pelo ofício de justiça, no sistema informatizado, em campos distintos, observada a permanência em cartório durante **1 (um) mês** para extração de cópias e certidões pelos interessados no caso de produção antecipada de prova.
 
 <a id="ns-art-61"></a>
 
-### Art. 61
+### Artigo 61
 
 Compete aos ofícios de justiça:
 
 <a id="ns-art-61-inc-1"></a>
 
-1 - cadastrar diretamente no sistema informatizado oficial qualquer dos dados constantes dos arts. [54](#ns-art-54) e [55](#ns-art-55), quando forem conhecidas, necessitarem de retificação ou sofrerem alteração após a distribuição;
+1 - cadastrar diretamente no sistema informatizado oficial qualquer dos dados constantes dos artigos [54](#ns-art-54) e [55](#ns-art-55), quando forem conhecidas, necessitarem de retificação ou sofrerem alteração após a distribuição;
 
 <a id="ns-art-61-inc-2"></a>
 
@@ -552,7 +552,7 @@ Compete aos ofícios de justiça:
 
 <a id="ns-art-62"></a>
 
-### Art. 62
+### Artigo 62
 
 Quando a mesma parte estiver vinculada a processos que tramitam em outros ofícios de justiça, as eventuais retificações de seus dados **não serão** aplicadas aos feitos de outro juízo.
 
@@ -560,7 +560,7 @@ Quando a mesma parte estiver vinculada a processos que tramitam em outros ofíci
 
 <a id="ns-art-63"></a>
 
-### Art. 63
+### Artigo 63
 
 Os ofícios de justiça em geral possuirão os seguintes livros:
 
@@ -586,11 +586,11 @@ Os ofícios de justiça em geral possuirão os seguintes livros:
 
 <a id="ns-art-63-inc-6"></a>
 
-6 - pertinentes à Corregedoria Permanente, previstos no art. 23, quando for o caso e no que couber.
+6 - pertinentes à Corregedoria Permanente, previstos no artigo 23, quando for o caso e no que couber.
 
 <a id="ns-art-64"></a>
 
-### Art. 64
+### Artigo 64
 
 Os Ofícios de Justiça manterão também:
 
@@ -616,13 +616,13 @@ Os Ofícios de Justiça manterão também:
 
 <a id="ns-art-65"></a>
 
-### Art. 65
+### Artigo 65
 
 Nos ofícios de justiça integrados ao sistema informatizado oficial, os registros de remessa e recebimento de feitos e petições formalizar-se-ão **exclusivamente** pelas vias eletrônicas.
 
 <a id="ns-art-66"></a>
 
-### Art. 66
+### Artigo 66
 
 Os livros em geral, inclusive de folhas soltas, serão abertos, numerados, autenticados e encerrados pelo escrivão judicial, sempre na mesma oportunidade, podendo ser utilizado, para este fim, processo mecânico de autenticação previamente aprovado pelo Juiz Corregedor Permanente, **vedada** a substituição de folhas.
 
@@ -632,7 +632,7 @@ Parágrafo único. As folhas soltas, uma vez completado o uso, serão imediatame
 
 <a id="ns-art-67"></a>
 
-### Art. 67
+### Artigo 67
 
 O Livro Eletrônico de Visitas e Correições será formado a partir do cadastro e distribuição do expediente administrativo digital. Nele serão armazenadas as atas de visitas e correições, conforme padrão estabelecido pela Corregedoria Geral da Justiça. As atas serão assinadas pelo Juiz Corregedor Permanente, pelo Escrivão Judicial e demais servidores da Unidade.
 
@@ -654,19 +654,19 @@ O Livro Eletrônico de Visitas e Correições será formado a partir do cadastro
 
 <a id="ns-art-68"></a>
 
-### Art. 68
+### Artigo 68
 
 O Livro Protocolo de Autos e Papéis em Geral, com tantos desdobramentos quantos recomendem a natureza e o movimento do ofício de justiça, destina-se ao registro da entrega ou remessa, que não impliquem devolução e, excepcionalmente, para o uso estabelecido no [artigo 69](#ns-art-69), [§ 3°](#ns-art-69-p-3).
 
 <a id="ns-art-69"></a>
 
-### Art. 69
+### Artigo 69
 
 A carga e descarga de autos entre os usuários internos do sistema informatizado oficial serão feitas eletronicamente e controladas **exclusivamente** por intermédio do sistema, onde serão registrados, **obrigatoriamente**, no campo próprio, o envio, o recebimento e a devolução, com indicação de data e de usuário responsável por cada ato.
 
 <a id="ns-art-69-p-1"></a>
 
-§ 1º Para os usuários externos (Ministério Público, Defensoria Pública, Procuradorias etc.) as cargas serão efetuadas no sistema informatizado e terão recebimento automático, devendo ser impresso relatório da carga em duas vias para que haja o lançamento efetivo do recebimento pelo destinatário, com posterior arquivamento no classificador previsto no [artigo 75](#ns-art-75), inciso 7 ou juntada aos autos, na forma do [art. 162](#ns-art-162).
+§ 1º Para os usuários externos (Ministério Público, Defensoria Pública, Procuradorias etc.) as cargas serão efetuadas no sistema informatizado e terão recebimento automático, devendo ser impresso relatório da carga em duas vias para que haja o lançamento efetivo do recebimento pelo destinatário, com posterior arquivamento no classificador previsto no [artigo 75](#ns-art-75), inciso 7 ou juntada aos autos, na forma do [artigo 162](#ns-art-162).
 
 <a id="ns-art-69-p-2"></a>
 
@@ -678,7 +678,7 @@ A carga e descarga de autos entre os usuários internos do sistema informatizado
 
 <a id="ns-art-70"></a>
 
-### Art. 70
+### Artigo 70
 
 O Livro de Carga de Mandados poderá ser desdobrado em número equivalente ao dos oficiais de justiça em exercício, destinando-se um para cada qual.
 
@@ -688,7 +688,7 @@ Parágrafo único. Serão também registradas no Livro de Carga de Mandados as p
 
 <a id="ns-art-71"></a>
 
-### Art. 71
+### Artigo 71
 
 Todas as cargas receberão as correspondentes baixas, assim que restituídos os autos ou mandados, na presença do interessado, sempre que possível ou por este exigido.
 
@@ -698,7 +698,7 @@ Parágrafo único. Quando não utilizada a carga eletrônica, será lançada cer
 
 <a id="ns-art-72"></a>
 
-### Art. 72
+### Artigo 72
 
 O Livro Registro de Sentenças formar-se-á pelas vias emitidas para tal fim, numeradas em série anual renovável (1/80, 2/80, 3/80, ... , 1/82, 2/82 etc.) e autenticadas pelo escrivão judicial, o qual certificará sua correspondência com o teor da sentença constante dos autos.
 
@@ -736,13 +736,13 @@ O Livro Registro de Sentenças formar-se-á pelas vias emitidas para tal fim, nu
 
 <a id="ns-art-73"></a>
 
-### Art. 73
+### Artigo 73
 
 Manter-se-á rigoroso controle sobre os livros em geral, incumbindose o Juiz Corregedor Permanente de coibir eventuais abusos ou excessos.
 
 <a id="ns-art-74"></a>
 
-### Art. 74
+### Artigo 74
 
 Os livros em andamento ou findos serão bem conservados, em local adequado e seguro dentro do ofício de justiça, devidamente ordenados e, quando for o caso, encadernados, classificados ou catalogados.
 
@@ -758,7 +758,7 @@ Os livros em andamento ou findos serão bem conservados, em local adequado e seg
 
 <a id="ns-art-75"></a>
 
-### Art. 75
+### Artigo 75
 
 Os ofícios de justiça possuirão os seguintes classificadores:
 
@@ -800,15 +800,15 @@ Os ofícios de justiça possuirão os seguintes classificadores:
 
 <a id="ns-art-76"></a>
 
-### Art. 76
+### Artigo 76
 
 Os atos normativos, decisões e comunicados do Conselho Superior da Magistratura e da Corregedoria Geral da Justiça de interesse do ofício de justiça serão arquivados e indexados, com índice por assunto, mediante utilização do sistema informatizado, **facultada** a manutenção de classificadores próprios.
 
 <a id="ns-art-77"></a>
 
-### Art. 77
+### Artigo 77
 
-O classificador referido no inciso [2](#ns-art-75-inc-2) do [art. 75](#ns-art-75) destina-se ao arquivamento, em ordem cronológica, das cópias de ofícios que não se refiram a feito do próprio ofício de justiça.
+O classificador referido no inciso [2](#ns-art-75-inc-2) do [artigo 75](#ns-art-75) destina-se ao arquivamento, em ordem cronológica, das cópias de ofícios que não se refiram a feito do próprio ofício de justiça.
 
 <a id="ns-art-77-p-1"></a>
 
@@ -820,21 +820,21 @@ O classificador referido no inciso [2](#ns-art-75-inc-2) do [art. 75](#ns-art-75
 
 <a id="ns-art-78"></a>
 
-### Art. 78
+### Artigo 78
 
-Os ofícios e mensagens eletrônicas expedidos e recebidos, mencionados nos incisos [2](#ns-art-75-inc-2), [3 ](#ns-art-75-inc-3)e [6](#ns-art-75-inc-6) do [art. 75](#ns-art-75), serão conservadas pelo prazo de **1 (um) ano**, a partir da data de expedição ou do recebimento pelo ofício de justiça. Paragrafo único. Decorrido o prazo estabelecido, e desde que reputados sem utilidade para conservação pelo escrivão judicial, serão inutilizados, mediante a autorização do Juiz Corregedor Permanente, nos termos do § [2º](#ns-art-74-p-2) do [art. 74](#ns-art-74).
+Os ofícios e mensagens eletrônicas expedidos e recebidos, mencionados nos incisos [2](#ns-art-75-inc-2), [3 ](#ns-art-75-inc-3)e [6](#ns-art-75-inc-6) do [artigo 75](#ns-art-75), serão conservadas pelo prazo de **1 (um) ano**, a partir da data de expedição ou do recebimento pelo ofício de justiça. Paragrafo único. Decorrido o prazo estabelecido, e desde que reputados sem utilidade para conservação pelo escrivão judicial, serão inutilizados, mediante a autorização do Juiz Corregedor Permanente, nos termos do § [2º](#ns-art-74-p-2) do [artigo 74](#ns-art-74).
 
 <a id="ns-art-79"></a>
 
-### Art. 79
+### Artigo 79
 
-As guias de recolhimento de diligências do oficial de justiça serão conservadas pelo prazo mínimo de **dois anos** contados do arquivamento, aplicando-se, quanto à inutilização, o disposto no do § [2º](#ns-art-74-p-2) do [art. 74](#ns-art-74).
+As guias de recolhimento de diligências do oficial de justiça serão conservadas pelo prazo mínimo de **dois anos** contados do arquivamento, aplicando-se, quanto à inutilização, o disposto no do § [2º](#ns-art-74-p-2) do [artigo 74](#ns-art-74).
 
 ## Seção 7 — Da Escrituração
 
 <a id="ns-art-80"></a>
 
-### Art. 80
+### Artigo 80
 
 Na lavratura de atos, termos, requisições, ordens, autorizações, informações, certidões ou traslados, que constarão de livros, autos de processo, ou papéis avulsos, excluídas as autuações e capas, serão observados os seguintes requisitos:
 
@@ -860,7 +860,7 @@ Na lavratura de atos, termos, requisições, ordens, autorizações, informaçõ
 
 <a id="ns-art-81"></a>
 
-### Art. 81
+### Artigo 81
 
 Na escrituração serão evitadas as seguintes práticas:
 
@@ -886,7 +886,7 @@ Na escrituração serão evitadas as seguintes práticas:
 
 <a id="ns-art-82"></a>
 
-### Art. 82 ⟨⭐⟩
+### Artigo 82 ⟨⭐⟩
 
 > ⭐ Caiu: [2024 (reaplicação) · Q61](?s=tjsp2024r#q-Q61)
 
@@ -910,7 +910,7 @@ Na escrituração **é vedada**:
 
 <a id="ns-art-83"></a>
 
-### Art. 83
+### Artigo 83
 
 A escrituração de termos, atos e papéis em geral observará os critérios da clareza, objetividade e síntese, sem descuidar da perfeita individualização de pessoas, fatos ou coisas, quando necessária.
 
@@ -932,7 +932,7 @@ A escrituração de termos, atos e papéis em geral observará os critérios da 
 
 <a id="ns-art-84"></a>
 
-### Art. 84 ⟨⭐⟩
+### Artigo 84 ⟨⭐⟩
 
 > ⭐ Caiu: [2018 · Q61](?s=tjsp2018#q-Q61)
 
@@ -956,7 +956,7 @@ Os instrumentos de ordens, requisições, precatórias, ofícios e autorizaçõe
 
 <a id="ns-art-85"></a>
 
-### Art. 85 ⟨⭐⟩
+### Artigo 85 ⟨⭐⟩
 
 > ⭐ Caiu: [2023 · Q64](?s=tjsp2023#q-Q64)
 
@@ -980,11 +980,11 @@ Os mandados, as cartas postais, os ofícios gerais de comunicação, expedidos e
 
 <a id="ns-art-85-p-2"></a>
 
-§ 2º A emissão de cartas postais, considerada inclusive a expedição por meio eletrônico, independerão da assinatura do escrivão ou escreventes, desde que do documento conste o nome e o cargo do funcionário emitente, inexista determinação do juiz em sentido contrário, a hipótese não se enquadre nas disposições contidas no § [1º](#ns-art-85-p-1) deste artigo e seja observado o disposto no parágrafo único do [art. 94](#ns-art-94).
+§ 2º A emissão de cartas postais, considerada inclusive a expedição por meio eletrônico, independerão da assinatura do escrivão ou escreventes, desde que do documento conste o nome e o cargo do funcionário emitente, inexista determinação do juiz em sentido contrário, a hipótese não se enquadre nas disposições contidas no § [1º](#ns-art-85-p-1) deste artigo e seja observado o disposto no parágrafo único do [artigo 94](#ns-art-94).
 
 <a id="ns-art-86"></a>
 
-### Art. 86
+### Artigo 86
 
 As disposições previstas nesta seção, relativas à escrituração em meio físico, aplicam-se, no que couber, à escrituração no sistema informatizado oficial, especialmente:
 
@@ -1004,7 +1004,7 @@ As disposições previstas nesta seção, relativas à escrituração em meio f�
 
 <a id="ns-art-87"></a>
 
-### Art. 87
+### Artigo 87
 
 Ao receber a petição inicial ou a denúncia, o ofício de justiça providenciará, em **24 (vinte e quatro) horas**, a autuação, nela afixando a etiqueta que, gerada pelo sistema informatizado e oriunda do distribuidor, atribui número ao processo e traz outros dados relevantes (juízo, natureza do feito, nomes das partes, data etc.).
 
@@ -1014,13 +1014,13 @@ Parágrafo único. É dispensada a lavratura de certidão, no interior dos autos
 
 <a id="ns-art-88"></a>
 
-### Art. 88
+### Artigo 88
 
 O ofício de justiça afixará nas autuações tarjas coloridas, na posição horizontal, para assinalar situações especiais descritas nestas Normas de Serviço.
 
 <a id="ns-art-89"></a>
 
-### Art. 89
+### Artigo 89
 
 Os autos de processos não excederão de 200 (duzentas) folhas em cada volume, **salvo** determinação judicial expressa em contrário ou para manter peça processual com seus documentos anexos, podendo, nestes casos, ser encerrado com mais ou menos folhas.
 
@@ -1034,13 +1034,13 @@ Os autos de processos não excederão de 200 (duzentas) folhas em cada volume, *
 
 <a id="ns-art-90"></a>
 
-### Art. 90
+### Artigo 90
 
 Nos feitos antecedidos por procedimentos preparatórios, a peça inaugural (petição inicial de ação civil pública, representação em procedimento afeto à área infracional da infância e juventude, denúncia em ação penal pública etc.) terá numeração própria, apondo-se o número da folha, seguido da letra “i” (1-i; 2-i; 3-i...), de tal forma que a numeração dos mencionados procedimentos preparatórios (inquéritos civis, comunicações de atos infracionais, inquéritos policiais etc) seja sempre aproveitada integralmente.
 
 <a id="ns-art-91"></a>
 
-### Art. 91 ⟨⭐⟩
+### Artigo 91 ⟨⭐⟩
 
 > ⭐ Caiu: [2018 · Q62](?s=tjsp2018#q-Q62)
 
@@ -1058,7 +1058,7 @@ Os escrivães judiciais ou, sob sua supervisão, os escreventes zelarão pela co
 
 <a id="ns-art-92"></a>
 
-### Art. 92 ⟨⭐⟩
+### Artigo 92 ⟨⭐⟩
 
 > ⭐ Caiu: [2017 · Q62](?s=tjsp2017#q-Q62)
 
@@ -1074,7 +1074,7 @@ Os escrivães judiciais ou, sob sua supervisão, os escreventes zelarão pela co
 
 <a id="ns-art-93"></a>
 
-### Art. 93
+### Artigo 93
 
 Por ocasião da juntada de petições e documentos (ofícios recebidos, laudos, mandados, precatórias etc.), lavrar-se-á o respectivo termo de juntada.
 
@@ -1088,7 +1088,7 @@ Por ocasião da juntada de petições e documentos (ofícios recebidos, laudos, 
 
 <a id="ns-art-93-p-3"></a>
 
-§ 3º Recebidas petições via fac-símile ou por correio eletrônico (e-mail) diretamente no ofício de justiça ou na vara, será imediatamente lançado número de protocolo no corpo do documento, para oportuno controle dos prazos previstos no caput e parágrafo único do art. 2º da Lei Federal nº 9.800, de 26.05.1999.
+§ 3º Recebidas petições via fac-símile ou por correio eletrônico (e-mail) diretamente no ofício de justiça ou na vara, será imediatamente lançado número de protocolo no corpo do documento, para oportuno controle dos prazos previstos no caput e parágrafo único do artigo 2º da Lei Federal nº 9.800, de 26.05.1999.
 
 <a id="ns-art-93-p-4"></a>
 
@@ -1096,7 +1096,7 @@ Por ocasião da juntada de petições e documentos (ofícios recebidos, laudos, 
 
 <a id="ns-art-94"></a>
 
-### Art. 94
+### Artigo 94
 
 Todos os atos e termos do processo serão certificados nos autos e anotados no sistema informatizado oficial.
 
@@ -1106,13 +1106,13 @@ Parágrafo único. Dispensa-se a certificação e anotação de que trata o capu
 
 <a id="ns-art-95"></a>
 
-### Art. 95
+### Artigo 95
 
-**Ressalvado** o disposto no [art. 140](#ns-art-140), **é vedado** o lançamento de termos no verso de petições, documentos, guias etc., devendo ser usada, quando necessária, outra folha, com inutilização dos espaços em branco.
+**Ressalvado** o disposto no [artigo 140](#ns-art-140), **é vedado** o lançamento de termos no verso de petições, documentos, guias etc., devendo ser usada, quando necessária, outra folha, com inutilização dos espaços em branco.
 
 <a id="ns-art-96"></a>
 
-### Art. 96
+### Artigo 96
 
 **São vedados** o lançamento de cotas marginais ou interlineares nos autos, a prática de sublinhar palavras à tinta ou a lápis, ou o emprego de expressões injuriosas nos escritos apresentados no processo, incumbindo ao serventuário, ao constatar a irregularidade, comunicá-la imediatamente ao juiz.
 
@@ -1120,7 +1120,7 @@ Parágrafo único. Dispensa-se a certificação e anotação de que trata o capu
 
 <a id="ns-art-97"></a>
 
-### Art. 97 ⟨⭐⟩
+### Artigo 97 ⟨⭐⟩
 
 > ⭐ Caiu: [2021 · Q62](?s=tjsp2021#q-Q62)
 
@@ -1136,11 +1136,11 @@ Deverá ser feita conclusão dos autos no prazo de **1 (um) dia** e executados o
 
 <a id="ns-art-97-p-3"></a>
 
-§ 3º Serão considerados para fins do que dispõe o art. 12 do Código de Processo Civil os processos físicos com movimentação “Conclusos para Sentença”.
+§ 3º Serão considerados para fins do que dispõe o artigo 12 do Código de Processo Civil os processos físicos com movimentação “Conclusos para Sentença”.
 
 <a id="ns-art-98"></a>
 
-### Art. 98
+### Artigo 98
 
 Constarão dos termos de movimentação dos processos a data do efetivo encaminhamento dos autos e, sempre que possível, os nomes, por extenso, dos juízes, representantes do Ministério Público, advogados ou daqueles a quem se refiram.
 
@@ -1166,7 +1166,7 @@ Constarão dos termos de movimentação dos processos a data do efetivo encaminh
 
 <a id="ns-art-99"></a>
 
-### Art. 99
+### Artigo 99
 
 Nenhum processo permanecerá paralisado em cartório, além dos prazos legais ou fixados, ou ficará sem andamento por mais de **30 (trinta) dias**, no aguardo de diligências (informações, respostas a ofícios ou requisições, providências das partes etc.).
 
@@ -1178,15 +1178,15 @@ Parágrafo único. Decorrido o prazo de **30 (trinta) dias**, o ofício de justi
 
 <a id="ns-art-103"></a>
 
-### Art. 103
+### Artigo 103
 
-Os papéis em andamento ou findos serão bem conservados e, quando for o caso, encadernados, classificados ou catalogados, aplicando-se, quanto ao seu descarte, o disposto no § [2º](#ns-art-74-p-2) do [art. 74](#ns-art-74).
+Os papéis em andamento ou findos serão bem conservados e, quando for o caso, encadernados, classificados ou catalogados, aplicando-se, quanto ao seu descarte, o disposto no § [2º](#ns-art-74-p-2) do [artigo 74](#ns-art-74).
 
 ## Seção 10 — Das Certidões
 
 <a id="ns-art-104"></a>
 
-### Art. 104 ⟨⭐⟩
+### Artigo 104 ⟨⭐⟩
 
 > ⭐ Caiu: [2024 · Q63](?s=tjsp2024#q-Q63)
 
@@ -1214,7 +1214,7 @@ A expedição de certidões em breve relatório ou de inteiro teor compete **exc
 
 <a id="ns-art-104-a"></a>
 
-### Art. 104-A
+### Artigo 104-A
 
 A requerimento escrito do credor, tratando-se de decisão judicial, transitada em julgado, que reconheça a existência de obrigação de pagar quantia certa ou alimentos, expedir-se-á certidão de teor da decisão para fins de protesto extrajudicial, a qual deverá indicar:
 
@@ -1268,7 +1268,7 @@ c) a data do decurso do prazo para pagamento voluntário, nos termos do artigo 5
 
 <a id="ns-art-105"></a>
 
-### Art. 105
+### Artigo 105
 
 Os mandados de citação, intimação e demais atos a serem cumpridos pelos Oficiais de Justiça submetem-se às regras previstas no Capítulo 7 destas Normas de Serviço.
 
@@ -1278,31 +1278,31 @@ Parágrafo único. Os mandados e contramandados de prisão e alvarás de soltura
 
 <a id="ns-art-106"></a>
 
-### Art. 106
+### Artigo 106
 
 Revogado.
 
 <a id="ns-art-107"></a>
 
-### Art. 107
+### Artigo 107
 
 Revogado.
 
 <a id="ns-art-108"></a>
 
-### Art. 108
+### Artigo 108
 
 Revogado.
 
 <a id="ns-art-109"></a>
 
-### Art. 109
+### Artigo 109
 
 Revogado.
 
 <a id="ns-art-110"></a>
 
-### Art. 110
+### Artigo 110
 
 Revogado.
 
@@ -1310,7 +1310,7 @@ Revogado.
 
 <a id="ns-art-111"></a>
 
-### Art. 111
+### Artigo 111
 
 A lavratura de ofícios observará as regras de escrituração dispostas na Seção 7 do presente capítulo e o seguinte:
 
@@ -1326,13 +1326,13 @@ A lavratura de ofícios observará as regras de escrituração dispostas na Seç
 
 <a id="ns-art-112"></a>
 
-### Art. 112
+### Artigo 112
 
 **Ressalvada** a utilização dos meios convencionais no caso de indisponibilidade do sistema informatizado e do sistema de malote digital, quando implantado, as comunicações oficiais que transitem entre os ofícios de justiça serão por meio eletrônico, observadas as regras estabelecidas nesta Seção.
 
 <a id="ns-art-113"></a>
 
-### Art. 113
+### Artigo 113
 
 Serão transmitidas eletronicamente:
 
@@ -1362,13 +1362,13 @@ Serão transmitidas eletronicamente:
 
 <a id="ns-art-114"></a>
 
-### Art. 114
+### Artigo 114
 
 A transmissão eletrônica de informações e documentos será realizada por dirigente, escrivão judicial, chefe de seção e escrevente técnico judiciário.
 
 <a id="ns-art-115"></a>
 
-### Art. 115
+### Artigo 115
 
 O remetente da comunicação eletrônica deverá:
 
@@ -1378,7 +1378,7 @@ O remetente da comunicação eletrônica deverá:
 
 <a id="ns-art-115-inc-2"></a>
 
-2 - preencher o campo “para” com o endereço eletrônico da unidade destinatária e o campo “assunto” com o número do processo e a especificação de uma hipótese do [art. 113](#ns-art-113);
+2 - preencher o campo “para” com o endereço eletrônico da unidade destinatária e o campo “assunto” com o número do processo e a especificação de uma hipótese do [artigo 113](#ns-art-113);
 
 <a id="ns-art-115-inc-3"></a>
 
@@ -1410,7 +1410,7 @@ O remetente da comunicação eletrônica deverá:
 
 <a id="ns-art-116"></a>
 
-### Art. 116
+### Artigo 116
 
 O ofício de justiça que receber a mensagem deverá:
 
@@ -1436,13 +1436,13 @@ O ofício de justiça que receber a mensagem deverá:
 
 <a id="ns-art-117"></a>
 
-### Art. 117
+### Artigo 117
 
-A resposta aos e-mails deverá ser dada eletronicamente, cabendo ao juiz, a quem a mensagem houver sido encaminhada nos termos do inciso [5](#ns-art-116-inc-5) do [art. 116](#ns-art-116), ou ao funcionário, encarregado do envio da resposta, preencher no campo “para” o endereço do correio eletrônico (e-mail) da unidade cartorária do remetente da mensagem original.
+A resposta aos e-mails deverá ser dada eletronicamente, cabendo ao juiz, a quem a mensagem houver sido encaminhada nos termos do inciso [5](#ns-art-116-inc-5) do [artigo 116](#ns-art-116), ou ao funcionário, encarregado do envio da resposta, preencher no campo “para” o endereço do correio eletrônico (e-mail) da unidade cartorária do remetente da mensagem original.
 
 <a id="ns-art-118"></a>
 
-### Art. 118
+### Artigo 118
 
 Na ausência da expedição de confirmação de entrega e leitura pelo destinatário da mensagem, presumir-se-ão recebidas e lidas as mensagens no primeiro dia útil subsequente ao do envio.
 
@@ -1452,39 +1452,39 @@ Parágrafo único. Tratando-se de medidas urgentes, se frustrada a entrega, ou s
 
 <a id="ns-art-119"></a>
 
-### Art. 119
+### Artigo 119
 
-Em se tratando de documentos que devam ser juntados em processo digital, será feita em PDF a impressão de que cuidam os incisos [4 ](#ns-art-115-inc-4)e [8](#ns-art-115-inc-8) do [art. 115](#ns-art-115) e o inciso [2](#ns-art-116-inc-2) do [art. 116](#ns-art-116).
+Em se tratando de documentos que devam ser juntados em processo digital, será feita em PDF a impressão de que cuidam os incisos [4 ](#ns-art-115-inc-4)e [8](#ns-art-115-inc-8) do [artigo 115](#ns-art-115) e o inciso [2](#ns-art-116-inc-2) do [artigo 116](#ns-art-116).
 
 <a id="ns-art-120"></a>
 
-### Art. 120
+### Artigo 120
 
 Nos casos de inoperância do certificado digital ou enquanto não for disponibilizado, o remetente materializará o documento em papel, colherá a assinatura, digitalizará o documento assinado e o enviará como anexo da mensagem eletrônica.
 
 <a id="ns-art-121"></a>
 
-### Art. 121
+### Artigo 121
 
-Cumpridas as providências dos arts. [115](#ns-art-115), [116](#ns-art-116) e [117](#ns-art-117), as mensagens eletrônicas e seus anexos serão deletados.
+Cumpridas as providências dos artigos [115](#ns-art-115), [116](#ns-art-116) e [117](#ns-art-117), as mensagens eletrônicas e seus anexos serão deletados.
 
 ## Subseção 1 — Das Informações Eletrônicas Obtidas por Meio do Sistema Infojud
 
 <a id="ns-art-121-a"></a>
 
-### Art. 121-A
+### Artigo 121-A
 
 A solicitação e o recebimento de informações da Receita Federal do Brasil relacionadas a endereço ou a situação econômico-financeira da parte em processo judicial serão realizadas pelo sistema Infojud, diretamente pelos Magistrados ou servidores indicados, sendo **obrigatório** o uso do Certificado Digital - ICP Brasil, Padrão A-3.
 
 <a id="ns-art-121-b"></a>
 
-### Art. 121-B
+### Artigo 121-B
 
 As informações relacionadas à situação econômico-financeira ou outras de natureza sigilosa, dirigidas a processos físicos, serão disponibilizadas em formato digital no andamento processual, com utilização da funcionalidade denominada ‘sigilo do documento’, configurada para que o acesso, via Portal e-SAJ, fique restrito aos advogados das partes e, desde que devidamente habilitados a atuar no processo, aos defensores públicos, promotores de justiça e integrantes de outras instituições conveniadas.
 
 <a id="ns-art-121-c"></a>
 
-### Art. 121-C
+### Artigo 121-C
 
 Serão igualmente juntadas aos autos as informações que versarem apenas sobre o endereço da parte, **não será** necessária a tramitação sob segredo de justiça.
 
@@ -1492,7 +1492,7 @@ Serão igualmente juntadas aos autos as informações que versarem apenas sobre 
 
 <a id="ns-art-122"></a>
 
-### Art. 122
+### Artigo 122
 
 A carta precatória será confeccionada em 3 (três) vias, servindo, uma delas, de contrafé.
 
@@ -1506,7 +1506,7 @@ A carta precatória será confeccionada em 3 (três) vias, servindo, uma delas, 
 
 <a id="ns-art-122-p-3"></a>
 
-§ 3º Se a ordem judicial puder ser cumprida remotamente, o ato **não será** deprecado, **salvo** nas situações abaixo e desde que estejam devidamente fundamentadas na decisão judicial que determinar a expedição da deprecata: a. Não disponibilização de data para a realização de audiência em Estação Passiva ([artigo 156-A](#ns-art-156-a)), em **30 dias** para processos em que há réu preso ou menor internado, ou **90 dias** para os demais casos. b.Na hipótese do art. 1.029, inciso 3, destas NSCGJ; c. Quando necessária a prática de ato a ser cumprido presencialmente para viabilizar posterior ato remoto (por exemplo: intimação presencial de testemunha que será ouvida remotamente por videoconferência), excetuando-se os processos eletrônicos nas comarcas onde já implantado o compartilhamento de mandados; d. para pessoas com dados protegidos a que se refere o Provimento CG nº 32/2000. e. Suprimido.
+§ 3º Se a ordem judicial puder ser cumprida remotamente, o ato **não será** deprecado, **salvo** nas situações abaixo e desde que estejam devidamente fundamentadas na decisão judicial que determinar a expedição da deprecata: a. Não disponibilização de data para a realização de audiência em Estação Passiva ([artigo 156-A](#ns-art-156-a)), em **30 dias** para processos em que há réu preso ou menor internado, ou **90 dias** para os demais casos. b.Na hipótese do artigo 1.029, inciso 3, destas NSCGJ; c. Quando necessária a prática de ato a ser cumprido presencialmente para viabilizar posterior ato remoto (por exemplo: intimação presencial de testemunha que será ouvida remotamente por videoconferência), excetuando-se os processos eletrônicos nas comarcas onde já implantado o compartilhamento de mandados; d. para pessoas com dados protegidos a que se refere o Provimento CG nº 32/2000. e. Suprimido.
 
 <a id="ns-art-122-p-4"></a>
 
@@ -1534,31 +1534,31 @@ A carta precatória será confeccionada em 3 (três) vias, servindo, uma delas, 
 
 <a id="ns-art-123"></a>
 
-### Art. 123
+### Artigo 123
 
 Constatado que o ato pode ser cumprido em endereço de jurisdição diversa daquela constante da carta precatória, ou ainda, que o endereço originário pertence à outra jurisdição, deverá o juízo deprecado encaminhá-la ao juízo competente, comunicando tal fato ao juízo deprecante.
 
 <a id="ns-art-124"></a>
 
-### Art. 124
+### Artigo 124
 
 O juízo deprecado devolverá a carta precatória, **independentemente** de cumprimento, quando não devidamente instruída e não houver regularização no prazo determinado.
 
 <a id="ns-art-125"></a>
 
-### Art. 125
+### Artigo 125
 
 As cartas precatórias **não serão** autuadas, servindo os encartes remetidos pelo juízo deprecante como face das mesmas, sobre os quais o ofício de justiça deprecado afixará a etiqueta adesiva remetida pelo ofício do distribuidor, que servirá de identificação das partes e da natureza do feito, cuidando também anotar no alto, à direita, o número do processo.
 
 <a id="ns-art-126"></a>
 
-### Art. 126
+### Artigo 126
 
 As cartas precatórias, quando possível, servirão como mandado.
 
 <a id="ns-art-127"></a>
 
-### Art. 127
+### Artigo 127
 
 Não atendidos pedidos de informações sobre o cumprimento do ato, cumprirá ao ofício de justiça do juízo deprecante reiterar a solicitação e estabelecer contato telefônico com o escrivão do juízo deprecado, de tudo certificando nos autos.
 
@@ -1568,21 +1568,21 @@ Parágrafo único. Em caso de inércia, os autos serão conclusos ao juiz do fei
 
 <a id="ns-art-128"></a>
 
-### Art. 128
+### Artigo 128
 
 É permitida a retirada da carta cumprida junto ao juízo deprecado, para a entrega ao juízo deprecante, desde que nela conste o nome do advogado da parte que tiver interesse no cumprimento do ato, com o número da respectiva inscrição na Ordem dos Advogados do Brasil.
 
 <a id="ns-art-129"></a>
 
-### Art. 129
+### Artigo 129
 
 Ao retornar cumprida a precatória, o escrivão judicial juntará, aos autos principais, apenas as peças essenciais, imprescindíveis à compreensão das diligências realizadas no juízo deprecado, especialmente as certidões de lavra dos oficiais de justiça e os termos do que foi deprecado, **salvo** determinação judicial em contrário.
 
 <a id="ns-art-130"></a>
 
-### Art. 130
+### Artigo 130
 
-Havendo urgência, transmitir-se-á a carta precatória por fac-símile (fax), telegrama, telefone, radiograma ou correio eletrônico (e-mail), observando-se as cautelas previstas nos arts. 264 e 265 do Código de Processo Civil e nos arts. 354 e 356 do Código de Processo Penal.
+Havendo urgência, transmitir-se-á a carta precatória por fac-símile (fax), telegrama, telefone, radiograma ou correio eletrônico (e-mail), observando-se as cautelas previstas nos artigos 264 e 265 do Código de Processo Civil e nos artigos 354 e 356 do Código de Processo Penal.
 
 <a id="ns-art-130-p-u"></a>
 
@@ -1590,7 +1590,7 @@ Parágrafo único. A via original da carta **não será** encaminhada ao juízo 
 
 <a id="ns-art-131"></a>
 
-### Art. 131
+### Artigo 131
 
 As cartas rogatórias cíveis e criminais serão expedidas conforme o procedimento, modelos e formulários aprovados e divulgados pela Corregedoria Geral da Justiça no sítio do Tribunal de Justiça na internet.
 
@@ -1598,7 +1598,7 @@ As cartas rogatórias cíveis e criminais serão expedidas conforme o procedimen
 
 <a id="ns-art-132"></a>
 
-### Art. 132
+### Artigo 132
 
 A intimação dos atos e termos do processo ou de expediente administrativo far-se-á, sempre que possível, por meio eletrônico e mediante publicação no Diário da Justiça Eletrônico.
 
@@ -1608,7 +1608,7 @@ Parágrafo único. **É vedado** ao servidor dos ofícios de justiça prestar in
 
 <a id="ns-art-133"></a>
 
-### Art. 133
+### Artigo 133
 
 Os despachos, decisões interlocutórias e sentenças devem ser encaminhados à publicação no Diário da Justiça Eletrônico, dentro do prazo máximo de **3 (três) dias**, a contar da devolução dos autos em cartório.
 
@@ -1618,7 +1618,7 @@ Parágrafo único. O mesmo prazo deverá ser observado para fins de cumprimento 
 
 <a id="ns-art-134"></a>
 
-### Art. 134
+### Artigo 134
 
 As intimações de atos ordinatórios, despachos, decisões interlocutórias e sentenças, qualquer que seja o meio empregado, consumar-se-ão de maneira objetiva e precisa, sem ambiguidades e omissões, e conterão:
 
@@ -1636,7 +1636,7 @@ As intimações de atos ordinatórios, despachos, decisões interlocutórias e s
 
 <a id="ns-art-135"></a>
 
-### Art. 135
+### Artigo 135
 
 Nas intimações pela imprensa:
 
@@ -1654,25 +1654,25 @@ Parágrafo único. Será publicada apenas a parte dispositiva das decisões prof
 
 <a id="ns-art-136"></a>
 
-### Art. 136
+### Artigo 136
 
-A publicação omissa em relação aos requisitos constantes dos arts. [134](#ns-art-134) e [135](#ns-art-135) e que cause efetivo prejuízo a qualquer das partes será considerada nula.
+A publicação omissa em relação aos requisitos constantes dos artigos [134](#ns-art-134) e [135](#ns-art-135) e que cause efetivo prejuízo a qualquer das partes será considerada nula.
 
 <a id="ns-art-137"></a>
 
-### Art. 137
+### Artigo 137
 
 Quando ocorrer erro ou omissão de elemento indispensável na publicação, **independentemente** de despacho ou de reclamação da parte, proceder-seá imediatamente à retificação e nova publicação, encartando-se aos autos cópia do ato incorretamente publicado.
 
 <a id="ns-art-138"></a>
 
-### Art. 138
+### Artigo 138
 
 Nos processos que tramitam sob segredo de justiça, **é vedada** a menção ao nome completo das partes, devendo constar das decisões judiciais, das sentenças – relatório, fundamentação e/ou parte dispositiva – e das publicações no Diário de Justiça Eletrônico Nacional (DJEN) apenas as respectivas iniciais.
 
 <a id="ns-art-139"></a>
 
-### Art. 139
+### Artigo 139
 
 Os escrivães judiciais farão publicar no Diário da Justiça, juntamente com as respectivas intimações, o valor da taxa judiciária que deve ser recolhida pelas partes, bem como o valor das importâncias que, objeto de cálculo, devam ser depositadas, em quaisquer processos e a qualquer título.
 
@@ -1682,7 +1682,7 @@ Parágrafo único. Todas as intimações, publicadas para que as partes se manif
 
 <a id="ns-art-140"></a>
 
-### Art. 140
+### Artigo 140
 
 A publicação de atos ordinatórios, despachos, decisões interlocutórias e sentenças, no Diário da Justiça Eletrônico, será documentada pelo encarte, aos autos, da respectiva certidão gerada automaticamente pelo sistema informatizado oficial ou, na impossibilidade, pela certidão aposta na mesma folha, ao pé, ou, se não houver espaço, no verso da folha em que lançado o ato publicado.
 
@@ -1692,7 +1692,7 @@ Parágrafo único. As publicações feitas no Diário da Justiça Eletrônico co
 
 <a id="ns-art-141"></a>
 
-### Art. 141
+### Artigo 141
 
 Nas intimações por edital:
 
@@ -1718,7 +1718,7 @@ Parágrafo único. Quando o processo tramitar sob segredo de justiça, os editai
 
 <a id="ns-art-142"></a>
 
-### Art. 142
+### Artigo 142
 
 Caberá aos escrivães judiciais velar pelo adequado cumprimento das normas atinentes às publicações ou às intimações por carta, conferindo diariamente seu teor, sem prejuízo da fiscalização ordinária dos Juízes Corregedores Permanentes.
 
@@ -1726,13 +1726,13 @@ Caberá aos escrivães judiciais velar pelo adequado cumprimento das normas atin
 
 <a id="ns-art-143"></a>
 
-### Art. 143
+### Artigo 143
 
 A designação de audiências é atribuição exclusiva e indelegável do juiz, **salvo** nos juizados especiais.
 
 <a id="ns-art-144"></a>
 
-### Art. 144
+### Artigo 144
 
 Havendo adiamento, ou nova designação para continuação, a nova data será marcada no próprio termo, com ciência imediata aos comparecentes.
 
@@ -1742,7 +1742,7 @@ Parágrafo único. Os acordos extrajudiciais, desistências e os pedidos de susp
 
 <a id="ns-art-145"></a>
 
-### Art. 145
+### Artigo 145
 
 Os termos de audiência serão:
 
@@ -1764,25 +1764,25 @@ Os termos de audiência serão:
 
 <a id="ns-art-146"></a>
 
-### Art. 146
+### Artigo 146
 
 Os termos de audiência conterão em resumo, todo o ocorrido durante a audiência, inclusive, por extenso, os despachos e a sentença, quando proferida no ato.
 
 <a id="ns-art-147"></a>
 
-### Art. 147
+### Artigo 147
 
 Em todos os depoimentos ou declarações tomados nos autos, aqueles que os prestam serão qualificados fazendo-se constar: nome, filiação, nacionalidade, data e local de nascimento, estado civil, profissão, endereço residencial e do local onde exerce a profissão, número do respectivo RG ou de outro documento hábil de identificação.
 
 <a id="ns-art-148"></a>
 
-### Art. 148
+### Artigo 148
 
 O servidor encarregado dos registros e audiências examinará, **10 (dez) dias** antes das datas designadas para audiências, os respectivos processos, para verificar se todas as providências de intimação ou requisição de partes e testemunhas foram tomadas; havendo irregularidade ou omissão, fará imediata comunicação ao servidor responsável para as medidas necessárias.
 
 <a id="ns-art-149"></a>
 
-### Art. 149
+### Artigo 149
 
 Faculta-se aos juízos de primeiro grau o emprego de meios ou recursos de gravação magnética, estenotipia, digital ou técnica similar, inclusive audiovisual, como meio de documentação de depoimentos prestados em audiência, destinados a obter maior fidelidade das informações.
 
@@ -1796,7 +1796,7 @@ Parágrafo único. A adoção desses meios de registro e documentação será an
 
 <a id="ns-art-149-a"></a>
 
-### Art. 149-A
+### Artigo 149-A
 
 O exercício, pela parte, da faculdade de que trata o artigo 367 §6º do Código de Processo Civil será comunidada ao Magistrado previamente ao início da gravação. O Magistrado consignará no termo de audiência o nome da parte e o meio de registro adotado para a gravação.
 
@@ -1808,19 +1808,19 @@ Parágrafo único. Para utilização da gravação nos autos, caberá à parte o
 
 <a id="ns-art-150"></a>
 
-### Art. 150
+### Artigo 150
 
-As audiências serão gravadas diretamente no sistema informatizado oficial e armazenadas em ambiente de nuvem, observado o disposto no [art. 156](#ns-art-156).
+As audiências serão gravadas diretamente no sistema informatizado oficial e armazenadas em ambiente de nuvem, observado o disposto no [artigo 156](#ns-art-156).
 
 <a id="ns-art-151"></a>
 
-### Art. 151
+### Artigo 151
 
 Revogado.
 
 <a id="ns-art-152"></a>
 
-### Art. 152
+### Artigo 152
 
 Os depoimentos registrados em meio audiovisual **não serão** objeto de transcrição.
 
@@ -1830,25 +1830,25 @@ Parágrafo único. A transcrição dos depoimentos gravados em audiência **some
 
 <a id="ns-art-153"></a>
 
-### Art. 153
+### Artigo 153
 
 Depois do trânsito em julgado, o registro de audiência permanecerá armazenado no sistema informatizado especial e em ambiente de nuvem até o decurso do prazo para o ajuizamento de ação rescisória no processo de natureza civil e após a extinção da pena no processo penal.
 
 <a id="ns-art-154"></a>
 
-### Art. 154
+### Artigo 154
 
 Havendo solicitação, a parte interessada receberá cópia do termo de audiência, que será impresso logo após a conclusão do ato, bem como cópia do registro audiovisual.
 
 <a id="ns-art-155"></a>
 
-### Art. 155
+### Artigo 155
 
 Revogado.
 
 <a id="ns-art-156"></a>
 
-### Art. 156
+### Artigo 156
 
 Cabe à Secretaria de Tecnologia da Informação (STI) do Tribunal de Justiça editar e manter atualizadas orientações técnicas quanto a sistemas, forma de gravação e equipamentos referentes a registros audiovisuais (digitais) de depoimentos e termos de audiência.
 
@@ -1856,7 +1856,7 @@ Cabe à Secretaria de Tecnologia da Informação (STI) do Tribunal de Justiça e
 
 <a id="ns-art-156-a"></a>
 
-### Art. 156-A
+### Artigo 156-A
 
 **É vedada** a expedição de carta precatória para a realização de oitivas de forma presencial ou remota, em outras Comarcas do Estado de São Paulo, observadas as exceções do § [3º](#ns-art-122-p-3) do [artigo 122](#ns-art-122) das NSCGJ.
 
@@ -1884,7 +1884,7 @@ Cabe à Secretaria de Tecnologia da Informação (STI) do Tribunal de Justiça e
 
 <a id="ns-art-157"></a>
 
-### Art. 157
+### Artigo 157
 
 O acesso aos autos judiciais e administrativos de processos em andamento ou findos, mesmo sem procuração, quando não estejam sujeitos a segredo de justiça, é assegurado aos advogados, estagiários de Direito e ao público em geral, por meio do exame em balcão do ofício de justiça ou seção administrativa, podendo ser tomados apontamentos, solicitadas cópias reprográficas, bem como utilizado escâner portátil ou máquina fotográfica, **vedado**, nestas hipóteses, o desencarte das peças processuais para reprodução.
 
@@ -1894,9 +1894,9 @@ Parágrafo único. Os escrivães judiciais e os chefes de seção judiciária ma
 
 <a id="ns-art-158"></a>
 
-### Art. 158
+### Artigo 158
 
-Para garantia do direito de acesso aos autos que não corram em segredo de justiça, poderão os advogados ou estagiários de Direito, regularmente inscritos na OAB, que não tenham sido constituídos procuradores de quaisquer das partes, retirar os autos para cópia, pelo período de **1 (uma) hora**, mediante controle de movimentação física, devendo o serventuário consultar ao sítio da Ordem dos Advogados do Brasil da Internet, à vista da Carteira da OAB apresentada pelo advogado ou estagiário de Direito interessado, com impressão dos dados obtidos, os quais serão conferidos pelo servidor antes da entrega dos autos, observadas, ainda, as demais cautelas previstas para a carga rápida, conforme o disposto no [art. 165](#ns-art-165).
+Para garantia do direito de acesso aos autos que não corram em segredo de justiça, poderão os advogados ou estagiários de Direito, regularmente inscritos na OAB, que não tenham sido constituídos procuradores de quaisquer das partes, retirar os autos para cópia, pelo período de **1 (uma) hora**, mediante controle de movimentação física, devendo o serventuário consultar ao sítio da Ordem dos Advogados do Brasil da Internet, à vista da Carteira da OAB apresentada pelo advogado ou estagiário de Direito interessado, com impressão dos dados obtidos, os quais serão conferidos pelo servidor antes da entrega dos autos, observadas, ainda, as demais cautelas previstas para a carga rápida, conforme o disposto no [artigo 165](#ns-art-165).
 
 <a id="ns-art-158-p-u"></a>
 
@@ -1904,13 +1904,13 @@ Parágrafo único. A carga rápida de que trata este artigo também será conced
 
 <a id="ns-art-159"></a>
 
-### Art. 159
+### Artigo 159
 
 Nos casos complexos ou com pluralidade de interesses, a fim de que não seja prejudicado nem o andamento do feito e nem o acesso aos autos, fica autorizada a retirada de cópias de todo o feito, que ficarão à disposição para consulta dos interessados.
 
 <a id="ns-art-160"></a>
 
-### Art. 160
+### Artigo 160
 
 Na hipótese de os processos correrem em segredo de justiça, o seu exame, em cartório, será restrito às partes e a seus procuradores devidamente constituídos.
 
@@ -1924,7 +1924,7 @@ Na hipótese de os processos correrem em segredo de justiça, o seu exame, em ca
 
 <a id="ns-art-161"></a>
 
-### Art. 161
+### Artigo 161
 
 A carga de autos judiciais e administrativos em andamento no cartório é reservada unicamente a advogados ou estagiários de Direito regularmente inscritos na OAB, constituídos procuradores de alguma das partes, **ressalvado**, nos processos findos e que não estejam sujeitos a segredo de justiça, a carga por advogado mesmo sem procuração, pelo prazo de **10 (dez) dias**.
 
@@ -1934,7 +1934,7 @@ Parágrafo único. A carga de autos também poderá ser realizada por pessoa cre
 
 <a id="ns-art-162"></a>
 
-### Art. 162
+### Artigo 162
 
 O escrivão ou o escrevente responsável pelo atendimento registrará a retirada e a devolução de autos, mediante anotação no sistema informatizado oficial e no relatório de carga emitido pelo sistema (carga eletrônica), observadas as seguintes cautelas:
 
@@ -1964,7 +1964,7 @@ O escrivão ou o escrevente responsável pelo atendimento registrará a retirada
 
 <a id="ns-art-163"></a>
 
-### Art. 163
+### Artigo 163
 
 Os advogados, a sociedade de advogados, os representantes judiciais da Fazenda Pública e os membros do Ministério Público e da Defensoria Pública, mediante petição dirigida ao Juiz Corregedor Permanente, poderão indicar prepostos, funcionários ou estagiários autorizados a retirarem, em nome daqueles, os autos em carga.
 
@@ -1986,7 +1986,7 @@ Os advogados, a sociedade de advogados, os representantes judiciais da Fazenda P
 
 <a id="ns-art-164"></a>
 
-### Art. 164
+### Artigo 164
 
 Não havendo fluência de prazo, os autos **somente** serão retirados em carga mediante requerimento.
 
@@ -2000,7 +2000,7 @@ Não havendo fluência de prazo, os autos **somente** serão retirados em carga 
 
 <a id="ns-art-165"></a>
 
-### Art. 165 ⟨⭐⟩
+### Artigo 165 ⟨⭐⟩
 
 > ⭐ Caiu: [2023 · Q62](?s=tjsp2023#q-Q62)
 
@@ -2016,17 +2016,17 @@ A carga rápida dos autos será concedida pelo escrivão ou o escrevente respons
 
 <a id="ns-art-165-inc-3"></a>
 
-3 - na hipótese dos autos não serem restituídos no período fixado, competirá ao escrivão judicial representar, no prazo de **24 (vinte e quatro) horas**, ao Juiz Corregedor Permanente, inclusive para fins de providências competentes junto à Ordem dos Advogados do Brasil (EOAB, arts. 34, inciso 22, e 37, inciso [1](#ns-art-165-inc-1)).
+3 - na hipótese dos autos não serem restituídos no período fixado, competirá ao escrivão judicial representar, no prazo de **24 (vinte e quatro) horas**, ao Juiz Corregedor Permanente, inclusive para fins de providências competentes junto à Ordem dos Advogados do Brasil (EOAB, artigos 34, inciso 22, e 37, inciso [1](#ns-art-165-inc-1)).
 
 <a id="ns-art-166"></a>
 
-### Art. 166
+### Artigo 166
 
 **É vedada** a retenção do documento de identificação do advogado ou do estagiário de Direito no ofício de justiça, para a finalidade de controle de carga de autos, em qualquer modalidade ou circunstância.
 
 <a id="ns-art-167"></a>
 
-### Art. 167 ⟨⭐⟩
+### Artigo 167 ⟨⭐⟩
 
 > ⭐ Caiu: [2018 · Q63](?s=tjsp2018#q-Q63)
 
@@ -2050,13 +2050,13 @@ O advogado deve restituir, no prazo legal, os autos que tiver retirado do ofíci
 
 <a id="ns-art-168"></a>
 
-### Art. 168
+### Artigo 168
 
-O escrivão ou o chefe de seção deverá, mensalmente, até o décimo dia útil do mês subsequente, verificar o cumprimento dos prazos de devolução dos autos retirados, relacionar, em duas vias, os autos em poder das partes além dos prazos legais ou fixados, a primeira encaminhada, sob forma de representação, ao Juiz Corregedor Permanente, para as providências previstas no [art. 167](#ns-art-167) e a segunda via, para acompanhamento e controle, arquivada em pasta própria.
+O escrivão ou o chefe de seção deverá, mensalmente, até o décimo dia útil do mês subsequente, verificar o cumprimento dos prazos de devolução dos autos retirados, relacionar, em duas vias, os autos em poder das partes além dos prazos legais ou fixados, a primeira encaminhada, sob forma de representação, ao Juiz Corregedor Permanente, para as providências previstas no [artigo 167](#ns-art-167) e a segunda via, para acompanhamento e controle, arquivada em pasta própria.
 
 <a id="ns-art-169"></a>
 
-### Art. 169
+### Artigo 169
 
 O disposto nesta seção aplica-se, no que couber, a todos os demais destinatários de carga.
 
@@ -2064,13 +2064,13 @@ O disposto nesta seção aplica-se, no que couber, a todos os demais destinatár
 
 <a id="ns-art-170"></a>
 
-### Art. 170
+### Artigo 170
 
 O desentranhamento de peças e de documentos, **facultada** a substituição por cópia simples, poderá ser requerido pelo interessado ou determinado de ofício pelo juiz.
 
 <a id="ns-art-171"></a>
 
-### Art. 171
+### Artigo 171
 
 **Não haverá** substituição das peças ou dos documentos desentranhados por cópia quando, a critério do juiz do processo, referirem-se a:
 
@@ -2096,7 +2096,7 @@ O desentranhamento de peças e de documentos, **facultada** a substituição por
 
 <a id="ns-art-172"></a>
 
-### Art. 172
+### Artigo 172
 
 Deferido ou determinado de ofício o desentranhamento, caberá ao ofício de justiça:
 
@@ -2126,19 +2126,19 @@ Deferido ou determinado de ofício o desentranhamento, caberá ao ofício de jus
 
 <a id="ns-art-173"></a>
 
-### Art. 173
+### Artigo 173
 
 **Salvo** motivada determinação judicial em sentido contrário e os títulos de crédito, fica dispensada a certificação do número do processo nas peças e documentos desentranhados dos autos.
 
 <a id="ns-art-174"></a>
 
-### Art. 174
+### Artigo 174
 
 Transitada em julgado a sentença, os objetos anexados às manifestações processuais serão devolvidos às partes ou seus procuradores, mediante solicitação ou intimação para retirada em até **30 (trinta) dias**, **sob pena de** destruição.
 
 <a id="ns-art-175"></a>
 
-### Art. 175
+### Artigo 175
 
 O escrivão ou servidor responsável verificará periodicamente o classificador para arquivamento provisório de petições e documentos desentranhados e petições que não sejam passíveis de juntada aos autos.
 
@@ -2162,37 +2162,37 @@ O escrivão ou servidor responsável verificará periodicamente o classificador 
 
 <a id="ns-art-176"></a>
 
-### Art. 176
+### Artigo 176
 
-Nenhum processo será arquivado sem sentença definitiva ou decisão terminativa, incluindo nesse último caso a hipótese de decisão de extinção do processo em razão da estabilização da tutela de que trata o art. 304, § 1º do Código de Processo Civil, **salvo** os casos legais de suspensão do processo por prazo indeterminado, quando **não será** comunicada a sua extinção.
+Nenhum processo será arquivado sem sentença definitiva ou decisão terminativa, incluindo nesse último caso a hipótese de decisão de extinção do processo em razão da estabilização da tutela de que trata o artigo 304, § 1º do Código de Processo Civil, **salvo** os casos legais de suspensão do processo por prazo indeterminado, quando **não será** comunicada a sua extinção.
 
 <a id="ns-art-177"></a>
 
-### Art. 177
+### Artigo 177
 
 Após a publicação da decisão que determinou o arquivamento, os processos permanecerão no ofício de justiça por **30 (trinta) dias**, findo o prazo, serão arquivados após realizadas as anotações e atos necessários no sistema informatizado oficial e no sistema da empresa terceirizada (SGDAU).
 
 <a id="ns-art-178"></a>
 
-### Art. 178
+### Artigo 178
 
-Quando o cumprimento da sentença condenatória cível se der em juízo diverso daquele que a proferiu (art. 516, parágrafo único, do CPC), o arquivamento dos autos, no âmbito do Poder Judiciário do Estado de São Paulo, deverá ser promovido pelo juízo da execução, que realizará todos os cadastramentos pertinentes à extinção do processo, quando for o caso.
+Quando o cumprimento da sentença condenatória cível se der em juízo diverso daquele que a proferiu (artigo 516, parágrafo único, do CPC), o arquivamento dos autos, no âmbito do Poder Judiciário do Estado de São Paulo, deverá ser promovido pelo juízo da execução, que realizará todos os cadastramentos pertinentes à extinção do processo, quando for o caso.
 
 <a id="ns-art-179"></a>
 
-### Art. 179
+### Artigo 179
 
 É autorizado o arquivo provisório de processos que se encontrem em fase de execução de título judicial há mais de **1 (um) ano** e nos quais não tenham sido localizados bens do executado, mantido o nome das partes no Cartório Distribuidor. Os processos arquivados provisoriamente deverão ser excluídos das estatísticas mensais.
 
 <a id="ns-art-180"></a>
 
-### Art. 180
+### Artigo 180
 
 Fica **vedada** às partes e advogados a consulta ou retirada de processos nos depósitos do Arquivo Terceirizado.
 
 <a id="ns-art-181"></a>
 
-### Art. 181
+### Artigo 181
 
 O interessado consultará o processo no ofício de justiça onde tramitou o processo objeto do pedido de desarquivamento, promovendo a unidade judicial a requisição no sistema da empresa terceirizada (SGDAU), observando o prévio recolhimento da taxa de desarquivamento dos autos, quando não se tratar de pedidos abrangidos pela gratuidade judiciária ou isenção.
 
@@ -2202,7 +2202,7 @@ Parágrafo único. O interessado no desarquivamento será intimado, por qualquer
 
 <a id="ns-art-182"></a>
 
-### Art. 182 ⟨⭐⟩
+### Artigo 182 ⟨⭐⟩
 
 > ⭐ Caiu: [2024 (reaplicação) · Q63](?s=tjsp2024r#q-Q63)
 
@@ -2214,7 +2214,7 @@ Parágrafo único. A extração de cópia reprográfica ou certidão de processo
 
 <a id="ns-art-183"></a>
 
-### Art. 183
+### Artigo 183
 
 Permite-se a pesquisa histórica, em local apropriado, mediante solicitação prévia para a Coordenadoria de Gestão Documental e Arquivos que fará os encaminhamentos necessários para autorizar o acesso ao processo objeto da pesquisa.
 
@@ -2222,7 +2222,7 @@ Permite-se a pesquisa histórica, em local apropriado, mediante solicitação pr
 
 <a id="ns-art-184"></a>
 
-### Art. 184
+### Artigo 184
 
 O arquivo de processos, primeiro arquivamento, será feito individualmente dispensando-se o uso de caixas e adotando-se as seguintes cautelas:
 
@@ -2252,7 +2252,7 @@ Parágrafo único. No sistema informatizado oficial todos os dados do processo d
 
 <a id="ns-art-185"></a>
 
-### Art. 185
+### Artigo 185
 
 A remessa de processos para guarda em Arquivo Terceirizado será feita pelos ofícios de justiça de acordo com a escala de retirada periodicamente publicada no Diário da Justiça Eletrônico.
 
@@ -2260,7 +2260,7 @@ A remessa de processos para guarda em Arquivo Terceirizado será feita pelos of�
 
 <a id="ns-art-186"></a>
 
-### Art. 186
+### Artigo 186
 
 Para rearquivamento de processos, os ofícios de justiça informarão no sistema da empresa terceirizada (SGDAU) os dados necessários para propiciar a coleta do processo para guarda:
 
@@ -2310,7 +2310,7 @@ Para rearquivamento de processos, os ofícios de justiça informarão no sistema
 
 <a id="ns-art-187"></a>
 
-### Art. 187
+### Artigo 187
 
 Os processos destinados ao rearquivamento dispensam a utilização de caixas/pacotes, malotes e submalotes, contudo deverão estar separados de forma distinta, possibilitando identificar no momento da coleta, quais são novos arquivamentos (primeiro arquivamento) e quais são os de retorno para arquivamento (rearquivamento).
 
@@ -2318,7 +2318,7 @@ Os processos destinados ao rearquivamento dispensam a utilização de caixas/pac
 
 <a id="ns-art-188"></a>
 
-### Art. 188
+### Artigo 188
 
 Os requerimentos de desarquivamento de autos, **ressalvadas** as exceções legais, serão instruídos com o comprovante de recolhimento da respectiva taxa.
 
@@ -2328,7 +2328,7 @@ Parágrafo único. Na ausência da guia de recolhimento, o advogado (subscritor 
 
 <a id="ns-art-189"></a>
 
-### Art. 189
+### Artigo 189
 
 Os ofícios de justiça requisitarão, quando necessário, os processos depositados no Arquivo Terceirizado, emitindo a solicitação diretamente no sistema da empresa terceirizada (SGDAU) e anotando no sistema informatizado oficial a data em que solicitado o desarquivamento do processo.
 
@@ -2356,63 +2356,63 @@ Os ofícios de justiça requisitarão, quando necessário, os processos deposita
 
 <a id="ns-art-189-a"></a>
 
-### Art. 189-A
+### Artigo 189-A
 
 Permite-se a pesquisa científica nos processos que se encontram arquivados nas dependências da empresa terceirizada responsável pela guarda.
 
 <a id="ns-art-189-b"></a>
 
-### Art. 189-B
+### Artigo 189-B
 
 Para realização da pesquisa é necessário o credenciamento junto à Coordenadoria de Gestão Documental e Arquivos – SPI 2.4, através do endereço eletrônico institucional: (spi.gestaodocumental@tjsp.jus.br).
 
 <a id="ns-art-189-c"></a>
 
-### Art. 189-C
+### Artigo 189-C
 
 No pedido de credenciamento deverá constar o tema da pesquisa e a lista de processos com indicação da Comarca, Vara de Origem, número(s) de cada processo, o nome das partes e número da caixa – arquivo (pacote) onde foi guardado.
 
 <a id="ns-art-189-d"></a>
 
-### Art. 189-D
+### Artigo 189-D
 
 Deverá ainda ser preenchido e encaminhado o termo de compromisso, sigilo e confidencialidade, conforme modelo oficial disponível no site do Tribunal de Justiça do Estado de São Paulo (http://www.tjsp.jus.br/PrimeiraInstancia/GestaoDocumental).
 
 <a id="ns-art-189-e"></a>
 
-### Art. 189-E
+### Artigo 189-E
 
 Recebido o pedido de credenciamento e o termo de compromisso de sigilo e confidencialidade devidamente assinado, após autorizada a pesquisa pelo Presidente da Comissão Permanente de Avaliação Documental (CPAD), o pesquisador e a empresa terceirizada serão comunicados da autorização.
 
 <a id="ns-art-189-f"></a>
 
-### Art. 189-F
+### Artigo 189-F
 
 A autorização do credenciamento poderá ser pelo prazo de 30 (trinta), 60 (sessenta) ou no máximo **90 (noventa) dias**, renováveis desde que justificado o motivo.
 
 <a id="ns-art-189-g"></a>
 
-### Art. 189-G
+### Artigo 189-G
 
-Para pesquisa científica, busca e fornecimento da informação **não haverá** incidência do pagamento da taxa de desarquivamento, mas deverão ser ressarcidos eventuais custos gerados com serviços de extração de cópias reprográficas e os referentes a materiais utilizados, eventualmente, nos termos do art. 12 da Lei 12.527/2011 – Lei de Acesso à Informação Pública.
+Para pesquisa científica, busca e fornecimento da informação **não haverá** incidência do pagamento da taxa de desarquivamento, mas deverão ser ressarcidos eventuais custos gerados com serviços de extração de cópias reprográficas e os referentes a materiais utilizados, eventualmente, nos termos do artigo 12 da Lei 12.527/2011 – Lei de Acesso à Informação Pública.
 
 ## CAPÍTULO 11 — DO PROCESSO ELETRÔNICO · Seção 1 — Do Sistema de Processamento Eletrônico
 
 <a id="ns-art-1189"></a>
 
-### Art. 1.189
+### Artigo 1.189
 
 Processo eletrônico é o processo judicial cujas peças, documentos e atos processuais constituem um conjunto de arquivos digitais, que tramitam e são transmitidos, comunicados, armazenados e consultados por meio eletrônico, nos termos da Lei nº 11.419, de 19 de dezembro de 2006.
 
 <a id="ns-art-1190"></a>
 
-### Art. 1.190
+### Artigo 1.190
 
 O sistema de processamento eletrônico do Tribunal de Justiça do Estado de São Paulo será utilizado como meio eletrônico de tramitação de processos judiciais, comunicação de atos e transmissão de peças processuais.
 
 <a id="ns-art-1191"></a>
 
-### Art. 1.191
+### Artigo 1.191
 
 O acesso ao sistema de processamento eletrônico será feito:
 
@@ -2434,7 +2434,7 @@ Parágrafo único. O uso inadequado do sistema de processamento eletrônico do T
 
 <a id="ns-art-1192"></a>
 
-### Art. 1.192
+### Artigo 1.192
 
 A autenticidade e integridade dos atos e peças processuais serão garantidas por sistema de segurança eletrônica, mediante uso de certificação digital (ICP-Brasil – Padrão A3).
 
@@ -2464,7 +2464,7 @@ A autenticidade e integridade dos atos e peças processuais serão garantidas po
 
 <a id="ns-art-1193"></a>
 
-### Art. 1.193 ⟨⭐⟩
+### Artigo 1.193 ⟨⭐⟩
 
 > ⭐ Caiu: [2018 · Q64](?s=tjsp2018#q-Q64)
 
@@ -2472,7 +2472,7 @@ A autenticidade e integridade dos atos e peças processuais serão garantidas po
 
 <a id="ns-art-1194"></a>
 
-### Art. 1.194
+### Artigo 1.194
 
 Todos os atos processuais do processo eletrônico serão assinados eletronicamente, por meio de certificação digital.
 
@@ -2482,7 +2482,7 @@ Parágrafo único - As cartas rogatórias emitidas em processos eletrônicos ser
 
 <a id="ns-art-1195"></a>
 
-### Art. 1.195
+### Artigo 1.195
 
 Será considerada original a versão armazenada no servidor do Tribunal de Justiça do Estado de São Paulo, enquanto o processo estiver em tramitação ou arquivado.
 
@@ -2490,13 +2490,13 @@ Será considerada original a versão armazenada no servidor do Tribunal de Justi
 
 <a id="ns-art-1196"></a>
 
-### Art. 1.196
+### Artigo 1.196
 
 As petições referentes a processos eletrônicos serão produzidas eletronicamente e enviadas pelo sistema de processamento do Tribunal de Justiça do Estado de São Paulo, **ressalvada** a utilização do meio físico nos casos expressamente previstos neste Capítulo.
 
 <a id="ns-art-1197"></a>
 
-### Art. 1.197
+### Artigo 1.197
 
 A correta formação do processo eletrônico constitui responsabilidade do advogado ou procurador, que deverá carregar as peças essenciais e documentos na ordem que devam aparecer no processo:
 
@@ -2530,7 +2530,7 @@ A correta formação do processo eletrônico constitui responsabilidade do advog
 
 <a id="ns-art-1197-a"></a>
 
-### Art. 1.197-A
+### Artigo 1.197-A
 
 Compete à autoridade policial o correto cadastro do expediente encaminhado por meio eletrônico, devendo classificar os documentos com observância da exata nomenclatura.
 
@@ -2540,7 +2540,7 @@ Parágrafo único. Os termos eletrônicos de oitivas e interrogatórios da fase 
 
 <a id="ns-art-1197-b"></a>
 
-### Art. 1.197-B
+### Artigo 1.197-B
 
 As medidas cautelares criminais e da Infância e da Juventude infracional tramitarão digitalmente com numeração própria e independente, sendo **vedada** a apresentação de pedido cautelar através de petição intermediária ou no relatório final, caso em que deverá o magistrado determinar que a autoridade policial providencie a correta distribuição.
 
@@ -2550,7 +2550,7 @@ Parágrafo único. Com a chegada do expediente principal (inquérito policial, t
 
 <a id="ns-art-1198"></a>
 
-### Art. 1.198
+### Artigo 1.198
 
 Os atos processuais das partes consideram-se realizados no dia e na hora de seu recebimento no sistema de processamento eletrônico do Tribunal de Justiça do Estado de São Paulo.
 
@@ -2568,19 +2568,19 @@ Os atos processuais das partes consideram-se realizados no dia e na hora de seu 
 
 <a id="ns-art-1199"></a>
 
-### Art. 1.199
+### Artigo 1.199
 
 Será fornecido, pelo sistema de processamento eletrônico do Tribunal de Justiça do Estado de São Paulo, recibo eletrônico dos atos processuais praticados pelos peticionários e que conterá informações relativas à data, à hora da prática do ato e à identificação do processo.
 
 <a id="ns-art-1200"></a>
 
-### Art. 1.200
+### Artigo 1.200
 
 O sistema de processamento eletrônico do Tribunal de Justiça do Estado de São Paulo estará ininterruptamente disponível para acesso, **salvo** nos períodos de sua manutenção.
 
 <a id="ns-art-1201"></a>
 
-### Art. 1.201
+### Artigo 1.201
 
 A suspensão dos prazos processuais não impedirá o encaminhamento de petições e a movimentação de processos eletrônicos.
 
@@ -2592,7 +2592,7 @@ Parágrafo único. Os pedidos decorrentes dos atos praticados durante a suspens�
 
 <a id="ns-art-1202"></a>
 
-### Art. 1.202
+### Artigo 1.202
 
 Caracteriza indisponibilidade do sistema ou impossibilidade técnica por parte do Tribunal de Justiça do Estado de São Paulo a falta de oferta ao público externo dos seguintes serviços:
 
@@ -2614,13 +2614,13 @@ Parágrafo único. As falhas de transmissão de dados entre as estações de tra
 
 <a id="ns-art-1203"></a>
 
-### Art. 1.203
+### Artigo 1.203
 
-A indisponibilidade definida no [art. 1.202](#ns-art-1202) será aferida por sistema de auditoria estabelecido pela Secretaria de Tecnologia da Informação.
+A indisponibilidade definida no [artigo 1.202](#ns-art-1202) será aferida por sistema de auditoria estabelecido pela Secretaria de Tecnologia da Informação.
 
 <a id="ns-art-1203-p-1"></a>
 
-§ 1º O sistema de auditoria verificará a disponibilidade externa dos serviços referidos no [art. 1.202](#ns-art-1202), em intervalos não superiores a 5 (cinco) minutos.
+§ 1º O sistema de auditoria verificará a disponibilidade externa dos serviços referidos no [artigo 1.202](#ns-art-1202), em intervalos não superiores a 5 (cinco) minutos.
 
 <a id="ns-art-1203-p-2"></a>
 
@@ -2640,13 +2640,13 @@ A indisponibilidade definida no [art. 1.202](#ns-art-1202) será aferida por sis
 
 <a id="ns-art-1204"></a>
 
-### Art. 1.204
+### Artigo 1.204
 
 A indisponibilidade de sistema ou impossibilidade técnica serão reconhecidas no sítio do Tribunal de Justiça do Estado de São Paulo na internet (www.tjsp.jus.br).
 
 <a id="ns-art-1205"></a>
 
-### Art. 1.205
+### Artigo 1.205
 
 Nos casos de indisponibilidade do sistema ou impossibilidade técnica por parte do Tribunal de Justiça do Estado de São Paulo:
 
@@ -2700,13 +2700,13 @@ b) ocorra entre as 23h e 24h.
 
 <a id="ns-art-1205-a"></a>
 
-### Art. 1.205-A
+### Artigo 1.205-A
 
 Na hipótese de "indisponibilidade severa" a indisponibilidade, lentidão ou intermitência superior a **3 (três) horas**, ininterruptas ou não, no período entre 9h00 e 19h00, em dias úteis, de qualquer dos serviços indicados no [Artigo 1.202](#ns-art-1202), que será aferida conforme o estabelecido no parágrafo 2º do [Artigo 1.203](#ns-art-1203) e [Artigo 1.204](#ns-art-1204), acrescentando-se que quanto à ela a informação deverá ser desde logo divulgada na internet, complementando-se a informação com a hora de seu término quando este ocorrer.
 
 <a id="ns-art-1205-b"></a>
 
-### Art. 1.205-B
+### Artigo 1.205-B
 
 A indisponibilidade severa por dois ou mais dias consecutivos implica, nos feitos digitais e para os atos de intimação eletrônica eventualmente feitos em processos físicos, suspensão automática dos prazos processuais a partir do segundo dia de indisponibilidade.
 
@@ -2724,7 +2724,7 @@ A indisponibilidade severa por dois ou mais dias consecutivos implica, nos feito
 
 <a id="ns-art-1205-c"></a>
 
-### Art. 1.205-C
+### Artigo 1.205-C
 
 Na situação do artigo anterior, sem prejuízo da divulgação na página do Tribunal de Justiça da situação de indisponibilidade severa, será publicada diariamente no Diário da Justiça Eletrônico a suspensão dos prazos processuais nos termos do Provimento CSM nº 2.537/2019, enquanto perdurar.
 
@@ -2734,7 +2734,7 @@ Parágrafo único – Encerrado o período de indisponibilidade severa, serão p
 
 <a id="ns-art-1205-d"></a>
 
-### Art. 1.205-D
+### Artigo 1.205-D
 
 A suspensão dos prazos processuais prevista no [artigo 1.205](#ns-art-1205)- B não alcança o curso do período de graça (**10 dias**) para ciência dos entes que recebem intimação via Portal e-SAJ.
 
@@ -2742,7 +2742,7 @@ A suspensão dos prazos processuais prevista no [artigo 1.205](#ns-art-1205)- B 
 
 <a id="ns-art-1206"></a>
 
-### Art. 1.206
+### Artigo 1.206
 
 Poderão ser recepcionados pedidos formulados pelas partes, em meio físico, nas hipóteses legais em que for dispensada e não houver assistência de advogado.
 
@@ -2752,7 +2752,7 @@ Parágrafo único. A parte deverá apresentar cópias legíveis dos documentos, 
 
 <a id="ns-art-1206-a"></a>
 
-### Art. 1.206-A
+### Artigo 1.206-A
 
 Quando não oferecidas através de peticionamento eletrônico, a ser preferencialmente utilizado, as informações, petições, ofícios, documentos e demais interações oriundas de autoridades ou órgãos auxiliares da justiça que não devam **obrigatoriamente** intervir através de advogado serão encaminhadas em arquivo eletrônico no formato PDF, conforme as especificações técnicas estabelecidas pelo Tribunal de Justiça, ao correio eletrônico institucional do ofício de justiça, devendo constar no campo 'assunto' o número do processo.
 
@@ -2760,7 +2760,7 @@ Parágrafo Único. Após o recebimento do documento, o ofício de justiça provi
 
 <a id="ns-art-1207"></a>
 
-### Art. 1.207 ⟨⭐⟩
+### Artigo 1.207 ⟨⭐⟩
 
 > ⭐ Caiu: [2023 · Q60](?s=tjsp2023#q-Q60)
 
@@ -2776,7 +2776,7 @@ Nas unidades perante as quais tramitam processos eletrônicos da competência da
 
 <a id="ns-art-1208"></a>
 
-### Art. 1.208
+### Artigo 1.208
 
 (Revogado).
 
@@ -2800,7 +2800,7 @@ Nas unidades perante as quais tramitam processos eletrônicos da competência da
 
 <a id="ns-art-1209"></a>
 
-### Art. 1.209
+### Artigo 1.209
 
 O peticionamento inicial, para distribuição às Varas Judiciais, **exclusivamente** digitais ou híbridas, será feito eletronicamente, por meio do Portal e- SAJ do Tribunal de Justiça do Estado de São Paulo na internet.
 
@@ -2810,7 +2810,7 @@ Parágrafo único. As ações de competência da Infância e Juventude e do Juiz
 
 <a id="ns-art-1209-a"></a>
 
-### Art. 1.209-A
+### Artigo 1.209-A
 
 Os expedientes da área criminal e infracional encaminhados eletronicamente pela delegacia de polícia receberão a numeração única da Resolução n° 65 do CNJ e serão distribuídos automaticamente ao cartório.
 
@@ -2820,7 +2820,7 @@ Parágrafo único. As delegacias de polícia utilizarão as classes e assuntos p
 
 <a id="ns-art-1210"></a>
 
-### Art. 1.210
+### Artigo 1.210
 
 Nos Foros em que não estiver configurada a funcionalidade de distribuição automática, o Serviço de Distribuição verificará a correta formação do processo, procedendo ao cancelamento do protocolo do peticionamento eletrônico, com registro do motivo no sistema de processamento eletrônico, intimando-se o peticionário pelo Diário da Justiça Eletrônico – DJE, nos seguintes casos:
 
@@ -2850,13 +2850,13 @@ Nos Foros em que não estiver configurada a funcionalidade de distribuição aut
 
 <a id="ns-art-1211"></a>
 
-### Art. 1.211
+### Artigo 1.211
 
 As petições iniciais anotadas como urgentes ou assim reconhecidas por lei deverão ser distribuídas com prioridade.
 
 <a id="ns-art-1212"></a>
 
-### Art. 1.212
+### Artigo 1.212
 
 A petição inicial instrumentalizada em papel será distribuída desde que observados os requisitos do § [4º](#ns-art-1205-p-4) do [artigo 1.205](#ns-art-1205) destas Normas de Serviço.
 
@@ -2894,7 +2894,7 @@ d) devolverá a petição e os documentos ao ofício de justiça, que cadastrar�
 
 <a id="ns-art-1213"></a>
 
-### Art. 1.213
+### Artigo 1.213
 
 Na hipótese descrita no inciso [2](#ns-art-1205-inc-2) do [artigo 1.205](#ns-art-1205), o expediente físico de origem da delegacia de polícia, sujeito à distribuição, deverá ser encaminhado ao cartório distribuidor acompanhado de ofício padrão assinado pela autoridade policial apontando a indisponibilidade do sistema informatizado ou a impossibilidade técnica e, ainda, o número de controle único do Registro Digital de Ocorrência - RDO.
 
@@ -2908,7 +2908,7 @@ Na hipótese descrita no inciso [2](#ns-art-1205-inc-2) do [artigo 1.205](#ns-ar
 
 <a id="ns-art-1214"></a>
 
-### Art. 1.214
+### Artigo 1.214
 
 Os embargos à execução e de terceiros, o cumprimento de sentença e a restauração de autos estão sujeitos, **independentemente** do meio de tramitação do processo principal, ao peticionamento eletrônico **obrigatório** e tramitarão no formato digital.
 
@@ -2922,9 +2922,9 @@ Parágrafo único. Anotar-se-á na capa dos autos principais físicos a interpos
 
 <a id="ns-art-1215"></a>
 
-### Art. 1.215
+### Artigo 1.215
 
-A reconvenção, na hipótese de a ação principal tramitar em formato físico, também estará sujeita ao peticionamento físico. Compete ao ofício judicial, assim que oferecida a reconvenção nessas condições, comunicar ao Distribuidor para que este proceda à anotação da reconvenção, na forma do art. 915, parágrafo único.
+A reconvenção, na hipótese de a ação principal tramitar em formato físico, também estará sujeita ao peticionamento físico. Compete ao ofício judicial, assim que oferecida a reconvenção nessas condições, comunicar ao Distribuidor para que este proceda à anotação da reconvenção, na forma do artigo 915, parágrafo único.
 
 <a id="ns-art-1215-p-u"></a>
 
@@ -2932,19 +2932,19 @@ Parágrafo único. Revogado.
 
 <a id="ns-art-1216"></a>
 
-### Art. 1.216
+### Artigo 1.216
 
 Tratando-se de distribuição automática, nas hipóteses em que o expediente houver sido distribuído pela delegacia de polícia equivocadamente para o Foro competente ao invés do Foro Plantão, ou vice-versa, deverá ser realizada, de maneira excepcional, a redistribuição do expediente através de ato ordinatório, sendo dispensada, nestes casos, a determinação judicial, certificando-se a ocorrência nos autos.
 
 <a id="ns-art-1217"></a>
 
-### Art. 1.217
+### Artigo 1.217
 
 (Revogado).
 
 <a id="ns-art-1218"></a>
 
-### Art. 1.218
+### Artigo 1.218
 
 (Revogado).
 
@@ -2954,7 +2954,7 @@ Parágrafo único. (Revogado).
 
 <a id="ns-art-1219"></a>
 
-### Art. 1.219
+### Artigo 1.219
 
 Em razão do Banco Nacional de Monitoramento de Prisões – BNMP 2.0, havendo duplicidade na distribuição do expediente deverá ser mantida a numeração do expediente em que foram emitidos documentos (mandado de prisão, ordem de liberação, alvará de soltura etc.), cancelando-se o outro.
 
@@ -2970,7 +2970,7 @@ Em razão do Banco Nacional de Monitoramento de Prisões – BNMP 2.0, havendo d
 
 <a id="ns-art-1220"></a>
 
-### Art. 1.220 ⟨⭐⟩
+### Artigo 1.220 ⟨⭐⟩
 
 > ⭐ Caiu: [2024 (reaplicação) · Q62](?s=tjsp2024r#q-Q62)
 
@@ -2982,7 +2982,7 @@ Parágrafo único. Na hipótese de materialização do processo, cuja tramitaç�
 
 <a id="ns-art-1221"></a>
 
-### Art. 1.221
+### Artigo 1.221
 
 **Ressalvado** o disposto neste Capítulo, os Setores de Protocolo do Tribunal de Justiça do Estado de São Paulo **não poderão** receber petições em papel dirigidas aos processos que tramitam eletronicamente.
 
@@ -2996,7 +2996,7 @@ Parágrafo único. Na hipótese de materialização do processo, cuja tramitaç�
 
 <a id="ns-art-1222"></a>
 
-### Art. 1.222
+### Artigo 1.222
 
 Em caso de indisponibilidade do serviço de peticionamento eletrônico ou impossibilidade técnica, a petição intermediária em papel será recebida desde que observados os requisitos do § [4º](#ns-art-1205-p-4) do [artigo 1.205](#ns-art-1205) destas Normas de Serviço.
 
@@ -3014,7 +3014,7 @@ Em caso de indisponibilidade do serviço de peticionamento eletrônico ou imposs
 
 <a id="ns-art-1223"></a>
 
-### Art. 1.223
+### Artigo 1.223
 
 Revogado.
 
@@ -3026,7 +3026,7 @@ Parágrafo único. Revogado.
 
 <a id="ns-art-1224"></a>
 
-### Art. 1.224 ⟨⭐×2⟩
+### Artigo 1.224 ⟨⭐×2⟩
 
 > ⭐ Caiu: [2017 · Q63](?s=tjsp2017#q-Q63) · [2021 · Q64](?s=tjsp2021#q-Q64)
 
@@ -3042,7 +3042,7 @@ Parágrafo único. Revogado.
 
 <a id="ns-art-1225"></a>
 
-### Art. 1.225
+### Artigo 1.225
 
 Os processos que tramitam no sistema de processamento eletrônico do Tribunal de Justiça do Estado de São Paulo, em segredo de justiça, só poderão ser consultados pelas partes e procuradores habilitados a atuar no processo.
 
@@ -3076,7 +3076,7 @@ Os processos que tramitam no sistema de processamento eletrônico do Tribunal de
 
 <a id="ns-art-1226"></a>
 
-### Art. 1.226
+### Artigo 1.226
 
 A consulta da íntegra de processos eletrônicos na internet observará as seguintes regras:
 
@@ -3118,7 +3118,7 @@ Parágrafo único. Revogado.
 
 <a id="ns-art-1226-a"></a>
 
-### Art. 1.226-A
+### Artigo 1.226-A
 
 O acesso à integra dos processos digitais que não tramitem sob segredo de justiça a terceiro interessado será franqueado mediante uso de senha pessoal e intransferível, disponibilizada para utilização pelo período de **24 (vinte e quatro) horas** após a sua emissão.
 
@@ -3144,7 +3144,7 @@ O acesso à integra dos processos digitais que não tramitem sob segredo de just
 
 <a id="ns-art-1227"></a>
 
-### Art. 1.227
+### Artigo 1.227
 
 Sempre que possível, os documentos serão disponibilizados na internet para impressão pelo advogado ou interessado.
 
@@ -3156,7 +3156,7 @@ Parágrafo único: Revogado.
 
 <a id="ns-art-1228"></a>
 
-### Art. 1.228
+### Artigo 1.228
 
 Aplicam-se aos Ofícios de Justiça Digitais e ao processo eletrônico, subsidiariamente, e no que compatível, os dispositivos previstos nos demais capítulos destas Normas de Serviço.
 
@@ -3164,7 +3164,7 @@ Aplicam-se aos Ofícios de Justiça Digitais e ao processo eletrônico, subsidia
 
 <a id="ns-art-1229"></a>
 
-### Art. 1.229
+### Artigo 1.229
 
 Recebidos os autos digitais do distribuidor, o ofício de justiça identificará os processos que necessitem de tratamento urgente (pedido de liminar, tutela antecipada etc.) e adotará as providências necessárias, promovendo, se o caso, a correção do cadastro realizado inicialmente pelo advogado. Para as petições iniciais protocoladas por meio do peticionamento eletrônico poderá ser utilizada a funcionalidade do sistema que possibilita a correção/complemento do cadastro pelo próprio advogado ou procurador.
 
@@ -3178,29 +3178,29 @@ Recebidos os autos digitais do distribuidor, o ofício de justiça identificará
 
 <a id="ns-art-1229-p-3"></a>
 
-§ 3º Em caso de necessidade de correção de Classe, deverão ser verificadas as regras do Art. 882 destas Normasde Serviço.
+§ 3º Em caso de necessidade de correção de Classe, deverão ser verificadas as regras do Artigo 882 destas Normasde Serviço.
 
 <a id="ns-art-1230"></a>
 
-### Art. 1.230
+### Artigo 1.230
 
 O ofício de justiça conferirá as peças do processo e o cadastro dos advogados para fins de publicação no Diário da Justiça Eletrônico – DJE.
 
 <a id="ns-art-1231"></a>
 
-### Art. 1.231
+### Artigo 1.231
 
 Os alertas de pendência serão excluídos, **somente** e logo após, o efetivo encerramento da pendência a que se referem.
 
 <a id="ns-art-1232"></a>
 
-### Art. 1.232
+### Artigo 1.232
 
 As informações que, por força das determinações constantes nos demais Capítulos destas Normas, devam ser anotadas na capa dos autos (como, por exemplo, penhora no rosto dos autos, agravos retidos e de instrumento, embargos de terceiro e à execução) serão objeto de “alertas de pendência” no sistema de processamento eletrônico.
 
 <a id="ns-art-1233"></a>
 
-### Art. 1.233
+### Artigo 1.233
 
 Sem prejuízo da anotação correspondente no campo próprio, é **obrigatória** a utilização das tarjas coloridas disponibilizadas no sistema informatizado para identificação visual das seguintes situações processuais:
 
@@ -3290,7 +3290,7 @@ Sem prejuízo da anotação correspondente no campo próprio, é **obrigatória*
 
 <a id="ns-art-1233-inc-22"></a>
 
-22 – processos suspensos (CPP, art. 366);
+22 – processos suspensos (CPP, artigo 366);
 
 <a id="ns-art-1233-inc-23"></a>
 
@@ -3326,19 +3326,19 @@ Parágrafo único. Enquanto não disponibilizadas todas as tarjas **obrigatória
 
 <a id="ns-art-1234"></a>
 
-### Art. 1.234
+### Artigo 1.234
 
 O ofício de justiça utilizará, **obrigatoriamente**, os botões de atividade, sempre que a atividade ou funcionalidade do processo eletrônico puder ser realizada por meio desses botões.
 
 <a id="ns-art-1235"></a>
 
-### Art. 1.235
+### Artigo 1.235
 
 Sempre que o sistema permitir, o Magistrado, seu gabinete e o ofício de justiça procederão **obrigatoriamente** à configuração de atos na criação de modelos de despacho, decisões, sentenças e atos ordinatórios.
 
 <a id="ns-art-1236"></a>
 
-### Art. 1.236
+### Artigo 1.236
 
 O ofício de justiça, ao menos uma vez por mês, verificará todas as filas do subfluxo de processos e petições e todas as fases do subfluxo de documentos, visando, quando for o caso, à movimentação dos processos nelas inseridos indevidamente.
 
@@ -3350,7 +3350,7 @@ Parágrafo único. Para o controle da prescrição nos processos das competênci
 
 <a id="ns-art-1237"></a>
 
-### Art. 1.237 ⟨⭐⟩
+### Artigo 1.237 ⟨⭐⟩
 
 > ⭐ Caiu: [2017 · Q64](?s=tjsp2017#q-Q64)
 
@@ -3362,7 +3362,7 @@ Parágrafo único. Os modelos institucionais possuirão a respectiva movimentaç
 
 <a id="ns-art-1238"></a>
 
-### Art. 1.238 ⟨⭐⟩
+### Artigo 1.238 ⟨⭐⟩
 
 > ⭐ Caiu: [2023 · Q61](?s=tjsp2023#q-Q61)
 
@@ -3488,7 +3488,7 @@ g) Marcação do teor do documento para fins de publicação e emissão de atos 
 
 <a id="ns-art-1239"></a>
 
-### Art. 1.239
+### Artigo 1.239
 
 O juiz **somente** lançará no documento assinatura eletrônica, mesmo que o ato deva ser praticado junto à unidade judicial ou extrajudicial de outro Estado da Federação.
 
@@ -3496,7 +3496,7 @@ O juiz **somente** lançará no documento assinatura eletrônica, mesmo que o at
 
 <a id="ns-art-1240"></a>
 
-### Art. 1.240
+### Artigo 1.240
 
 São dispensados os termos de conclusão e de vista nos autos digitais.
 
@@ -3506,13 +3506,13 @@ Parágrafo único. Será gerada a movimentação específica no momento do encam
 
 <a id="ns-art-1241"></a>
 
-### Art. 1.241
+### Artigo 1.241
 
 Cessada a vinculação do juiz com a vara, eventual abertura de conclusão será comunicada por meio de e-mail institucional do magistrado, o qual conterá(ão) o(s) número(s) do(s) processo(s), procedendo-se ainda a transferência do processo ao magistrado, no sistema informatizado.
 
 <a id="ns-art-1242"></a>
 
-### Art. 1.242
+### Artigo 1.242
 
 Na ausência momentâneado juiz do feito, será informado na tela de emissão o nome do magistrado que assinará a decisão.
 
@@ -3524,7 +3524,7 @@ Parágrafo único. O juiz assinará a decisão mediante inicialização do siste
 
 <a id="ns-art-1243"></a>
 
-### Art. 1.243
+### Artigo 1.243
 
 Nos ofícios de justiça onde implantado o fluxo por atos, o cumprimento das ordens judiciais dar-se-á pelos subfluxos de documentos.
 
@@ -3532,7 +3532,7 @@ Nos ofícios de justiça onde implantado o fluxo por atos, o cumprimento das ord
 
 <a id="ns-art-1244"></a>
 
-### Art. 1.244
+### Artigo 1.244
 
 A liberação dos expedientes emitidos nos autos digitais é **obrigatória**, a fim de que haja visibilidade externa e possibilidade de consulta na internet.
 
@@ -3544,7 +3544,7 @@ Parágrafo único. Para os casos em que a visibilidade externa possa prejudicar 
 
 <a id="ns-art-1245"></a>
 
-### Art. 1.245
+### Artigo 1.245
 
 Nos processos eletrônicos, as cartas e os mandados de citação conterão senha que viabilize o acesso à íntegra dos autos digitais pela internet.
 
@@ -3566,19 +3566,19 @@ Nos processos eletrônicos, as cartas e os mandados de citação conterão senha
 
 <a id="ns-art-1246"></a>
 
-### Art. 1.246
+### Artigo 1.246
 
 As intimações e notificações serão realizadas por meio do Diário da Justiça Eletrônico- DJE, **ressalvadas** as exceções previstas em lei.
 
 <a id="ns-art-1247"></a>
 
-### Art. 1.247
+### Artigo 1.247
 
 Na impossibilidade do uso do meio eletrônico, a citação, intimação, notificação e atos cartorários urgentes serão praticados segundo os meios ordinários.
 
 <a id="ns-art-1248"></a>
 
-### Art. 1.248
+### Artigo 1.248
 
 As instituições que gozam de prerrogativa de intimação pessoal serão intimadas por meio de portal próprio.
 
@@ -3590,7 +3590,7 @@ As instituições que gozam de prerrogativa de intimação pessoal serão intima
 
 § 2º Enquanto não disponibilizado o acesso ao portal referido no caput, as intimações dar-se-ão pelos meios ordinários.
 
-[Art. 124](#ns-art-124)8-A. Nas intimações realizadas por meio de Portal Eletrônico:
+[Artigo 124](#ns-art-124)8-A. Nas intimações realizadas por meio de Portal Eletrônico:
 
 <a id="ns-art-1248-p-2-inc-1"></a>
 
@@ -3614,7 +3614,7 @@ As instituições que gozam de prerrogativa de intimação pessoal serão intima
 
 <a id="ns-art-1249"></a>
 
-### Art. 1.249
+### Artigo 1.249
 
 A unidade judicial emitirá certidões de remessa e de publicações das intimações realizadas no Diário da Justiça Eletrônico existentes no sistema, até a implantação da rotina da Publicação Automática.
 
@@ -3622,7 +3622,7 @@ A unidade judicial emitirá certidões de remessa e de publicações das intima�
 
 <a id="ns-art-1250"></a>
 
-### Art. 1.250
+### Artigo 1.250
 
 Nas citações ou intimações pelo correio, considera-se como data de juntada do aviso de recebimento aos autos, para fins de contagem do prazo (artigo 231 do Código de Processo Civil):
 
@@ -3636,7 +3636,7 @@ Nas citações ou intimações pelo correio, considera-se como data de juntada d
 
 <a id="ns-art-1251"></a>
 
-### Art. 1.251
+### Artigo 1.251
 
 Quando a citação ou intimação for realizada por oficial de justiça, ao receber o mandado positivo, o ofício de justiça procederá à sua digitalização e liberação nos autos e, ato contínuo, liberará a certidão do oficial de justiça, por este assinada eletronicamente, momento a partir do qual se considera juntado o mandado aos autos digitais, para fins de contagem de prazo (artigo 231 do Código de Processo Civil).
 
@@ -3646,7 +3646,7 @@ Parágrafo único. No caso de mandado negativo, o ofício de justiça liberará 
 
 <a id="ns-art-1252"></a>
 
-### Art. 1.252
+### Artigo 1.252
 
 Quando a citação ou intimação se realizar por carta precatória ou rogatória, o ofício de justiça, ao receber a carta cumprida, procederá à sua digitalização e liberação nos autos, momento a partir do qual se considera juntada a carta aos autos digitais, para fins de contagem de prazo (artigo 231, inciso 6, do Código de Processo Civil).
 
@@ -3656,13 +3656,13 @@ Parágrafo único. Em caso de cumprimento do disposto no artigo 232 do Código d
 
 <a id="ns-art-1253"></a>
 
-### Art. 1.253
+### Artigo 1.253
 
 **É vedado** o controle de prazos por meio da fila “aguardando decurso de prazo – publicação”.
 
 <a id="ns-art-1254"></a>
 
-### Art. 1.254
+### Artigo 1.254
 
 Todos os processos que aguardam o decurso de prazo decorrente de publicação no Diário da Justiça Eletrônico serão movimentados para a fila “aguardando decurso de prazo”.
 
@@ -3676,7 +3676,7 @@ Todos os processos que aguardam o decurso de prazo decorrente de publicação no
 
 <a id="ns-art-1255"></a>
 
-### Art. 1.255
+### Artigo 1.255
 
 O decurso de prazo decorrente de emissão de documentos será controlado por meio do subfluxo do respectivo documento.
 
@@ -3688,7 +3688,7 @@ Parágrafo único. Os prazos de cada documento serão indicados no momento da co
 
 <a id="ns-art-1256"></a>
 
-### Art. 1.256
+### Artigo 1.256
 
 As petições intermediárias, até que seja disponibilizada a funcionalidade da certificação automática, serão juntadas **independentemente** da lavratura dos correspondentes termos, devendo ser utilizado o tipo de petição específica que permita a identificação inequívoca da data do ato, lançada a respectiva movimentação pelo sistema.
 
@@ -3702,7 +3702,7 @@ As petições intermediárias, até que seja disponibilizada a funcionalidade da
 
 <a id="ns-art-1257"></a>
 
-### Art. 1.257
+### Artigo 1.257
 
 Os documentos recebidos por outros meios eletrônicos (e-mail, Sistema Malote Digital ou outro que venha a ser instituído), desde que autorizada a utilização destes, serão diretamente juntados aos autos digitais, em formato eletrônico (PDF).
 
@@ -3710,7 +3710,7 @@ Os documentos recebidos por outros meios eletrônicos (e-mail, Sistema Malote Di
 
 <a id="ns-art-1257-a"></a>
 
-### Art. 1.257-A
+### Artigo 1.257-A
 
 A triagem de petições juntadas nos processos eletrônicos, com a consequente remessa do feito à conclusão ou ao cumprimento, deverá ser realizada no prazo máximo de **10 (dez) dias** corridos, contados da data do protocolo no sistema, **independentemente** da nomenclatura da respectiva fila (SAJ) ou localizador (eproc) utilizados para alocação de feitos após o peticionamento eletrônico intermediário.
 
@@ -3726,7 +3726,7 @@ A triagem de petições juntadas nos processos eletrônicos, com a consequente r
 
 <a id="ns-art-1258"></a>
 
-### Art. 1.258
+### Artigo 1.258
 
 As petições e documentos recebidos em papel, dirigidos a processos eletrônicos, nos casos permitidos, serão digitalizados, juntados aos autos e mantidos no ofício de justiça pelo período previsto neste artigo.
 
@@ -3768,11 +3768,11 @@ As petições e documentos recebidos em papel, dirigidos a processos eletrônico
 
 <a id="ns-art-1258-p-2-inc-8"></a>
 
-8 - demais documentos elencados em Portaria ou Ordem de Serviço expedidos pelo Juiz Corregedor Permanente, após sua aprovação pela Corregedoria Geral da Justiça, nos termos do [art. 5º](#ns-art-5), [§ 2º](#ns-art-5-p-2), das NSCGJ.
+8 - demais documentos elencados em Portaria ou Ordem de Serviço expedidos pelo Juiz Corregedor Permanente, após sua aprovação pela Corregedoria Geral da Justiça, nos termos do [artigo 5º](#ns-art-5), [§ 2º](#ns-art-5-p-2), das NSCGJ.
 
 <a id="ns-art-1258-p-3"></a>
 
-§ 3ºoriginais de mandados, negativos e positivos total ou parcialmente, em que houver recusa de aposição da nota de ciente sem qualquer assinatura ali exarada serão imediatamente inutilizados pelos oficiais de justiça após a lavra da certidão no sistema informatizado, observados os procedimentos dos arts. 1.030 e 1.032.
+§ 3ºoriginais de mandados, negativos e positivos total ou parcialmente, em que houver recusa de aposição da nota de ciente sem qualquer assinatura ali exarada serão imediatamente inutilizados pelos oficiais de justiça após a lavra da certidão no sistema informatizado, observados os procedimentos dos artigos 1.030 e 1.032.
 
 <a id="ns-art-1258-p-4"></a>
 
@@ -3792,7 +3792,7 @@ As petições e documentos recebidos em papel, dirigidos a processos eletrônico
 
 <a id="ns-art-1259"></a>
 
-### Art. 1.259
+### Artigo 1.259
 
 Os documentos cuja digitalização em PDF seja tecnicamente inviável devido ao grande volume, por motivo de ilegibilidade (como papeis antigos ou escritos desgastados), em razão do meio em que originalmente produzidos (como mídias, mapas, plantas, radiografias e assemelhados) ou por que devam ser entregues no original serão apresentados ao ofício de justiça no prazo de **10 (dez) dias** contados do envio de petição eletrônica (intermediária e/ou inicial) comunicando o fato, os quais serão devolvidos à parte após o trânsito em julgado ou quando determinado pelo juiz do feito, dispensada a remessa ao setor de protocolo.
 
@@ -3810,9 +3810,9 @@ Os documentos cuja digitalização em PDF seja tecnicamente inviável devido ao 
 
 <a id="ns-art-1260"></a>
 
-### Art. 1.260
+### Artigo 1.260
 
-Tratando-se de cópia digital de título executivo extrajudicial ou outro documento relevante à instrução do processo, o juiz poderá determinar o seu depósito no ofício de justiça, observado o procedimento estabelecido nos parágrafos do [art. 1.259](#ns-art-1259).
+Tratando-se de cópia digital de título executivo extrajudicial ou outro documento relevante à instrução do processo, o juiz poderá determinar o seu depósito no ofício de justiça, observado o procedimento estabelecido nos parágrafos do [artigo 1.259](#ns-art-1259).
 
 <a id="ns-art-1260-p-u"></a>
 
@@ -3822,7 +3822,7 @@ Parágrafo único. Faculta-se ao juiz a determinação da exibição dos documen
 
 <a id="ns-art-1261"></a>
 
-### Art. 1.261
+### Artigo 1.261
 
 Os peritos e demais auxiliares da justiça serão intimados da nomeação por mensagem eletrônica (e-mail), enviada pelo ofício de justiça ao correio eletrônico constante do cadastro do auxiliar, no corpo da qual constará a senha de acesso aos autos digitais.
 
@@ -3832,7 +3832,7 @@ Parágrafo único. A aceitação ou escusa do encargo será formalizada mediante
 
 <a id="ns-art-1262"></a>
 
-### Art. 1.262
+### Artigo 1.262
 
 Os laudos e manifestações de peritos e demais auxiliares da Justiça que atuem em processos eletrônicos serão apresentados em arquivo eletrônico no formato PDF, por meio de peticionamento eletrônico diretamente no Portal e-SAJ, mediante a utilização de certificado digital.
 
@@ -3852,7 +3852,7 @@ Os laudos e manifestações de peritos e demais auxiliares da Justiça que atuem
 
 <a id="ns-art-1263"></a>
 
-### Art. 1.263
+### Artigo 1.263
 
 As informações relacionadas à consulta de endereço ou à situação econômico-financeira das partes, obtidas por meio do Infojud ou outro meio similar serão juntadas aos autos.
 
@@ -3870,7 +3870,7 @@ Parágrafo único. Revogado.
 
 <a id="ns-art-1264"></a>
 
-### Art. 1.264
+### Artigo 1.264
 
 As informações prestadas pelo Bacenjud, que se restrinjam a declinar o bloqueio ou não dos valores determinados pelo Juízo, ou pelo Renajud, que se limitem a declinar quais veículos foram bloqueados, ou por qualquer outro sistema similar serão importadas do sistema – ou digitalizadas se enviadas em meio físico –, e em seguida liberadas nos autos digitais, praticando o ofício de justiça o ato ordinatório pertinente.
 
@@ -3878,7 +3878,7 @@ As informações prestadas pelo Bacenjud, que se restrinjam a declinar o bloquei
 
 <a id="ns-art-1265"></a>
 
-### Art. 1.265
+### Artigo 1.265
 
 Os processos que se encontram na fase de expedição de mandados de levantamento serão encaminhados para a fila “ag. análise de cartório urgente”.
 
@@ -3886,7 +3886,7 @@ Os processos que se encontram na fase de expedição de mandados de levantamento
 
 <a id="ns-art-1266"></a>
 
-### Art. 1.266
+### Artigo 1.266
 
 As normas que tratam da utilização do sistema de transmissão de dados e imagens tipo fac-símile (fax) para a prática de atos processuais não se aplicam aos processos que tramitam eletronicamente.
 
@@ -3894,7 +3894,7 @@ As normas que tratam da utilização do sistema de transmissão de dados e image
 
 <a id="ns-art-1267"></a>
 
-### Art. 1.267
+### Artigo 1.267
 
 As audiências serão cadastradas na pauta de audiências do sistema de processamento eletrônico, mantendo-se atualizados os dados em relação ao seu resultado, bem como quanto às redesignações e aos cancelamentos determinados pelo juiz.
 
@@ -3908,7 +3908,7 @@ As audiências serão cadastradas na pauta de audiências do sistema de processa
 
 <a id="ns-art-1268"></a>
 
-### Art. 1.268
+### Artigo 1.268
 
 A contestação e eventuais documentos que devam ser apresentados em audiência serão objeto de peticionamento eletrônico prévio, se o advogado não dispuser de meios tecnológicos necessários para fazê-lo no momento de sua realização.
 
@@ -3918,7 +3918,7 @@ Parágrafo único. A critério do juiz do feito, faculta-se a apresentação das
 
 <a id="ns-art-1269"></a>
 
-### Art. 1.269
+### Artigo 1.269
 
 Os termos de audiências serão assinados eletronicamente pelo juiz.
 
@@ -3932,7 +3932,7 @@ Os termos de audiências serão assinados eletronicamente pelo juiz.
 
 <a id="ns-art-1270"></a>
 
-### Art. 1.270
+### Artigo 1.270
 
 O depoimento da testemunha poderá ser registrado por meio audiovisual, observando-se, nesse caso, ao disposto nos artigos [150](#ns-art-150) e seguintes, ou registrado em termo assinado eletronicamente pelo juiz.
 
@@ -3946,7 +3946,7 @@ O depoimento da testemunha poderá ser registrado por meio audiovisual, observan
 
 <a id="ns-art-1271"></a>
 
-### Art. 1.271
+### Artigo 1.271
 
 A transcrição da fita de estenotipia, sempre que possível, será realizada diretamente no sistema de processamento eletrônico e assinada eletronicamente.
 
@@ -3954,7 +3954,7 @@ A transcrição da fita de estenotipia, sempre que possível, será realizada di
 
 <a id="ns-art-1272"></a>
 
-### Art. 1.272
+### Artigo 1.272
 
 Suprimido.
 
@@ -3962,9 +3962,9 @@ Suprimido.
 
 <a id="ns-art-1273"></a>
 
-### Art. 1.273
+### Artigo 1.273
 
-As peças necessárias à formação do formal de partilha, carta de adjudicação e de arrematação e documentos semelhantes, de que trata o art. 221 destas Normas de Serviço, extraídas do processo eletrônico, serão impressas pelo ofício de justiça responsável pelo feito, após a comprovação do pagamento, pelo interessado, da taxa correspondente à reprodução de peças do processo (Lei 11.608/2003, artigo 2º, parágrafo único, “V”), consoante o valor vigente estipulado para a cópia reprográfica.
+As peças necessárias à formação do formal de partilha, carta de adjudicação e de arrematação e documentos semelhantes, de que trata o artigo 221 destas Normas de Serviço, extraídas do processo eletrônico, serão impressas pelo ofício de justiça responsável pelo feito, após a comprovação do pagamento, pelo interessado, da taxa correspondente à reprodução de peças do processo (Lei 11.608/2003, artigo 2º, parágrafo único, “V”), consoante o valor vigente estipulado para a cópia reprográfica.
 
 <a id="ns-art-1273-p-u"></a>
 
@@ -3972,9 +3972,9 @@ Parágrafo único. O escrivão judicial rubricará todas as folhas, imediatament
 
 <a id="ns-art-1273-a"></a>
 
-### Art. 1.273-A
+### Artigo 1.273-A
 
-A requerimento da parte, o formal de partilha, a carta de sentença, a carta de adjudicação e de arrematação, e os documentos semelhantes previstos no art. 221 das Normas de Serviço, originados de processo eletrônico e destinados aos Serviços Notariais e de Registro, poderão ser expedidos para remessa eletrônica aos Serviços Notarias e de Registro, observando-se o seguinte procedimento:
+A requerimento da parte, o formal de partilha, a carta de sentença, a carta de adjudicação e de arrematação, e os documentos semelhantes previstos no artigo 221 das Normas de Serviço, originados de processo eletrônico e destinados aos Serviços Notariais e de Registro, poderão ser expedidos para remessa eletrônica aos Serviços Notarias e de Registro, observando-se o seguinte procedimento:
 
 <a id="ns-art-1273-a-inc-1"></a>
 
@@ -3996,7 +3996,7 @@ A requerimento da parte, o formal de partilha, a carta de sentença, a carta de 
 
 <a id="ns-art-1274"></a>
 
-### Art. 1.274
+### Artigo 1.274
 
 Das decisões terminativas em Notificações, Interpelações e Protestos, constará determinação de impressão a partir de consulta processual na internet.
 
@@ -4008,7 +4008,7 @@ Parágrafo único. Após o trânsito em julgado, o processo será movido para a 
 
 <a id="ns-art-1275"></a>
 
-### Art. 1.275
+### Artigo 1.275
 
 Interposto o recurso, a remessa de autos digitais à Segunda Instância será realizada eletronicamente, por meio do botão de atividade.
 
@@ -4034,7 +4034,7 @@ Interposto o recurso, a remessa de autos digitais à Segunda Instância será re
 
 <a id="ns-art-1276"></a>
 
-### Art. 1.276
+### Artigo 1.276
 
 Após a devolução dos autos materializados em Segunda Instância, serão observados os seguintes procedimentos, se necessário:
 
@@ -4058,9 +4058,9 @@ Após a devolução dos autos materializados em Segunda Instância, serão obser
 
 <a id="ns-art-1277"></a>
 
-### Art. 1.277
+### Artigo 1.277
 
-Ao receber da Segunda Instância comunicação de julgamento de agravos de instrumento e de conflitos de competência digitais, o ofício de justiça deverá, mediante uso da senha do processo encaminhada na mensagem eletrônica enviada pelo Serviço de Processamento das Câmaras, consultar o inteiro teor dos autos digitais no site do Tribunal de Justiça e providenciar a juntada da mensagem, da cópia do acórdão ou decisão monocrática e da certidão de trânsito em julgado, sendo desnecessária a juntada das demais peças indicadas nos arts. 208 e 209.
+Ao receber da Segunda Instância comunicação de julgamento de agravos de instrumento e de conflitos de competência digitais, o ofício de justiça deverá, mediante uso da senha do processo encaminhada na mensagem eletrônica enviada pelo Serviço de Processamento das Câmaras, consultar o inteiro teor dos autos digitais no site do Tribunal de Justiça e providenciar a juntada da mensagem, da cópia do acórdão ou decisão monocrática e da certidão de trânsito em julgado, sendo desnecessária a juntada das demais peças indicadas nos artigos 208 e 209.
 
 <a id="ns-art-1277-p-u"></a>
 
@@ -4070,7 +4070,7 @@ Parágrafo único. As unidades de Primeira Instância poderão, observadas as re
 
 <a id="ns-art-1278"></a>
 
-### Art. 1.278
+### Artigo 1.278
 
 A tramitação das ações eletrônicas, distribuídas por dependência a processos que tramitam em papel, permanecerá no formato eletrônico.
 
@@ -4082,13 +4082,13 @@ Parágrafo único. Deverá ser anotada na capa do processo físico a existência
 
 <a id="ns-art-1279"></a>
 
-### Art. 1.279
+### Artigo 1.279
 
 Os processos eletrônicos que devam ser redistribuídos a outras unidades judiciais de primeira instância do Estado de São Paulo serão encaminhados ao distribuidor em fila própria, lançando-se a movimentação correspondente.
 
 <a id="ns-art-1280"></a>
 
-### Art. 1.280
+### Artigo 1.280
 
 Se no Foro destinatário os processos tramitarem de forma **exclusivamente** eletrônica, o distribuidor digitalizará os processos físicos recebidos por redistribuição, para que passem a tramitar em meio eletrônico.
 
@@ -4098,7 +4098,7 @@ Parágrafo único. Se o Foro destinatário da redistribuição possuir tramitaç
 
 <a id="ns-art-1280-a"></a>
 
-### Art. 1.280-A
+### Artigo 1.280-A
 
 Para redistribuição a outros Tribunais, o distribuidor receberá em carga o processo materializado e impresso, devendo proceder à anotação na movimentação unitária.
 
@@ -4114,7 +4114,7 @@ Para redistribuição a outros Tribunais, o distribuidor receberá em carga o pr
 
 <a id="ns-art-1281"></a>
 
-### Art. 1.281
+### Artigo 1.281
 
 Havendo necessidade de desentranhamento de documentos em autos digitais, por intempestividade ou qualquer outro motivo determinado pelo juiz, utilizar-se-á a funcionalidade “tornar sem efeito”.
 
@@ -4122,15 +4122,15 @@ Havendo necessidade de desentranhamento de documentos em autos digitais, por int
 
 <a id="ns-art-1282"></a>
 
-### Art. 1.282
+### Artigo 1.282
 
-Requerimentos de impressão de processos digitais, apresentados diretamente no balcão de atendimento do Oficio de justiça, serão colhidos mediante elaboração de certidão, à vista do disposto no [art. 158](#ns-art-158) das Normas de Serviço, e recolhimento do custo correspondente ao valor estipulado para a cópia reprográfica.
+Requerimentos de impressão de processos digitais, apresentados diretamente no balcão de atendimento do Oficio de justiça, serão colhidos mediante elaboração de certidão, à vista do disposto no [artigo 158](#ns-art-158) das Normas de Serviço, e recolhimento do custo correspondente ao valor estipulado para a cópia reprográfica.
 
 ## Subseção 25 — Do Arquivamento e Desarquivamento
 
 <a id="ns-art-1283"></a>
 
-### Art. 1.283
+### Artigo 1.283
 
 Determinado pelo Magistrado o arquivamento dos autos, o ofício de justiça verificará as pendências, encerrará eventuais atos do sistema, lançará a movimentação correspondente e encaminhará o processo para fila própria.
 
@@ -4140,7 +4140,7 @@ Parágrafo único. Antes de proceder ao arquivamento, o ofício de justiça regu
 
 <a id="ns-art-1284"></a>
 
-### Art. 1.284
+### Artigo 1.284
 
 No desarquivamento do processo, o ofício de justiça deverá observar o motivo, utilizando as atividades do sistema informatizado de "Desarquivamento sem Reabertura" ou "Desarquivamento com Reabertura" que reativará o processo para fins de andamento e apontamento de certidões.
 
@@ -4148,13 +4148,13 @@ No desarquivamento do processo, o ofício de justiça deverá observar o motivo,
 
 <a id="ns-art-1285"></a>
 
-### Art. 1.285
+### Artigo 1.285
 
-O cumprimento de sentença de processos eletrônicos observará, no que couber, o disposto no artigo 917 destas Normas de Serviço, dispensado o traslado das peças indicadas nos incisos 1, 2 e 4 do § 2º do [art. 128](#ns-art-128)6, exigíveis apenas nas hipóteses em que o pedido for distribuído em Juízo diverso daquele em que formado o título executivo.
+O cumprimento de sentença de processos eletrônicos observará, no que couber, o disposto no artigo 917 destas Normas de Serviço, dispensado o traslado das peças indicadas nos incisos 1, 2 e 4 do § 2º do [artigo 128](#ns-art-128)6, exigíveis apenas nas hipóteses em que o pedido for distribuído em Juízo diverso daquele em que formado o título executivo.
 
 <a id="ns-art-1286"></a>
 
-### Art. 1.286
+### Artigo 1.286
 
 Tramitará em meio eletrônico, nas unidades híbridas, a execução de sentença proferida em processos físicos.
 
@@ -4208,19 +4208,19 @@ Tramitará em meio eletrônico, nas unidades híbridas, a execução de sentenç
 
 <a id="ns-art-1287"></a>
 
-### Art. 1.287
+### Artigo 1.287
 
 Aplica-se o procedimento previsto na presente Subseção aos requerimentos de cumprimento de sentença provisórios ou definitivos, e, no que couber, a todos os incidentes processuais autuados em apartado na área cível, mesmo que os autos principais sejam físicos.
 
 <a id="ns-art-1288"></a>
 
-### Art. 1.288
+### Artigo 1.288
 
 O cumprimento provisório de decisão interlocutória tramitará no mesmo formato em que tramita o processo.
 
 <a id="ns-art-1289"></a>
 
-### Art. 1.289
+### Artigo 1.289
 
 Os pedidos de cumprimento de sentença sujeitos ao peticionamento eletrônico intermediário que forem distribuídos pelo peticionamento eletrônico inicial deverão ser cancelados pelo Distribuidor, por determinação expressa do juiz competente.
 
@@ -4232,13 +4232,13 @@ Parágrafo único. O ofício de justiça intimará o peticionário pelo Diário 
 
 <a id="ns-art-1290"></a>
 
-### Art. 1.290
+### Artigo 1.290
 
 A tramitação do ofício requisitório dar-se-á **exclusivamente** nos incidentes processuais individualizados de precatórios e de requisições de pequeno valor.
 
 <a id="ns-art-1291"></a>
 
-### Art. 1.291
+### Artigo 1.291
 
 Os pedidos relativos aos precatórios e requisições de pequeno valor devem ser apreciados nos respectivos incidentes individualizados, sendo **vedado** o processamento do requerimento no processo de conhecimento ou no cumprimento de sentença.
 
@@ -4268,7 +4268,7 @@ Os pedidos relativos aos precatórios e requisições de pequeno valor devem ser
 
 <a id="ns-art-1292"></a>
 
-### Art. 1.292
+### Artigo 1.292
 
 É permitida a instauração de cumprimento de sentença autônomo nas seguintes hipóteses:
 
@@ -4290,7 +4290,7 @@ Parágrafo único. Compete ao juízo da fase de conhecimento a análise dos pedi
 
 <a id="ns-art-1293"></a>
 
-### Art. 1.293
+### Artigo 1.293
 
 **Salvo** nas hipóteses restritas previstas na Resolução nº 303 do Conselho Nacional de Justiça, **é vedada** a expedição de precatório complementar.
 
@@ -4300,7 +4300,7 @@ Parágrafo único. Nas hipóteses excepcionais, o pedido será processado como n
 
 <a id="ns-art-1294"></a>
 
-### Art. 1.294
+### Artigo 1.294
 
 Nos processos de competência dos Juizados Especiais da Fazenda Pública, para as partes não assistidas por advogado ou defensor público, o cadastro do novo incidente precatório eletrônico será realizado pela Unidade Judicial.
 
@@ -4308,19 +4308,19 @@ Nos processos de competência dos Juizados Especiais da Fazenda Pública, para a
 
 <a id="ns-art-1295"></a>
 
-### Art. 1.295
+### Artigo 1.295
 
 Para os processos de conhecimento que tramitaram no formato físico, o juiz deve zelar para que os cumprimentos de sentença e/ou os incidentes de precatório individualizados sejam instruídos com a procuração do advogado que instaurou o pedido de execução, colaborando com a análise do pedido na fase do precatório e evitando-se desarquivamento dos autos.
 
 <a id="ns-art-1296"></a>
 
-### Art. 1.296
+### Artigo 1.296
 
 As Varas da Fazenda Pública do Foro Central da Capital devem encaminhar o cumprimento de sentença e respectivo precatório à UPEFAZ **somente** após a confirmação do número de ordem indicado pela DEPRE referente ao precatório expedido, competindo à UPEFAZ os atos subsequentes, conforme o artigo 2º do Provimento CSM nº 2488/2018.
 
 <a id="ns-art-1297"></a>
 
-### Art. 1.297
+### Artigo 1.297
 
 Antes de encaminhar o processo à UPEFAZ, os juízos das Varas da Fazenda Pública do Foro Central da Capital devem analisar as questões processuais pendentes, como pedidos de habilitação de herdeiros, de homologação de cessão de crédito, anotação de penhora no rosto dos autos, impugnações, decisão sobre pedidos de prioridade especial, inclusive pedido de levantamento de valores de precatórios depositados nas Varas, dentre outros, vedando-se a remessa dos autos com questões pendentes de apreciação ou cumprimento, **sob pena de** não recebimento pela UPEFAZ.
 
@@ -4330,13 +4330,13 @@ Parágrafo único. Nos casos referidos no caput, **é vedada** a mera determina�
 
 <a id="ns-art-1298"></a>
 
-### Art. 1.298
+### Artigo 1.298
 
 Nos casos em que houver a expedição concomitante de ofício requisitório de precatório a ser encaminhado à DEPRE e de requisição de pequeno valor (RPVs), os autos do processo principal serão remetidos à UPEFAZ após o pagamento, o levantamento e a extinção da obrigação de pequeno valor (OPV), sem prejuízo da pronta expedição do ofício requisitório de precatório e análise das questões processuais pendentes.
 
 <a id="ns-art-1299"></a>
 
-### Art. 1.299
+### Artigo 1.299
 
 Os processos de conhecimento físicos arquivados nas Varas da Fazenda Pública do Foro Central da Capital não deverão ser encaminhados para a UPEFAZ quando da remessa do precatório.
 
@@ -4356,7 +4356,7 @@ Os processos de conhecimento físicos arquivados nas Varas da Fazenda Pública d
 
 <a id="ns-art-1300"></a>
 
-### Art. 1.300
+### Artigo 1.300
 
 O juízo da execução comunicará eletronicamente à DEPRE, valendo-se dos modelos de expediente institucionais específicos ou dos modelos de grupo vinculados com as movimentações específicas, as seguintes hipóteses:
 
@@ -4390,6 +4390,6 @@ Parágrafo único. No caso do inciso [3](#ns-art-1300-inc-3), a comunicação à
 
 <a id="ns-art-1301"></a>
 
-### Art. 1.301
+### Artigo 1.301
 
 As comunicações relativas aos expedientes produzidos pelo juízo da execução nos processos físicos ou digitais que não possuam incidente individualizado de precatório serão também encaminhadas eletronicamente à DEPRE, observando-se os modelos institucionais específicos.

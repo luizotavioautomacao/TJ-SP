@@ -4,23 +4,23 @@
 
 > Texto legal dos artigos do programa, extraído da publicação da Assembleia Legislativa de São Paulo e Câmara dos Deputados em 08/12/2026. Em caso de dúvida, vale o texto oficial. [✏️ Exercícios](?s=exercicios/2-direito-administrativo)
 
-> **Confira no texto oficial:** o art. 318 da Lei 10.261 (revisão) não aparece com redação vigente na página consultada e ficou de fora.
+> **Confira no texto oficial:** o artigo 318 da Lei 10.261 (revisão) não aparece com redação vigente na página consultada e ficou de fora.
 
 ## Lei 8.429/1992 — Improbidade Administrativa
 
 <a id="lia-art-1"></a>
 
-### Art. 1º ⟨80/20 🔥⟩
+### Artigo 1º ⟨80/20 🔥⟩
 
 O sistema de responsabilização por atos de improbidade administrativa tutelará a probidade na organização do Estado e no exercício de suas funções, como forma de assegurar a integridade do patrimônio público e social, nos termos desta Lei.
 
 <a id="lia-art-1-p-1"></a>
 
-§ 1º Consideram-se atos de improbidade administrativa as condutas dolosas tipificadas nos arts. [9º](#lia-art-9), [10](#lia-art-10) e [11](#lia-art-11) desta Lei, **ressalvados** tipos previstos em leis especiais.
+§ 1º Consideram-se atos de improbidade administrativa as condutas dolosas tipificadas nos artigos [9º](#lia-art-9), [10](#lia-art-10) e [11](#lia-art-11) desta Lei, **ressalvados** tipos previstos em leis especiais.
 
 <a id="lia-art-1-p-2"></a>
 
-§ 2º Considera-se dolo a vontade livre e consciente de alcançar o resultado ilícito tipificado nos arts. [9º](#lia-art-9), [10](#lia-art-10) e [11](#lia-art-11) desta Lei, não bastando a voluntariedade do agente.
+§ 2º Considera-se dolo a vontade livre e consciente de alcançar o resultado ilícito tipificado nos artigos [9º](#lia-art-9), [10](#lia-art-10) e [11](#lia-art-11) desta Lei, não bastando a voluntariedade do agente.
 
 <a id="lia-art-1-p-3"></a>
 
@@ -48,11 +48,11 @@ O sistema de responsabilização por atos de improbidade administrativa tutelar�
 
 <a id="lia-art-2"></a>
 
-### Art. 2º ⟨⭐×2⟩
+### Artigo 2º ⟨⭐×2⟩
 
 > ⭐ Caiu: [2023 · Q52](?s=tjsp2023#q-Q52) · [2025 · Q40](?s=tjsp2025#q-Q40)
 
-Para os efeitos desta Lei, consideram-se agente público o agente político, o servidor público e todo aquele que exerce, ainda que transitoriamente ou sem remuneração, por eleição, nomeação, designação, contratação ou qualquer outra forma de investidura ou vínculo, mandato, cargo, emprego ou função nas entidades referidas no [art. 1º](#lia-art-1) desta Lei.
+Para os efeitos desta Lei, consideram-se agente público o agente político, o servidor público e todo aquele que exerce, ainda que transitoriamente ou sem remuneração, por eleição, nomeação, designação, contratação ou qualquer outra forma de investidura ou vínculo, mandato, cargo, emprego ou função nas entidades referidas no [artigo 1º](#lia-art-1) desta Lei.
 
 <a id="lia-art-2-p-u"></a>
 
@@ -60,7 +60,7 @@ Parágrafo único. No que se refere a recursos de origem pública, sujeita-se à
 
 <a id="lia-art-3"></a>
 
-### Art. 3º ⟨⭐⟩
+### Artigo 3º ⟨⭐⟩
 
 > ⭐ Caiu: [2018 · Q56](?s=tjsp2018#q-Q56)
 
@@ -76,7 +76,7 @@ As disposições desta Lei são aplicáveis, no que couber, àquele que, mesmo n
 
 <a id="lia-art-7"></a>
 
-### Art. 7º · Arts. 4º a 6º ⟨⭐×2⟩
+### Artigo 7º · Artigos 4º a 6º ⟨⭐×2⟩
 
 > ⭐ Caiu: [2021 · Q57](?s=tjsp2021#q-Q57) · [2024 · Q57](?s=tjsp2024#q-Q57)
 
@@ -84,7 +84,7 @@ Se houver indícios de ato de improbidade, a autoridade que conhecer dos fatos r
 
 <a id="lia-art-8"></a>
 
-### Art. 8º ⟨⭐×2⟩
+### Artigo 8º ⟨⭐×2⟩
 
 > ⭐ Caiu: [2021 · Q58](?s=tjsp2021#q-Q58) · [2024 · Q57](?s=tjsp2024#q-Q57)
 
@@ -92,9 +92,9 @@ O sucessor ou o herdeiro daquele que causar dano ao erário ou que se enriquecer
 
 <a id="lia-art-8-a"></a>
 
-### Art. 8º-A
+### Artigo 8º-A
 
-A responsabilidade sucessória de que trata o [art. 8º](#lia-art-8) desta Lei aplica-se também na hipótese de alteração contratual, de transformação, de incorporação, de fusão ou de cisão societária.
+A responsabilidade sucessória de que trata o [artigo 8º](#lia-art-8) desta Lei aplica-se também na hipótese de alteração contratual, de transformação, de incorporação, de fusão ou de cisão societária.
 
 <a id="lia-art-8-a-p-u"></a>
 
@@ -102,11 +102,11 @@ Parágrafo único. Nas hipóteses de fusão e de incorporação, a responsabilid
 
 <a id="lia-art-9"></a>
 
-### Art. 9º · Dos Atos de Improbidade Administrativa que Importam Enriquecimento Ilícito ⟨⭐×3 80/20 🔥⟩
+### Artigo 9º · Dos Atos de Improbidade Administrativa que Importam Enriquecimento Ilícito ⟨⭐×3 80/20 🔥⟩
 
 > ⭐ Caiu: [2017 · Q56](?s=tjsp2017#q-Q56) · [2018 · Q57](?s=tjsp2018#q-Q57) · [2025 · Q41](?s=tjsp2025#q-Q41)
 
-Constitui ato de improbidade administrativa importando em enriquecimento ilícito auferir, mediante a prática de ato doloso, qualquer tipo de vantagem patrimonial indevida em razão do exercício de cargo, de mandato, de função, de emprego ou de atividade nas entidades referidas no [art. 1º](#lia-art-1) desta Lei, e notadamente:
+Constitui ato de improbidade administrativa importando em enriquecimento ilícito auferir, mediante a prática de ato doloso, qualquer tipo de vantagem patrimonial indevida em razão do exercício de cargo, de mandato, de função, de emprego ou de atividade nas entidades referidas no [artigo 1º](#lia-art-1) desta Lei, e notadamente:
 
 <a id="lia-art-9-inc-1"></a>
 
@@ -114,7 +114,7 @@ Constitui ato de improbidade administrativa importando em enriquecimento ilícit
 
 <a id="lia-art-9-inc-2"></a>
 
-2 - perceber vantagem econômica, direta ou indireta, para facilitar a aquisição, permuta ou locação de bem móvel ou imóvel, ou a contratação de serviços pelas entidades referidas no [art. 1º](#lia-art-1) por preço superior ao valor de mercado;
+2 - perceber vantagem econômica, direta ou indireta, para facilitar a aquisição, permuta ou locação de bem móvel ou imóvel, ou a contratação de serviços pelas entidades referidas no [artigo 1º](#lia-art-1) por preço superior ao valor de mercado;
 
 <a id="lia-art-9-inc-3"></a>
 
@@ -122,7 +122,7 @@ Constitui ato de improbidade administrativa importando em enriquecimento ilícit
 
 <a id="lia-art-9-inc-4"></a>
 
-4 - utilizar, em obra ou serviço particular, qualquer bem móvel, de propriedade ou à disposição de qualquer das entidades referidas no [art. 1º](#lia-art-1) desta Lei, bem como o trabalho de servidores, de empregados ou de terceiros contratados por essas entidades;
+4 - utilizar, em obra ou serviço particular, qualquer bem móvel, de propriedade ou à disposição de qualquer das entidades referidas no [artigo 1º](#lia-art-1) desta Lei, bem como o trabalho de servidores, de empregados ou de terceiros contratados por essas entidades;
 
 <a id="lia-art-9-inc-5"></a>
 
@@ -130,7 +130,7 @@ Constitui ato de improbidade administrativa importando em enriquecimento ilícit
 
 <a id="lia-art-9-inc-6"></a>
 
-6 - receber vantagem econômica de qualquer natureza, direta ou indireta, para fazer declaração falsa sobre qualquer dado técnico que envolva obras públicas ou qualquer outro serviço ou sobre quantidade, peso, medida, qualidade ou característica de mercadorias ou bens fornecidos a qualquer das entidades referidas no [art. 1º](#lia-art-1) desta Lei;
+6 - receber vantagem econômica de qualquer natureza, direta ou indireta, para fazer declaração falsa sobre qualquer dado técnico que envolva obras públicas ou qualquer outro serviço ou sobre quantidade, peso, medida, qualidade ou característica de mercadorias ou bens fornecidos a qualquer das entidades referidas no [artigo 1º](#lia-art-1) desta Lei;
 
 <a id="lia-art-9-inc-7"></a>
 
@@ -150,33 +150,33 @@ Constitui ato de improbidade administrativa importando em enriquecimento ilícit
 
 <a id="lia-art-9-inc-11"></a>
 
-11 - incorporar, por qualquer forma, ao seu patrimônio bens, rendas, verbas ou valores integrantes do acervo patrimonial das entidades mencionadas no [art. 1º](#lia-art-1) desta Lei;
+11 - incorporar, por qualquer forma, ao seu patrimônio bens, rendas, verbas ou valores integrantes do acervo patrimonial das entidades mencionadas no [artigo 1º](#lia-art-1) desta Lei;
 
 <a id="lia-art-9-inc-12"></a>
 
-12 - usar, em proveito próprio, bens, rendas, verbas ou valores integrantes do acervo patrimonial das entidades mencionadas no [art. 1º](#lia-art-1) desta Lei.
+12 - usar, em proveito próprio, bens, rendas, verbas ou valores integrantes do acervo patrimonial das entidades mencionadas no [artigo 1º](#lia-art-1) desta Lei.
 
 <a id="lia-art-10"></a>
 
-### Art. 10 · Dos Atos de Improbidade Administrativa que Causam Prejuízo ao Erário ⟨80/20 🔥⟩
+### Artigo 10 · Dos Atos de Improbidade Administrativa que Causam Prejuízo ao Erário ⟨80/20 🔥⟩
 
-Constitui ato de improbidade administrativa que causa lesão ao erário qualquer ação ou omissão dolosa, que enseje, efetiva e comprovadamente, perda patrimonial, desvio, apropriação, malbaratamento ou dilapidação dos bens ou haveres das entidades referidas no [art. 1º](#lia-art-1) desta Lei, e notadamente:
+Constitui ato de improbidade administrativa que causa lesão ao erário qualquer ação ou omissão dolosa, que enseje, efetiva e comprovadamente, perda patrimonial, desvio, apropriação, malbaratamento ou dilapidação dos bens ou haveres das entidades referidas no [artigo 1º](#lia-art-1) desta Lei, e notadamente:
 
 <a id="lia-art-10-inc-1"></a>
 
-1 - facilitar ou concorrer, por qualquer forma, para a indevida incorporação ao patrimônio particular, de pessoa física ou jurídica, de bens, de rendas, de verbas ou de valores integrantes do acervo patrimonial das entidades referidas no [art. 1º](#lia-art-1) desta Lei;
+1 - facilitar ou concorrer, por qualquer forma, para a indevida incorporação ao patrimônio particular, de pessoa física ou jurídica, de bens, de rendas, de verbas ou de valores integrantes do acervo patrimonial das entidades referidas no [artigo 1º](#lia-art-1) desta Lei;
 
 <a id="lia-art-10-inc-2"></a>
 
-2 - permitir ou concorrer para que pessoa física ou jurídica privada utilize bens, rendas, verbas ou valores integrantes do acervo patrimonial das entidades mencionadas no [art. 1º](#lia-art-1) desta Lei, sem a observância das formalidades legais ou regulamentares aplicáveis à espécie;
+2 - permitir ou concorrer para que pessoa física ou jurídica privada utilize bens, rendas, verbas ou valores integrantes do acervo patrimonial das entidades mencionadas no [artigo 1º](#lia-art-1) desta Lei, sem a observância das formalidades legais ou regulamentares aplicáveis à espécie;
 
 <a id="lia-art-10-inc-3"></a>
 
-3 - doar à pessoa física ou jurídica bem como ao ente despersonalizado, ainda que de fins educativos ou assistências, bens, rendas, verbas ou valores do patrimônio de qualquer das entidades mencionadas no [art. 1º](#lia-art-1) desta Lei, sem observância das formalidades legais e regulamentares aplicáveis à espécie;
+3 - doar à pessoa física ou jurídica bem como ao ente despersonalizado, ainda que de fins educativos ou assistências, bens, rendas, verbas ou valores do patrimônio de qualquer das entidades mencionadas no [artigo 1º](#lia-art-1) desta Lei, sem observância das formalidades legais e regulamentares aplicáveis à espécie;
 
 <a id="lia-art-10-inc-4"></a>
 
-4 - permitir ou facilitar a alienação, permuta ou locação de bem integrante do patrimônio de qualquer das entidades referidas no [art. 1º](#lia-art-1) desta Lei, ou ainda a prestação de serviço por parte delas, por preço inferior ao de mercado;
+4 - permitir ou facilitar a alienação, permuta ou locação de bem integrante do patrimônio de qualquer das entidades referidas no [artigo 1º](#lia-art-1) desta Lei, ou ainda a prestação de serviço por parte delas, por preço inferior ao de mercado;
 
 <a id="lia-art-10-inc-5"></a>
 
@@ -212,7 +212,7 @@ Constitui ato de improbidade administrativa que causa lesão ao erário qualquer
 
 <a id="lia-art-10-inc-13"></a>
 
-13 - permitir que se utilize, em obra ou serviço particular, veículos, máquinas, equipamentos ou material de qualquer natureza, de propriedade ou à disposição de qualquer das entidades mencionadas no [art. 1º](#lia-art-1) desta Lei, bem como o trabalho de servidor público, empregados ou terceiros contratados por essas entidades.
+13 - permitir que se utilize, em obra ou serviço particular, veículos, máquinas, equipamentos ou material de qualquer natureza, de propriedade ou à disposição de qualquer das entidades mencionadas no [artigo 1º](#lia-art-1) desta Lei, bem como o trabalho de servidor público, empregados ou terceiros contratados por essas entidades.
 
 <a id="lia-art-10-inc-14"></a>
 
@@ -244,11 +244,11 @@ Constitui ato de improbidade administrativa que causa lesão ao erário qualquer
 
 <a id="lia-art-10-a"></a>
 
-### Art. 10-A ⟨80/20 🔥⟩
+### Artigo 10-A ⟨80/20 🔥⟩
 
 <a id="lia-art-11"></a>
 
-### Art. 11 · Dos Atos de Improbidade Administrativa que Atentam Contra os Princípios da Administração Pública ⟨⭐×2 80/20 🔥⟩
+### Artigo 11 · Dos Atos de Improbidade Administrativa que Atentam Contra os Princípios da Administração Pública ⟨⭐×2 80/20 🔥⟩
 
 > ⭐ Caiu: [2018 · Q58](?s=tjsp2018#q-Q58) · [2024 (reaplicação) · Q57](?s=tjsp2024r#q-Q57)
 
@@ -256,7 +256,7 @@ Constitui ato de improbidade administrativa que atenta contra os princípios da 
 
 <a id="lia-art-12"></a>
 
-### Art. 12 ⟨⭐×6 80/20 🔥⟩
+### Artigo 12 ⟨⭐×6 80/20 🔥⟩
 
 > ⭐ Caiu: [2017 · Q57](?s=tjsp2017#q-Q57) · [2021 · Q59](?s=tjsp2021#q-Q59) · [2024 · Q58](?s=tjsp2024#q-Q58) · [2024 (reaplicação) · Q59](?s=tjsp2024r#q-Q59) · [2025 · Q39](?s=tjsp2025#q-Q39) · [2025 · Q41](?s=tjsp2025#q-Q41)
 
@@ -264,19 +264,19 @@ Constitui ato de improbidade administrativa que atenta contra os princípios da 
 
 <a id="lia-art-12-inc-1"></a>
 
-1 - na hipótese do [art. 9º](#lia-art-9) desta Lei, perda dos bens ou valores acrescidos ilicitamente ao patrimônio, perda da função pública, suspensão dos direitos políticos até **14 (catorze) anos**, pagamento de **multa** civil equivalente ao valor do acréscimo patrimonial e proibição de contratar com o poder público ou de receber benefícios ou incentivos fiscais ou creditícios, direta ou indiretamente, ainda que por intermédio de pessoa jurídica da qual seja sócio majoritário, pelo prazo não superior a **14 (catorze) anos**;
+1 - na hipótese do [artigo 9º](#lia-art-9) desta Lei, perda dos bens ou valores acrescidos ilicitamente ao patrimônio, perda da função pública, suspensão dos direitos políticos até **14 (catorze) anos**, pagamento de **multa** civil equivalente ao valor do acréscimo patrimonial e proibição de contratar com o poder público ou de receber benefícios ou incentivos fiscais ou creditícios, direta ou indiretamente, ainda que por intermédio de pessoa jurídica da qual seja sócio majoritário, pelo prazo não superior a **14 (catorze) anos**;
 
 <a id="lia-art-12-inc-2"></a>
 
-2 - na hipótese do [art. 10](#lia-art-10) desta Lei, perda dos bens ou valores acrescidos ilicitamente ao patrimônio, se concorrer esta circunstância, perda da função pública, suspensão dos direitos políticos até **12 (doze) anos**, pagamento de **multa** civil equivalente ao valor do dano e proibição de contratar com o poder público ou de receber benefícios ou incentivos fiscais ou creditícios, direta ou indiretamente, ainda que por intermédio de pessoa jurídica da qual seja sócio majoritário, pelo prazo não superior a **12 (doze) anos**;
+2 - na hipótese do [artigo 10](#lia-art-10) desta Lei, perda dos bens ou valores acrescidos ilicitamente ao patrimônio, se concorrer esta circunstância, perda da função pública, suspensão dos direitos políticos até **12 (doze) anos**, pagamento de **multa** civil equivalente ao valor do dano e proibição de contratar com o poder público ou de receber benefícios ou incentivos fiscais ou creditícios, direta ou indiretamente, ainda que por intermédio de pessoa jurídica da qual seja sócio majoritário, pelo prazo não superior a **12 (doze) anos**;
 
 <a id="lia-art-12-inc-3"></a>
 
-3 - na hipótese do [art. 11](#lia-art-11) desta Lei, pagamento de **multa** civil de até 24 (vinte e quatro) vezes o valor da remuneração percebida pelo agente e proibição de contratar com o poder público ou de receber benefícios ou incentivos fiscais ou creditícios, direta ou indiretamente, ainda que por intermédio de pessoa jurídica da qual seja sócio majoritário, pelo prazo não superior a **4 (quatro) anos**;
+3 - na hipótese do [artigo 11](#lia-art-11) desta Lei, pagamento de **multa** civil de até 24 (vinte e quatro) vezes o valor da remuneração percebida pelo agente e proibição de contratar com o poder público ou de receber benefícios ou incentivos fiscais ou creditícios, direta ou indiretamente, ainda que por intermédio de pessoa jurídica da qual seja sócio majoritário, pelo prazo não superior a **4 (quatro) anos**;
 
 <a id="lia-art-13"></a>
 
-### Art. 13
+### Artigo 13
 
 A posse e o exercício de agente público ficam condicionados à apresentação de declaração de imposto de renda e proventos de qualquer natureza, que tenha sido apresentada à Secretaria Especial da Receita Federal do Brasil, a fim de ser arquivada no serviço de pessoal competente.
 
@@ -290,7 +290,7 @@ A posse e o exercício de agente público ficam condicionados à apresentação 
 
 <a id="lia-art-14"></a>
 
-### Art. 14
+### Artigo 14
 
 Qualquer pessoa poderá representar à autoridade administrativa competente para que seja instaurada investigação destinada a apurar a prática de ato de improbidade.
 
@@ -300,7 +300,7 @@ Qualquer pessoa poderá representar à autoridade administrativa competente para
 
 <a id="lia-art-14-p-2"></a>
 
-§ 2º A autoridade administrativa rejeitará a representação, em despacho fundamentado, se esta não contiver as formalidades estabelecidas no § [1º](#lia-art-14-p-1) deste artigo. A rejeição não impede a representação ao Ministério Público, nos termos do [art. 22](#lia-art-22) desta Lei.
+§ 2º A autoridade administrativa rejeitará a representação, em despacho fundamentado, se esta não contiver as formalidades estabelecidas no § [1º](#lia-art-14-p-1) deste artigo. A rejeição não impede a representação ao Ministério Público, nos termos do [artigo 22](#lia-art-22) desta Lei.
 
 <a id="lia-art-14-p-3"></a>
 
@@ -308,7 +308,7 @@ Qualquer pessoa poderá representar à autoridade administrativa competente para
 
 <a id="lia-art-15"></a>
 
-### Art. 15 ⟨⭐⟩
+### Artigo 15 ⟨⭐⟩
 
 > ⭐ Caiu: [2017 · Q58](?s=tjsp2017#q-Q58)
 
@@ -320,7 +320,7 @@ Parágrafo único. O Ministério Público ou Tribunal ou Conselho de Contas pode
 
 <a id="lia-art-16"></a>
 
-### Art. 16 ⟨⭐×2⟩
+### Artigo 16 ⟨⭐×2⟩
 
 > ⭐ Caiu: [2023 · Q53](?s=tjsp2023#q-Q53) · [2024 (reaplicação) · Q58](?s=tjsp2024r#q-Q58)
 
@@ -328,7 +328,7 @@ Na ação por improbidade administrativa poderá ser formulado, em caráter ante
 
 <a id="lia-art-16-p-1-a"></a>
 
-§ 1º-A O pedido de indisponibilidade de bens a que se refere o caput deste artigo poderá ser formulado **independentemente** da representação de que trata o [art. 7º](#lia-art-7) desta Lei.
+§ 1º-A O pedido de indisponibilidade de bens a que se refere o caput deste artigo poderá ser formulado **independentemente** da representação de que trata o [artigo 7º](#lia-art-7) desta Lei.
 
 <a id="lia-art-16-p-2"></a>
 
@@ -380,11 +380,11 @@ Na ação por improbidade administrativa poderá ser formulado, em caráter ante
 
 <a id="lia-art-16-p-14"></a>
 
-§ 14. **É vedada** a decretação de indisponibilidade do bem de família do réu, **salvo** se comprovado que o imóvel seja fruto de vantagem patrimonial indevida, conforme descrito no [art. 9º](#lia-art-9) desta Lei.
+§ 14. **É vedada** a decretação de indisponibilidade do bem de família do réu, **salvo** se comprovado que o imóvel seja fruto de vantagem patrimonial indevida, conforme descrito no [artigo 9º](#lia-art-9) desta Lei.
 
 <a id="lia-art-17"></a>
 
-### Art. 17 ⟨⭐×3⟩
+### Artigo 17 ⟨⭐×3⟩
 
 > ⭐ Caiu: [2017 · Q59](?s=tjsp2017#q-Q59) · [2018 · Q59](?s=tjsp2018#q-Q59) · [2024 · Q59](?s=tjsp2024#q-Q59)
 
@@ -404,23 +404,23 @@ A ação para a aplicação das sanções de que trata esta Lei será proposta p
 
 <a id="lia-art-17-p-6-inc-1"></a>
 
-1 - deverá individualizar a conduta do réu e apontar os elementos probatórios mínimos que demonstrem a ocorrência das hipóteses dos arts. [9º](#lia-art-9), [10](#lia-art-10) e [11](#lia-art-11) desta Lei e de sua autoria, **salvo** impossibilidade devidamente fundamentada;
+1 - deverá individualizar a conduta do réu e apontar os elementos probatórios mínimos que demonstrem a ocorrência das hipóteses dos artigos [9º](#lia-art-9), [10](#lia-art-10) e [11](#lia-art-11) desta Lei e de sua autoria, **salvo** impossibilidade devidamente fundamentada;
 
 <a id="lia-art-17-p-6-inc-2"></a>
 
-2 - será instruída com documentos ou justificação que contenham indícios suficientes da veracidade dos fatos e do dolo imputado ou com razões fundamentadas da impossibilidade de apresentação de qualquer dessas provas, observada a legislação vigente, inclusive as disposições constantes dos arts. 77 e 80 da Lei nº 13.105, de 16 de março de 2015 (Código de Processo Civil).
+2 - será instruída com documentos ou justificação que contenham indícios suficientes da veracidade dos fatos e do dolo imputado ou com razões fundamentadas da impossibilidade de apresentação de qualquer dessas provas, observada a legislação vigente, inclusive as disposições constantes dos artigos 77 e 80 da Lei nº 13.105, de 16 de março de 2015 (Código de Processo Civil).
 
 <a id="lia-art-17-p-6-a"></a>
 
-§ 6º-A O Ministério Público poderá requerer as tutelas provisórias adequadas e necessárias, nos termos dos arts. 294 a 310 da Lei nº 13.105, de 16 de março de 2015 (Código de Processo Civil).
+§ 6º-A O Ministério Público poderá requerer as tutelas provisórias adequadas e necessárias, nos termos dos artigos 294 a 310 da Lei nº 13.105, de 16 de março de 2015 (Código de Processo Civil).
 
 <a id="lia-art-17-p-6-b"></a>
 
-§ 6º-B A petição inicial será rejeitada nos casos do art. 330 da Lei nº 13.105, de 16 de março de 2015 (Código de Processo Civil), bem como quando não preenchidos os requisitos a que se referem os incisos 1 e 2 do § [6º](#lia-art-17-p-6) deste artigo, ou ainda quando manifestamente inexistente o ato de improbidade imputado.
+§ 6º-B A petição inicial será rejeitada nos casos do artigo 330 da Lei nº 13.105, de 16 de março de 2015 (Código de Processo Civil), bem como quando não preenchidos os requisitos a que se referem os incisos 1 e 2 do § [6º](#lia-art-17-p-6) deste artigo, ou ainda quando manifestamente inexistente o ato de improbidade imputado.
 
 <a id="lia-art-17-p-7"></a>
 
-§ 7º Se a petição inicial estiver em devida forma, o juiz mandará autuá-la e ordenará a citação dos requeridos para que a contestem no prazo comum de **30 (trinta) dias**, iniciado o prazo na forma do art. 231 da Lei nº 13.105, de 16 de março de 2015 (Código de Processo Civil).
+§ 7º Se a petição inicial estiver em devida forma, o juiz mandará autuá-la e ordenará a citação dos requeridos para que a contestem no prazo comum de **30 (trinta) dias**, iniciado o prazo na forma do artigo 231 da Lei nº 13.105, de 16 de março de 2015 (Código de Processo Civil).
 
 <a id="lia-art-17-p-9-a"></a>
 
@@ -448,7 +448,7 @@ A ação para a aplicação das sanções de que trata esta Lei será proposta p
 
 <a id="lia-art-17-p-10-d"></a>
 
-§ 10-D. Para cada ato de improbidade administrativa, deverá necessariamente ser indicado apenas um tipo dentre aqueles previstos nos arts. [9º](#lia-art-9), [10](#lia-art-10) e [11](#lia-art-11) desta Lei.
+§ 10-D. Para cada ato de improbidade administrativa, deverá necessariamente ser indicado apenas um tipo dentre aqueles previstos nos artigos [9º](#lia-art-9), [10](#lia-art-10) e [11](#lia-art-11) desta Lei.
 
 <a id="lia-art-17-p-10-e"></a>
 
@@ -476,7 +476,7 @@ A ação para a aplicação das sanções de que trata esta Lei será proposta p
 
 <a id="lia-art-17-p-15"></a>
 
-§ 15. Se a imputação envolver a desconsideração de pessoa jurídica, serão observadas as regras previstas nos arts. 133, 134, 135, 136 e 137 da Lei nº 13.105, de 16 de março de 2015 (Código de Processo Civil).
+§ 15. Se a imputação envolver a desconsideração de pessoa jurídica, serão observadas as regras previstas nos artigos 133, 134, 135, 136 e 137 da Lei nº 13.105, de 16 de março de 2015 (Código de Processo Civil).
 
 <a id="lia-art-17-p-16"></a>
 
@@ -500,7 +500,7 @@ A ação para a aplicação das sanções de que trata esta Lei será proposta p
 
 <a id="lia-art-17-p-19-inc-2"></a>
 
-2 - a imposição de ônus da prova ao réu, na forma dos §§ 1º e 2º do art. 373 da Lei nº 13.105, de 16 de março de 2015 (Código de Processo Civil);
+2 - a imposição de ônus da prova ao réu, na forma dos §§ 1º e 2º do artigo 373 da Lei nº 13.105, de 16 de março de 2015 (Código de Processo Civil);
 
 <a id="lia-art-17-p-19-inc-3"></a>
 
@@ -520,11 +520,11 @@ A ação para a aplicação das sanções de que trata esta Lei será proposta p
 
 <a id="lia-art-17-a"></a>
 
-### Art. 17-A
+### Artigo 17-A
 
 <a id="lia-art-17-b"></a>
 
-### Art. 17-B
+### Artigo 17-B
 
 O Ministério Público poderá, conforme as circunstâncias do caso concreto, celebrar acordo de não persecução civil, desde que dele advenham, ao menos, os seguintes resultados:
 
@@ -578,13 +578,13 @@ O Ministério Público poderá, conforme as circunstâncias do caso concreto, ce
 
 <a id="lia-art-17-c"></a>
 
-### Art. 17-C
+### Artigo 17-C
 
-A sentença proferida nos processos a que se refere esta Lei deverá, além de observar o disposto no art. 489 da Lei nº 13.105, de 16 de março de 2015 (Código de Processo Civil):
+A sentença proferida nos processos a que se refere esta Lei deverá, além de observar o disposto no artigo 489 da Lei nº 13.105, de 16 de março de 2015 (Código de Processo Civil):
 
 <a id="lia-art-17-c-inc-1"></a>
 
-1 - indicar de modo preciso os fundamentos que demonstram os elementos a que se referem os arts. [9º](#lia-art-9), [10](#lia-art-10) e [11](#lia-art-11) desta Lei, que não podem ser presumidos;
+1 - indicar de modo preciso os fundamentos que demonstram os elementos a que se referem os artigos [9º](#lia-art-9), [10](#lia-art-10) e [11](#lia-art-11) desta Lei, que não podem ser presumidos;
 
 <a id="lia-art-17-c-inc-2"></a>
 
@@ -638,7 +638,7 @@ g) os antecedentes do agente;
 
 <a id="lia-art-17-d"></a>
 
-### Art. 17-D
+### Artigo 17-D
 
 A ação por improbidade administrativa é repressiva, de caráter sancionatório, destinada à aplicação de sanções de caráter pessoal previstas nesta Lei, e não constitui ação civil, **vedado** seu ajuizamento para o controle de legalidade de políticas públicas e para a proteção do patrimônio público e social, do meio ambiente e de outros interesses difusos, coletivos e individuais homogêneos.
 
@@ -648,9 +648,9 @@ Parágrafo único. **Ressalvado** o disposto nesta Lei, o controle de legalidade
 
 <a id="lia-art-18"></a>
 
-### Art. 18
+### Artigo 18
 
-A sentença que julgar procedente a ação fundada nos arts. [9º](#lia-art-9) e [10](#lia-art-10) desta Lei condenará ao ressarcimento dos danos e à perda ou à reversão dos bens e valores ilicitamente adquiridos, conforme o caso, em favor da pessoa jurídica prejudicada pelo ilícito.
+A sentença que julgar procedente a ação fundada nos artigos [9º](#lia-art-9) e [10](#lia-art-10) desta Lei condenará ao ressarcimento dos danos e à perda ou à reversão dos bens e valores ilicitamente adquiridos, conforme o caso, em favor da pessoa jurídica prejudicada pelo ilícito.
 
 <a id="lia-art-18-p-1"></a>
 
@@ -670,7 +670,7 @@ A sentença que julgar procedente a ação fundada nos arts. [9º](#lia-art-9) e
 
 <a id="lia-art-18-a"></a>
 
-### Art. 18-A
+### Artigo 18-A
 
 A requerimento do réu, na fase de cumprimento da sentença, o juiz unificará eventuais sanções aplicadas com outras já impostas em outros processos, tendo em vista a eventual continuidade de ilícito ou a prática de diversas ilicitudes, observado o seguinte:
 
@@ -688,7 +688,7 @@ Parágrafo único. As sanções de suspensão de direitos políticos e de proibi
 
 <a id="lia-art-19"></a>
 
-### Art. 19
+### Artigo 19
 
 Constitui crime a representação por ato de improbidade contra agente público ou terceiro beneficiário, quando o autor da denúncia o sabe inocente.
 
@@ -700,7 +700,7 @@ Parágrafo único: Além da sanção penal, o denunciante está sujeito a indeni
 
 <a id="lia-art-20"></a>
 
-### Art. 20
+### Artigo 20
 
 A perda da função pública e a suspensão dos direitos políticos só se efetivam com o trânsito em julgado da sentença condenatória.
 
@@ -714,13 +714,13 @@ A perda da função pública e a suspensão dos direitos políticos só se efeti
 
 <a id="lia-art-21"></a>
 
-### Art. 21
+### Artigo 21
 
 A aplicação das sanções previstas nesta Lei independe:
 
 <a id="lia-art-21-inc-1"></a>
 
-1 - da efetiva ocorrência de dano ao patrimônio público, **salvo** quanto à pena de ressarcimento e às condutas previstas no [art. 10](#lia-art-10) desta Lei;
+1 - da efetiva ocorrência de dano ao patrimônio público, **salvo** quanto à pena de ressarcimento e às condutas previstas no [artigo 10](#lia-art-10) desta Lei;
 
 <a id="lia-art-21-inc-2"></a>
 
@@ -740,7 +740,7 @@ A aplicação das sanções previstas nesta Lei independe:
 
 <a id="lia-art-21-p-4"></a>
 
-§ 4º A absolvição criminal em ação que discuta os mesmos fatos, confirmada por decisão colegiada, impede o trâmite da ação da qual trata esta Lei, havendo comunicação com todos os fundamentos de absolvição previstos no art. 386 do Decreto-Lei nº 3.689, de 3 de outubro de 1941 (Código de Processo Penal).
+§ 4º A absolvição criminal em ação que discuta os mesmos fatos, confirmada por decisão colegiada, impede o trâmite da ação da qual trata esta Lei, havendo comunicação com todos os fundamentos de absolvição previstos no artigo 386 do Decreto-Lei nº 3.689, de 3 de outubro de 1941 (Código de Processo Penal).
 
 <a id="lia-art-21-p-5"></a>
 
@@ -748,9 +748,9 @@ A aplicação das sanções previstas nesta Lei independe:
 
 <a id="lia-art-22"></a>
 
-### Art. 22
+### Artigo 22
 
-Para apurar qualquer ilícito previsto nesta Lei, o Ministério Público, de ofício, a requerimento de autoridade administrativa ou mediante representação formulada de acordo com o disposto no [art. 14](#lia-art-14) desta Lei, poderá instaurar inquérito civil ou procedimento investigativo assemelhado e requisitar a instauração de inquérito policial.
+Para apurar qualquer ilícito previsto nesta Lei, o Ministério Público, de ofício, a requerimento de autoridade administrativa ou mediante representação formulada de acordo com o disposto no [artigo 14](#lia-art-14) desta Lei, poderá instaurar inquérito civil ou procedimento investigativo assemelhado e requisitar a instauração de inquérito policial.
 
 <a id="lia-art-22-p-u"></a>
 
@@ -758,7 +758,7 @@ Parágrafo único. Na apuração dos ilícitos previstos nesta Lei, será garant
 
 <a id="lia-art-23"></a>
 
-### Art. 23 ⟨⭐⟩
+### Artigo 23 ⟨⭐⟩
 
 > ⭐ Caiu: [2023 · Q54](?s=tjsp2023#q-Q54)
 
@@ -766,13 +766,13 @@ A ação para a aplicação das sanções previstas nesta Lei prescreve em **8 (
 
 <a id="lia-art-23-a"></a>
 
-### Art. 23-A
+### Artigo 23-A
 
 É dever do poder público oferecer contínua capacitação aos agentes públicos e políticos que atuem com prevenção ou repressão de atos de improbidade administrativa.
 
 <a id="lia-art-23-b"></a>
 
-### Art. 23-B
+### Artigo 23-B
 
 Nas ações e nos acordos regidos por esta Lei, **não haverá** adiantamento de custas, de preparo, de emolumentos, de honorários periciais e de quaisquer outras despesas.
 
@@ -786,19 +786,19 @@ Nas ações e nos acordos regidos por esta Lei, **não haverá** adiantamento de
 
 <a id="lia-art-23-c"></a>
 
-### Art. 23-C
+### Artigo 23-C
 
 Atos que ensejem enriquecimento ilícito, perda patrimonial, desvio, apropriação, malbaratamento ou dilapidação de recursos públicos dos partidos políticos, ou de suas fundações, serão responsabilizados nos termos da Lei nº 9.096, de 19 de setembro de 1995.
 
 <a id="lia-art-24"></a>
 
-### Art. 24
+### Artigo 24
 
 Esta Lei entra em vigor na data de sua publicação.
 
 <a id="lia-art-25"></a>
 
-### Art. 25
+### Artigo 25
 
 Ficam revogadas as Leis nºs 3.164, de 1º de junho de 1957, e 3.502, de 21 de dezembro de 1958 e demais disposições em contrário.
 
@@ -808,7 +808,7 @@ Rio de Janeiro, 2 de junho de 1992; 171º da Independência e 104º da Repúblic
 
 <a id="est-art-1"></a>
 
-### Art. 1º · Disposições Preliminares
+### Artigo 1º · Disposições Preliminares
 
 Esta lei institui o regime jurídico dos funcionários públicos civis do Estado.
 
@@ -818,7 +818,7 @@ Parágrafo único - As suas disposições, **exceto** no que colidirem com a leg
 
 <a id="est-art-2"></a>
 
-### Art. 2º
+### Artigo 2º
 
 As disposições desta lei não se aplicam aos empregados das autarquias, entidades paraestatais e serviços públicos de natureza industrial, **ressalvada** a situação daqueles que, por lei anterior, já tenham a qualidade de funcionário público.
 
@@ -828,25 +828,25 @@ Parágrafo único - Os direitos, vantagens e regalias dos funcionários público
 
 <a id="est-art-3"></a>
 
-### Art. 3º
+### Artigo 3º
 
 Funcionário público, para os fins deste Estatuto, é a pessoa legalmente investida em cargo público.
 
 <a id="est-art-4"></a>
 
-### Art. 4º
+### Artigo 4º
 
 Cargo público é o conjunto de atribuições e responsabilidades cometidas a um funcionário.
 
 <a id="est-art-5"></a>
 
-### Art. 5º
+### Artigo 5º
 
 Os cargos públicos são isolados ou de carreira.
 
 <a id="est-art-6"></a>
 
-### Art. 6º
+### Artigo 6º
 
 Aos cargos públicos serão atribuídos valores determinados por referências numéricas, seguidas de letras em ordem alfabética, indicadoras de graus.
 
@@ -856,31 +856,31 @@ Parágrafo único - O conjunto de referência e grau constitui o padrão do carg
 
 <a id="est-art-7"></a>
 
-### Art. 7º
+### Artigo 7º
 
 Classe é o conjunto de cargos da mesma denominação.
 
 <a id="est-art-8"></a>
 
-### Art. 8º
+### Artigo 8º
 
 Carreira é o conjunto de classes da mesma natureza de trabalho, escalonadas segundo o nível de complexidade e o grau de responsabilidade.
 
 <a id="est-art-9"></a>
 
-### Art. 9º
+### Artigo 9º
 
 Quadro é o conjunto de carreiras e de cargos isolados.
 
 <a id="est-art-10"></a>
 
-### Art. 10
+### Artigo 10
 
 **É vedado** atribuir ao funcionário serviços diversos dos inerentes ao seu cargo, **exceto** as funções de chefia e direção e as comissões legais.
 
 <a id="est-art-11"></a>
 
-### Art. 11 · Do Provimento ⟨80/20 🔥⟩
+### Artigo 11 · Do Provimento ⟨80/20 🔥⟩
 
 Os cargos públicos serão providos por:
 
@@ -914,13 +914,13 @@ Os cargos públicos serão providos por:
 
 <a id="est-art-12"></a>
 
-### Art. 12 ⟨80/20 🔥⟩
+### Artigo 12 ⟨80/20 🔥⟩
 
 Não havendo candidato habilitado em concurso, os cargos vagos, isolados ou de carreira, só poderão ser ocupados no regime da legislação trabalhista, até o prazo máximo de **2 (dois) anos**, considerando-se findo o contrato após esse período, **vedada** a recondução.
 
 <a id="est-art-13"></a>
 
-### Art. 13 · Das Formas de Nomeação ⟨80/20 🔥⟩
+### Artigo 13 · Das Formas de Nomeação ⟨80/20 🔥⟩
 
 As nomeações serão feitas:
 
@@ -938,7 +938,7 @@ As nomeações serão feitas:
 
 <a id="est-art-14"></a>
 
-### Art. 14 · Do Concurso ⟨80/20 🔥⟩
+### Artigo 14 · Do Concurso ⟨80/20 🔥⟩
 
 A nomeação para cargo público de provimento efetivo será precedida de concurso público de provas ou de provas e títulos.
 
@@ -948,25 +948,25 @@ Parágrafo único - As provas serão avaliadas na escala de 0 (zero) a 100 (cem)
 
 <a id="est-art-15"></a>
 
-### Art. 15 ⟨80/20 🔥⟩
+### Artigo 15 ⟨80/20 🔥⟩
 
 A realização dos concursos será centralizada num só órgão.
 
 <a id="est-art-16"></a>
 
-### Art. 16 ⟨80/20 🔥⟩
+### Artigo 16 ⟨80/20 🔥⟩
 
 As normas gerais para a realização dos concursos e para a convocação e indicação dos candidatos para o provimento dos cargos serão estabelecidas em regulamento.
 
 <a id="est-art-17"></a>
 
-### Art. 17 ⟨80/20 🔥⟩
+### Artigo 17 ⟨80/20 🔥⟩
 
 Os concursos serão regidos por instruções especiais, expedidas pelo órgão competente.
 
 <a id="est-art-18"></a>
 
-### Art. 18 ⟨80/20 🔥⟩
+### Artigo 18 ⟨80/20 🔥⟩
 
 As instruções especiais determinarão, em função da natureza do cargo:
 
@@ -1006,31 +1006,31 @@ As instruções especiais determinarão, em função da natureza do cargo:
 
 <a id="est-art-19"></a>
 
-### Art. 19 ⟨80/20 🔥⟩
+### Artigo 19 ⟨80/20 🔥⟩
 
 As instruções especiais poderão determinar que a execução do concurso, bem como a classificação dos habilitados, seja feita por regiões.
 
 <a id="est-art-20"></a>
 
-### Art. 20 ⟨80/20 🔥⟩
+### Artigo 20 ⟨80/20 🔥⟩
 
 A nomeação obedecerá à ordem de classificação no concurso.
 
 <a id="est-art-21"></a>
 
-### Art. 21 · Das Provas de Habilitação ⟨80/20 🔥⟩
+### Artigo 21 · Das Provas de Habilitação ⟨80/20 🔥⟩
 
 As provas de habilitação serão realizadas pelo órgão encarregado dos concursos, para fins de transferência e de outras formas de provimento que não impliquem em critério competitivo.
 
 <a id="est-art-22"></a>
 
-### Art. 22 ⟨80/20 🔥⟩
+### Artigo 22 ⟨80/20 🔥⟩
 
 As normas gerais para realização das provas de habilitação serão estabelecidas em regulamento, obedecendo, no que couber, ao estabelecido para os concursos.
 
 <a id="est-art-23"></a>
 
-### Art. 23 · Das Substituições ⟨80/20 🔥⟩
+### Artigo 23 · Das Substituições ⟨80/20 🔥⟩
 
 Haverá substituição no impedimento legal e temporário do ocupante de cargo de chefia ou de direção.
 
@@ -1040,7 +1040,7 @@ Parágrafo único - Ocorrendo a vacância, o substituto passará a responder pel
 
 <a id="est-art-24"></a>
 
-### Art. 24 ⟨80/20 🔥⟩
+### Artigo 24 ⟨80/20 🔥⟩
 
 A substituição, que recairá sempre em funcionário público, quando não for automática, dependerá da expedição de ato de autoridade competente.
 
@@ -1058,41 +1058,41 @@ A substituição, que recairá sempre em funcionário público, quando não for 
 
 <a id="est-art-25"></a>
 
-### Art. 25 ⟨80/20 🔥⟩
+### Artigo 25 ⟨80/20 🔥⟩
 
 **Exclusivamente** para atender à necessidade de serviço, os tesoureiros, caixas e outros funcionários que tenham valores sob sua guarda, em caso de impedimento, serão substituídos por funcionários de sua confiança, que indicarem, respondendo a sua fiança pela gestão do substituto.
 
 <a id="est-art-25-p-u"></a>
 
-Parágrafo único - Feita a indicação, por escrito, ao chefe da repartição ou do serviço, este proporá a expedição do ato de designação, aplicando-se ao substituto a partir da data em que assumir as funções do cargo, o disposto nos §§ [1°](#est-art-24-p-1) e [2°](#est-art-24-p-2) do [art. 24](#est-art-24).
+Parágrafo único - Feita a indicação, por escrito, ao chefe da repartição ou do serviço, este proporá a expedição do ato de designação, aplicando-se ao substituto a partir da data em que assumir as funções do cargo, o disposto nos §§ [1°](#est-art-24-p-1) e [2°](#est-art-24-p-2) do [artigo 24](#est-art-24).
 
 <a id="est-art-26"></a>
 
-### Art. 26 · Da Transferência ⟨80/20 🔥⟩
+### Artigo 26 · Da Transferência ⟨80/20 🔥⟩
 
 O funcionário poderá ser transferido de um para outro cargo de provimento efetivo.
 
 <a id="est-art-27"></a>
 
-### Art. 27 ⟨80/20 🔥⟩
+### Artigo 27 ⟨80/20 🔥⟩
 
 As transferências serão feitas a pedido do funcionário ou "ex-officio", atendidos sempre a conveniência do serviço e os requisitos necessários ao provimento do cargo.
 
 <a id="est-art-28"></a>
 
-### Art. 28 ⟨80/20 🔥⟩
+### Artigo 28 ⟨80/20 🔥⟩
 
 A transferência será feita para cargo do mesmo padrão de vencimento ou de igual remuneração, **ressalvados** os casos de transferência a pedido, em que o vencimento ou a remuneração poderá ser inferior.
 
 <a id="est-art-29"></a>
 
-### Art. 29 ⟨80/20 🔥⟩
+### Artigo 29 ⟨80/20 🔥⟩
 
 A transferência por permuta se processará a requerimento de ambos os interessados e de acordo com o prescrito neste capítulo.
 
 <a id="est-art-30"></a>
 
-### Art. 30 · Da Reintegração ⟨⭐×2 80/20 🔥⟩
+### Artigo 30 · Da Reintegração ⟨⭐×2 80/20 🔥⟩
 
 > ⭐ Caiu: [2021 · Q52](?s=tjsp2021#q-Q52) · [2025 · Q38](?s=tjsp2025#q-Q38)
 
@@ -1100,7 +1100,7 @@ A reintegração é o reingresso no serviço público, decorrente da decisão ju
 
 <a id="est-art-31"></a>
 
-### Art. 31 ⟨80/20 🔥⟩
+### Artigo 31 ⟨80/20 🔥⟩
 
 A reintegração será feita no cargo anteriormente ocupado e, se este houver sido transformado, no cargo resultante.
 
@@ -1114,13 +1114,13 @@ A reintegração será feita no cargo anteriormente ocupado e, se este houver si
 
 <a id="est-art-32"></a>
 
-### Art. 32 ⟨80/20 🔥⟩
+### Artigo 32 ⟨80/20 🔥⟩
 
 Transitada em julgado a sentença, será expedido o decreto de reintegração no prazo máximo de **30 (trinta) dias**.
 
 <a id="est-art-33"></a>
 
-### Art. 33 · Do Acesso ⟨80/20 🔥⟩
+### Artigo 33 · Do Acesso ⟨80/20 🔥⟩
 
 Acesso é a elevação do funcionário, dentro do respectivo quadro a cargo da mesma natureza de trabalho, de maior grau de responsabilidade e maior complexidade de atribuições, obedecido o interstício na classe e as exigências a serem instituídas em regulamento.
 
@@ -1134,13 +1134,13 @@ Acesso é a elevação do funcionário, dentro do respectivo quadro a cargo da m
 
 <a id="est-art-34"></a>
 
-### Art. 34 ⟨80/20 🔥⟩
+### Artigo 34 ⟨80/20 🔥⟩
 
 Será de **3 (três) anos** de efetivo exercício o interstício para concorrer ao acesso.
 
 <a id="est-art-35"></a>
 
-### Art. 35 · Da Reversão ⟨80/20 🔥⟩
+### Artigo 35 · Da Reversão ⟨80/20 🔥⟩
 
 Reversão é o ato pelo qual o aposentado reingressa no serviço público a pedido ou ex-officio.
 
@@ -1170,7 +1170,7 @@ Reversão é o ato pelo qual o aposentado reingressa no serviço público a pedi
 
 <a id="est-art-36"></a>
 
-### Art. 36 ⟨80/20 🔥⟩
+### Artigo 36 ⟨80/20 🔥⟩
 
 A reversão far-se-á no mesmo cargo.
 
@@ -1184,13 +1184,13 @@ A reversão far-se-á no mesmo cargo.
 
 <a id="est-art-37"></a>
 
-### Art. 37 · Do Aproveitamento ⟨80/20 🔥⟩
+### Artigo 37 · Do Aproveitamento ⟨80/20 🔥⟩
 
 Aproveitamento é o reingresso no serviço público do funcionário em disponibilidade.
 
 <a id="est-art-38"></a>
 
-### Art. 38 ⟨80/20 🔥⟩
+### Artigo 38 ⟨80/20 🔥⟩
 
 O **obrigatório** aproveitamento do funcionário em disponibilidade ocorrerá em vagas existentes ou que se verificarem nos quadros do funcionalismo.
 
@@ -1224,7 +1224,7 @@ O **obrigatório** aproveitamento do funcionário em disponibilidade ocorrerá e
 
 <a id="est-art-39"></a>
 
-### Art. 39 · Da Readmissão ⟨80/20 🔥⟩
+### Artigo 39 · Da Readmissão ⟨80/20 🔥⟩
 
 Readmissão é o ato pelo qual o ex-funcionário, demitido ou exonerado, reingressa no serviço público, sem direito a ressarcimento de prejuízos, assegurada, apenas, a contagem de tempo de serviço em cargos anteriores, para efeito de aposentadoria e disponibilidade.
 
@@ -1238,25 +1238,25 @@ Readmissão é o ato pelo qual o ex-funcionário, demitido ou exonerado, reingre
 
 <a id="est-art-40"></a>
 
-### Art. 40 ⟨80/20 🔥⟩
+### Artigo 40 ⟨80/20 🔥⟩
 
 A readmissão será feita no cargo anteriormente exercido pelo ex-funcionário ou, se transformado, no cargo resultante da transformação.
 
 <a id="est-art-41"></a>
 
-### Art. 41 · Da Readaptação ⟨80/20 🔥⟩
+### Artigo 41 · Da Readaptação ⟨80/20 🔥⟩
 
 Readaptação é a investidura em cargo mais compatível com a capacidade do funcionário e dependerá sempre de inspeção médica.
 
 <a id="est-art-42"></a>
 
-### Art. 42 ⟨80/20 🔥⟩
+### Artigo 42 ⟨80/20 🔥⟩
 
 A readaptação não acarretará diminuição, nem aumento de vencimento ou remuneração e será feita mediante transferência.
 
 <a id="est-art-43"></a>
 
-### Art. 43 · Da Remoção ⟨80/20 🔥⟩
+### Artigo 43 · Da Remoção ⟨80/20 🔥⟩
 
 A remoção, que se processará a pedido do funcionário ou ex-officio, só poderá ser feita:
 
@@ -1274,13 +1274,13 @@ Parágrafo único - A remoção só poderá ser feita respeitada a lotação de 
 
 <a id="est-art-44"></a>
 
-### Art. 44 ⟨80/20 🔥⟩
+### Artigo 44 ⟨80/20 🔥⟩
 
 A remoção por permuta será processada a requerimento de ambos os interessados, com anuência dos respectivos chefes e de acordo com o prescrito neste Capítulo.
 
 <a id="est-art-45"></a>
 
-### Art. 45 ⟨80/20 🔥⟩
+### Artigo 45 ⟨80/20 🔥⟩
 
 O funcionário **não poderá** ser removido ou transferido ex-officio para cargo que deva exercer fora da localidade de sua residência, no período de **6 (seis) meses** antes e até **3 (três) meses** após a data das eleições.
 
@@ -1290,13 +1290,13 @@ Parágrafo único - Essa proibição vigorará no caso de eleições federais, e
 
 <a id="est-art-46"></a>
 
-### Art. 46 · Da Posse
+### Artigo 46 · Da Posse
 
 Posse é o ato que investe o cidadão em cargo público.
 
 <a id="est-art-47"></a>
 
-### Art. 47
+### Artigo 47
 
 São requisitos para a posse em cargo público:
 
@@ -1338,7 +1338,7 @@ Parágrafo único - A deficiência da capacidade física, comprovadamente estaci
 
 <a id="est-art-48"></a>
 
-### Art. 48
+### Artigo 48
 
 São competentes para dar posse:
 
@@ -1352,7 +1352,7 @@ São competentes para dar posse:
 
 <a id="est-art-49"></a>
 
-### Art. 49
+### Artigo 49
 
 A posse verificar-se-á mediante a assinatura de termo em que o funcionário prometa cumprir fielmente os deveres do cargo.
 
@@ -1362,19 +1362,19 @@ Parágrafo único - O termo será lavrado em livro próprio e assinado pela auto
 
 <a id="est-art-50"></a>
 
-### Art. 50
+### Artigo 50
 
 A posse poderá ser tomada por procuração quando se tratar de funcionário ausente do Estado, em comissão do Governo ou, em casos especiais, a critério da autoridade competente.
 
 <a id="est-art-51"></a>
 
-### Art. 51
+### Artigo 51
 
 A autoridade que der posse deverá verificar, **sob pena de** responsabilidade, se foram satisfeitas as condições estabelecidas, em lei ou regulamento, para a investidura no cargo.
 
 <a id="est-art-52"></a>
 
-### Art. 52
+### Artigo 52
 
 A posse deverá verificar-se no prazo de **30 (trinta) dias**, contados da data da publicação do ato de provimento do cargo, no órgão oficial.
 
@@ -1392,7 +1392,7 @@ A posse deverá verificar-se no prazo de **30 (trinta) dias**, contados da data 
 
 <a id="est-art-53"></a>
 
-### Art. 53
+### Artigo 53
 
 A contagem do prazo a que se refere o artigo anterior poderá ser suspensa nas seguintes hipóteses:
 
@@ -1414,25 +1414,25 @@ A contagem do prazo a que se refere o artigo anterior poderá ser suspensa nas s
 
 <a id="est-art-54"></a>
 
-### Art. 54
+### Artigo 54
 
-O prazo a que se refere o [art. 52](#est-art-52) para aquele que, antes de tomar posse, for incorporado às Forças Armadas, será contado a partir da data da desincorporação.
+O prazo a que se refere o [artigo 52](#est-art-52) para aquele que, antes de tomar posse, for incorporado às Forças Armadas, será contado a partir da data da desincorporação.
 
 <a id="est-art-55"></a>
 
-### Art. 55
+### Artigo 55
 
 O funcionário efetivo, nomeado para cargo em comissão, fica dispensado, no ato da posse, da apresentação do atestado de que trata o inciso [6](#est-art-47-inc-6) do [artigo 47](#est-art-47) desta lei.
 
 <a id="est-art-56"></a>
 
-### Art. 56 · Da Fiança
+### Artigo 56 · Da Fiança
 
 Revogado.
 
 <a id="est-art-57"></a>
 
-### Art. 57 · Do Exercício
+### Artigo 57 · Do Exercício
 
 O exercício é o ato pelo qual o funcionário assume as atribuições e responsabilidades do cargo.
 
@@ -1446,13 +1446,13 @@ O exercício é o ato pelo qual o funcionário assume as atribuições e respons
 
 <a id="est-art-58"></a>
 
-### Art. 58
+### Artigo 58
 
 Entende-se por lotação, o número de funcionários de carreira e de cargos isolados que devam ter exercício em cada repartição ou serviço.
 
 <a id="est-art-59"></a>
 
-### Art. 59
+### Artigo 59
 
 O chefe da repartição ou de serviço em que for lotado o funcionário é a autoridade competente para dar-lhe exercício.
 
@@ -1462,7 +1462,7 @@ Parágrafo único - É competente para dar exercício ao funcionário, com sede 
 
 <a id="est-art-60"></a>
 
-### Art. 60 ⟨⭐⟩
+### Artigo 60 ⟨⭐⟩
 
 > ⭐ Caiu: [2025 · Q37](?s=tjsp2025#q-Q37)
 
@@ -1494,37 +1494,37 @@ O exercício do cargo terá início dentro do prazo de **30 (trinta) dias**, con
 
 <a id="est-art-61"></a>
 
-### Art. 61
+### Artigo 61
 
 Em caso de mudança de sede, será concedido um período de trânsito, até **8 (oito) dias**, a contar do desligamento do funcionário.
 
 <a id="est-art-62"></a>
 
-### Art. 62
+### Artigo 62
 
 O funcionário deverá apresentar ao órgão competente, logo após ter tomado posse e assumido o exercício, os elementos necessários à abertura do assentamento individual.
 
 <a id="est-art-63"></a>
 
-### Art. 63
+### Artigo 63
 
 Revogado.
 
 <a id="est-art-64"></a>
 
-### Art. 64
+### Artigo 64
 
 O funcionário deverá ter exercício na repartição em cuja lotação houver claro.
 
 <a id="est-art-65"></a>
 
-### Art. 65
+### Artigo 65
 
 Nenhum funcionário poderá ter exercício em serviço ou repartição diferente daquela em que estiver lotado, **salvo** nos casos previstos nesta lei, ou mediante autorização do Governador.
 
 <a id="est-art-66"></a>
 
-### Art. 66
+### Artigo 66
 
 Na hipótese de autorização do Governador, o afastamento só será permitido, com ou sem prejuízo de vencimentos, para fim determinado e prazo certo.
 
@@ -1534,31 +1534,31 @@ Parágrafo único - O afastamento sem prejuízo de vencimentos poderá ser condi
 
 <a id="est-art-67"></a>
 
-### Art. 67
+### Artigo 67
 
 O afastamento do funcionário para ter exercício em entidades com as quais o Estado mantenha convênios, reger-se-á pelas normas nestes estabelecidas.
 
 <a id="est-art-68"></a>
 
-### Art. 68
+### Artigo 68
 
 O funcionário poderá ausentar-se do Estado ou deslocar-se da respectiva sede de exercício, para missão ou estudo de interesse do serviço público, mediante autorização expressa do Governador.
 
 <a id="est-art-68-a"></a>
 
-### Art. 68-A
+### Artigo 68-A
 
 O funcionário poderá afastar-se do Estado para atuar em organismo internacional de que o Brasil participe ou com o qual coopere, mediante autorização expressa do Governador, com prejuízo dos vencimentos e demais vantagens do cargo.
 
 <a id="est-art-69"></a>
 
-### Art. 69
+### Artigo 69
 
 Os afastamentos de funcionários para participação em congressos e outros certames culturais, técnicos ou científicos, poderão ser autorizados pelo Governador, na forma estabelecida em regulamento.
 
 <a id="est-art-70"></a>
 
-### Art. 70
+### Artigo 70
 
 O servidor preso em flagrante, preventiva ou temporariamente ou pronunciado será considerado afastado do exercício do cargo, com prejuízo da remuneração, até a condenação ou absolvição transitada em julgado.
 
@@ -1572,19 +1572,19 @@ O servidor preso em flagrante, preventiva ou temporariamente ou pronunciado ser�
 
 <a id="est-art-71"></a>
 
-### Art. 71
+### Artigo 71
 
-As autoridades competentes determinarão o afastamento imediato do trabalho, do funcionário que apresente indícios de lesões orgânicas ou funcionais causadas por raios X ou substâncias radioativas, podendo atribuir-lhe conforme o caso, tarefas sem risco de radiação ou conceder-lhe licença "ex-officio" na forma do art. 194 e seguintes.
+As autoridades competentes determinarão o afastamento imediato do trabalho, do funcionário que apresente indícios de lesões orgânicas ou funcionais causadas por raios X ou substâncias radioativas, podendo atribuir-lhe conforme o caso, tarefas sem risco de radiação ou conceder-lhe licença "ex-officio" na forma do artigo 194 e seguintes.
 
 <a id="est-art-72"></a>
 
-### Art. 72
+### Artigo 72
 
 O funcionário, quando no desempenho do mandato eletivo federal ou estadual, ficará afastado de seu cargo, com prejuízo do vencimento ou remuneração.
 
 <a id="est-art-73"></a>
 
-### Art. 73
+### Artigo 73
 
 O exercício do mandato de Prefeito, ou o de Vereador, quando remunerado, determinará o afastamento do funcionário, com a faculdade de opção entre os subsídios do mandato e os vencimentos ou a remuneração do cargo, inclusive vantagens pecuniárias, ainda que não incorporadas.
 
@@ -1594,7 +1594,7 @@ Parágrafo único - O disposto neste artigo aplica-se igualmente à hipótese de
 
 <a id="est-art-74"></a>
 
-### Art. 74
+### Artigo 74
 
 Quando não remunerada a vereança, o afastamento **somente** ocorrerá nos dias de sessão e desde que o horário das sessões da Câmara coincida com o horário normal de trabalho a que estiver sujeito o funcionário.
 
@@ -1608,7 +1608,7 @@ Quando não remunerada a vereança, o afastamento **somente** ocorrerá nos dias
 
 <a id="est-art-75"></a>
 
-### Art. 75 ⟨⭐⟩
+### Artigo 75 ⟨⭐⟩
 
 > ⭐ Caiu: [2025 · Q36](?s=tjsp2025#q-Q36)
 
@@ -1632,7 +1632,7 @@ O funcionário, devidamente autorizado pelo Governador, poderá afastar-se do ca
 
 <a id="est-art-76"></a>
 
-### Art. 76 · Da Contagem de Tempo de Serviço
+### Artigo 76 · Da Contagem de Tempo de Serviço
 
 O tempo de serviço público, assim considerado o **exclusivamente** prestado ao Estado e suas Autarquias, será contado singelamente para todos os fins.
 
@@ -1642,7 +1642,7 @@ Parágrafo único - O tempo de serviço público prestado à União, outros Esta
 
 <a id="est-art-77"></a>
 
-### Art. 77
+### Artigo 77
 
 A apuração do tempo de serviço será feita em dias.
 
@@ -1660,7 +1660,7 @@ A apuração do tempo de serviço será feita em dias.
 
 <a id="est-art-78"></a>
 
-### Art. 78
+### Artigo 78
 
 Serão considerados de efetivo exercício, para todos os efeitos legais, os dias em que o funcionário estiver afastado do serviço em virtude de:
 
@@ -1694,7 +1694,7 @@ Serão considerados de efetivo exercício, para todos os efeitos legais, os dias
 
 <a id="est-art-78-inc-8"></a>
 
-8 - licenciamento compulsório, nos termos do art. 206;
+8 - licenciamento compulsório, nos termos do artigo 206;
 
 <a id="est-art-78-inc-9"></a>
 
@@ -1706,11 +1706,11 @@ Serão considerados de efetivo exercício, para todos os efeitos legais, os dias
 
 <a id="est-art-78-inc-11"></a>
 
-11 - missão ou estudo dentro do Estado, em outros pontos do território nacional ou no estrangeiro, nos termos do [art. 68](#est-art-68);
+11 - missão ou estudo dentro do Estado, em outros pontos do território nacional ou no estrangeiro, nos termos do [artigo 68](#est-art-68);
 
 <a id="est-art-78-inc-12"></a>
 
-12 - nos casos previstos no art. 122;
+12 - nos casos previstos no artigo 122;
 
 <a id="est-art-78-inc-13"></a>
 
@@ -1722,7 +1722,7 @@ Serão considerados de efetivo exercício, para todos os efeitos legais, os dias
 
 <a id="est-art-78-inc-15"></a>
 
-15 - provas de competições desportivas, nos termos do item 1, do § [2°](#est-art-75-p-2), do [art. 75](#est-art-75).
+15 - provas de competições desportivas, nos termos do item 1, do § [2°](#est-art-75-p-2), do [artigo 75](#est-art-75).
 
 <a id="est-art-78-inc-16"></a>
 
@@ -1738,7 +1738,7 @@ Serão considerados de efetivo exercício, para todos os efeitos legais, os dias
 
 <a id="est-art-79"></a>
 
-### Art. 79
+### Artigo 79
 
 Os dias em que o funcionário deixar de comparecer ao serviço em virtude de mandato legislativo municipal serão considerados de efetivo exercício para todos os eleitos legais.
 
@@ -1748,21 +1748,21 @@ Parágrafo único - No caso de vereança remunerada, os dias de afastamento **n�
 
 <a id="est-art-80"></a>
 
-### Art. 80
+### Artigo 80
 
 Será contado para todos os efeitos, **salvo** para a percepção de vencimento ou remuneração:
 
 <a id="est-art-80-inc-1"></a>
 
-1 - o afastamento para provas de competições desportivas nos termos do item 2 do § [2°](#est-art-75-p-2) do [art. 75](#est-art-75); e
+1 - o afastamento para provas de competições desportivas nos termos do item 2 do § [2°](#est-art-75-p-2) do [artigo 75](#est-art-75); e
 
 <a id="est-art-80-inc-2"></a>
 
-2 - as licenças previstas nos arts. 200 e 201.
+2 - as licenças previstas nos artigos 200 e 201.
 
 <a id="est-art-81"></a>
 
-### Art. 81
+### Artigo 81
 
 Os tempos adiante enunciados serão contados:
 
@@ -1780,7 +1780,7 @@ b) o de afastamento nos termos do [artigo 67](#est-art-67);
 
 <a id="est-art-82"></a>
 
-### Art. 82
+### Artigo 82
 
 O tempo de mandato federal e estadual, bem como o municipal, quando remunerado, será contado para fins de aposentadoria e de promoção por antiguidade.
 
@@ -1790,13 +1790,13 @@ Parágrafo único - O disposto neste artigo aplica-se à hipótese de nomeação
 
 <a id="est-art-83"></a>
 
-### Art. 83
+### Artigo 83
 
 Para efeito de aposentadoria será contado o tempo em que o funcionário esteve em disponibilidade.
 
 <a id="est-art-84"></a>
 
-### Art. 84
+### Artigo 84
 
 **É vedada** a acumulação de tempo de serviço concorrente ou simultaneamente prestado, em dois ou mais cargos ou funções, à União, Estados, Municípios ou Autarquias em geral.
 
@@ -1806,13 +1806,13 @@ Parágrafo único - Em regime de acumulação **é vedado** contar tempo de um d
 
 <a id="est-art-85"></a>
 
-### Art. 85
+### Artigo 85
 
 **Não será** computado, para nenhum efeito, o tempo de serviço gratuito.
 
 <a id="est-art-86"></a>
 
-### Art. 86 · Da Vacância
+### Artigo 86 · Da Vacância
 
 A vacância do cargo decorrerá de:
 
@@ -1864,7 +1864,7 @@ A vacância do cargo decorrerá de:
 
 <a id="est-art-171"></a>
 
-### Art. 171 · Das Acumulações Remuneradas
+### Artigo 171 · Das Acumulações Remuneradas
 
 **É vedada** a acumulação remunerada, **exceto**:
 
@@ -1898,19 +1898,19 @@ A vacância do cargo decorrerá de:
 
 <a id="est-art-172"></a>
 
-### Art. 172
+### Artigo 172
 
 O funcionário ocupante de cargo efetivo, ou em disponibilidade, poderá ser nomeado para cargo em comissão, perdendo, durante o exercício desse cargo, o vencimento ou remuneração do cargo efetivo ou o provento, **salvo** se optar pelo mesmo.
 
 <a id="est-art-173"></a>
 
-### Art. 173
+### Artigo 173
 
-Não se compreende na proibição de acumular, desde que tenha correspondência com a função principal, a percepção das vantagens enumeradas no art. 124.
+Não se compreende na proibição de acumular, desde que tenha correspondência com a função principal, a percepção das vantagens enumeradas no artigo 124.
 
 <a id="est-art-174"></a>
 
-### Art. 174
+### Artigo 174
 
 Verificado, mediante processo administrativo, que o funcionário está acumulando, fora das condições previstas neste Capítulo, será ele demitido de todos os cargos e funções e obrigado a restituir o que indevidamente houver recebido.
 
@@ -1924,7 +1924,7 @@ Verificado, mediante processo administrativo, que o funcionário está acumuland
 
 <a id="est-art-175"></a>
 
-### Art. 175
+### Artigo 175
 
 As autoridades civis e os chefes de serviço, bem como os diretores ou responsáveis pelas entidades referidas no parágrafo 2° do artigo anterior e os fiscais ou representantes dos poderes públicos junto às mesmas, que tiverem conhecimento de que qualquer dos seus subordinados ou qualquer empregado da empresa sujeita à fiscalização está no exercício de acumulação proibida, farão a devida comunicação ao órgão competente, para os fins indicados no artigo anterior.
 
@@ -1936,7 +1936,7 @@ Parágrafo único - Qualquer cidadão poderá denunciar a existência de acumula
 
 <a id="est-art-239"></a>
 
-### Art. 239 · Do Direito de Petição
+### Artigo 239 · Do Direito de Petição
 
 É assegurado a qualquer pessoa, física ou jurídica, **independentemente** de pagamento, o direito de petição contra ilegalidade ou abuso de poder e para defesa de direitos.
 
@@ -1962,7 +1962,7 @@ Parágrafo único - Qualquer cidadão poderá denunciar a existência de acumula
 
 <a id="est-art-240"></a>
 
-### Art. 240
+### Artigo 240
 
 Ao servidor é assegurado o direito de requerer ou representar, bem como, nos termos desta lei complementar, pedir reconsideração e recorrer de decisões, no prazo de **30 (trinta) dias**, **salvo** previsão legal específica.
 
@@ -1974,7 +1974,7 @@ Parágrafo único - Revogado.
 
 <a id="est-art-241"></a>
 
-### Art. 241 · Dos Deveres ⟨⭐ 80/20 🔥⟩
+### Artigo 241 · Dos Deveres ⟨⭐ 80/20 🔥⟩
 
 > ⭐ Caiu: [2017 · Q53](?s=tjsp2017#q-Q53)
 
@@ -2042,7 +2042,7 @@ Parágrafo único - Será considerado cumprido o dever a que se refere o inciso 
 
 <a id="est-art-242"></a>
 
-### Art. 242 · Das Proibições ⟨80/20 🔥⟩
+### Artigo 242 · Das Proibições ⟨80/20 🔥⟩
 
 Ao funcionário é proibido:
 
@@ -2080,7 +2080,7 @@ Ao funcionário é proibido:
 
 <a id="est-art-243"></a>
 
-### Art. 243 ⟨⭐×2 80/20 🔥⟩
+### Artigo 243 ⟨⭐×2 80/20 🔥⟩
 
 > ⭐ Caiu: [2017 · Q52](?s=tjsp2017#q-Q52) · [2024 · Q52](?s=tjsp2024#q-Q52)
 
@@ -2140,7 +2140,7 @@ Parágrafo único - Não está compreendida na proibição dos itens 2 e 6 deste
 
 <a id="est-art-243-a"></a>
 
-### Art. 243-A ⟨80/20 🔥⟩
+### Artigo 243-A ⟨80/20 🔥⟩
 
 O disposto no [artigo 243](#est-art-243), inciso 4, desta lei, não se aplica ao funcionário de órgão ou entidade concedente de estágio que atuar como professor orientador.
 
@@ -2158,13 +2158,13 @@ Parágrafo único - O funcionário de que trata o ‘caput’ deste artigo dever
 
 <a id="est-art-244"></a>
 
-### Art. 244 ⟨80/20 🔥⟩
+### Artigo 244 ⟨80/20 🔥⟩
 
 **É vedado** ao funcionário trabalhar sob as ordens imediatas de parentes, até segundo grau, **salvo** quando se tratar de função de confiança e livre escolha, não podendo exceder a 2 (dois) o número de auxiliares nessas condições.
 
 <a id="est-art-245"></a>
 
-### Art. 245 · Das Responsabilidades ⟨⭐⟩
+### Artigo 245 · Das Responsabilidades ⟨⭐⟩
 
 > ⭐ Caiu: [2017 · Q54](?s=tjsp2017#q-Q54)
 
@@ -2192,19 +2192,19 @@ Parágrafo único - Caracteriza-se especialmente a responsabilidade:
 
 <a id="est-art-246"></a>
 
-### Art. 246
+### Artigo 246
 
 O funcionário que adquirir materiais em desacordo com disposições legais e regulamentares, será responsabilizado pelo respectivo custo, sem prejuízo das penalidades disciplinares cabíveis, podendo-se proceder ao desconto no seu vencimento ou remuneração.
 
 <a id="est-art-247"></a>
 
-### Art. 247
+### Artigo 247
 
 Nos casos de indenização à Fazenda Estadual, o funcionário será obrigado a repor, de uma só vez, a importância do prejuízo causado em virtude de alcance, desfalque, remissão ou omissão em efetuar recolhimento ou entrada nos prazos legais.
 
 <a id="est-art-248"></a>
 
-### Art. 248 ⟨⭐⟩
+### Artigo 248 ⟨⭐⟩
 
 > ⭐ Caiu: [2017 · Q54](?s=tjsp2017#q-Q54)
 
@@ -2212,21 +2212,21 @@ Fora dos casos incluídos no artigo anterior, a importância da indenização po
 
 <a id="est-art-248-p-u"></a>
 
-Parágrafo único - No caso do item 4 do parágrafo único do [art. 245](#est-art-245), não tendo havido má-fé, será aplicada a pena de repreensão e, na reincidência, a de suspensão.
+Parágrafo único - No caso do item 4 do parágrafo único do [artigo 245](#est-art-245), não tendo havido má-fé, será aplicada a pena de repreensão e, na reincidência, a de suspensão.
 
 <a id="est-art-249"></a>
 
-### Art. 249
+### Artigo 249
 
 Será igualmente responsabilizado o funcionário que, fora dos casos expressamente previstos nas leis, regulamentos ou regimentos, cometer a pessoas estranhas às repartições, o desempenho de encargos que lhe competirem ou aos seus subordinados.
 
 <a id="est-art-250"></a>
 
-### Art. 250 ⟨⭐×2⟩
+### Artigo 250 ⟨⭐×2⟩
 
 > ⭐ Caiu: [2018 · Q52](?s=tjsp2018#q-Q52) · [2024 · Q53](?s=tjsp2024#q-Q53)
 
-A responsabilidade administrativa não exime o funcionário da responsabilidade civil ou criminal que no caso couber, nem o pagamento da indenização a que ficar obrigado, na forma dos arts. [247](#est-art-247) e [248](#est-art-248), o exame da pena disciplinar em que incorrer.
+A responsabilidade administrativa não exime o funcionário da responsabilidade civil ou criminal que no caso couber, nem o pagamento da indenização a que ficar obrigado, na forma dos artigos [247](#est-art-247) e [248](#est-art-248), o exame da pena disciplinar em que incorrer.
 
 <a id="est-art-250-p-1"></a>
 
@@ -2244,7 +2244,7 @@ A responsabilidade administrativa não exime o funcionário da responsabilidade 
 
 <a id="est-art-251"></a>
 
-### Art. 251 · Das Penalidades e de sua Aplicação ⟨80/20 🔥⟩
+### Artigo 251 · Das Penalidades e de sua Aplicação ⟨80/20 🔥⟩
 
 São penas disciplinares:
 
@@ -2274,19 +2274,19 @@ São penas disciplinares:
 
 <a id="est-art-252"></a>
 
-### Art. 252 ⟨80/20 🔥⟩
+### Artigo 252 ⟨80/20 🔥⟩
 
 Na aplicação das penas disciplinares serão consideradas a natureza e a gravidade da infração e os danos que dela provierem para o serviço público.
 
 <a id="est-art-253"></a>
 
-### Art. 253 ⟨80/20 🔥⟩
+### Artigo 253 ⟨80/20 🔥⟩
 
 A pena de repreensão será aplicada por escrito, nos casos de indisciplina ou falta de cumprimento dos deveres.
 
 <a id="est-art-254"></a>
 
-### Art. 254 ⟨⭐ 80/20 🔥⟩
+### Artigo 254 ⟨⭐ 80/20 🔥⟩
 
 > ⭐ Caiu: [2024 · Q54](?s=tjsp2024#q-Q54)
 
@@ -2302,13 +2302,13 @@ A pena de suspensão, que não excederá de **90 (noventa) dias**, será aplicad
 
 <a id="est-art-255"></a>
 
-### Art. 255 ⟨80/20 🔥⟩
+### Artigo 255 ⟨80/20 🔥⟩
 
 A pena de **multa** será aplicada na forma e nos casos expressamente previstos em lei ou regulamento.
 
 <a id="est-art-256"></a>
 
-### Art. 256 ⟨⭐ 80/20 🔥⟩
+### Artigo 256 ⟨⭐ 80/20 🔥⟩
 
 > ⭐ Caiu: [2018 · Q53](?s=tjsp2018#q-Q53)
 
@@ -2356,7 +2356,7 @@ Será aplicada a pena de demissão nos casos de:
 
 <a id="est-art-257"></a>
 
-### Art. 257 ⟨⭐×2 80/20 🔥⟩
+### Artigo 257 ⟨⭐×2 80/20 🔥⟩
 
 > ⭐ Caiu: [2023 · Q55](?s=tjsp2023#q-Q55) · [2023 · Q56](?s=tjsp2023#q-Q56)
 
@@ -2416,13 +2416,13 @@ Será aplicada a pena de demissão a bem do serviço público ao funcionário qu
 
 <a id="est-art-258"></a>
 
-### Art. 258 ⟨80/20 🔥⟩
+### Artigo 258 ⟨80/20 🔥⟩
 
 O ato que demitir o funcionário mencionará sempre a disposição legal em que se fundamenta.
 
 <a id="est-art-259"></a>
 
-### Art. 259 ⟨⭐ 80/20 🔥⟩
+### Artigo 259 ⟨⭐ 80/20 🔥⟩
 
 > ⭐ Caiu: [2021 · Q53](?s=tjsp2021#q-Q53)
 
@@ -2446,7 +2446,7 @@ Será aplicada a pena de cassação de aposentadoria ou disponibilidade, se fica
 
 <a id="est-art-260"></a>
 
-### Art. 260 ⟨80/20 🔥⟩
+### Artigo 260 ⟨80/20 🔥⟩
 
 Para aplicação das penalidades previstas no [artigo 251](#est-art-251), são competentes:
 
@@ -2476,7 +2476,7 @@ Parágrafo único - Havendo mais de um infrator e diversidade de sanções, a co
 
 <a id="est-art-261"></a>
 
-### Art. 261 ⟨80/20 🔥⟩
+### Artigo 261 ⟨80/20 🔥⟩
 
 Extingue-se a punibilidade pela prescrição:
 
@@ -2554,7 +2554,7 @@ Extingue-se a punibilidade pela prescrição:
 
 <a id="est-art-262"></a>
 
-### Art. 262 ⟨⭐ 80/20 🔥⟩
+### Artigo 262 ⟨⭐ 80/20 🔥⟩
 
 > ⭐ Caiu: [2024 (reaplicação) · Q54](?s=tjsp2024r#q-Q54)
 
@@ -2566,7 +2566,7 @@ Parágrafo único - Aplica-se aos aposentados ou em disponibilidade o disposto n
 
 <a id="est-art-263"></a>
 
-### Art. 263 ⟨80/20 🔥⟩
+### Artigo 263 ⟨80/20 🔥⟩
 
 Deverão constar do assentamento individual do funcionário todas as penas que lhe forem impostas.
 
@@ -2574,7 +2574,7 @@ Deverão constar do assentamento individual do funcionário todas as penas que l
 
 <a id="est-art-264"></a>
 
-### Art. 264 · Das Providências Preliminares
+### Artigo 264 · Das Providências Preliminares
 
 A autoridade que, por qualquer meio, tiver conhecimento de irregularidade praticada por funcionário adotará providências visando à sua imediata apuração, sem prejuízo das medidas urgentes que o interesse da Administração exigir, podendo submeter o caso às práticas autocompositivas ou propor celebração de termo de ajustamento de conduta.
 
@@ -2584,7 +2584,7 @@ Parágrafo único - A autoridade poderá, desde logo, submeter o caso às práti
 
 <a id="est-art-265"></a>
 
-### Art. 265
+### Artigo 265
 
 A autoridade realizará apuração preliminar, de natureza simplesmente investigativa, quando a infração não estiver suficientemente caracterizada ou definida autoria.
 
@@ -2602,7 +2602,7 @@ A autoridade realizará apuração preliminar, de natureza simplesmente investig
 
 <a id="est-art-266"></a>
 
-### Art. 266 ⟨⭐×2⟩
+### Artigo 266 ⟨⭐×2⟩
 
 > ⭐ Caiu: [2017 · Q55](?s=tjsp2017#q-Q55) · [2024 · Q55](?s=tjsp2024#q-Q55)
 
@@ -2638,7 +2638,7 @@ Determinada a instauração de sindicância ou processo administrativo, ou no se
 
 <a id="est-art-267"></a>
 
-### Art. 267
+### Artigo 267
 
 O período de afastamento preventivo computa-se como de efetivo exercício, não sendo descontado da pena de suspensão eventualmente aplicada.
 
@@ -2646,13 +2646,13 @@ O período de afastamento preventivo computa-se como de efetivo exercício, não
 
 <a id="est-art-267-a"></a>
 
-### Art. 267-A · Das Práticas Autocompositivas, do Termo de Ajustamento de Conduta e da Suspensão Condicional da Sindicância
+### Artigo 267-A · Das Práticas Autocompositivas, do Termo de Ajustamento de Conduta e da Suspensão Condicional da Sindicância
 
 A autoridade competente para determinar a apuração de irregularidade e a instauração de sindicância ou processo administrativo e a responsável por sua condução ficam autorizados, mediante despacho fundamentado, a propor as práticas autocompositivas, a celebração de Termo de Ajustamento de Conduta, bem como a suspensão condicional da sindicância, nos termos desta lei.
 
 <a id="est-art-267-b"></a>
 
-### Art. 267-B ⟨⭐⟩
+### Artigo 267-B ⟨⭐⟩
 
 > ⭐ Caiu: [2023 · Q57](?s=tjsp2023#q-Q57)
 
@@ -2680,7 +2680,7 @@ As práticas autocompositivas, a serem regulamentadas por decreto, serão orient
 
 <a id="est-art-267-c"></a>
 
-### Art. 267-C
+### Artigo 267-C
 
 A autoridade competente para determinar a apuração de irregularidade e a instauração de sindicância ou processo administrativo e a responsável por sua condução poderão, em qualquer fase, encaminhar o caso para as práticas autocompositivas, mediante despacho fundamentado.
 
@@ -2694,7 +2694,7 @@ A autoridade competente para determinar a apuração de irregularidade e a insta
 
 <a id="est-art-267-d"></a>
 
-### Art. 267-D
+### Artigo 267-D
 
 O acordo celebrado na sessão autocompositiva será homologado pela autoridade administrativa competente para determinar a instauração da sindicância ou pela responsável por sua condução.
 
@@ -2716,7 +2716,7 @@ O acordo celebrado na sessão autocompositiva será homologado pela autoridade a
 
 <a id="est-art-267-e"></a>
 
-### Art. 267-E
+### Artigo 267-E
 
 O Termo de Ajustamento de Conduta é o instrumento mediante o qual o funcionário assume a responsabilidade pela irregularidade a que deu causa e compromete-se a ajustar sua conduta, bem como a observar os deveres e proibições previstos nas leis e regulamentos que regem suas atividades e reparar o dano, se houver.
 
@@ -2726,7 +2726,7 @@ Parágrafo único - O Termo de Ajustamento de Conduta poderá ser adotado nos ca
 
 <a id="est-art-267-f"></a>
 
-### Art. 267-F
+### Artigo 267-F
 
 A celebração do Termo de Ajustamento de Conduta poderá ser proposta pela autoridade competente para a instauração da apuração preliminar quando atendidos os seguintes requisitos relativos ao funcionário interessado:
 
@@ -2756,7 +2756,7 @@ Parágrafo único - **Exclusivamente** para os fins do disposto no ‘caput’ d
 
 <a id="est-art-267-g"></a>
 
-### Art. 267-G
+### Artigo 267-G
 
 O Termo de Ajustamento de Conduta será homologado pela autoridade administrativa competente para determinar a instauração da sindicância ou do processo administrativo.
 
@@ -2766,7 +2766,7 @@ Parágrafo único - Revogado.
 
 <a id="est-art-267-h"></a>
 
-### Art. 267-H
+### Artigo 267-H
 
 A proposta de celebração do termo de ajustamento de conduta poderá ser feita de ofício ou a pedido do funcionário interessado.
 
@@ -2776,7 +2776,7 @@ Parágrafo único - O pedido de celebração de termo de ajustamento de conduta 
 
 <a id="est-art-267-i"></a>
 
-### Art. 267-I
+### Artigo 267-I
 
 O Termo de Ajustamento de Conduta deverá conter:
 
@@ -2806,7 +2806,7 @@ Parágrafo único - O prazo de cumprimento do Termo de Ajustamento de Conduta **
 
 <a id="est-art-267-j"></a>
 
-### Art. 267-J
+### Artigo 267-J
 
 O cumprimento das condições do Termo de Ajustamento de Conduta implicará a extinção da punibilidade, que será declarada pela autoridade competente para instaurar sindicância ou processo administrativo.
 
@@ -2816,19 +2816,19 @@ Parágrafo único - Revogado.
 
 <a id="est-art-267-l"></a>
 
-### Art. 267-L
+### Artigo 267-L
 
 No caso de descumprimento do termo de ajustamento de conduta, ou cometimento de nova falta funcional durante o prazo de cumprimento do ajuste, a autoridade encarregada da fiscalização providenciará, se necessário, a conclusão da apuração preliminar e a submeterá à autoridade competente para deliberação.
 
 <a id="est-art-267-m"></a>
 
-### Art. 267-M
+### Artigo 267-M
 
 Não corre a prescrição durante o prazo fixado para o cumprimento do Termo de Ajustamento de Conduta.
 
 <a id="est-art-267-n"></a>
 
-### Art. 267-N
+### Artigo 267-N
 
 Após a edição da portaria de instauração da sindicância, o responsável que a presidir poderá propor sua suspensão pelo prazo de **1 (um) a 2 (dois) anos**, desde que o servidor tenha mais de **5 (cinco) anos** de exercício no cargo ou função e não registre punição de natureza disciplinar nos últimos **5 (cinco) anos**.
 
@@ -2854,7 +2854,7 @@ Após a edição da portaria de instauração da sindicância, o responsável qu
 
 <a id="est-art-267-o"></a>
 
-### Art. 267-O
+### Artigo 267-O
 
 Alternativamente à suspensão condicional da sindicância prevista no [artigo 267-N](#est-art-267-n) desta lei, a sindicância também poderá ser suspensa caso os envolvidos, voluntariamente, concordem com o encaminhamento para as práticas autocompositivas.
 
@@ -2864,19 +2864,19 @@ Parágrafo único - A sindicância ficará suspensa até o cumprimento do acordo
 
 <a id="est-art-267-p"></a>
 
-### Art. 267-P
+### Artigo 267-P
 
 A Controladoria Geral do Estado, como órgão central do Sistema de Correição, poderá estabelecer condições para a suspensão da sindicância.
 
 <a id="est-art-268"></a>
 
-### Art. 268 · Das Disposições Gerais
+### Artigo 268 · Das Disposições Gerais
 
 A apuração das infrações será feita mediante sindicância ou processo administrativo, assegurados o contraditório e a ampla defesa.
 
 <a id="est-art-269"></a>
 
-### Art. 269
+### Artigo 269
 
 Será instaurada sindicância quando a falta disciplinar, por sua natureza, possa determinar as penas de repreensão, suspensão ou **multa**.
 
@@ -2886,7 +2886,7 @@ Parágrafo único - **Não será** instaurada sindicância em face de funcionár
 
 <a id="est-art-270"></a>
 
-### Art. 270
+### Artigo 270
 
 Será **obrigatório** o processo administrativo quando a falta disciplinar, por sua natureza, possa determinar as penas de demissão, de demissão a bem do serviço público e de cassação de aposentadoria ou disponibilidade.
 
@@ -2896,7 +2896,7 @@ Parágrafo único - Revogado.
 
 <a id="est-art-271"></a>
 
-### Art. 271
+### Artigo 271
 
 Os procedimentos disciplinares punitivos serão presididos por servidores ocupantes de cargos efetivos e confirmados na respectiva carreira.
 
@@ -2906,7 +2906,7 @@ Parágrafo único - Revogado.
 
 <a id="est-art-272"></a>
 
-### Art. 272 · Da Sindicância
+### Artigo 272 · Da Sindicância
 
 São competentes para determinar a instauração de sindicância as autoridades enumeradas no [artigo 260](#est-art-260) desta lei e, concorrentemente, o Controlador Geral do Estado.
 
@@ -2920,7 +2920,7 @@ São competentes para determinar a instauração de sindicância as autoridades 
 
 <a id="est-art-273"></a>
 
-### Art. 273
+### Artigo 273
 
 Aplicam-se à sindicância as regras previstas nesta lei complementar para o processo administrativo, com as seguintes modificações:
 
@@ -2938,7 +2938,7 @@ Aplicam-se à sindicância as regras previstas nesta lei complementar para o pro
 
 <a id="est-art-274"></a>
 
-### Art. 274 · Do Processo Administrativo
+### Artigo 274 · Do Processo Administrativo
 
 São competentes para determinar a instauração de processo administrativo as autoridades enumeradas no [artigo 260](#est-art-260) desta lei, até o inciso 4, inclusive, e, concorrentemente, o Controlador Geral do Estado.
 
@@ -2950,7 +2950,7 @@ Parágrafo único - Revogado.
 
 <a id="est-art-275"></a>
 
-### Art. 275
+### Artigo 275
 
 **Não poderá** ser encarregado da apuração, nem atuar como secretário, amigo íntimo ou inimigo, parente consanguíneo ou afim, em linha reta ou colateral, até o terceiro grau inclusive, cônjuge, companheiro ou qualquer integrante do núcleo familiar do denunciante ou do acusado, bem assim o subordinado deste.
 
@@ -2958,13 +2958,13 @@ Parágrafo único - Revogado.
 
 <a id="est-art-276"></a>
 
-### Art. 276
+### Artigo 276
 
 A autoridade ou o funcionário designado deverão comunicar, desde logo, à autoridade competente, o impedimento que houver.
 
 <a id="est-art-277"></a>
 
-### Art. 277
+### Artigo 277
 
 O processo administrativo deverá ser instaurado por portaria, no prazo improrrogável de **8 (oito) dias** do recebimento da determinação, e concluído no de **90 (noventa) dias** da citação do acusado.
 
@@ -2982,7 +2982,7 @@ O processo administrativo deverá ser instaurado por portaria, no prazo improrro
 
 <a id="est-art-278"></a>
 
-### Art. 278
+### Artigo 278
 
 Autuada a portaria e demais peças preexistentes, designará o presidente dia e hora para audiência de interrogatório, determinando a citação do acusado e a notificação do denunciante, se houver.
 
@@ -3024,7 +3024,7 @@ Autuada a portaria e demais peças preexistentes, designará o presidente dia e 
 
 <a id="est-art-279"></a>
 
-### Art. 279 ⟨⭐⟩
+### Artigo 279 ⟨⭐⟩
 
 > ⭐ Caiu: [2024 (reaplicação) · Q56](?s=tjsp2024r#q-Q56)
 
@@ -3040,7 +3040,7 @@ Havendo denunciante, este deverá prestar declarações, no interregno entre a d
 
 <a id="est-art-280"></a>
 
-### Art. 280
+### Artigo 280
 
 Não comparecendo o acusado, será, por despacho, decretada sua revelia, prosseguindo-se nos demais atos e termos do processo.
 
@@ -3050,7 +3050,7 @@ Parágrafo único - Revogado.
 
 <a id="est-art-281"></a>
 
-### Art. 281
+### Artigo 281
 
 Ao acusado revel será nomeado advogado dativo.
 
@@ -3060,7 +3060,7 @@ Parágrafo único - Revogado.
 
 <a id="est-art-282"></a>
 
-### Art. 282 ⟨⭐⟩
+### Artigo 282 ⟨⭐⟩
 
 > ⭐ Caiu: [2021 · Q54](?s=tjsp2021#q-Q54)
 
@@ -3084,7 +3084,7 @@ O acusado poderá constituir advogado que o representará em todos os atos e ter
 
 <a id="est-art-283"></a>
 
-### Art. 283 ⟨⭐×2⟩
+### Artigo 283 ⟨⭐×2⟩
 
 > ⭐ Caiu: [2021 · Q55](?s=tjsp2021#q-Q55) · [2023 · Q58](?s=tjsp2023#q-Q58)
 
@@ -3104,7 +3104,7 @@ Comparecendo ou não o acusado ao interrogatório, inicia-se o prazo de **3 (tr�
 
 <a id="est-art-284"></a>
 
-### Art. 284
+### Artigo 284
 
 Na audiência de instrução, serão ouvidas, pela ordem, as testemunhas arroladas pelo presidente e pelo acusado.
 
@@ -3114,7 +3114,7 @@ Parágrafo único - Tratando-se de servidor público, seu comparecimento poderá
 
 <a id="est-art-285"></a>
 
-### Art. 285
+### Artigo 285
 
 A testemunha **não poderá** eximir-se de depor, **salvo** se for ascendente, descendente, cônjuge, ainda que legalmente separado, companheiro, irmão, sogro e cunhado, pai, mãe ou filho adotivo do acusado, **exceto** quando não for possível, por outro modo, obter-se ou integrar-se a prova do fato e de suas circunstâncias.
 
@@ -3136,7 +3136,7 @@ A testemunha **não poderá** eximir-se de depor, **salvo** se for ascendente, d
 
 <a id="est-art-286"></a>
 
-### Art. 286
+### Artigo 286
 
 A testemunha que morar em comarca diversa poderá ser inquirida pela autoridade do lugar de sua residência, expedindo-se, para esse fim, carta precatória, com prazo razoável, intimada a defesa.
 
@@ -3154,7 +3154,7 @@ A testemunha que morar em comarca diversa poderá ser inquirida pela autoridade 
 
 <a id="est-art-287"></a>
 
-### Art. 287 ⟨⭐⟩
+### Artigo 287 ⟨⭐⟩
 
 > ⭐ Caiu: [2018 · Q54](?s=tjsp2018#q-Q54)
 
@@ -3170,7 +3170,7 @@ As testemunhas arroladas pelo acusado comparecerão à audiência designada inde
 
 <a id="est-art-288"></a>
 
-### Art. 288
+### Artigo 288
 
 Em qualquer fase do processo, poderá o presidente, de ofício ou a requerimento da defesa, ordenar diligências que entenda convenientes.
 
@@ -3184,7 +3184,7 @@ Em qualquer fase do processo, poderá o presidente, de ofício ou a requerimento
 
 <a id="est-art-289"></a>
 
-### Art. 289
+### Artigo 289
 
 Durante a instrução, os autos do procedimento administrativo permanecerão na repartição competente.
 
@@ -3206,19 +3206,19 @@ Durante a instrução, os autos do procedimento administrativo permanecerão na 
 
 <a id="est-art-290"></a>
 
-### Art. 290
+### Artigo 290
 
 **Somente** poderão ser indeferidos pelo presidente, mediante decisão fundamentada, os requerimentos de nenhum interesse para o esclarecimento do fato, bem como as provas ilícitas, impertinentes, desnecessárias ou protelatórias.
 
 <a id="est-art-291"></a>
 
-### Art. 291
+### Artigo 291
 
 Quando, no curso do procedimento, surgirem fatos novos imputáveis ao acusado, poderá ser promovida a instauração de novo procedimento para sua apuração, ou, caso conveniente, aditada a portaria, reabrindo-se oportunidade de defesa.
 
 <a id="est-art-292"></a>
 
-### Art. 292 ⟨⭐⟩
+### Artigo 292 ⟨⭐⟩
 
 > ⭐ Caiu: [2024 (reaplicação) · Q53](?s=tjsp2024r#q-Q53)
 
@@ -3230,7 +3230,7 @@ Parágrafo único - Não apresentadas no prazo as alegações finais, o presiden
 
 <a id="est-art-293"></a>
 
-### Art. 293
+### Artigo 293
 
 O relatório deverá ser apresentado no prazo de **10 (dez) dias**, contados da apresentação das alegações finais.
 
@@ -3244,7 +3244,7 @@ O relatório deverá ser apresentado no prazo de **10 (dez) dias**, contados da 
 
 <a id="est-art-294"></a>
 
-### Art. 294
+### Artigo 294
 
 Relatado, o processo será encaminhado à autoridade que determinou sua instauração.
 
@@ -3254,13 +3254,13 @@ Parágrafo único - Revogado.
 
 <a id="est-art-295"></a>
 
-### Art. 295
+### Artigo 295
 
 Recebendo o processo relatado, a autoridade que houver determinado sua instauração deverá, no prazo de **20 (vinte) dias**, proferir o julgamento ou determinar a realização de diligência, sempre que necessária ao esclarecimento de fatos.
 
 <a id="est-art-296"></a>
 
-### Art. 296
+### Artigo 296
 
 Determinada a diligência, a autoridade encarregada do processo administrativo terá prazo de **15 (quinze) dias** para seu cumprimento, abrindo vista à defesa para manifestar-se em **5 (cinco) dias**.
 
@@ -3270,7 +3270,7 @@ Parágrafo único - Vetado.
 
 <a id="est-art-297"></a>
 
-### Art. 297
+### Artigo 297
 
 Quando escaparem à sua alçada as penalidades e providências que lhe parecerem cabíveis, a autoridade que determinou a instauração do processo administrativo deverá propô-las, justificadamente, dentro do prazo para julgamento, à autoridade competente.
 
@@ -3280,7 +3280,7 @@ Parágrafo único - Revogado.
 
 <a id="est-art-298"></a>
 
-### Art. 298
+### Artigo 298
 
 A autoridade que proferir decisão determinará os atos dela decorrentes e as providências necessárias a sua execução.
 
@@ -3288,7 +3288,7 @@ A autoridade que proferir decisão determinará os atos dela decorrentes e as pr
 
 <a id="est-art-299"></a>
 
-### Art. 299
+### Artigo 299
 
 As decisões serão sempre publicadas no Diário Oficial do Estado, dentro do prazo de **8 (oito) dias**, bem como averbadas no registro funcional do servidor.
 
@@ -3296,7 +3296,7 @@ As decisões serão sempre publicadas no Diário Oficial do Estado, dentro do pr
 
 <a id="est-art-300"></a>
 
-### Art. 300
+### Artigo 300
 
 Terão forma processual resumida, quando possível, todos os termos lavrados pelo secretário, quais sejam: autuação, juntada, conclusão, intimação, data de recebimento, bem como certidões e compromissos.
 
@@ -3310,7 +3310,7 @@ Terão forma processual resumida, quando possível, todos os termos lavrados pel
 
 <a id="est-art-301"></a>
 
-### Art. 301
+### Artigo 301
 
 Constará sempre dos autos da sindicância ou do processo a folha de serviço do indiciado.
 
@@ -3318,7 +3318,7 @@ Constará sempre dos autos da sindicância ou do processo a folha de serviço do
 
 <a id="est-art-302"></a>
 
-### Art. 302
+### Artigo 302
 
 Quando ao funcionário se imputar crime, praticado na esfera administrativa, a autoridade que determinou a instauração do processo administrativo providenciará para que se instaure, simultaneamente, o inquérito policial.
 
@@ -3328,13 +3328,13 @@ Parágrafo único - Quando se tratar de crime praticado fora da esfera administr
 
 <a id="est-art-303"></a>
 
-### Art. 303
+### Artigo 303
 
 As autoridades responsáveis pela condução do processo administrativo e do inquérito policial se auxiliarão para que os mesmos se concluam dentro dos prazos respectivos.
 
 <a id="est-art-304"></a>
 
-### Art. 304
+### Artigo 304
 
 Quando o ato atribuído ao funcionário for considerado criminoso, serão remetidas à autoridade competente cópias autenticadas das peças essenciais do processo.
 
@@ -3344,19 +3344,19 @@ Parágrafo único - Revogado.
 
 <a id="est-art-305"></a>
 
-### Art. 305
+### Artigo 305
 
 **Não será** declarada a **nulidade** de nenhum ato processual que não houver influído na apuração da verdade substancial ou diretamente na decisão do processo ou sindicância.
 
 <a id="est-art-306"></a>
 
-### Art. 306
+### Artigo 306
 
 É defeso fornecer à imprensa ou a outros meios de divulgação notas sobre os atos processuais, **salvo** no interesse da Administração Pública, a juízo do Secretário de Estado, do Controlador Geral do Estado ou do Procurador Geral do Estado.
 
 <a id="est-art-307"></a>
 
-### Art. 307
+### Artigo 307
 
 Decorridos **5 (cinco) anos** de efetivo exercício, contados do cumprimento da sanção disciplinar, sem cometimento de nova infração, não mais poderá aquela ser considerada em prejuízo do infrator, inclusive para efeito de reincidência.
 
@@ -3366,25 +3366,25 @@ Parágrafo único - A demissão e a demissão a bem do serviço público acarret
 
 <a id="est-art-308"></a>
 
-### Art. 308 · Do Processo por Inassiduidade
+### Artigo 308 · Do Processo por Inassiduidade
 
 Verificada a ocorrência de faltas ao serviço que caracterizem inassiduidade, o superior imediato comunicará o fato à autoridade competente para determinar a instauração de processo disciplinar, instruindo a representação com cópia da ficha funcional do funcionário e atestados de frequência.
 
 <a id="est-art-309"></a>
 
-### Art. 309
+### Artigo 309
 
 **Não será** instaurado processo para apurar inassiduidade do funcionário que tiver pedido exoneração.
 
 <a id="est-art-310"></a>
 
-### Art. 310
+### Artigo 310
 
 Extingue-se o processo instaurado **exclusivamente** para apurar inassiduidade se o indiciado pedir exoneração até a data designada para o interrogatório, ou por ocasião deste.
 
 <a id="est-art-311"></a>
 
-### Art. 311 ⟨⭐⟩
+### Artigo 311 ⟨⭐⟩
 
 > ⭐ Caiu: [2024 (reaplicação) · Q52](?s=tjsp2024r#q-Q52)
 
@@ -3394,7 +3394,7 @@ A defesa **somente** poderá versar sobre força maior, coação ilegal ou motiv
 
 <a id="est-art-312"></a>
 
-### Art. 312 · Dos Recursos ⟨⭐⟩
+### Artigo 312 · Dos Recursos ⟨⭐⟩
 
 > ⭐ Caiu: [2018 · Q55](?s=tjsp2018#q-Q55)
 
@@ -3424,7 +3424,7 @@ Caberá recurso, por uma única vez, da decisão que aplicar penalidade.
 
 <a id="est-art-313"></a>
 
-### Art. 313
+### Artigo 313
 
 Caberá pedido de reconsideração, que **não poderá** ser renovado, de decisão tomada pelo Governador do Estado em única instância, no prazo de **30 (trinta) dias**.
 
@@ -3432,13 +3432,13 @@ Caberá pedido de reconsideração, que **não poderá** ser renovado, de decis�
 
 <a id="est-art-314"></a>
 
-### Art. 314
+### Artigo 314
 
 Os recursos de que trata esta lei complementar não têm efeito suspensivo; os que forem providos darão lugar às retificações necessárias, retroagindo seus efeitos à data do ato punitivo.
 
 <a id="est-art-315"></a>
 
-### Art. 315 · Da Revisão ⟨⭐⟩
+### Artigo 315 · Da Revisão ⟨⭐⟩
 
 > ⭐ Caiu: [2024 (reaplicação) · Q55](?s=tjsp2024r#q-Q55)
 
@@ -3462,7 +3462,7 @@ Admitir-se-á, a qualquer tempo, a revisão de punição disciplinar de que não
 
 <a id="est-art-316"></a>
 
-### Art. 316 ⟨⭐⟩
+### Artigo 316 ⟨⭐⟩
 
 > ⭐ Caiu: [2023 · Q59](?s=tjsp2023#q-Q59)
 
@@ -3472,7 +3472,7 @@ A pena imposta **não poderá** ser agravada pela revisão.
 
 <a id="est-art-317"></a>
 
-### Art. 317
+### Artigo 317
 
 A instauração de processo revisional poderá ser requerida fundamentadamente pelo interessado ou, se falecido ou incapaz, por seu curador, cônjuge, companheiro, ascendente, descendente ou irmão, sempre por intermédio de advogado.
 
@@ -3482,13 +3482,13 @@ Parágrafo único - O pedido será instruído com as provas que o requerente pos
 
 <a id="est-art-319"></a>
 
-### Art. 319
+### Artigo 319
 
 Deferido o processamento da revisão, será este realizado por servidor ocupante de cargo efetivo e confirmado na respectiva carreira, e que não tenha funcionado no procedimento disciplinar de que resultou a punição do requerente.
 
 <a id="est-art-320"></a>
 
-### Art. 320
+### Artigo 320
 
 Recebido o pedido, o presidente providenciará o apensamento dos autos originais e notificará o requerente para, no prazo de **8 (oito) dias**, oferecer rol de testemunhas, ou requerer outras provas que pretenda produzir.
 
@@ -3498,7 +3498,7 @@ Parágrafo único - No processamento da revisão serão observadas as normas pre
 
 <a id="est-art-321"></a>
 
-### Art. 321 ⟨⭐⟩
+### Artigo 321 ⟨⭐⟩
 
 > ⭐ Caiu: [2021 · Q56](?s=tjsp2021#q-Q56)
 
@@ -3506,13 +3506,13 @@ A decisão que julgar procedente a revisão poderá alterar a classificação da
 
 <a id="est-art-322"></a>
 
-### Art. 322 · Disposições Finais
+### Artigo 322 · Disposições Finais
 
 O dia 28 de outubro será consagrado ao "Funcionário Público Estadual".
 
 <a id="est-art-323"></a>
 
-### Art. 323
+### Artigo 323
 
 Os prazos previstos neste Estatuto serão todos contados por dias corridos.
 

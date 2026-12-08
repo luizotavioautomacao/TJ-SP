@@ -108,13 +108,13 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 
 | Questão | Resposta | Comentário |
 |---|---|---|
-| PD-1 | **A** | LBI, art. 2º. |
-| PD-2 | **E** | LBI, art. 3º, IV. |
-| PD-3 | **B** | LBI, art. 3º, I. |
-| PD-4 | **D** | LBI, art. 6º. |
-| PD-5 | **B** | LBI, art. 4º, §1º. |
-| PD-6 | **D** | LBI, art. 9º, VII. |
-| PD-7 | **A** | LBI, art. 34, §3º. |
-| PD-8 | **C** | LBI, art. 85. |
-| PD-9 | **E** | LBI, art. 88. |
-| PD-10 | **C** | LBI, art. 34. |
+| PD-1 | **A** | LBI, artigo 2º. |
+| PD-2 | **E** | LBI, artigo 3º, IV. |
+| PD-3 | **B** | LBI, artigo 3º, I. |
+| PD-4 | **D** | LBI, artigo 6º. |
+| PD-5 | **B** | LBI, artigo 4º, §1º. |
+| PD-6 | **D** | LBI, artigo 9º, VII. |
+| PD-7 | **A** | LBI, artigo 34, §3º. |
+| PD-8 | **C** | LBI, artigo 85. |
+| PD-9 | **E** | LBI, artigo 88. |
+| PD-10 | **C** | LBI, artigo 34. |

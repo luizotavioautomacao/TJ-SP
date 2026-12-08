@@ -19,7 +19,7 @@ Nos termos da Lei 10.261, o afastamento por casamento ou por falecimento de côn
 - C) 15 dias.
 - D) 10 dias.
 - E) 2 dias.
-> ✅ **A** — Art. 78.
+> ✅ **A** — Artigo 78.
 
 ### 8 dias
 O período de trânsito do funcionário que passa a ter exercício em nova sede é considerado efetivo exercício se não exceder
@@ -28,7 +28,7 @@ O período de trânsito do funcionário que passa a ter exercício em nova sede 
 - C) 5 dias.
 - D) 15 dias.
 - E) 10 dias.
-> ✅ **B** — Art. 78.
+> ✅ **B** — Artigo 78.
 
 ### 8 dias
 O processo administrativo deve ser instaurado por portaria, a contar do recebimento da determinação, no prazo improrrogável de
@@ -37,7 +37,7 @@ O processo administrativo deve ser instaurado por portaria, a contar do recebime
 - C) 8 dias.
 - D) 3 dias.
 - E) 15 dias.
-> ✅ **C** — Art. 277.
+> ✅ **C** — Artigo 277.
 
 ### 8 dias
 As decisões em processo administrativo devem ser publicadas no Diário Oficial no prazo de
@@ -46,7 +46,7 @@ As decisões em processo administrativo devem ser publicadas no Diário Oficial 
 - C) 20 dias.
 - D) 8 dias.
 - E) 5 dias.
-> ✅ **D** — Art. 299.
+> ✅ **D** — Artigo 299.
 
 ### 8 dias
 Na revisão do processo disciplinar, o requerente é notificado para oferecer rol de testemunhas ou requerer outras provas no prazo de
@@ -55,7 +55,7 @@ Na revisão do processo disciplinar, o requerente é notificado para oferecer ro
 - C) 5 dias.
 - D) 7 dias.
 - E) 8 dias.
-> ✅ **E** — Art. 320.
+> ✅ **E** — Artigo 320.
 
 ### 2 dias
 O afastamento por falecimento de avós, netos, sogros, padrasto ou madrasta é de até
@@ -64,7 +64,7 @@ O afastamento por falecimento de avós, netos, sogros, padrasto ou madrasta é d
 - C) 5 dias.
 - D) 8 dias.
 - E) 1 dia.
-> ✅ **A** — Art. 78.
+> ✅ **A** — Artigo 78.
 
 ### 3 dias
 Após a data do interrogatório, o prazo para o acusado requerer a produção de provas no processo administrativo é de
@@ -73,7 +73,7 @@ Após a data do interrogatório, o prazo para o acusado requerer a produção de
 - C) 7 dias.
 - D) 2 dias.
 - E) 5 dias.
-> ✅ **B** — Art. 283.
+> ✅ **B** — Artigo 283.
 
 ### 5 dias
 O recurso contra a decisão do órgão médico que impede a posse deve ser apresentado no prazo máximo de
@@ -82,7 +82,7 @@ O recurso contra a decisão do órgão médico que impede a posse deve ser apres
 - C) 5 dias.
 - D) 3 dias.
 - E) 10 dias.
-> ✅ **C** — Art. 53 da Lei 10.261.
+> ✅ **C** — Artigo 53 da Lei 10.261.
 
 ### 5 dias
 Na Lei 8.429, a indisponibilidade de bens é, em regra, decidida após a oitiva do réu no prazo de
@@ -91,7 +91,7 @@ Na Lei 8.429, a indisponibilidade de bens é, em regra, decidida após a oitiva 
 - C) 15 dias.
 - D) 5 dias.
 - E) 3 dias.
-> ✅ **D** — Art. 16, § 3º.
+> ✅ **D** — Artigo 16, § 3º.
 
 ### 7 dias
 Encerrada a fase probatória do processo administrativo, a defesa pode apresentar alegações finais em
@@ -100,7 +100,7 @@ Encerrada a fase probatória do processo administrativo, a defesa pode apresenta
 - C) 10 dias.
 - D) 15 dias.
 - E) 7 dias.
-> ✅ **E** — Art. 292.
+> ✅ **E** — Artigo 292.
 
 ### 10 dias
 O relatório do processo administrativo deve ser apresentado, contado das alegações finais, em
@@ -109,7 +109,7 @@ O relatório do processo administrativo deve ser apresentado, contado das alega�
 - C) 20 dias.
 - D) 7 dias.
 - E) 15 dias.
-> ✅ **A** — Art. 293.
+> ✅ **A** — Artigo 293.
 
 ### 10 dias
 A citação por edital do acusado, no processo administrativo, é publicada com antecedência mínima, em relação ao interrogatório, de
@@ -118,7 +118,7 @@ A citação por edital do acusado, no processo administrativo, é publicada com 
 - C) 2 dias.
 - D) 5 dias.
 - E) 15 dias.
-> ✅ **B** — Art. 278.
+> ✅ **B** — Artigo 278.
 
 ### 10 dias
 Recebido o recurso, a autoridade que aplicou a pena tem, para manter ou reformar a decisão, o prazo de
@@ -127,7 +127,7 @@ Recebido o recurso, a autoridade que aplicou a pena tem, para manter ou reformar
 - C) 10 dias.
 - D) 15 dias.
 - E) 8 dias.
-> ✅ **C** — Art. 312.
+> ✅ **C** — Artigo 312.
 
 ### 15 dias
 Configura inassiduidade a ausência injustificada ao serviço por mais de quantos dias consecutivos?
@@ -136,7 +136,7 @@ Configura inassiduidade a ausência injustificada ao serviço por mais de quanto
 - C) 30 dias.
 - D) 15 dias.
 - E) 10 dias.
-> ✅ **D** — Art. 256.
+> ✅ **D** — Artigo 256.
 
 ### 15 dias
 A autoridade que determinar diligência no processo administrativo dá à comissão, para cumpri-la, o prazo de
@@ -145,7 +145,7 @@ A autoridade que determinar diligência no processo administrativo dá à comiss
 - C) 10 dias.
 - D) 30 dias.
 - E) 15 dias.
-> ✅ **E** — Art. 296.
+> ✅ **E** — Artigo 296.
 
 ### 20 dias
 A autoridade que instaurou o processo administrativo deve julgá-lo no prazo de
@@ -154,7 +154,7 @@ A autoridade que instaurou o processo administrativo deve julgá-lo no prazo de
 - C) 10 dias.
 - D) 60 dias.
 - E) 30 dias.
-> ✅ **A** — Art. 295.
+> ✅ **A** — Artigo 295.
 
 ### 20 dias
 Há inassiduidade quando as faltas injustificadas intercaladas, em 1 ano, ultrapassam quantos dias úteis?
@@ -163,7 +163,7 @@ Há inassiduidade quando as faltas injustificadas intercaladas, em 1 ano, ultrap
 - C) 15.
 - D) 30.
 - E) 10.
-> ✅ **B** — Art. 256.
+> ✅ **B** — Artigo 256.
 
 ### 30 dias
 A posse deve ocorrer, contada da publicação do ato de provimento, no prazo de
@@ -172,7 +172,7 @@ A posse deve ocorrer, contada da publicação do ato de provimento, no prazo de
 - C) 30 dias, prorrogáveis por mais 30.
 - D) 10 dias, prorrogáveis por mais 10.
 - E) 30 dias, improrrogáveis.
-> ✅ **C** — Art. 52.
+> ✅ **C** — Artigo 52.
 
 ### 30 dias
 O exercício do cargo deve ter início no prazo de
@@ -181,7 +181,7 @@ O exercício do cargo deve ter início no prazo de
 - C) 10 dias, prorrogáveis por mais 10.
 - D) 30 dias, prorrogáveis por mais 30.
 - E) 30 dias, improrrogáveis.
-> ✅ **D** — Art. 60.
+> ✅ **D** — Artigo 60.
 
 ### 30 dias
 O prazo para recorrer da decisão que aplica pena disciplinar é de
@@ -190,7 +190,7 @@ O prazo para recorrer da decisão que aplica pena disciplinar é de
 - C) 15 dias.
 - D) 8 dias.
 - E) 30 dias.
-> ✅ **E** — Art. 312, § 1º.
+> ✅ **E** — Artigo 312, § 1º.
 
 ### 30 dias
 O pedido de reconsideração de decisão do Governador em única instância deve ser apresentado em
@@ -199,7 +199,7 @@ O pedido de reconsideração de decisão do Governador em única instância deve
 - C) 15 dias.
 - D) 90 dias.
 - E) 60 dias.
-> ✅ **A** — Art. 313.
+> ✅ **A** — Artigo 313.
 
 ### 30 dias
 Transitada em julgado a sentença, o decreto de reintegração é expedido no prazo máximo de
@@ -217,7 +217,7 @@ O direito de requerer, pedir reconsideração e recorrer, salvo previsão espec�
 - C) 30 dias.
 - D) 120 dias.
 - E) 10 dias.
-> ✅ **C** — Art. 240.
+> ✅ **C** — Artigo 240.
 
 ### 30 dias
 Encerrado o prazo do inquérito civil, a ação de improbidade, se não for caso de arquivamento, deve ser proposta em
@@ -226,7 +226,7 @@ Encerrado o prazo do inquérito civil, a ação de improbidade, se não for caso
 - C) 60 dias.
 - D) 30 dias.
 - E) 90 dias.
-> ✅ **D** — Lei 8.429, art. 23, § 3º.
+> ✅ **D** — Lei 8.429, artigo 23, § 3º.
 
 ### 60 dias
 A sindicância deve estar concluída no prazo de
@@ -235,7 +235,7 @@ A sindicância deve estar concluída no prazo de
 - C) 120 dias.
 - D) 30 dias.
 - E) 60 dias.
-> ✅ **E** — Art. 273.
+> ✅ **E** — Artigo 273.
 
 ### 60 dias
 O Coordenador pode aplicar a pena de suspensão limitada a
@@ -244,7 +244,7 @@ O Coordenador pode aplicar a pena de suspensão limitada a
 - C) 90 dias.
 - D) 30 dias.
 - E) 120 dias.
-> ✅ **A** — Art. 260.
+> ✅ **A** — Artigo 260.
 
 ### 90 dias
 A pena de suspensão não pode exceder
@@ -253,7 +253,7 @@ A pena de suspensão não pode exceder
 - C) 60 dias.
 - D) 30 dias.
 - E) 120 dias.
-> ✅ **B** — Art. 254.
+> ✅ **B** — Artigo 254.
 
 ### 90 dias
 O processo administrativo deve ser concluído, contados da citação do acusado, em
@@ -262,7 +262,7 @@ O processo administrativo deve ser concluído, contados da citação do acusado,
 - C) 90 dias.
 - D) 30 dias.
 - E) 120 dias.
-> ✅ **C** — Art. 277.
+> ✅ **C** — Artigo 277.
 
 ### 90 dias
 Na Lei 8.429, o afastamento cautelar do agente público é de até
@@ -271,7 +271,7 @@ Na Lei 8.429, o afastamento cautelar do agente público é de até
 - C) 60 dias, improrrogáveis.
 - D) 90 dias, prorrogáveis uma vez.
 - E) 30 dias, prorrogáveis duas vezes.
-> ✅ **D** — Art. 20, § 2º.
+> ✅ **D** — Artigo 20, § 2º.
 
 ### 180 dias
 O afastamento preventivo previsto na Lei 10.261 é de até
@@ -280,7 +280,7 @@ O afastamento preventivo previsto na Lei 10.261 é de até
 - C) 90 dias, improrrogáveis.
 - D) 1 ano, improrrogável.
 - E) 180 dias, prorrogáveis uma vez.
-> ✅ **E** — Art. 266.
+> ✅ **E** — Artigo 266.
 
 ### 180 dias
 A instauração de inquérito civil ou processo administrativo para apurar improbidade suspende a prescrição por, no máximo,
@@ -289,7 +289,7 @@ A instauração de inquérito civil ou processo administrativo para apurar impro
 - C) 90 dias.
 - D) 60 dias.
 - E) 365 dias.
-> ✅ **A** — Lei 8.429, art. 23, § 1º.
+> ✅ **A** — Lei 8.429, artigo 23, § 1º.
 
 ### 1/10
 O desconto no vencimento para indenizar a Fazenda não pode exceder, do seu valor,
@@ -298,7 +298,7 @@ O desconto no vencimento para indenizar a Fazenda não pode exceder, do seu valo
 - C) a terça parte.
 - D) a vigésima parte.
 - E) a quinta parte.
-> ✅ **B** — Art. 248.
+> ✅ **B** — Artigo 248.
 
 ### 2 anos
 Prescreve a punibilidade da falta sujeita a repreensão, suspensão ou multa em
@@ -307,7 +307,7 @@ Prescreve a punibilidade da falta sujeita a repreensão, suspensão ou multa em
 - C) 2 anos.
 - D) 5 anos.
 - E) 8 anos.
-> ✅ **C** — Art. 261.
+> ✅ **C** — Artigo 261.
 
 ### 2 anos
 O prazo máximo da suspensão condicional da sindicância e do ajustamento de conduta é de
@@ -316,7 +316,7 @@ O prazo máximo da suspensão condicional da sindicância e do ajustamento de co
 - C) 5 anos.
 - D) 2 anos.
 - E) 3 anos.
-> ✅ **D** — Arts. 267-I e 267-N.
+> ✅ **D** — Artigos 267-I e 267-N.
 
 ### 3 anos
 O interstício de efetivo exercício para o acesso é de
@@ -325,7 +325,7 @@ O interstício de efetivo exercício para o acesso é de
 - C) 2 anos.
 - D) 5 anos.
 - E) 3 anos.
-> ✅ **E** — Art. 34.
+> ✅ **E** — Artigo 34.
 
 ### 3 anos
 Não pode celebrar Termo de Ajustamento de Conduta o servidor que já o tenha celebrado nos últimos
@@ -334,7 +334,7 @@ Não pode celebrar Termo de Ajustamento de Conduta o servidor que já o tenha ce
 - C) 5 anos.
 - D) 1 ano.
 - E) 2 anos.
-> ✅ **A** — Art. 267-F.
+> ✅ **A** — Artigo 267-F.
 
 ### 5 anos
 Prescreve a punibilidade da falta sujeita a demissão ou cassação de aposentadoria, em regra, em
@@ -343,7 +343,7 @@ Prescreve a punibilidade da falta sujeita a demissão ou cassação de aposentad
 - C) 8 anos.
 - D) 2 anos.
 - E) 3 anos.
-> ✅ **B** — Art. 261.
+> ✅ **B** — Artigo 261.
 
 ### 5 anos
 Para a reabilitação, o tempo de efetivo exercício sem nova pena é de
@@ -352,7 +352,7 @@ Para a reabilitação, o tempo de efetivo exercício sem nova pena é de
 - C) 5 anos.
 - D) 2 anos.
 - E) 3 anos.
-> ✅ **C** — Art. 307.
+> ✅ **C** — Artigo 307.
 
 ### 5 anos
 O Termo de Ajustamento de Conduta exige mais de quanto tempo de exercício e ausência de punição no mesmo período?
@@ -361,7 +361,7 @@ O Termo de Ajustamento de Conduta exige mais de quanto tempo de exercício e aus
 - C) 10 anos.
 - D) 5 anos.
 - E) 3 anos.
-> ✅ **D** — Art. 267-F.
+> ✅ **D** — Artigo 267-F.
 
 ### 5 anos
 O demitido (demissão simples) não pode ser investido em novo cargo público pelo prazo de
@@ -370,7 +370,7 @@ O demitido (demissão simples) não pode ser investido em novo cargo público pe
 - C) 10 anos.
 - D) 2 anos.
 - E) 5 anos.
-> ✅ **E** — Art. 307, parágrafo único.
+> ✅ **E** — Artigo 307, parágrafo único.
 
 ### 5 anos
 Descumprido o acordo de não persecução civil, o investigado fica impedido de celebrar novo acordo por
@@ -379,7 +379,7 @@ Descumprido o acordo de não persecução civil, o investigado fica impedido de 
 - C) 3 anos.
 - D) 10 anos.
 - E) 8 anos.
-> ✅ **A** — Lei 8.429, art. 17-B, § 7º.
+> ✅ **A** — Lei 8.429, artigo 17-B, § 7º.
 
 ### 10 anos
 O demitido a bem do serviço público não pode ser investido em novo cargo pelo prazo de
@@ -388,7 +388,7 @@ O demitido a bem do serviço público não pode ser investido em novo cargo pelo
 - C) 5 anos.
 - D) 12 anos.
 - E) 8 anos.
-> ✅ **B** — Art. 307, parágrafo único.
+> ✅ **B** — Artigo 307, parágrafo único.
 
 ### 20 anos
 Na unificação de sanções de improbidade, o limite máximo da suspensão dos direitos políticos e da proibição de contratar é de
@@ -397,7 +397,7 @@ Na unificação de sanções de improbidade, o limite máximo da suspensão dos 
 - C) 20 anos.
 - D) 24 anos.
 - E) 30 anos.
-> ✅ **C** — Art. 18-A, parágrafo único.
+> ✅ **C** — Artigo 18-A, parágrafo único.
 
 ### 8 anos
 A ação para aplicação das sanções da Lei 8.429 prescreve em
@@ -406,24 +406,24 @@ A ação para aplicação das sanções da Lei 8.429 prescreve em
 - C) 5 anos.
 - D) 8 anos.
 - E) 14 anos.
-> ✅ **D** — Art. 23.
+> ✅ **D** — Artigo 23.
 
 ### 14 / 12 / 4
-Os prazos máximos de proibição de contratar nos atos dos arts. 9º, 10 e 11 da Lei 8.429 são, respectivamente,
+Os prazos máximos de proibição de contratar nos atos dos artigos 9º, 10 e 11 da Lei 8.429 são, respectivamente,
 - A) 8, 5 e 3 anos.
 - B) 14, 10 e 5 anos.
 - C) 10, 8 e 3 anos.
 - D) 12, 14 e 4 anos.
 - E) 14, 12 e 4 anos.
-> ✅ **E** — Art. 12. A suspensão dos direitos políticos existe só nos arts. 9º (até 14) e 10 (até 12); no art. 11 não há.
+> ✅ **E** — Artigo 12. A suspensão dos direitos políticos existe só nos artigos 9º (até 14) e 10 (até 12); no artigo 11 não há.
 
 ### 14 / 12 / 4
 Quanto à suspensão dos direitos políticos na Lei 8.429, é correto afirmar que ela vai
-- A) até 14 anos no art. 11.
-- B) até 4 anos no art. 11.
-- C) até 14 anos no art. 9º e até 12 no art. 10, sem previsão no art. 11.
-- D) até 12 anos no art. 9º e até 14 no art. 10.
+- A) até 14 anos no artigo 11.
+- B) até 4 anos no artigo 11.
+- C) até 14 anos no artigo 9º e até 12 no artigo 10, sem previsão no artigo 11.
+- D) até 12 anos no artigo 9º e até 14 no artigo 10.
 - E) até 8 anos em qualquer ato.
-> ✅ **C** — Art. 12, 1 a 3: no art. 11 há multa e proibição de contratar, sem suspensão de direitos.
+> ✅ **C** — Artigo 12, 1 a 3: no artigo 11 há multa e proibição de contratar, sem suspensão de direitos.
 
 <!-- /memoria-questoes -->

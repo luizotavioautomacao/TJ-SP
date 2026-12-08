@@ -8,5 +8,6 @@ tools
 
 *.pdf
 *.txt
+*.pyc
 
 front-end/markdown/material

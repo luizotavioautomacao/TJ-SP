@@ -1,22 +1,22 @@
 # Direito Constitucional — TJ-SP Escrevente (Vunesp) — Tabela de revisão
 
-Edital: **Constituição Federal — Título II, Capítulos I, II e III** (direitos individuais e coletivos, direitos sociais, nacionalidade); **Título III, Capítulo VII, Seções I e II** (Administração Pública e servidores, arts. 37 a 41); e o **art. 92** (órgãos do Judiciário).
+Edital: **Constituição Federal — Título II, Capítulos I, II e III** (direitos individuais e coletivos, direitos sociais, nacionalidade); **Título III, Capítulo VII, Seções I e II** (Administração Pública e servidores, artigos 37 a 41); e o **artigo 92** (órgãos do Judiciário).
 
 > Conferido com as **Revisões Farol (com comentários)** de Direitos e Deveres, Direitos Sociais, Nacionalidade, Administração Pública, Servidores Públicos e Poder Judiciário, em `recursos/material/direito-constitucional/` (dez/2026).
-> Peso estimado: **~5 questões**. No **núcleo 80/20**: **art. 5º**, **arts. 37 a 41** e **art. 92**.
-> **Direitos políticos (arts. 14 a 16) e partidos (art. 17) estão fora do edital.**
+> Peso estimado: **~5 questões**. No **núcleo 80/20**: **artigo 5º**, **artigos 37 a 41** e **artigo 92**.
+> **Direitos políticos (artigos 14 a 16) e partidos (artigo 17) estão fora do edital.**
 > ⭐ = já caiu em prova do TJ-SP (marcação do material esquematizado).
 
 ## Legenda e regras gerais
 
 - **A Vunesp cobra lei seca:** troca uma palavra do inciso ("dia" por "noite", "1 ano" por "2 anos", "decisão judicial" por "decisão administrativa").
-- **Aplicação imediata:** as normas de direitos e garantias fundamentais têm **aplicação imediata** (art. 5º, §1º).
-- **Tratados de direitos humanos** aprovados em **2 turnos, por 3/5, em cada Casa** = **emenda constitucional** (art. 5º, §3º). Fora desse rito, têm status **supralegal** (STF).
+- **Aplicação imediata:** as normas de direitos e garantias fundamentais têm **aplicação imediata** (artigo 5º, §1º).
+- **Tratados de direitos humanos** aprovados em **2 turnos, por 3/5, em cada Casa** = **emenda constitucional** (artigo 5º, §3º). Fora desse rito, têm status **supralegal** (STF).
 - **Súmula Vinculante 25:** é ilícita a prisão civil do **depositário infiel**. A única prisão civil possível hoje é a do **devedor de alimentos**.
 
 ---
 
-## 1. 🔴 Art. 5º — Direitos e deveres individuais e coletivos
+## 1. 🔴 Artigo 5º — Direitos e deveres individuais e coletivos
 
 ### Liberdades e intimidade
 
@@ -115,7 +115,7 @@ Edital: **Constituição Federal — Título II, Capítulos I, II e III** (direi
 
 > Pegadinha clássica: o prazo de **1 ano** de funcionamento vale para a **associação**, não para sindicato nem partido (entendimento do STF).
 
-### Parágrafos do art. 5º
+### Parágrafos do artigo 5º
 
 | § | Regra |
 |---|---|
@@ -126,9 +126,9 @@ Edital: **Constituição Federal — Título II, Capítulos I, II e III** (direi
 
 ---
 
-## 2. Direitos sociais (arts. 6º a 11)
+## 2. Direitos sociais (artigos 6º a 11)
 
-| Art. | Tema | Regra | Dicas Vunesp |
+| Artigo | Tema | Regra | Dicas Vunesp |
 |---|---|---|---|
 | 6º | **Direitos sociais** | **Educação, saúde, alimentação, trabalho, moradia, transporte, lazer, segurança, previdência social, proteção à maternidade e à infância e assistência aos desamparados**. Parágrafo único: **renda básica familiar** para quem está em vulnerabilidade (EC 114/2021) | A Vunesp troca itens da lista por outros que **não** estão nela (ex.: "cultura", "esporte", "lazer remunerado"). Transporte (EC 90/2015) e alimentação (EC 64/2010) **estão** |
 | 7º, I | Despedida arbitrária | Proteção contra despedida arbitrária ou sem justa causa, nos termos de **lei complementar** (indenização compensatória) | — |
@@ -145,23 +145,23 @@ Edital: **Constituição Federal — Título II, Capítulos I, II e III** (direi
 | 7º, XXXIII ⭐ | **Trabalho do menor** | **Proibido** trabalho **noturno, perigoso ou insalubre** a **menores de 18**, e **qualquer trabalho** a **menores de 16**, **salvo aprendiz a partir de 14** | 14 aprendiz · 16 trabalho · 18 noturno, perigoso, insalubre |
 | 7º, XXXIV | Avulso | Igualdade entre trabalhador com vínculo permanente e **avulso** | — |
 | 8º | **Sindicato** | Fundação **sem autorização do Estado** (só registro). **Unicidade sindical**: um só sindicato da categoria por **base territorial**, **não inferior a um Município**. Ninguém é obrigado a se filiar. Participação **obrigatória** do sindicato nas negociações coletivas. **Aposentado filiado vota e é votado**. **Estabilidade do dirigente**: do **registro da candidatura** até **1 ano após o mandato**, inclusive suplente, salvo falta grave | — |
-| 9º | **Greve** | Assegurada; os trabalhadores decidem a oportunidade e os interesses. A lei define as **atividades essenciais** e pune abusos | Servidor público: art. 37, VII (lei específica) |
+| 9º | **Greve** | Assegurada; os trabalhadores decidem a oportunidade e os interesses. A lei define as **atividades essenciais** e pune abusos | Servidor público: artigo 37, VII (lei específica) |
 | 10 | Colegiados | Trabalhadores e empregadores participam dos colegiados de órgãos públicos sobre seus interesses | — |
 | 11 | **Representante** | Empresas com **mais de 200 empregados**: eleição de **1 representante** para entendimento direto com o empregador | — |
 
 ---
 
-## 3. 🔴 Nacionalidade (arts. 12 e 13)
+## 3. 🔴 Nacionalidade (artigos 12 e 13)
 
 ### Natos x naturalizados
 
 | | Hipótese | Exemplo |
 |---|---|---|
-| **Nato (art. 12, I, a)** ⭐ | Nascido **no Brasil**, ainda que de pais estrangeiros, **desde que não estejam a serviço de seu país** | Filho de turistas ou de trabalhadores estrangeiros nascido aqui é **nato** |
-| **Nato (art. 12, I, b)** | Nascido no estrangeiro, de pai ou mãe brasileiros, **qualquer deles a serviço do Brasil** | Filho de diplomata brasileiro |
-| **Nato (art. 12, I, c)** | Nascido no estrangeiro, de pai ou mãe brasileiros, **registrado em repartição brasileira** **ou** que venha **residir no Brasil** e **opte**, a qualquer tempo **depois da maioridade** | Opção só depois dos 18 anos |
-| **Naturalizado (art. 12, II, a)** ⭐ | Na forma da lei. Originários de **países de língua portuguesa**: só **1 ano de residência ininterrupta** e **idoneidade moral** | — |
-| **Naturalizado (art. 12, II, b)** ⭐ | Estrangeiro **residente há mais de 15 anos ininterruptos**, **sem condenação penal**, que **requeira** | Naturalização **extraordinária** |
+| **Nato (artigo 12, I, a)** ⭐ | Nascido **no Brasil**, ainda que de pais estrangeiros, **desde que não estejam a serviço de seu país** | Filho de turistas ou de trabalhadores estrangeiros nascido aqui é **nato** |
+| **Nato (artigo 12, I, b)** | Nascido no estrangeiro, de pai ou mãe brasileiros, **qualquer deles a serviço do Brasil** | Filho de diplomata brasileiro |
+| **Nato (artigo 12, I, c)** | Nascido no estrangeiro, de pai ou mãe brasileiros, **registrado em repartição brasileira** **ou** que venha **residir no Brasil** e **opte**, a qualquer tempo **depois da maioridade** | Opção só depois dos 18 anos |
+| **Naturalizado (artigo 12, II, a)** ⭐ | Na forma da lei. Originários de **países de língua portuguesa**: só **1 ano de residência ininterrupta** e **idoneidade moral** | — |
+| **Naturalizado (artigo 12, II, b)** ⭐ | Estrangeiro **residente há mais de 15 anos ininterruptos**, **sem condenação penal**, que **requeira** | Naturalização **extraordinária** |
 | **Português equiparado (§1º)** | Português com **residência permanente**, havendo **reciprocidade**: direitos de brasileiro, salvo os casos da Constituição | Não se naturaliza: é equiparado |
 
 ### Distinções entre nato e naturalizado
@@ -170,7 +170,7 @@ Edital: **Constituição Federal — Título II, Capítulos I, II e III** (direi
 |---|---|
 | §2º | A **lei não pode** distinguir natos e naturalizados, **salvo nos casos da Constituição** |
 | **§3º ⭐ Cargos privativos de nato** | **Presidente e Vice-Presidente da República; Presidente da Câmara; Presidente do Senado; Ministro do STF; carreira diplomática; oficial das Forças Armadas; Ministro de Estado da Defesa**. Mnemônico: **"MP3.COM"** (Ministro do STF, Presidentes, Carreira diplomática, Oficial das Forças Armadas, Ministro da Defesa) |
-| Outras distinções | **Extradição** (art. 5º, LI); **6 cidadãos natos** no Conselho da República (art. 89, VII); propriedade de **empresa jornalística** (art. 222) |
+| Outras distinções | **Extradição** (artigo 5º, LI); **6 cidadãos natos** no Conselho da República (artigo 89, VII); propriedade de **empresa jornalística** (artigo 222) |
 
 > Deputado, Senador e Ministro do STJ **podem ser naturalizados**. Só os **presidentes** das Casas precisam ser natos.
 
@@ -184,7 +184,7 @@ Edital: **Constituição Federal — Título II, Capítulos I, II e III** (direi
 
 > **Mudou em 2023:** a aquisição voluntária de outra nacionalidade **não faz mais perder** a brasileira.
 
-### Art. 13
+### Artigo 13
 
 | § | Regra |
 |---|---|
@@ -194,7 +194,7 @@ Edital: **Constituição Federal — Título II, Capítulos I, II e III** (direi
 
 ---
 
-## 4. 🔴 Administração Pública (art. 37)
+## 4. 🔴 Administração Pública (artigo 37)
 
 | Inciso / § | Tema | Regra | Dicas Vunesp |
 |---|---|---|---|
@@ -216,18 +216,18 @@ Edital: **Constituição Federal — Título II, Capítulos I, II e III** (direi
 | XVII | Alcance | A proibição alcança **empregos e funções** em autarquias, fundações, empresas públicas, sociedades de economia mista, subsidiárias e controladas | — |
 | XIX | **Entidades** | **Lei específica cria** a autarquia e **autoriza** a criação de empresa pública, sociedade de economia mista e fundação (lei complementar define a área da fundação) | Autarquia = **criada** por lei. As outras = **autorizadas** |
 | XXI | Licitação | Obras, serviços, compras e alienações por **licitação**, salvo casos da lei | — |
-| §1º ⭐ | **Publicidade** | Caráter **educativo, informativo ou de orientação social**. **Proibidos nomes, símbolos ou imagens de promoção pessoal** | Violação é improbidade (Lei 8.429, art. 11, XII) |
+| §1º ⭐ | **Publicidade** | Caráter **educativo, informativo ou de orientação social**. **Proibidos nomes, símbolos ou imagens de promoção pessoal** | Violação é improbidade (Lei 8.429, artigo 11, XII) |
 | §2º | Nulidade | Desrespeitar os incisos II e III anula o ato e pune a autoridade | — |
-| §4º ⭐ | **Improbidade** | **Suspensão dos direitos políticos, perda da função pública, indisponibilidade dos bens e ressarcimento ao erário**, sem prejuízo da ação penal | **Não** há "cassação" de direitos políticos (vedada pelo art. 15) |
+| §4º ⭐ | **Improbidade** | **Suspensão dos direitos políticos, perda da função pública, indisponibilidade dos bens e ressarcimento ao erário**, sem prejuízo da ação penal | **Não** há "cassação" de direitos políticos (vedada pelo artigo 15) |
 | §5º | Prescrição | A lei fixa a prescrição dos ilícitos, **ressalvadas as ações de ressarcimento** | STF: é **imprescritível** o ressarcimento por **ato doloso** de improbidade (Tema 897) |
 | §6º ⭐ | **Responsabilidade objetiva** | PJ de **direito público** e de **direito privado prestadoras de serviço público** respondem pelos danos que seus agentes, **nessa qualidade**, causarem a terceiros, com **direito de regresso** contra o agente em caso de **dolo ou culpa** | Estado: objetiva. Agente: subjetiva (regresso). A vítima não pode processar direto o agente (STF, Tema 940) |
-| §13 | Readaptação | O servidor **efetivo** com limitação física ou mental pode ser **readaptado** para cargo compatível, enquanto durar a limitação, se tiver a habilitação e a escolaridade do cargo de destino, **mantida a remuneração do cargo de origem** | Compare com a readaptação da Lei 10.261 (arts. 41 e 42) |
+| §13 | Readaptação | O servidor **efetivo** com limitação física ou mental pode ser **readaptado** para cargo compatível, enquanto durar a limitação, se tiver a habilitação e a escolaridade do cargo de destino, **mantida a remuneração do cargo de origem** | Compare com a readaptação da Lei 10.261 (artigos 41 e 42) |
 
 ---
 
-## 5. 🔴 Servidores públicos (arts. 38 a 41)
+## 5. 🔴 Servidores públicos (artigos 38 a 41)
 
-| Art. | Tema | Regra | Dicas Vunesp |
+| Artigo | Tema | Regra | Dicas Vunesp |
 |---|---|---|---|
 | 38, I ⭐ | Mandato **federal, estadual ou distrital** | **Afastado** do cargo | — |
 | 38, II ⭐ | Mandato de **Prefeito** | **Afastado**, podendo **optar** pela remuneração | — |
@@ -242,14 +242,14 @@ Edital: **Constituição Federal — Título II, Capítulos I, II e III** (direi
 | 40, §§4º-A a 5º | Aposentadorias diferenciadas | Lei complementar do ente pode fixar idade e tempo diferenciados para: servidor **com deficiência** (avaliação biopsicossocial por equipe multiprofissional e interdisciplinar); **policiais, agentes penitenciários e socioeducativos**; quem trabalha exposto a **agentes nocivos à saúde**. **Professor** da educação infantil e do ensino fundamental e médio: idade mínima **reduzida em 5 anos** | Professor universitário **não** tem a redução |
 | 40, §§9º e 13 | Tempo e regime | Tempo de **contribuição** (de qualquer ente) conta para **aposentadoria**; o tempo de **serviço** correspondente, para **disponibilidade**. Quem ocupa **só cargo em comissão**, cargo temporário, mandato eletivo ou emprego público vai para o **Regime Geral (RGPS)** | — |
 | 41 ⭐ | **Estabilidade** | Após **3 anos de efetivo exercício**, servidor **nomeado para cargo efetivo** por **concurso** | Estágio probatório ≠ estabilidade, mas os prazos coincidem (3 anos) |
-| 41, §1º ⭐ | **Perda do cargo do estável** | **Sentença judicial transitada em julgado**; **processo administrativo** com ampla defesa; **avaliação periódica de desempenho**, na forma de **lei complementar**, com ampla defesa | Também por **excesso de despesa com pessoal** (art. 169, §4º) |
+| 41, §1º ⭐ | **Perda do cargo do estável** | **Sentença judicial transitada em julgado**; **processo administrativo** com ampla defesa; **avaliação periódica de desempenho**, na forma de **lei complementar**, com ampla defesa | Também por **excesso de despesa com pessoal** (artigo 169, §4º) |
 | 41, §2º ⭐ | **Reintegração** | Demissão do estável **invalidada por sentença**: ele é **reintegrado**. Quem ocupava a vaga, se estável, é **reconduzido** ao cargo de origem (sem indenização), **aproveitado** em outro cargo ou posto em **disponibilidade** com remuneração **proporcional** | — |
 | 41, §3º | **Disponibilidade** | Extinto o cargo ou declarada sua desnecessidade, o estável fica em **disponibilidade com remuneração proporcional ao tempo de serviço** até ser **aproveitado** | Proporcional, não integral |
 | 41, §4º ⭐ | Avaliação especial | **Obrigatória** para adquirir a estabilidade, por **comissão** instituída para esse fim | — |
 
 ---
 
-## 6. 🔴 Órgãos do Poder Judiciário (art. 92)
+## 6. 🔴 Órgãos do Poder Judiciário (artigo 92)
 
 | Inciso | Órgão |
 |---|---|
@@ -268,9 +268,9 @@ Edital: **Constituição Federal — Título II, Capítulos I, II e III** (direi
 | §1º | **STF, CNJ e Tribunais Superiores** têm sede na **Capital Federal** |
 | §2º | **STF e Tribunais Superiores** têm **jurisdição em todo o território nacional** |
 
-> **Pegadinhas do art. 92:**
+> **Pegadinhas do artigo 92:**
 > - O **CNJ é órgão do Judiciário**, mas **não tem jurisdição** (por isso não aparece no §2º).
-> - **Não são órgãos do Judiciário:** Tribunal de Contas (auxilia o Legislativo), Ministério Público, Defensoria, OAB, Tribunal de Justiça Desportiva, juízo arbitral e **Juizados de Paz** (estes integram a Justiça estadual, mas não constam do art. 92).
+> - **Não são órgãos do Judiciário:** Tribunal de Contas (auxilia o Legislativo), Ministério Público, Defensoria, OAB, Tribunal de Justiça Desportiva, juízo arbitral e **Juizados de Paz** (estes integram a Justiça estadual, mas não constam do artigo 92).
 > - **TSE e STM** são tribunais superiores, mas não têm inciso próprio: estão dentro dos incisos V e VI.
 
 ---
@@ -309,13 +309,13 @@ Edital: **Constituição Federal — Título II, Capítulos I, II e III** (direi
 | Extradição de nato x naturalizado | **Nunca** x crime comum **antes** da naturalização ou **tráfico** |
 | HC x HD x MS | Liberdade de locomoção x informações **sobre si** x direito líquido e certo (residual) |
 | Gratuidade: HC/HD x registro de nascimento/óbito | Para **todos** x só para os **reconhecidamente pobres** |
-| Nato pelo art. 12, I, "a" x "c" | Nasceu **no Brasil** (pais não a serviço do país deles) x nasceu **fora**, filho de brasileiro, com **registro** ou **residência + opção** |
+| Nato pelo artigo 12, I, "a" x "c" | Nasceu **no Brasil** (pais não a serviço do país deles) x nasceu **fora**, filho de brasileiro, com **registro** ou **residência + opção** |
 | Português equiparado x naturalizado | Mantém a nacionalidade portuguesa, com **reciprocidade** x adquire a brasileira |
 | Função de confiança x cargo em comissão | **Só efetivos** x efetivos em **percentual mínimo** e pessoas de fora |
 | Autarquia x empresa pública | Lei **cria** x lei **autoriza** a criação |
 | Prefeito x vereador | Afasta-se e **opta** x **acumula** se houver compatibilidade de horários |
 | Reintegração x recondução x disponibilidade | Volta do estável demitido ilegalmente x o ocupante da vaga volta ao cargo de origem x sem cargo, com remuneração **proporcional** |
-| Tempo de contribuição x tempo de serviço (art. 40, §9º) | Conta para **aposentadoria** x conta para **disponibilidade** |
-| Readaptação na CF x na 10.261 | Mantém a remuneração do **cargo de origem** (art. 37, §13) x não aumenta nem reduz o vencimento (art. 41) |
+| Tempo de contribuição x tempo de serviço (artigo 40, §9º) | Conta para **aposentadoria** x conta para **disponibilidade** |
+| Readaptação na CF x na 10.261 | Mantém a remuneração do **cargo de origem** (artigo 37, §13) x não aumenta nem reduz o vencimento (artigo 41) |
 | Estabilidade x vitaliciedade | Servidor efetivo, **3 anos**, perde por processo administrativo x magistrados e MP, perdem só por **sentença judicial** |
-| §1º x §2º do art. 92 | Sede em Brasília: **STF, CNJ e Superiores** x jurisdição nacional: **STF e Superiores** (sem o CNJ) |
+| §1º x §2º do artigo 92 | Sede em Brasília: **STF, CNJ e Superiores** x jurisdição nacional: **STF e Superiores** (sem o CNJ) |

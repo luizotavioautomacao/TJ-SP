@@ -17,7 +17,7 @@ Edital: **Resolução TJSP 850/2021** (teletrabalho) · **Resolução TJSP 963/2
 
 ### Regras gerais (servidores e magistrados)
 
-| Art. | Tema | Regra | Dicas Vunesp |
+| Artigo | Tema | Regra | Dicas Vunesp |
 |---|---|---|---|
 | 1º | Conceito | Atividades de servidores e magistrados **fora das dependências físicas** do TJ, **por meio de ambiente virtual** | — |
 | 2º | Objetivos | Reduzir tempo e custo de deslocamento; motivar; aumentar produtividade e qualidade; programas socioambientais; ampliar trabalho para quem tem dificuldade de deslocamento; qualidade de vida; cultura de resultados | — |
@@ -27,7 +27,7 @@ Edital: **Resolução TJSP 850/2021** (teletrabalho) · **Resolução TJSP 963/2
 
 ### Servidores (Capítulo II)
 
-| Art. | Tema | Regra | Dicas Vunesp |
+| Artigo | Tema | Regra | Dicas Vunesp |
 |---|---|---|---|
 | 7º | A quem se aplica | **Escreventes técnicos judiciários**, servidores de gabinetes atendidos pelas UPJs, assistentes judiciários e jurídicos, psicólogos e assistentes sociais. Demais cargos: pedido justificado pelo gestor, decidido pela **Presidência** | — |
 | 8º | Jornada | O dia de teletrabalho vale como dia normal, **com auxílio-alimentação e sem auxílio-transporte**. Cumprido no **horário de expediente forense** | — |
@@ -56,7 +56,7 @@ Edital: **Resolução TJSP 850/2021** (teletrabalho) · **Resolução TJSP 963/2
 
 ### Magistrados (Capítulo III)
 
-| Art. | Regra |
+| Artigo | Regra |
 |---|---|
 | 23 | Facultado a **magistrados de 1º grau** |
 | 24 | Entrância **final** e intermediária com **mais de 3 varas**: comparecer **pelo menos 3 dias úteis por semana**. Intermediária com **3 ou menos varas**, entrância **inicial** e **substitutos**: **pelo menos 4 dias** |
@@ -66,7 +66,7 @@ Edital: **Resolução TJSP 850/2021** (teletrabalho) · **Resolução TJSP 963/2
 
 ### PcD, necessidades especiais ou doença grave (Capítulo IV)
 
-| Art. | Regra |
+| Artigo | Regra |
 |---|---|
 | 28 | Servidores e magistrados com deficiência, necessidade especial ou doença grave, **ou com filhos ou dependentes nessa condição**. Entram no cálculo dos limites de 70% e 50% |
 | 29 | Outras condições especiais: designação provisória fora da comarca; apoio à unidade; **jornada especial** |
@@ -78,7 +78,7 @@ Edital: **Resolução TJSP 850/2021** (teletrabalho) · **Resolução TJSP 963/2
 
 ## 2. 🔴 Resolução 963/2025 — eproc
 
-| Art. | Tema | Regra | Dicas Vunesp |
+| Artigo | Tema | Regra | Dicas Vunesp |
 |---|---|---|---|
 | 2º | **Princípios** | **Aderência à versão nacional**; desenvolvimento colaborativo; automação e simplificação; pragmatismo e efetividade; instrumentalidade e autonomia | Foco na maioria dos casos, **não** em casos excepcionais ou preferências individuais |
 | 4º | **Governança** | **CGe** (Comitê Gestor do EPROC), **NGN** (Núcleo de Gestão Negocial) e **NGT** (Núcleo de Gestão Técnica) | — |
@@ -112,7 +112,7 @@ Edital: **Resolução TJSP 850/2021** (teletrabalho) · **Resolução TJSP 963/2
 
 ## 3. LC 1.111/2010 — Plano de Cargos e Carreiras (complemento)
 
-| Art. | Tema | Regra | Dicas Vunesp |
+| Artigo | Tema | Regra | Dicas Vunesp |
 |---|---|---|---|
 | 2º | Quadro | Cargos **efetivos** (Anexo I) e **em comissão** (Anexo II). Escrevente Técnico Judiciário: **referência 5** | — |
 | 3º | Escalas | Efetivos: **8 referências** (1 a 8) e **18 graus** (A a R). Área da saúde: referências 11 a 13. Comissão: **14 referências** (I a XIV) | — |
@@ -135,7 +135,7 @@ Edital: **Resolução TJSP 850/2021** (teletrabalho) · **Resolução TJSP 963/2
 
 ## 4. Regimento Interno do TJSP (complemento)
 
-| Art. | Tema | Regra |
+| Artigo | Tema | Regra |
 |---|---|---|
 | 2º | Órgãos | Tribunal Pleno, Órgão Especial, Conselho Superior da Magistratura, Presidente, Vice-Presidente, Corregedor Geral, Ouvidoria, Seções (Criminal, Privado, Público), Turmas Especiais, Presidentes de Seção, Grupos de Câmaras, Câmara Especial, Câmaras etc. |
 | 4º | Tribunal Pleno | **Todos os desembargadores**. Elege Presidente, Vice e Corregedor Geral, e **12 desembargadores** do Órgão Especial |
@@ -157,21 +157,21 @@ Edital: **Resolução TJSP 850/2021** (teletrabalho) · **Resolução TJSP 963/2
 
 ### Correições e procedimento disciplinar
 
-| Art. | Tema | Regra | Dicas Vunesp |
+| Artigo | Tema | Regra | Dicas Vunesp |
 |---|---|---|---|
 | 8º ⭐ | **Correição ordinária** | Pelo Juiz Corregedor Permanente, **1 vez por ano**, **de preferência em dezembro**, em todas as serventias. Termo no livro próprio | Caiu em 2021, 2023 e 2024 |
 | 9º ⭐ | **Visita correcional** | Em **até 30 dias** depois de assumir a corregedoria permanente **em caráter definitivo** | Alternativa com "15 dias" está errada |
 | 10 ⭐ | Escrivão | Auxilia o Corregedor Permanente; pode-se nomear escrivão ***ad hoc*** entre os servidores | — |
 | 11 ⭐ | Funcionários | Durante a correição, **todos** ficam à disposição; pode-se requisitar auxílio externo e força policial | — |
 | 12 ⭐ | Livros | Livros e classificadores obrigatórios são **vistados** pelo Corregedor Permanente. Registros só eletrônicos: o juiz vista os **relatórios de pendências** | — |
-| 13 ⭐ | Presídios | Estabelecimentos prisionais visitados **1 vez por mês** (art. 66, VII, LEP) | Correição: 1x/ano · presídio: 1x/mês |
+| 13 ⭐ | Presídios | Estabelecimentos prisionais visitados **1 vez por mês** (artigo 66, VII, LEP) | Correição: 1x/ano · presídio: 1x/mês |
 | 15 ⭐ | **Procedimentos disciplinares** | Em **formato digital**, pelo Juiz Corregedor Permanente. **Apuração preliminar**: infração ou autoria indefinida. **Sindicância**: repreensão, suspensão ou multa. **Processo administrativo**: demissão, demissão a bem do serviço ou cassação | Mesma lógica da Lei 10.261 |
-| 27 ⭐ | **Atendimento prioritário** | Pessoas com deficiência, idosos, **gestantes, lactantes** e pessoas com **crianças de colo**: lugar privilegiado em filas, senhas, espaço exclusivo no balcão etc. | Art. 27-A: a prioridade vale para advogadas, promotoras e procuradoras **gestantes ou lactantes** e para qualquer pessoa com criança de colo, **inclusive preferência em audiências**, desde que haja **requerimento prévio** |
+| 27 ⭐ | **Atendimento prioritário** | Pessoas com deficiência, idosos, **gestantes, lactantes** e pessoas com **crianças de colo**: lugar privilegiado em filas, senhas, espaço exclusivo no balcão etc. | Artigo 27-A: a prioridade vale para advogadas, promotoras e procuradoras **gestantes ou lactantes** e para qualquer pessoa com criança de colo, **inclusive preferência em audiências**, desde que haja **requerimento prévio** |
 | 29 ⭐ | Ofícios de justiça | Serviços do foro judicial, com **numeração ordinal** e nome da vara | — |
 
 ### Sistema informatizado, livros e classificadores
 
-| Art. | Tema | Regra | Dicas Vunesp |
+| Artigo | Tema | Regra | Dicas Vunesp |
 |---|---|---|---|
 | 46 | Registro | No sistema informatizado oficial ou em livros e classificadores, para preservar a memória e controlar os processos | — |
 | 47 ⭐ | Adaptação | Servidores devem se adaptar **continuamente** ao sistema. Cada processo distribuído recebe **número de controle interno**, **sem prejuízo** do número do processo | Alternativa "alterando o número do processo" está errada |
@@ -188,7 +188,7 @@ Edital: **Resolução TJSP 850/2021** (teletrabalho) · **Resolução TJSP 963/2
 
 ### Escrituração (cai em quase toda prova)
 
-| Art. | Tema | Regra |
+| Artigo | Tema | Regra |
 |---|---|---|
 | 80 ⭐ | Requisitos | Escrita **em vernáculo**, preferencialmente eletrônica, **tinta preta ou azul indelével**; numerais **em algarismos e por extenso**; espaços em branco **inutilizados**; assinaturas colhidas **logo após** o ato, com nome por extenso |
 | 81 ⭐ | **Evitar** | Entrelinhas, erros, omissões, emendas, rasuras, borrões; "sem efeito"; anotações **a lápis**, mesmo provisórias |
@@ -198,7 +198,7 @@ Edital: **Resolução TJSP 850/2021** (teletrabalho) · **Resolução TJSP 963/2
 
 ### Autuação, prazos do cartório e juntada
 
-| Art. | Tema | Regra | Dicas Vunesp |
+| Artigo | Tema | Regra | Dicas Vunesp |
 |---|---|---|---|
 | 87 ⭐ | **Autuação** | Recebida a inicial ou a denúncia, autuação em **24 horas**, com etiqueta do distribuidor. Dispensa certidão de autuação | — |
 | 88 ⭐ | Tarjas | **Tarjas coloridas**, na posição **horizontal**, na autuação para assinalar situações especiais previstas nas Normas | — |
@@ -206,7 +206,7 @@ Edital: **Resolução TJSP 850/2021** (teletrabalho) · **Resolução TJSP 963/2
 | 91 ⭐ | Numeração | Escrivão ou, sob supervisão dele, os escreventes zelam pela numeração das folhas | — |
 | 92 ⭐ | **Protocolo** | Vedado receber e juntar petição que não veio do protocolo, **salvo**: juntada de **procuração ou substabelecimento** entregue direto no cartório; **decisão fundamentada do juiz** no caso concreto | — |
 | 94 ⭐ | Certificação | Todos os atos e termos certificados nos autos e anotados no sistema. Dispensado para documento que passa a integrar os autos na hora (ofício, mandado) | — |
-| 95 e 96 ⭐ | Vedações nos autos | Termos no **verso** de petições (salvo art. 140); **cotas marginais ou interlineares**; **sublinhar** a tinta ou a lápis; expressões injuriosas. O serventuário **comunica o juiz imediatamente** | Escrituração: entrelinha deve ser **evitada**. Cota nos autos: é **vedada** |
+| 95 e 96 ⭐ | Vedações nos autos | Termos no **verso** de petições (salvo artigo 140); **cotas marginais ou interlineares**; **sublinhar** a tinta ou a lápis; expressões injuriosas. O serventuário **comunica o juiz imediatamente** | Escrituração: entrelinha deve ser **evitada**. Cota nos autos: é **vedada** |
 | 97 ⭐ | **Prazos do cartório** | **Conclusão em 1 dia**; **execução dos atos em 5 dias** | Autuação 24h · conclusão 1 dia · execução 5 dias |
 | 99 ⭐ | Processo parado | Nenhum processo fica **mais de 30 dias** sem andamento aguardando diligência. Após 30 dias, **reitera uma única vez**; sem resposta, **conclusão ao juiz** | — |
 | 111 | Ofícios | Datados e identificados com número dos autos e partes, **sem numeração cronológica**; cópia **só nos autos** | — |
@@ -214,7 +214,7 @@ Edital: **Resolução TJSP 850/2021** (teletrabalho) · **Resolução TJSP 963/2
 
 ### Acesso aos autos e carga
 
-| Art. | Tema | Regra | Dicas Vunesp |
+| Artigo | Tema | Regra | Dicas Vunesp |
 |---|---|---|---|
 | 157 ⭐ | Exame no balcão | Autos **sem segredo**: acesso de advogados, estagiários e **público em geral**, mesmo sem procuração. Podem tirar cópia, fotografar ou escanear. **Vedado desencartar** peças | — |
 | 158 ⭐ | Retirada para cópia | Advogado ou estagiário **inscrito na OAB, sem procuração**, autos sem segredo: retira por **1 hora**, com consulta ao site da OAB | — |
@@ -223,14 +223,14 @@ Edital: **Resolução TJSP 850/2021** (teletrabalho) · **Resolução TJSP 963/2
 | 164 ⭐ | Sem prazo correndo | Autos só saem em carga **mediante requerimento** | — |
 | 165 | **Carga rápida** | **1 hora**, com formulário, por advogado, estagiário ou pessoa credenciada | — |
 | 166 ⭐ | Documento | **Vedado reter documento de identidade** do advogado para controle de carga | — |
-| 167 ⭐ | Devolução | Intimado pessoalmente, se o advogado não devolver em **3 dias**: **perde o direito de vista fora do cartório** e paga multa de **metade do salário mínimo** | Igual ao art. 234, §2º, do CPC |
+| 167 ⭐ | Devolução | Intimado pessoalmente, se o advogado não devolver em **3 dias**: **perde o direito de vista fora do cartório** e paga multa de **metade do salário mínimo** | Igual ao artigo 234, §2º, do CPC |
 | 170 | Desentranhamento | A pedido do interessado ou de ofício, **facultada cópia simples** | — |
 | 174 ⭐ | Objetos | Após o trânsito, objetos anexados são devolvidos às partes; retirada em **até 30 dias**, sob pena de **destruição** | — |
 | 180 e 181 ⭐ | Arquivo terceirizado | **Vedado** a partes e advogados consultar ou retirar processos no depósito terceirizado. O desarquivamento é pedido no cartório (sistema SGDAU), com **taxa**, salvo gratuidade | — |
 
 ### Processo eletrônico e ofícios digitais (Cap. XI)
 
-| Art. | Tema | Regra | Dicas Vunesp |
+| Artigo | Tema | Regra | Dicas Vunesp |
 |---|---|---|---|
 | 1.193 ⭐ | Certificado digital | Uso e sigilo da chave privada são **responsabilidade exclusiva do titular**; **não se admite** alegar uso indevido | — |
 | 1.194 | Assinatura | Todos os atos assinados eletronicamente | — |
@@ -253,9 +253,9 @@ Edital: **Resolução TJSP 850/2021** (teletrabalho) · **Resolução TJSP 963/2
 | **24 horas** | Autuação (NSCGJ 87); senha de terceiro (1.226-A); corte de acesso ao eproc após o fim do vínculo |
 | **1 hora** | Retirada para cópia sem procuração (158); carga rápida (165) |
 | **1 dia** | Conclusão (97) |
-| **2 dias úteis** | Esclarecimentos do servidor em teletrabalho (850, art. 13) |
+| **2 dias úteis** | Esclarecimentos do servidor em teletrabalho (850, artigo 13) |
 | **3 dias** | Devolução dos autos após intimação, sob multa de meio salário mínimo (167) |
-| **5 dias** | Execução dos atos (97); retorno ao presencial após desligamento (850, art. 19) |
+| **5 dias** | Execução dos atos (97); retorno ao presencial após desligamento (850, artigo 19) |
 | **10 dias** | Carga de processo findo sem procuração (161); comunicação do teletrabalho à SGP (dias úteis) |
 | **30 dias** | Visita correcional (9º); diligência parada (99); retirada de objetos (174); estação de trabalho desativada (850); recurso ao Comitê de RH (LC 1.111) |
 | **60 minutos** | Indisponibilidade do eproc entre 12h e 23h que prorroga o prazo |
@@ -276,7 +276,7 @@ Edital: **Resolução TJSP 850/2021** (teletrabalho) · **Resolução TJSP 963/2
 | Auxílio-alimentação x auxílio-transporte | No teletrabalho **mantém** x **perde** |
 | Correição x visita correcional | **1 vez por ano**, de preferência em dezembro x em **até 30 dias** depois de assumir |
 | Livro x classificador | Registra a **informação** x guarda o **próprio documento** |
-| Evitar (art. 81) x vedar (art. 82) | Entrelinhas, rasuras, lápis x borracha, corretivo, assinar em branco, abreviaturas |
+| Evitar (artigo 81) x vedar (artigo 82) | Entrelinhas, rasuras, lápis x borracha, corretivo, assinar em branco, abreviaturas |
 | Escrituração x autos | Entrelinha deve ser **evitada** x cota interlinear é **vedada** |
 | Exame no balcão x carga | Qualquer pessoa, sem segredo x advogado constituído (ou sem procuração, se findo, por 10 dias) |
 | Retirada por 1 hora (158) x carga rápida (165) | Advogado **sem** procuração x advogado **constituído** ou credenciado |

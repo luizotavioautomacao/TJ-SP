@@ -2,29 +2,29 @@
 
 Edital: **CPP, artigos 251 a 258; 261 a 267; 274; 351 a 372; 394 a 497; 531 a 538; 541 a 548; 574 a 667** e **Lei 9.099/1995, artigos 60 a 83, 88 e 89**.
 
-> Peso estimado: **~5 questões**. No **núcleo 80/20**: **JECrim** (arts. 88 e 89), **impedimento e suspeição** (252 e 254), **citação por edital** (366) e **recursos no Júri**.
+> Peso estimado: **~5 questões**. No **núcleo 80/20**: **JECrim** (artigos 88 e 89), **impedimento e suspeição** (252 e 254), **citação por edital** (366) e **recursos no Júri**.
 > ⭐ = já caiu em prova do TJ-SP (marcação do material esquematizado).
 
 ## Legenda e regras gerais
 
-- **Prazos penais** são contínuos e peremptórios; não se suspendem em férias, domingos ou feriados (art. 798). Exclui o dia do começo e inclui o do vencimento.
+- **Prazos penais** são contínuos e peremptórios; não se suspendem em férias, domingos ou feriados (artigo 798). Exclui o dia do começo e inclui o do vencimento.
 - **Prazo de recurso no CPP é curto:** 5 dias (RESE e apelação), 2 dias (embargos de declaração), 10 dias (infringentes). Na Lei 9.099 a apelação é de **10 dias** e os embargos de **5 dias**.
 - **"Nesta ordem":** na audiência ouvem-se ofendido, testemunhas de **acusação**, de **defesa**, peritos e, **por último**, o **interrogatório** do réu.
 - **Impedimento é objetivo** (fato no processo, parentesco); **suspeição é subjetiva** (amizade, inimizade, interesse).
 
 ---
 
-## 1. 🔴 Juiz, MP, defensor e auxiliares (arts. 251 a 258, 261 a 267 e 274)
+## 1. 🔴 Juiz, MP, defensor e auxiliares (artigos 251 a 258, 261 a 267 e 274)
 
-### Impedimento (art. 252) x suspeição (art. 254) do juiz
+### Impedimento (artigo 252) x suspeição (artigo 254) do juiz
 
-| | **Impedimento (art. 252)** | **Suspeição (art. 254)** |
+| | **Impedimento (artigo 252)** | **Suspeição (artigo 254)** |
 |---|---|---|
 | Natureza | **Objetiva**: ligação com o **processo** | **Subjetiva**: ligação com as **partes** |
 | Hipóteses | I – cônjuge ou parente (consanguíneo ou afim, reta ou colateral) **até 3º grau** atuou no processo como **defensor, advogado, MP, autoridade policial, auxiliar ou perito**; II – o **próprio juiz** já atuou nessas funções ou **foi testemunha**; III – atuou como juiz **em outra instância**, pronunciando-se de fato ou de direito; IV – ele, cônjuge ou parente até 3º grau é **parte ou diretamente interessado** | I – **amigo íntimo ou inimigo capital** de qualquer das partes; II – ele, cônjuge, ascendente ou descendente responde a processo por **fato análogo**; III – ele, cônjuge ou parente até 3º grau sustenta demanda ou responde a processo que será julgado por qualquer das partes; IV – **aconselhou** qualquer das partes; V – **credor ou devedor, tutor ou curador** de qualquer das partes; VI – **sócio, acionista ou administrador** de sociedade interessada |
 | Mnemônico | "Já **atuei**, parente **atuou**, sou **parte**" | "**A**migo/inimigo, **A**conselhei, **C**redor/devedor, **S**ócio, processo **análogo**" |
 
-| Art. | Tema | Regra | Dicas Vunesp |
+| Artigo | Tema | Regra | Dicas Vunesp |
 |---|---|---|---|
 | 251 | Poder de polícia | Juiz prove a regularidade do processo e mantém a ordem, podendo requisitar força pública | — |
 | 253 | Juízos coletivos | Não servem no mesmo processo juízes **parentes entre si até 3º grau** | — |
@@ -38,14 +38,14 @@ Edital: **CPP, artigos 251 a 258; 261 a 267; 274; 351 a 372; 394 a 497; 531 a 53
 | 265 ⭐ | **Abandono** | Defensor não pode abandonar o processo **sem justo motivo, previamente comunicado ao juiz**, sob pena de responder por **infração disciplinar** perante o órgão correicional (Lei 14.752/2023) | **Mudou:** não há mais multa de 10 a 100 salários mínimos |
 | 265, §§1º e 2º ⭐ | Ausência na audiência | Audiência pode ser **adiada** por motivo justificado do defensor. O defensor prova o impedimento **até a abertura da audiência**; senão, o juiz **não adia** e nomeia defensor **substituto (*ad hoc*)** | — |
 | 266 | Sem procuração | Constituição de defensor **independe de mandato** se o acusado o indicar **no interrogatório** | — |
-| 267 | Parentes do juiz | Não funcionam como defensores os parentes do juiz (art. 252) | — |
+| 267 | Parentes do juiz | Não funcionam como defensores os parentes do juiz (artigo 252) | — |
 | 274 | Serventuários | As regras de suspeição dos juízes estendem-se aos **serventuários e funcionários da justiça**, no que couber | Vale para o escrevente |
 
 ---
 
-## 2. 🔴 Citações e intimações (arts. 351 a 372)
+## 2. 🔴 Citações e intimações (artigos 351 a 372)
 
-| Art. | Modalidade / tema | Regra | Dicas Vunesp |
+| Artigo | Modalidade / tema | Regra | Dicas Vunesp |
 |---|---|---|---|
 | 351 | **Mandado** | Citação inicial por mandado quando o réu está **no território do juiz** | — |
 | 353 a 356 | **Precatória** | Réu em outra jurisdição. **Itinerante** (§1º do 355: se o réu estiver em outra jurisdição, a carta segue para lá). Se o réu se oculta, a precatória **volta** para citação por hora certa | — |
@@ -55,7 +55,7 @@ Edital: **CPP, artigos 251 a 258; 261 a 267; 274; 351 a 372; 394 a 497; 531 a 53
 | 361 ⭐ | **Edital** | Réu **não encontrado**: edital com prazo de **15 dias** | No CPC o prazo do edital vai de **20 a 60 dias** |
 | 362 ⭐ | **Hora certa** | Réu que **se oculta**: o oficial certifica e cita **por hora certa** (regras do CPC). Se não comparecer, nomeia-se **defensor dativo** | No processo penal a hora certa **não suspende** o processo |
 | 363 | Formação do processo | O processo **completa sua formação** com a citação do acusado | — |
-| 366 ⭐ | **Edital sem comparecimento** | Citado por edital que **não comparece nem constitui advogado**: **suspensos o processo e a prescrição**. O juiz pode antecipar **provas urgentes** e decretar **preventiva** (art. 312) | Súmula 415 STJ: a suspensão da prescrição dura no máximo o prazo prescricional **pela pena máxima** |
+| 366 ⭐ | **Edital sem comparecimento** | Citado por edital que **não comparece nem constitui advogado**: **suspensos o processo e a prescrição**. O juiz pode antecipar **provas urgentes** e decretar **preventiva** (artigo 312) | Súmula 415 STJ: a suspensão da prescrição dura no máximo o prazo prescricional **pela pena máxima** |
 | 367 ⭐ | Revelia | O processo segue **sem o acusado** que, citado ou intimado **pessoalmente**, falta sem motivo, ou muda de endereço sem comunicar | — |
 | 368 | Réu no estrangeiro | Lugar sabido: **carta rogatória**, suspendendo a prescrição até o cumprimento | — |
 | 369 | Legações estrangeiras | Por **carta rogatória** | — |
@@ -66,9 +66,9 @@ Edital: **CPP, artigos 251 a 258; 261 a 267; 274; 351 a 372; 394 a 497; 531 a 53
 
 ---
 
-## 3. Procedimento comum: ordinário e sumário (arts. 394 a 405 e 531 a 538)
+## 3. Procedimento comum: ordinário e sumário (artigos 394 a 405 e 531 a 538)
 
-| Art. | Tema | Regra | Dicas Vunesp |
+| Artigo | Tema | Regra | Dicas Vunesp |
 |---|---|---|---|
 | 394 | **Ritos** | **Ordinário**: pena máxima **≥ 4 anos**. **Sumário**: pena máxima **< 4 anos**. **Sumaríssimo**: infrações de menor potencial ofensivo (Lei 9.099) | — |
 | 395 | **Rejeição da denúncia** | Inépcia; falta de pressuposto processual ou condição da ação; **falta de justa causa** | Inimputabilidade **não** é causa de rejeição |
@@ -86,11 +86,11 @@ Edital: **CPP, artigos 251 a 258; 261 a 267; 274; 351 a 372; 394 a 497; 531 a 53
 
 ---
 
-## 4. 🔴 Tribunal do Júri (arts. 406 a 497)
+## 4. 🔴 Tribunal do Júri (artigos 406 a 497)
 
 ### 1ª fase: *judicium accusationis* (formação da culpa)
 
-| Art. | Tema | Regra | Dicas Vunesp |
+| Artigo | Tema | Regra | Dicas Vunesp |
 |---|---|---|---|
 | 406 | Resposta | **10 dias**; até **8 testemunhas** | — |
 | 408 | Sem resposta | Juiz nomeia defensor para apresentá-la em **10 dias** | — |
@@ -107,16 +107,16 @@ Edital: **CPP, artigos 251 a 258; 261 a 267; 274; 351 a 372; 394 a 497; 531 a 53
 
 | Decisão | Recurso |
 |---|---|
-| **Pronúncia** | **RESE** (art. 581, IV) |
-| **Impronúncia** | **Apelação** (art. 416) |
-| **Absolvição sumária** | **Apelação** (art. 416) |
-| **Desclassificação** (art. 419) | **RESE** (art. 581, II: concluir pela incompetência) |
+| **Pronúncia** | **RESE** (artigo 581, IV) |
+| **Impronúncia** | **Apelação** (artigo 416) |
+| **Absolvição sumária** | **Apelação** (artigo 416) |
+| **Desclassificação** (artigo 419) | **RESE** (artigo 581, II: concluir pela incompetência) |
 
 > Macete: **P**ronúncia → **R**ESE; o resto (que "encerra" o caso para o Júri) → apelação.
 
 ### 2ª fase: *judicium causae* (plenário)
 
-| Art. | Tema | Regra | Dicas Vunesp |
+| Artigo | Tema | Regra | Dicas Vunesp |
 |---|---|---|---|
 | 422 | Preparação | Partes têm **5 dias** para rol de até **5 testemunhas** de plenário | — |
 | 425 ⭐ | **Alistamento anual** | **800 a 1.500** jurados (comarcas com mais de 1 milhão de habitantes); **300 a 700** (mais de 100 mil); **80 a 400** (menores) | — |
@@ -144,9 +144,9 @@ Edital: **CPP, artigos 251 a 258; 261 a 267; 274; 351 a 372; 394 a 497; 531 a 53
 
 ---
 
-## 5. Restauração de autos (arts. 541 a 548)
+## 5. Restauração de autos (artigos 541 a 548)
 
-| Art. | Regra |
+| Artigo | Regra |
 |---|---|
 | 541 | Autos originais **extraviados ou destruídos**, em 1ª ou 2ª instância, são **restaurados** (com base em certidões, cópias e novas diligências) |
 | 547 | Quem der causa ao extravio responde pelas **custas**, sem prejuízo da responsabilidade criminal |
@@ -154,13 +154,13 @@ Edital: **CPP, artigos 251 a 258; 261 a 267; 274; 351 a 372; 394 a 497; 531 a 53
 
 ---
 
-## 6. 🔴 Recursos (arts. 574 a 667)
+## 6. 🔴 Recursos (artigos 574 a 667)
 
 ### Regras gerais
 
-| Art. | Tema | Regra | Dicas Vunesp |
+| Artigo | Tema | Regra | Dicas Vunesp |
 |---|---|---|---|
-| 574 | **Recurso de ofício** | Da sentença que **concede HC**; da que **absolve sumariamente** por excludente de crime ou isenção de pena (redação antiga do Júri) | Também da concessão de **reabilitação** (art. 746) |
+| 574 | **Recurso de ofício** | Da sentença que **concede HC**; da que **absolve sumariamente** por excludente de crime ou isenção de pena (redação antiga do Júri) | Também da concessão de **reabilitação** (artigo 746) |
 | 575 | Erro do funcionário | Não se prejudica recurso que não seguiu por erro, falta ou omissão **dos funcionários** | — |
 | 576 | MP | **Não pode desistir** do recurso que interpôs | O MP pode não recorrer; o que não pode é desistir |
 | 577 | Legitimidade | MP, querelante, réu, procurador ou defensor. **Sem interesse, não há recurso** | — |
@@ -170,7 +170,7 @@ Edital: **CPP, artigos 251 a 258; 261 a 267; 274; 351 a 372; 394 a 497; 531 a 53
 
 ### Recurso em Sentido Estrito (RESE)
 
-| Art. | Regra | Dicas Vunesp |
+| Artigo | Regra | Dicas Vunesp |
 |---|---|---|
 | 581 | **Hipóteses principais**: I – **não receber** a denúncia ou queixa; II – concluir pela **incompetência**; III – julgar procedentes as **exceções**, salvo suspeição; IV – **pronunciar**; V – conceder, negar, arbitrar, cassar ou julgar inidônea a **fiança**, **indeferir ou revogar preventiva**, conceder liberdade provisória ou **relaxar** o flagrante; VII – julgar **quebrada** a fiança ou perdido seu valor; VIII – decretar a **prescrição** ou julgar extinta a punibilidade; IX – **indeferir** o reconhecimento da prescrição; X – **conceder ou negar HC**; XIII – **anular** o processo; XIV – **incluir ou excluir jurado** da lista geral; XV – **denegar a apelação** ou julgá-la **deserta**; XVI – suspender o processo por questão prejudicial; XVIII – incidente de falsidade; XXV – recusar homologar a proposta de **ANPP** | Rejeitar a denúncia = RESE. **Receber** a denúncia = irrecorrível (cabe HC). Na Lei 9.099, rejeitar a denúncia = **apelação** |
 | 584 | Efeito suspensivo | Perda da fiança; denegação ou deserção da apelação. A pronúncia suspende **só o julgamento** | — |
@@ -180,9 +180,9 @@ Edital: **CPP, artigos 251 a 258; 261 a 267; 274; 351 a 372; 394 a 497; 531 a 53
 
 ### Apelação
 
-| Art. | Regra | Dicas Vunesp |
+| Artigo | Regra | Dicas Vunesp |
 |---|---|---|
-| 593 | **Cabimento** (5 dias): I – sentença **definitiva de condenação ou absolvição** do juiz singular; II – decisões definitivas ou com força de definitivas não previstas no art. 581; III – **Júri**: a) **nulidade posterior à pronúncia**; b) sentença do juiz presidente **contrária à lei** ou à **decisão dos jurados**; c) **erro ou injustiça na pena**; d) decisão dos jurados **manifestamente contrária à prova** dos autos | Na alínea "d", o tribunal manda a **novo júri**, e só **uma vez** pelo mesmo motivo (§3º) |
+| 593 | **Cabimento** (5 dias): I – sentença **definitiva de condenação ou absolvição** do juiz singular; II – decisões definitivas ou com força de definitivas não previstas no artigo 581; III – **Júri**: a) **nulidade posterior à pronúncia**; b) sentença do juiz presidente **contrária à lei** ou à **decisão dos jurados**; c) **erro ou injustiça na pena**; d) decisão dos jurados **manifestamente contrária à prova** dos autos | Na alínea "d", o tribunal manda a **novo júri**, e só **uma vez** pelo mesmo motivo (§3º) |
 | 593, §4º | Se cabe apelação, **não cabe RESE**, ainda que se recorra só de parte da decisão | — |
 | 598 ⭐ | **Ofendido** | Se o MP não apelar no prazo, o ofendido ou o CADI pode apelar, **mesmo sem ser assistente**, **sem efeito suspensivo**. Prazo: **15 dias** do fim do prazo do MP | Súmula 448 STF: o prazo do assistente **já habilitado** corre logo após o do MP |
 | 600 ⭐ | **Razões** | **8 dias** para cada parte (contravenção: **3 dias**). Assistente: **3 dias** depois do MP. O apelante pode arrazoar no tribunal | Interposição 5 dias · razões 8 dias |
@@ -190,10 +190,10 @@ Edital: **CPP, artigos 251 a 258; 261 a 267; 274; 351 a 372; 394 a 497; 531 a 53
 
 ### Demais recursos e ações
 
-| Art. | Recurso | Regra | Dicas Vunesp |
+| Artigo | Recurso | Regra | Dicas Vunesp |
 |---|---|---|---|
 | 609, p.ú. ⭐ | **Embargos infringentes e de nulidade** | Acórdão de 2ª instância **não unânime e desfavorável ao réu**. Prazo: **10 dias**. Se o desacordo for parcial, restritos à divergência | **Só da defesa** |
-| 619 ⭐ | **Embargos de declaração** | Contra acórdão com **ambiguidade, obscuridade, contradição ou omissão**. Prazo: **2 dias** | Contra sentença de 1º grau, art. 382: também 2 dias ("embarguinhos") |
+| 619 ⭐ | **Embargos de declaração** | Contra acórdão com **ambiguidade, obscuridade, contradição ou omissão**. Prazo: **2 dias** | Contra sentença de 1º grau, artigo 382: também 2 dias ("embarguinhos") |
 | 621 | **Revisão criminal** | Sentença condenatória **contrária à lei ou à evidência dos autos**; fundada em prova **comprovadamente falsa**; **provas novas** de inocência ou de circunstância que diminua a pena | Só **em favor do réu** e só de condenação **transitada em julgado** |
 | 622 | Prazo da revisão | **A qualquer tempo**, antes ou depois de extinta a pena. Reiteração só com provas novas | — |
 | 623 | Legitimidade | O próprio réu ou procurador; se morto, **cônjuge, ascendente, descendente ou irmão** | Réu pode pedir sem advogado |
@@ -207,12 +207,12 @@ Edital: **CPP, artigos 251 a 258; 261 a 267; 274; 351 a 372; 394 a 497; 531 a 53
 
 ---
 
-## 7. 🔴 JECrim — Lei 9.099/1995 (arts. 60 a 83, 88 e 89)
+## 7. 🔴 JECrim — Lei 9.099/1995 (artigos 60 a 83, 88 e 89)
 
-| Art. | Tema | Regra | Dicas Vunesp |
+| Artigo | Tema | Regra | Dicas Vunesp |
 |---|---|---|---|
 | 60 | Competência | Conciliação, julgamento e execução das **infrações de menor potencial ofensivo** | — |
-| 61 | **IMPO** | **Contravenções** e crimes com pena **máxima não superior a 2 anos**, cumulada ou não com multa | Não se aplica à **Lei Maria da Penha** (art. 41 da Lei 11.340) nem à **Justiça Militar** (art. 90-A) |
+| 61 | **IMPO** | **Contravenções** e crimes com pena **máxima não superior a 2 anos**, cumulada ou não com multa | Não se aplica à **Lei Maria da Penha** (artigo 41 da Lei 11.340) nem à **Justiça Militar** (artigo 90-A) |
 | 62 | **Critérios** | **Oralidade, simplicidade, informalidade, economia processual e celeridade**. Busca a **reparação do dano** e pena **não privativa de liberdade** | — |
 | 63 | Foro | **Lugar em que foi praticada** a infração | — |
 | 65 | Nulidade | Atos válidos se cumprirem a finalidade. Sem prejuízo, sem nulidade | — |
@@ -228,12 +228,12 @@ Edital: **CPP, artigos 251 a 258; 261 a 267; 274; 351 a 372; 394 a 497; 531 a 53
 | 82 ⭐ | **Apelação** | Da **rejeição da denúncia** e da **sentença**. Julgada por **turma de 3 juízes** de 1º grau. Prazo: **10 dias**, já com as **razões** | CPP: 5 dias + 8 de razões. JECrim: 10 dias com razões juntas |
 | 83 ⭐ | **Embargos de declaração** | Obscuridade, contradição ou omissão. **5 dias**, por escrito ou oralmente. **Interrompem** o prazo de recurso. Erro material: corrige-se de ofício | — |
 | 88 🔴 | **Representação** | **Lesões corporais leves e culposas** dependem de **representação** | Súmula 542 STJ: na lesão em **violência doméstica**, a ação é **incondicionada** |
-| 89 🔴 | **Sursis processual** | Crimes com pena **mínima ≤ 1 ano** (**abrangidos ou não** pela Lei 9.099). O MP propõe, **ao oferecer a denúncia**, suspensão por **2 a 4 anos**, se o acusado **não estiver sendo processado nem tiver sido condenado por outro crime** e presentes os requisitos do sursis penal (art. 77 CP) | **Transação** = pena máxima ≤ 2 anos, **antes** da denúncia. **Sursis processual** = pena mínima ≤ 1 ano, **com** a denúncia |
+| 89 🔴 | **Sursis processual** | Crimes com pena **mínima ≤ 1 ano** (**abrangidos ou não** pela Lei 9.099). O MP propõe, **ao oferecer a denúncia**, suspensão por **2 a 4 anos**, se o acusado **não estiver sendo processado nem tiver sido condenado por outro crime** e presentes os requisitos do sursis penal (artigo 77 CP) | **Transação** = pena máxima ≤ 2 anos, **antes** da denúncia. **Sursis processual** = pena mínima ≤ 1 ano, **com** a denúncia |
 | 89, §1º | Condições obrigatórias | **Reparar o dano** (salvo impossibilidade); **não frequentar** certos lugares; **não sair da comarca** sem autorização; **comparecer mensalmente** a juízo | O juiz pode fixar outras condições (§2º) |
 | 89, §§3º e 4º | **Revogação** | **Obrigatória**: passa a ser **processado por outro crime** ou **não repara o dano** sem justificativa. **Facultativa**: processado por **contravenção** ou descumpre **outra condição** | — |
 | 89, §§5º e 6º | Efeitos | Fim do prazo sem revogação: **extinção da punibilidade**. **Não corre prescrição** durante a suspensão | — |
 
-> **Súmulas do sursis processual:** 696 STF (MP recusa a proposta → o juiz remete ao Procurador-Geral, art. 28 CPP); 723 STF (crime continuado: não cabe se a pena mínima + o aumento mínimo de 1/6 passar de 1 ano); 243 STJ (no concurso de crimes, soma-se ou aplica-se o aumento e o resultado não pode passar de 1 ano); 337 STJ (cabe na desclassificação ou procedência parcial).
+> **Súmulas do sursis processual:** 696 STF (MP recusa a proposta → o juiz remete ao Procurador-Geral, artigo 28 CPP); 723 STF (crime continuado: não cabe se a pena mínima + o aumento mínimo de 1/6 passar de 1 ano); 243 STJ (no concurso de crimes, soma-se ou aplica-se o aumento e o resultado não pode passar de 1 ano); 337 STJ (cabe na desclassificação ou procedência parcial).
 
 ---
 

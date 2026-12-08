@@ -65,21 +65,21 @@
 
 **II-6.** {Direito Administrativo} A contratação da Limpa Já, sem licitação, por meio de uma emergência inexistente e com preço acima do mercado, configura, em tese, ato de improbidade:
 
-> 📚 Contexto (Lei 14.133/2021, fora do edital): a **emergência real** permite dispensa de licitação, com contrato de até **1 ano**, sem prorrogação (art. 75, VIII). O que torna a dispensa indevida é **fabricar** a emergência.
+> 📚 Contexto (Lei 14.133/2021, fora do edital): a **emergência real** permite dispensa de licitação, com contrato de até **1 ano**, sem prorrogação (artigo 75, VIII). O que torna a dispensa indevida é **fabricar** a emergência.
 
-> 🔎 **Lei 8.429/1992, art. 10, VIII, e § 1º.** Frustrar a licitude do processo licitatório ou **dispensá-lo indevidamente** só é ato do art. 10 se causar **perda patrimonial efetiva**. Pelo § 1º, a falha formal que não causa perda efetiva não gera ressarcimento.
+> 🔎 **Lei 8.429/1992, artigo 10, VIII, e § 1º.** Frustrar a licitude do processo licitatório ou **dispensá-lo indevidamente** só é ato do artigo 10 se causar **perda patrimonial efetiva**. Pelo § 1º, a falha formal que não causa perda efetiva não gera ressarcimento.
 
-- [ ] A) do art. 9º (enriquecimento ilícito), com perda dos bens acrescidos do prefeito.
-- [ ] B) do art. 11 (violação de princípios), punido apenas com multa de até 24 vezes a remuneração.
+- [ ] A) do artigo 9º (enriquecimento ilícito), com perda dos bens acrescidos do prefeito.
+- [ ] B) do artigo 11 (violação de princípios), punido apenas com multa de até 24 vezes a remuneração.
 - [ ] C) nenhum, porque a dispensa foi formalizada por decreto de emergência.
-- [ ] D) do art. 10 (lesão ao erário), desde que comprovado o dolo, com suspensão dos direitos políticos de até 12 anos e multa equivalente ao valor do dano.
-- [ ] E) do art. 10 (lesão ao erário), ainda que a conduta tenha sido apenas culposa.
+- [ ] D) do artigo 10 (lesão ao erário), desde que comprovado o dolo, com suspensão dos direitos políticos de até 12 anos e multa equivalente ao valor do dano.
+- [ ] E) do artigo 10 (lesão ao erário), ainda que a conduta tenha sido apenas culposa.
 
 **II-7.** {Direito Penal} Caio é empregado da Limpa Já, contratada para executar a coleta de lixo do município. Ao desviar e revender o diesel pago pela prefeitura, que estava sob sua posse para abastecer o caminhão, ele cometeu:
 
-> 📚 Modalidades de peculato: **apropriação** (tinha a posse e fica com o bem), **desvio** (dá outro destino), **furto** (não tinha a posse e subtrai valendo-se do cargo) e **culposo** (concorre por culpa para o crime de outro). A pena aumenta de **1/3** para ocupantes de cargo em comissão ou de direção (art. 327, § 2º).
+> 📚 Modalidades de peculato: **apropriação** (tinha a posse e fica com o bem), **desvio** (dá outro destino), **furto** (não tinha a posse e subtrai valendo-se do cargo) e **culposo** (concorre por culpa para o crime de outro). A pena aumenta de **1/3** para ocupantes de cargo em comissão ou de direção (artigo 327, § 2º).
 
-> 🔎 **CP, art. 312, §§ 2º e 3º.** No **peculato culposo**, reparar o dano **antes** da sentença irrecorrível **extingue a punibilidade**; **depois** dela, reduz a pena imposta **pela metade**. Não vale para o peculato doloso.
+> 🔎 **CP, artigo 312, §§ 2º e 3º.** No **peculato culposo**, reparar o dano **antes** da sentença irrecorrível **extingue a punibilidade**; **depois** dela, reduz a pena imposta **pela metade**. Não vale para o peculato doloso.
 
 - [ ] A) furto, porque Caio não é funcionário público para nenhum efeito.
 - [ ] B) peculato, porque se equipara a funcionário público quem trabalha para empresa contratada para executar atividade típica da Administração.
@@ -87,11 +87,11 @@
 - [ ] D) concussão, porque exigiu vantagem em razão da função.
 - [ ] E) receptação, porque vendeu o combustível a terceiro.
 
-**II-8.** {Direito Constitucional} Quanto à indenização pelos danos sofridos por Marta, de acordo com o art. 37, § 6º, da Constituição Federal:
+**II-8.** {Direito Constitucional} Quanto à indenização pelos danos sofridos por Marta, de acordo com o artigo 37, § 6º, da Constituição Federal:
 
 > 📚 A responsabilidade objetiva da prestadora vale também perante **não usuários** do serviço (STF, RE 591.874): Marta, pedestre, não precisava ser usuária da coleta.
 
-> 🔎 **CF, art. 37, § 5º, e Tema 897 do STF.** As ações de ressarcimento ao erário são **imprescritíveis** só quando o dano decorre de ato **doloso** de improbidade. Nos demais casos, inclusive no regresso por ato culposo, há prescrição.
+> 🔎 **CF, artigo 37, § 5º, e Tema 897 do STF.** As ações de ressarcimento ao erário são **imprescritíveis** só quando o dano decorre de ato **doloso** de improbidade. Nos demais casos, inclusive no regresso por ato culposo, há prescrição.
 
 - [ ] A) a Limpa Já responde objetivamente, por ser pessoa jurídica de direito privado prestadora de serviço público, assegurado o direito de regresso contra Caio nos casos de dolo ou culpa.
 - [ ] B) Marta precisa provar o dolo de Caio para ser indenizada.
@@ -101,9 +101,9 @@
 
 **II-9.** {Direito Processual Penal} Na esfera penal, o atropelamento gerou lesão corporal culposa, cuja pena máxima é de 1 ano de detenção. À luz da Lei 9.099/1995:
 
-> 📚 A **transação penal** (art. 76) não gera reincidência nem antecedentes; só impede nova transação por **5 anos**. O **sursis processual** (art. 89) cabe em crimes com pena **mínima** de até 1 ano e é proposto pelo MP.
+> 📚 A **transação penal** (artigo 76) não gera reincidência nem antecedentes; só impede nova transação por **5 anos**. O **sursis processual** (artigo 89) cabe em crimes com pena **mínima** de até 1 ano e é proposto pelo MP.
 
-> 🔎 **Lei 9.099/1995, arts. 61, 74 e 88.** Menor potencial ofensivo: pena **máxima** até **2 anos** (61). Nos crimes de ação privada ou pública condicionada, a composição civil homologada é **renúncia** ao direito de queixa ou de representação (74). Lesão **leve** e lesão **culposa** dependem de representação (88).
+> 🔎 **Lei 9.099/1995, artigos 61, 74 e 88.** Menor potencial ofensivo: pena **máxima** até **2 anos** (61). Nos crimes de ação privada ou pública condicionada, a composição civil homologada é **renúncia** ao direito de queixa ou de representação (74). Lesão **leve** e lesão **culposa** dependem de representação (88).
 
 - [ ] A) a ação penal é pública incondicionada, porque houve dano à saúde.
 - [ ] B) Caio deve ser preso em flagrante e só será solto mediante fiança.
@@ -113,9 +113,9 @@
 
 **II-10.** {Direito Processual Civil} Marta pede R$ 40.000,00 de indenização contra a Limpa Já. Considere o salário mínimo de R$ 1.600,00 (valor fictício para a questão). De acordo com a Lei 9.099/1995, Marta:
 
-> 📚 Ao optar pelo JEC, a parte **renuncia** ao que exceder 40 salários mínimos, salvo conciliação (Lei 9.099, art. 3º, § 3º). No **recurso** (10 dias), o advogado é sempre obrigatório (art. 41, § 2º).
+> 📚 Ao optar pelo JEC, a parte **renuncia** ao que exceder 40 salários mínimos, salvo conciliação (Lei 9.099, artigo 3º, § 3º). No **recurso** (10 dias), o advogado é sempre obrigatório (artigo 41, § 2º).
 
-> 🔎 **Lei 9.099/1995, arts. 3º, § 2º, 8º e 9º.** Ficam fora do JEC as causas alimentares, falimentares, fiscais, de interesse da Fazenda, de acidente do trabalho, de resíduos e de estado e capacidade (3º, § 2º). Não podem ser partes o incapaz, o preso, o insolvente civil e as pessoas jurídicas de direito público, entre outros (8º). Até **20 salários mínimos**, a parte pode ir **sem advogado** (9º).
+> 🔎 **Lei 9.099/1995, artigos 3º, § 2º, 8º e 9º.** Ficam fora do JEC as causas alimentares, falimentares, fiscais, de interesse da Fazenda, de acidente do trabalho, de resíduos e de estado e capacidade (3º, § 2º). Não podem ser partes o incapaz, o preso, o insolvente civil e as pessoas jurídicas de direito público, entre outros (8º). Até **20 salários mínimos**, a parte pode ir **sem advogado** (9º).
 
 - [ ] A) não pode usar o Juizado Especial Cível, porque pessoa jurídica de direito privado não pode ser ré.
 - [ ] B) pode usar o Juizado e dispensar advogado, porque o valor é inferior a 40 salários mínimos.
@@ -125,9 +125,9 @@
 
 **II-11.** {Direito Administrativo} Quanto à responsabilidade disciplinar de Caio pela Lei estadual 10.261/1968 (Estatuto dos Funcionários Públicos Civis do Estado de SP):
 
-> 📚 A equiparação do art. 327, § 1º, do CP vale **só para efeitos penais**. Na improbidade, o particular que **induz ou concorre dolosamente** responde pela Lei 8.429 (art. 3º).
+> 📚 A equiparação do artigo 327, § 1º, do CP vale **só para efeitos penais**. Na improbidade, o particular que **induz ou concorre dolosamente** responde pela Lei 8.429 (artigo 3º).
 
-> 🔎 **Lei 10.261/1968, arts. 1º e 3º, x Lei 8.429/1992, art. 2º.** O Estatuto alcança só quem foi **legalmente investido em cargo público**. Já o conceito de **agente público** da improbidade é amplo: inclui quem exerce, **ainda que transitoriamente ou sem remuneração**, mandato, cargo, emprego ou função.
+> 🔎 **Lei 10.261/1968, artigos 1º e 3º, x Lei 8.429/1992, artigo 2º.** O Estatuto alcança só quem foi **legalmente investido em cargo público**. Já o conceito de **agente público** da improbidade é amplo: inclui quem exerce, **ainda que transitoriamente ou sem remuneração**, mandato, cargo, emprego ou função.
 
 - [ ] A) o Estatuto não se aplica a Caio, que é empregado de empresa privada, e não funcionário público estadual; eventual punição no emprego segue as regras trabalhistas.
 - [ ] B) Caio responderá a processo administrativo disciplinar na prefeitura.
@@ -139,7 +139,7 @@
 
 > 📚 Reforma do consumo: **IVA dual** = **CBS** (federal, substitui PIS e Cofins) + **IBS** (estados e municípios, substitui ICMS e ISS), mais o **Imposto Seletivo** sobre bens prejudiciais à saúde e ao meio ambiente. A transição vai de 2026 a 2033.
 
-> 🔎 **CF, art. 156-A (IBS) e art. 195, V (CBS), incluídos pela EC 132/2023, e LC 214/2025.** A lei complementar regulamenta os dois tributos e o Imposto Seletivo. Veja na CF o **Comitê Gestor** do IBS e a cobrança no **destino** (onde está o consumidor).
+> 🔎 **CF, artigo 156-A (IBS) e artigo 195, V (CBS), incluídos pela EC 132/2023, e LC 214/2025.** A lei complementar regulamenta os dois tributos e o Imposto Seletivo. Veja na CF o **Comitê Gestor** do IBS e a cobrança no **destino** (onde está o consumidor).
 
 - [ ] A) CBS, contribuição de competência federal.
 - [ ] B) Imposto Seletivo, de competência federal.
@@ -148,7 +148,7 @@
 - [ ] E) IPI, de competência federal.
 
 **II-13.** {Raciocínio Lógico} Considere as proposições:
-P: "A lesão corporal culposa depende de representação." (verdadeira, art. 88 da Lei 9.099/1995)
+P: "A lesão corporal culposa depende de representação." (verdadeira, artigo 88 da Lei 9.099/1995)
 Q: "O peculato é infração de menor potencial ofensivo." (falsa, pois a pena máxima é de 12 anos)
 
 É **verdadeira** a proposição composta:
@@ -181,13 +181,13 @@ Q: "O peculato é infração de menor potencial ofensivo." (falsa, pois a pena m
 - [ ] D) 40%
 - [ ] E) 60%
 
-**II-16.** {Matemática} O prefeito foi condenado a ressarcir o prejuízo de um ano de contrato (a diferença para a média da região). Ele provou incapacidade financeira e obteve o parcelamento máximo previsto na Lei de Improbidade (art. 18, § 4º). Desconsiderando juros e correção, cada parcela mensal vale:
+**II-16.** {Matemática} O prefeito foi condenado a ressarcir o prejuízo de um ano de contrato (a diferença para a média da região). Ele provou incapacidade financeira e obteve o parcelamento máximo previsto na Lei de Improbidade (artigo 18, § 4º). Desconsiderando juros e correção, cada parcela mensal vale:
 
-> 💡 **Lei 8.429/1992, art. 18, § 4º:** se o réu demonstrar incapacidade financeira de pagar de imediato, o juiz pode autorizar o parcelamento do débito em até **48 parcelas mensais**, corrigidas monetariamente.
+> 💡 **Lei 8.429/1992, artigo 18, § 4º:** se o réu demonstrar incapacidade financeira de pagar de imediato, o juiz pode autorizar o parcelamento do débito em até **48 parcelas mensais**, corrigidas monetariamente.
 
-> 📚 Quem liquida o dano é a **pessoa jurídica prejudicada**, em **6 meses** do trânsito em julgado; se ela se omitir, o **MP** assume (Lei 8.429, art. 18, §§ 1º e 2º).
+> 📚 Quem liquida o dano é a **pessoa jurídica prejudicada**, em **6 meses** do trânsito em julgado; se ela se omitir, o **MP** assume (Lei 8.429, artigo 18, §§ 1º e 2º).
 
-> 🔎 **Lei 8.429/1992, art. 18, caput e § 4º.** A sentença que condena por dano ao erário ou enriquecimento ilícito determina o **ressarcimento** ou a perda dos bens **em favor da pessoa jurídica prejudicada**. O parcelamento em até 48 vezes exige que o réu **demonstre incapacidade financeira** de pagar de uma vez.
+> 🔎 **Lei 8.429/1992, artigo 18, caput e § 4º.** A sentença que condena por dano ao erário ou enriquecimento ilícito determina o **ressarcimento** ou a perda dos bens **em favor da pessoa jurídica prejudicada**. O parcelamento em até 48 vezes exige que o réu **demonstre incapacidade financeira** de pagar de uma vez.
 
 - [ ] A) R$ 12.500,00
 - [ ] B) R$ 10.000,00
@@ -223,17 +223,17 @@ Q: "O peculato é infração de menor potencial ofensivo." (falsa, pois a pena m
 | II-3 | **A** | "Embora" é **concessiva**, assim como "ainda que", e as duas pedem o subjuntivo ("cobrassem"). "Desde que" é **condicional**. |
 | II-4 | **C** | "Haver" no sentido de **existir** é impessoal e não vai ao plural, nem como auxiliar (D). "Existir" iria ao plural: "não existiam emergências" (B errada). |
 | II-5 | **E** | Caio desviava "parte do diesel" e **o** revendia: o pronome retoma o diesel desviado. |
-| II-6 | **D** | Lei 8.429, art. 10: frustrar ou **dispensar indevidamente** licitação, com **perda patrimonial efetiva** (R$ 600 mil por ano acima da média). Exige **dolo**. Sanções (art. 12, II): perda da função, suspensão dos direitos políticos **até 12 anos**, multa **equivalente ao valor do dano** e proibição de contratar até 12 anos. Macete **14–12–4**. |
-| II-7 | **B** | CP, art. 327, § 1º: equipara-se a funcionário público quem trabalha para **empresa contratada ou conveniada para executar atividade típica** da Administração (coleta de lixo). Caio tinha a posse do diesel e o desviou: **peculato** (art. 312, *caput*). É o caso 5 do `mapa-direito.md`. |
-| II-8 | **A** | CF, art. 37, § 6º: as pessoas jurídicas de direito público **e as de direito privado prestadoras de serviço público** respondem pelos danos que seus agentes causarem a terceiros, **sem precisar de prova de culpa** (responsabilidade **objetiva**). A empresa tem **direito de regresso** contra o motorista se houve **dolo ou culpa**. |
-| II-9 | **E** | Pena máxima de até 2 anos: **infração de menor potencial ofensivo** (art. 61). Lesão **leve e culposa** depende de **representação** (art. 88). Composição civil homologada em ação condicionada = **renúncia** à representação (art. 74, parágrafo único). Com termo circunstanciado e compromisso de comparecer, **não há flagrante nem fiança** (art. 69). O sursis processual é proposto pelo **MP** (art. 89). |
-| II-10 | **C** | 40 SM = R$ 64.000,00: a causa cabe no JEC (art. 3º). 20 SM = R$ 32.000,00: acima disso, o **advogado é obrigatório** (art. 9º). A empresa privada **pode** ser ré. Quem não pode ser parte é a PJ de direito **público**, entre outros (art. 8º). |
-| II-11 | **A** | O Estatuto (Lei 10.261) rege **funcionários públicos do Estado de SP**. Caio é **empregado privado**: a equiparação do art. 327, § 1º, vale **só para efeitos penais**. Não há PAD contra ele; a empresa aplica as sanções da CLT. |
+| II-6 | **D** | Lei 8.429, artigo 10: frustrar ou **dispensar indevidamente** licitação, com **perda patrimonial efetiva** (R$ 600 mil por ano acima da média). Exige **dolo**. Sanções (artigo 12, II): perda da função, suspensão dos direitos políticos **até 12 anos**, multa **equivalente ao valor do dano** e proibição de contratar até 12 anos. Macete **14–12–4**. |
+| II-7 | **B** | CP, artigo 327, § 1º: equipara-se a funcionário público quem trabalha para **empresa contratada ou conveniada para executar atividade típica** da Administração (coleta de lixo). Caio tinha a posse do diesel e o desviou: **peculato** (artigo 312, *caput*). É o caso 5 do `mapa-direito.md`. |
+| II-8 | **A** | CF, artigo 37, § 6º: as pessoas jurídicas de direito público **e as de direito privado prestadoras de serviço público** respondem pelos danos que seus agentes causarem a terceiros, **sem precisar de prova de culpa** (responsabilidade **objetiva**). A empresa tem **direito de regresso** contra o motorista se houve **dolo ou culpa**. |
+| II-9 | **E** | Pena máxima de até 2 anos: **infração de menor potencial ofensivo** (artigo 61). Lesão **leve e culposa** depende de **representação** (artigo 88). Composição civil homologada em ação condicionada = **renúncia** à representação (artigo 74, parágrafo único). Com termo circunstanciado e compromisso de comparecer, **não há flagrante nem fiança** (artigo 69). O sursis processual é proposto pelo **MP** (artigo 89). |
+| II-10 | **C** | 40 SM = R$ 64.000,00: a causa cabe no JEC (artigo 3º). 20 SM = R$ 32.000,00: acima disso, o **advogado é obrigatório** (artigo 9º). A empresa privada **pode** ser ré. Quem não pode ser parte é a PJ de direito **público**, entre outros (artigo 8º). |
+| II-11 | **A** | O Estatuto (Lei 10.261) rege **funcionários públicos do Estado de SP**. Caio é **empregado privado**: a equiparação do artigo 327, § 1º, vale **só para efeitos penais**. Não há PAD contra ele; a empresa aplica as sanções da CLT. |
 | II-12 | **D** | EC 132/2023: o **IBS** (imposto sobre bens e serviços, de competência **compartilhada entre estados e municípios**) substitui o **ICMS e o ISS**. A **CBS** (federal) substitui PIS e Cofins. Em 2026 começou a fase de testes (CBS 0,9% e IBS 0,1%). |
 | II-13 | **B** | P é V e Q é F. "Se Q, então P" = F → V = **V** (condicional só é falsa em V → F). A: V e F = F. C: V → F = F. D: F ou F = F. E: V ↔ F = F. |
 | II-14 | **E** | Negação de "Se P, então Q" = "**P e não Q**". O antecedente "leve **ou** culposa" fica igual. D é a **contrapositiva** (equivalente, não negação). C trocou o "ou" por "e". |
 | II-15 | **C** | Diferença: 2,4 − 1,8 = 0,6 milhão. Sobre a média: 0,6 ÷ 1,8 ≈ **33,3%**. O erro comum é dividir por 2,4 (= 25%). |
-| II-16 | **A** | Prejuízo de um ano: R$ 600.000,00. Lei 8.429, art. 18, § 4º: até **48 parcelas** mensais. 600.000 ÷ 48 = **R$ 12.500,00**. |
+| II-16 | **A** | Prejuízo de um ano: R$ 600.000,00. Lei 8.429, artigo 18, § 4º: até **48 parcelas** mensais. 600.000 ÷ 48 = **R$ 12.500,00**. |
 | II-17 | **D** | 600.000 ÷ 48.000.000 = 0,0125 = **1,25%**. E (3,75%) usa o valor das concorrentes (1,8 mi) no lugar do prejuízo. |
 
 ## Fontes

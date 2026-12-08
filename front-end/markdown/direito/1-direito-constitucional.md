@@ -4,13 +4,13 @@
 
 > Texto legal dos artigos do programa, extraído da publicação da Câmara dos Deputados em 08/12/2026. Em caso de dúvida, vale o texto oficial. [✏️ Exercícios](?s=exercicios/1-direito-constitucional)
 
-> **Atenção:** a EC 141/2026 reduz a jornada aos poucos (art. 7º, 13 e 15): 42 horas dois meses após a publicação e 40 horas um ano depois; o repouso de dois dias vale a partir do primeiro prazo.
+> **Atenção:** a EC 141/2026 reduz a jornada aos poucos (artigo 7º, 13 e 15): 42 horas dois meses após a publicação e 40 horas um ano depois; o repouso de dois dias vale a partir do primeiro prazo.
 
 ## Direitos individuais e coletivos
 
 <a id="cf-art-5"></a>
 
-### Art. 5º ⟨⭐×16 80/20 🔥⟩
+### Artigo 5º ⟨⭐×16 80/20 🔥⟩
 
 > ⭐ Caiu: [2017 · Q45](?s=tjsp2017#q-Q45) · [2018 · Q45](?s=tjsp2018#q-Q45) · [2018 · Q46](?s=tjsp2018#q-Q46) · [2018 · Q50](?s=tjsp2018#q-Q50) · [2018 · Q51](?s=tjsp2018#q-Q51) · [2021 · Q45](?s=tjsp2021#q-Q45) · [2021 · Q46](?s=tjsp2021#q-Q46) · [2023 · Q45](?s=tjsp2023#q-Q45) · [2023 · Q46](?s=tjsp2023#q-Q46) · [2023 · Q47](?s=tjsp2023#q-Q47) · [2024 · Q45](?s=tjsp2024#q-Q45) · [2024 (reaplicação) · Q45](?s=tjsp2024r#q-Q45) · [2024 (reaplicação) · Q46](?s=tjsp2024r#q-Q46) · [2024 (reaplicação) · Q47](?s=tjsp2024r#q-Q47) · [2025 · Q31](?s=tjsp2025#q-Q31) · [2025 · Q32](?s=tjsp2025#q-Q32)
 
@@ -248,7 +248,7 @@ g) os meios, as ações e os programas para a proteção e compensação ao noti
 
 47 - **não haverá** penas:
 
-a) de morte, **salvo** em caso de guerra declarada, nos termos do art. 84, 19;
+a) de morte, **salvo** em caso de guerra declarada, nos termos do artigo 84, 19;
 
 b) de caráter perpétuo;
 
@@ -426,7 +426,7 @@ b) a certidão de óbito;
 
 <a id="cf-art-6"></a>
 
-### Art. 6º ⟨🔥⟩
+### Artigo 6º ⟨🔥⟩
 
 São direitos sociais a educação, a saúde, a alimentação, o trabalho, a moradia, o transporte, o lazer, a segurança, a previdência social, a proteção à maternidade e à infância, a assistência aos desamparados, na forma desta Constituição.
 
@@ -436,7 +436,7 @@ Parágrafo único. Todo brasileiro em situação de vulnerabilidade social terá
 
 <a id="cf-art-7"></a>
 
-### Art. 7º ⟨⭐×6 🔥⟩
+### Artigo 7º ⟨⭐×6 🔥⟩
 
 > ⭐ Caiu: [2017 · Q46](?s=tjsp2017#q-Q46) · [2018 · Q49](?s=tjsp2018#q-Q49) · [2021 · Q47](?s=tjsp2021#q-Q47) · [2024 · Q46](?s=tjsp2024#q-Q46) · [2024 (reaplicação) · Q48](?s=tjsp2024r#q-Q48) · [2025 · Q35](?s=tjsp2025#q-Q35)
 
@@ -592,7 +592,7 @@ São direitos dos trabalhadores urbanos e rurais, além de outros que visem à m
 
 <a id="cf-art-8"></a>
 
-### Art. 8º ⟨⭐ 🔥⟩
+### Artigo 8º ⟨⭐ 🔥⟩
 
 > ⭐ Caiu: [2024 · Q48](?s=tjsp2024#q-Q48)
 
@@ -636,7 +636,7 @@ Parágrafo único. As disposições deste artigo aplicam-se à organização de 
 
 <a id="cf-art-9"></a>
 
-### Art. 9º ⟨🔥⟩
+### Artigo 9º ⟨🔥⟩
 
 É assegurado o direito de greve, competindo aos trabalhadores decidir sobre a oportunidade de exercê-lo e sobre os interesses que devam por meio dele defender.
 
@@ -650,13 +650,13 @@ Parágrafo único. As disposições deste artigo aplicam-se à organização de 
 
 <a id="cf-art-10"></a>
 
-### Art. 10 ⟨🔥⟩
+### Artigo 10 ⟨🔥⟩
 
 É assegurada a participação dos trabalhadores e empregadores nos colegiados dos órgãos públicos em que seus interesses profissionais ou previdenciários sejam objeto de discussão e deliberação.
 
 <a id="cf-art-11"></a>
 
-### Art. 11 ⟨🔥⟩
+### Artigo 11 ⟨🔥⟩
 
 Nas empresas de mais de duzentos empregados, é assegurada a eleição de um representante destes com a finalidade exclusiva de promover-lhes o entendimento direto com os empregadores.
 
@@ -664,7 +664,7 @@ Nas empresas de mais de duzentos empregados, é assegurada a eleição de um rep
 
 <a id="cf-art-12"></a>
 
-### Art. 12 ⟨⭐×7 🔥⟩
+### Artigo 12 ⟨⭐×7 🔥⟩
 
 > ⭐ Caiu: [2017 · Q47](?s=tjsp2017#q-Q47) · [2018 · Q47](?s=tjsp2018#q-Q47) · [2021 · Q48](?s=tjsp2021#q-Q48) · [2021 · Q49](?s=tjsp2021#q-Q49) · [2023 · Q51](?s=tjsp2023#q-Q51) · [2024 · Q47](?s=tjsp2024#q-Q47) · [2025 · Q33](?s=tjsp2025#q-Q33)
 
@@ -746,7 +746,7 @@ b) os estrangeiros de qualquer nacionalidade residentes na República Federativa
 
 <a id="cf-art-13"></a>
 
-### Art. 13 ⟨🔥⟩
+### Artigo 13 ⟨🔥⟩
 
 A língua portuguesa é o idioma oficial da República Federativa do Brasil.
 
@@ -762,7 +762,7 @@ A língua portuguesa é o idioma oficial da República Federativa do Brasil.
 
 <a id="cf-art-37"></a>
 
-### Art. 37 · Disposições Gerais ⟨⭐×6 80/20 🔥⟩
+### Artigo 37 · Disposições Gerais ⟨⭐×6 80/20 🔥⟩
 
 > ⭐ Caiu: [2017 · Q48](?s=tjsp2017#q-Q48) · [2021 · Q50](?s=tjsp2021#q-Q50) · [2024 · Q49](?s=tjsp2024#q-Q49) · [2024 (reaplicação) · Q49](?s=tjsp2024r#q-Q49) · [2024 (reaplicação) · Q50](?s=tjsp2024r#q-Q50) · [2025 · Q34](?s=tjsp2025#q-Q34)
 
@@ -806,7 +806,7 @@ A administração pública direta e indireta de qualquer dos Poderes da União, 
 
 <a id="cf-art-37-inc-10"></a>
 
-10 - a remuneração dos servidores públicos e o subsídio de que trata o § [4º](#cf-art-39-p-4) do [art. 39](#cf-art-39) **somente** poderão ser fixados ou alterados por lei específica, observada a iniciativa **privativa** em cada caso, assegurada revisão geral anual, sempre na mesma data e sem distinção de índices;
+10 - a remuneração dos servidores públicos e o subsídio de que trata o § [4º](#cf-art-39-p-4) do [artigo 39](#cf-art-39) **somente** poderão ser fixados ou alterados por lei específica, observada a iniciativa **privativa** em cada caso, assegurada revisão geral anual, sempre na mesma data e sem distinção de índices;
 
 <a id="cf-art-37-inc-11"></a>
 
@@ -826,7 +826,7 @@ A administração pública direta e indireta de qualquer dos Poderes da União, 
 
 <a id="cf-art-37-inc-15"></a>
 
-15 - o subsídio e os vencimentos dos ocupantes de cargos e empregos públicos são irredutíveis, **ressalvado** o disposto nos incisos [11 ](#cf-art-37-inc-11)e [14](#cf-art-37-inc-14) deste artigo e nos arts. [39](#cf-art-39), § [4º](#cf-art-37-p-4), 150, 2, 153, 3, e 153, § [2º](#cf-art-37-p-2), 1;
+15 - o subsídio e os vencimentos dos ocupantes de cargos e empregos públicos são irredutíveis, **ressalvado** o disposto nos incisos [11 ](#cf-art-37-inc-11)e [14](#cf-art-37-inc-14) deste artigo e nos artigos [39](#cf-art-39), § [4º](#cf-art-37-p-4), 150, 2, 153, 3, e 153, § [2º](#cf-art-37-p-2), 1;
 
 <a id="cf-art-37-inc-16"></a>
 
@@ -880,7 +880,7 @@ c) a de dois cargos ou empregos **privativos** de profissionais de saúde, com p
 
 <a id="cf-art-37-p-3-inc-2"></a>
 
-2 - o acesso dos usuários a registros administrativos e a informações sobre atos de governo, observado o disposto no [art. 5º](#cf-art-5), [10](#cf-art-5-inc-10) e 33;
+2 - o acesso dos usuários a registros administrativos e a informações sobre atos de governo, observado o disposto no [artigo 5º](#cf-art-5), [10](#cf-art-5-inc-10) e 33;
 
 <a id="cf-art-37-p-3-inc-3"></a>
 
@@ -924,7 +924,7 @@ c) a de dois cargos ou empregos **privativos** de profissionais de saúde, com p
 
 <a id="cf-art-37-p-10"></a>
 
-§ 10. **É vedada** a percepção simultânea de proventos de aposentadoria decorrentes do [art. 40](#cf-art-40) ou dos arts. 42 e 142 com a remuneração de cargo, emprego ou função pública, **ressalvados** os cargos acumuláveis na forma desta Constituição, os cargos eletivos e os cargos em comissão declarados em lei de livre nomeação e exoneração.
+§ 10. **É vedada** a percepção simultânea de proventos de aposentadoria decorrentes do [artigo 40](#cf-art-40) ou dos artigos 42 e 142 com a remuneração de cargo, emprego ou função pública, **ressalvados** os cargos acumuláveis na forma desta Constituição, os cargos eletivos e os cargos em comissão declarados em lei de livre nomeação e exoneração.
 
 <a id="cf-art-37-p-11"></a>
 
@@ -944,7 +944,7 @@ c) a de dois cargos ou empregos **privativos** de profissionais de saúde, com p
 
 <a id="cf-art-37-p-15"></a>
 
-§ 15. **É vedada** a complementação de aposentadorias de servidores públicos e de pensões por morte a seus dependentes que não seja decorrente do disposto nos §§ [14 ](#cf-art-40-p-14)a 16 do [art. 40](#cf-art-40) ou que não seja prevista em lei que extinga regime próprio de previdência social.
+§ 15. **É vedada** a complementação de aposentadorias de servidores públicos e de pensões por morte a seus dependentes que não seja decorrente do disposto nos §§ [14 ](#cf-art-40-p-14)a 16 do [artigo 40](#cf-art-40) ou que não seja prevista em lei que extinga regime próprio de previdência social.
 
 <a id="cf-art-37-p-16"></a>
 
@@ -954,7 +954,7 @@ c) a de dois cargos ou empregos **privativos** de profissionais de saúde, com p
 
 <a id="cf-art-38"></a>
 
-### Art. 38 ⟨⭐ 80/20 🔥⟩
+### Artigo 38 ⟨⭐ 80/20 🔥⟩
 
 > ⭐ Caiu: [2024 · Q50](?s=tjsp2024#q-Q50)
 
@@ -982,7 +982,7 @@ Ao servidor público da administração direta, autárquica e fundacional, no ex
 
 <a id="cf-art-39"></a>
 
-### Art. 39 · Dos Servidores Públicos ⟨⭐×2 80/20 🔥⟩
+### Artigo 39 · Dos Servidores Públicos ⟨⭐×2 80/20 🔥⟩
 
 > ⭐ Caiu: [2017 · Q50](?s=tjsp2017#q-Q50) · [2021 · Q51](?s=tjsp2021#q-Q51)
 
@@ -1010,15 +1010,15 @@ A União, os Estados, o Distrito Federal e os Municípios instituirão, no âmbi
 
 <a id="cf-art-39-p-3"></a>
 
-§ 3º Aplica-se aos servidores ocupantes de cargo público o disposto no [art. 7º](#cf-art-7), [4](#cf-art-7-inc-4), [7](#cf-art-7-inc-7), [8](#cf-art-7-inc-8), [9](#cf-art-7-inc-9), [12](#cf-art-7-inc-12), [13](#cf-art-7-inc-13), [15](#cf-art-7-inc-15), [16](#cf-art-7-inc-16), [17](#cf-art-7-inc-17), [18](#cf-art-7-inc-18), [19](#cf-art-7-inc-19), [20](#cf-art-7-inc-20), [22](#cf-art-7-inc-22) e 30, podendo a lei estabelecer requisitos diferenciados de admissão quando a natureza do cargo o exigir.
+§ 3º Aplica-se aos servidores ocupantes de cargo público o disposto no [artigo 7º](#cf-art-7), [4](#cf-art-7-inc-4), [7](#cf-art-7-inc-7), [8](#cf-art-7-inc-8), [9](#cf-art-7-inc-9), [12](#cf-art-7-inc-12), [13](#cf-art-7-inc-13), [15](#cf-art-7-inc-15), [16](#cf-art-7-inc-16), [17](#cf-art-7-inc-17), [18](#cf-art-7-inc-18), [19](#cf-art-7-inc-19), [20](#cf-art-7-inc-20), [22](#cf-art-7-inc-22) e 30, podendo a lei estabelecer requisitos diferenciados de admissão quando a natureza do cargo o exigir.
 
 <a id="cf-art-39-p-4"></a>
 
-§ 4º O membro de Poder, o detentor de mandato eletivo, os Ministros de Estado e os Secretários Estaduais e Municipais serão remunerados **exclusivamente** por subsídio fixado em parcela única, **vedado** o acréscimo de qualquer gratificação, adicional, abono, prêmio, verba de representação ou outra espécie remuneratória, obedecido, em qualquer caso, o disposto no [art. 37](#cf-art-37), [10](#cf-art-37-inc-10) e 11.
+§ 4º O membro de Poder, o detentor de mandato eletivo, os Ministros de Estado e os Secretários Estaduais e Municipais serão remunerados **exclusivamente** por subsídio fixado em parcela única, **vedado** o acréscimo de qualquer gratificação, adicional, abono, prêmio, verba de representação ou outra espécie remuneratória, obedecido, em qualquer caso, o disposto no [artigo 37](#cf-art-37), [10](#cf-art-37-inc-10) e 11.
 
 <a id="cf-art-39-p-5"></a>
 
-§ 5º Lei da União, dos Estados, do Distrito Federal e dos Municípios poderá estabelecer a relação entre a maior e a menor remuneração dos servidores públicos, obedecido, em qualquer caso, o disposto no [art. 37](#cf-art-37), 11.
+§ 5º Lei da União, dos Estados, do Distrito Federal e dos Municípios poderá estabelecer a relação entre a maior e a menor remuneração dos servidores públicos, obedecido, em qualquer caso, o disposto no [artigo 37](#cf-art-37), 11.
 
 <a id="cf-art-39-p-6"></a>
 
@@ -1038,7 +1038,7 @@ A União, os Estados, o Distrito Federal e os Municípios instituirão, no âmbi
 
 <a id="cf-art-40"></a>
 
-### Art. 40 ⟨⭐×4 80/20 🔥⟩
+### Artigo 40 ⟨⭐×4 80/20 🔥⟩
 
 > ⭐ Caiu: [2018 · Q48](?s=tjsp2018#q-Q48) · [2023 · Q49](?s=tjsp2023#q-Q49) · [2024 · Q51](?s=tjsp2024#q-Q51) · [2024 (reaplicação) · Q51](?s=tjsp2024r#q-Q51)
 
@@ -1062,7 +1062,7 @@ O regime próprio de previdência social dos servidores titulares de cargos efet
 
 <a id="cf-art-40-p-2"></a>
 
-§ 2º Os proventos de aposentadoria **não poderão** ser inferiores ao valor mínimo a que se refere o § 2º do art. 201 ou superiores ao limite máximo estabelecido para o Regime Geral de Previdência Social, observado o disposto nos §§ [14 ](#cf-art-40-p-14)a 16.
+§ 2º Os proventos de aposentadoria **não poderão** ser inferiores ao valor mínimo a que se refere o § 2º do artigo 201 ou superiores ao limite máximo estabelecido para o Regime Geral de Previdência Social, observado o disposto nos §§ [14 ](#cf-art-40-p-14)a 16.
 
 <a id="cf-art-40-p-3"></a>
 
@@ -1078,7 +1078,7 @@ O regime próprio de previdência social dos servidores titulares de cargos efet
 
 <a id="cf-art-40-p-4-b"></a>
 
-§ 4º-B. Poderão ser estabelecidos por lei complementar do respectivo ente federativo idade e tempo de contribuição diferenciados para aposentadoria de ocupantes do cargo de agente penitenciário, de agente socioeducativo ou de policial dos órgãos de que tratam o inciso 4 do caput do art. 51, o inciso 13 do caput do art. 52 e os incisos 1 a 4 do caput do art. 144.
+§ 4º-B. Poderão ser estabelecidos por lei complementar do respectivo ente federativo idade e tempo de contribuição diferenciados para aposentadoria de ocupantes do cargo de agente penitenciário, de agente socioeducativo ou de policial dos órgãos de que tratam o inciso 4 do caput do artigo 51, o inciso 13 do caput do artigo 52 e os incisos 1 a 4 do caput do artigo 144.
 
 <a id="cf-art-40-p-4-c"></a>
 
@@ -1098,7 +1098,7 @@ O regime próprio de previdência social dos servidores titulares de cargos efet
 
 <a id="cf-art-40-p-7"></a>
 
-§ 7º Observado o disposto no § 2º do art. 201 desta Constituição, o benefício de pensão por morte ou invalidez será concedido nos termos de lei do respectivo ente federativo, a qual poderá tratar de forma mais favorável a hipótese de morte dos servidores de que trata o § [4º-B](#cf-art-40-p-4-b) deste artigo, decorrente do exercício da função ou em razão dela.
+§ 7º Observado o disposto no § 2º do artigo 201 desta Constituição, o benefício de pensão por morte ou invalidez será concedido nos termos de lei do respectivo ente federativo, a qual poderá tratar de forma mais favorável a hipótese de morte dos servidores de que trata o § [4º-B](#cf-art-40-p-4-b) deste artigo, decorrente do exercício da função ou em razão dela.
 
 <a id="cf-art-40-p-8"></a>
 
@@ -1106,7 +1106,7 @@ O regime próprio de previdência social dos servidores titulares de cargos efet
 
 <a id="cf-art-40-p-9"></a>
 
-§ 9º O tempo de contribuição federal, estadual, distrital ou municipal será contado para fins de aposentadoria, observado o disposto nos §§ 9º e 9º-A do art. 201, e o tempo de serviço correspondente será contado para fins de disponibilidade.
+§ 9º O tempo de contribuição federal, estadual, distrital ou municipal será contado para fins de aposentadoria, observado o disposto nos §§ 9º e 9º-A do artigo 201, e o tempo de serviço correspondente será contado para fins de disponibilidade.
 
 <a id="cf-art-40-p-10"></a>
 
@@ -1114,7 +1114,7 @@ O regime próprio de previdência social dos servidores titulares de cargos efet
 
 <a id="cf-art-40-p-11"></a>
 
-§ 11. Aplica-se o limite fixado no [art. 37](#cf-art-37), [11](#cf-art-37-inc-11), à soma total dos proventos de inatividade, inclusive quando decorrentes da acumulação de cargos ou empregos públicos, bem como de outras atividades sujeitas a contribuição para o regime geral de previdência social, e ao montante resultante da adição de proventos de inatividade com remuneração de cargo acumulável na forma desta Constituição, cargo em comissão declarado em lei de livre nomeação e exoneração, e de cargo eletivo.
+§ 11. Aplica-se o limite fixado no [artigo 37](#cf-art-37), [11](#cf-art-37-inc-11), à soma total dos proventos de inatividade, inclusive quando decorrentes da acumulação de cargos ou empregos públicos, bem como de outras atividades sujeitas a contribuição para o regime geral de previdência social, e ao montante resultante da adição de proventos de inatividade com remuneração de cargo acumulável na forma desta Constituição, cargo em comissão declarado em lei de livre nomeação e exoneração, e de cargo eletivo.
 
 <a id="cf-art-40-p-12"></a>
 
@@ -1130,7 +1130,7 @@ O regime próprio de previdência social dos servidores titulares de cargos efet
 
 <a id="cf-art-40-p-15"></a>
 
-§ 15. O regime de previdência complementar de que trata o § [14 ](#cf-art-40-p-14)oferecerá plano de benefícios **somente** na modalidade contribuição definida, observará o disposto no art. 202 e será efetivado por intermédio de entidade fechada de previdência complementar ou de entidade aberta de previdência complementar.
+§ 15. O regime de previdência complementar de que trata o § [14 ](#cf-art-40-p-14)oferecerá plano de benefícios **somente** na modalidade contribuição definida, observará o disposto no artigo 202 e será efetivado por intermédio de entidade fechada de previdência complementar ou de entidade aberta de previdência complementar.
 
 <a id="cf-art-40-p-16"></a>
 
@@ -1142,7 +1142,7 @@ O regime próprio de previdência social dos servidores titulares de cargos efet
 
 <a id="cf-art-40-p-18"></a>
 
-§ 18. Incidirá contribuição sobre os proventos de aposentadorias e pensões concedidas pelo regime de que trata este artigo que superem o limite máximo estabelecido para os benefícios do regime geral de previdência social de que trata o art. 201, com percentual igual ao estabelecido para os servidores titulares de cargos efetivos.
+§ 18. Incidirá contribuição sobre os proventos de aposentadorias e pensões concedidas pelo regime de que trata este artigo que superem o limite máximo estabelecido para os benefícios do regime geral de previdência social de que trata o artigo 201, com percentual igual ao estabelecido para os servidores titulares de cargos efetivos.
 
 <a id="cf-art-40-p-19"></a>
 
@@ -1174,7 +1174,7 @@ O regime próprio de previdência social dos servidores titulares de cargos efet
 
 <a id="cf-art-40-p-22-inc-5"></a>
 
-5 - condições para instituição do fundo com finalidade previdenciária de que trata o art. 249 e para vinculação a ele dos recursos provenientes de contribuições e dos bens, direitos e ativos de qualquer natureza;
+5 - condições para instituição do fundo com finalidade previdenciária de que trata o artigo 249 e para vinculação a ele dos recursos provenientes de contribuições e dos bens, direitos e ativos de qualquer natureza;
 
 <a id="cf-art-40-p-22-inc-6"></a>
 
@@ -1198,7 +1198,7 @@ O regime próprio de previdência social dos servidores titulares de cargos efet
 
 <a id="cf-art-41"></a>
 
-### Art. 41 ⟨⭐×2 80/20 🔥⟩
+### Artigo 41 ⟨⭐×2 80/20 🔥⟩
 
 > ⭐ Caiu: [2017 · Q49](?s=tjsp2017#q-Q49) · [2023 · Q48](?s=tjsp2023#q-Q48)
 
@@ -1236,7 +1236,7 @@ São estáveis após **três anos** de efetivo exercício os servidores nomeados
 
 <a id="cf-art-92"></a>
 
-### Art. 92 · Disposições Gerais ⟨⭐ 80/20 🔥⟩
+### Artigo 92 · Disposições Gerais ⟨⭐ 80/20 🔥⟩
 
 > ⭐ Caiu: [2023 · Q50](?s=tjsp2023#q-Q50)
 

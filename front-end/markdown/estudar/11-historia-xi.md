@@ -1,6 +1,6 @@
 # História XI — A planilha de Otávia
 
-> Aulas de 04 a 07/12: **Lei 8.429/1992** (arts. 9º e 10), **CPC** (arts. 189 a 192), **Excel** (fórmulas básicas, SOMA, MÉDIA, CONCAT, ARRED, HOJE e AGORA), **Língua Portuguesa** (transitividade e concordância) e **razão e proporção**.
+> Aulas de 04 a 07/12: **Lei 8.429/1992** (artigos 9º e 10), **CPC** (artigos 189 a 192), **Excel** (fórmulas básicas, SOMA, MÉDIA, CONCAT, ARRED, HOJE e AGORA), **Língua Portuguesa** (transitividade e concordância) e **razão e proporção**.
 > Leia, responda as 13 questões e confira. Personagens, empresas e lugares são fictícios (Fórum de Vila Esperança).
 > Para usar em uma prova, simulado ou aula, ponha numa linha do arquivo: `<!-- historia: XI -->`.
 
@@ -56,9 +56,9 @@
 
 **XI-4.** {Direito Administrativo} A conduta dolosa de Nivaldo, segundo a Lei 8.429/1992, caracteriza ato de improbidade que
 
-> 📚 Compare os lados: **usar** em proveito próprio é art. 9º; **permitir que terceiro** use é art. 10. A pergunta-chave é quem enriqueceu.
+> 📚 Compare os lados: **usar** em proveito próprio é artigo 9º; **permitir que terceiro** use é artigo 10. A pergunta-chave é quem enriqueceu.
 
-> 🔎 **Lei 8.429, art. 9º, IV, e art. 10, XIII:** leia os dois incisos lado a lado.
+> 🔎 **Lei 8.429, artigo 9º, IV, e artigo 10, XIII:** leia os dois incisos lado a lado.
 
 - [ ] A) atenta apenas contra os princípios da Administração.
 - [ ] B) causa lesão ao erário e só se pune se houver culpa grave.
@@ -68,9 +68,9 @@
 
 **XI-5.** {Direito Administrativo} A conduta dolosa de Vera, que não recebeu nada em troca, é ato de improbidade que
 
-> 📚 Se Vera tivesse recebido vantagem para aceitar o sobrepreço, o ato passaria ao art. 9º. O juiz indica **um só** tipo por ato (art. 17).
+> 📚 Se Vera tivesse recebido vantagem para aceitar o sobrepreço, o ato passaria ao artigo 9º. O juiz indica **um só** tipo por ato (artigo 17).
 
-> 🔎 **Lei 8.429, art. 10, caput e V:** leia a exigência de perda efetiva e a compra por preço superior ao de mercado.
+> 🔎 **Lei 8.429, artigo 10, caput e V:** leia a exigência de perda efetiva e a compra por preço superior ao de mercado.
 
 - [ ] A) causa prejuízo ao erário.
 - [ ] B) importa enriquecimento ilícito, porque o fornecedor enriqueceu.
@@ -82,19 +82,19 @@
 
 > 📚 Dolo não é mera voluntariedade: exige vontade livre e consciente de alcançar o resultado ilícito. O dano culposo ainda pode ser cobrado **fora** da improbidade.
 
-> 🔎 **Lei 8.429, art. 1º, §§1º a 3º:** leia o conceito de dolo.
+> 🔎 **Lei 8.429, artigo 1º, §§1º a 3º:** leia o conceito de dolo.
 
-- [ ] A) haveria improbidade do art. 10, na forma culposa.
-- [ ] B) haveria improbidade do art. 11.
+- [ ] A) haveria improbidade do artigo 10, na forma culposa.
+- [ ] B) haveria improbidade do artigo 11.
 - [ ] C) não haveria ato de improbidade, pois todos os tipos exigem dolo.
-- [ ] D) haveria improbidade do art. 9º.
+- [ ] D) haveria improbidade do artigo 9º.
 - [ ] E) a improbidade dependeria da rejeição das contas.
 
 **XI-7.** {Direito Administrativo} Assinale a alternativa que descreve ato que importa enriquecimento ilícito.
 
-> 📚 Art. 9º começa com o agente ganhando: **receber, perceber, utilizar, adquirir, incorporar, usar**. O art. 10 fala em **facilitar, permitir, conceder**.
+> 📚 Artigo 9º começa com o agente ganhando: **receber, perceber, utilizar, adquirir, incorporar, usar**. O artigo 10 fala em **facilitar, permitir, conceder**.
 
-> 🔎 **Lei 8.429, art. 9º, VII:** leia a evolução patrimonial desproporcional.
+> 🔎 **Lei 8.429, artigo 9º, VII:** leia a evolução patrimonial desproporcional.
 
 - [ ] A) Dispensar indevidamente licitação, com perda patrimonial efetiva.
 - [ ] B) Adquirir, no cargo, bens de valor desproporcional à renda, sem comprovar a origem lícita.
@@ -106,7 +106,7 @@
 
 > 📚 Terceiro com interesse jurídico não consulta os autos em segredo, mas pode pedir certidão do **dispositivo** da sentença e do inventário e partilha do divórcio.
 
-> 🔎 **CPC, arts. 189 e 192:** leia as hipóteses de segredo e a regra do idioma.
+> 🔎 **CPC, artigos 189 e 192:** leia as hipóteses de segredo e a regra do idioma.
 
 - [ ] A) o contrato em inglês é válido se o juiz souber o idioma.
 - [ ] B) o prejuízo às vendas basta para decretar o segredo de justiça.
@@ -177,11 +177,11 @@
 | XI-1 | **C** | "A maioria dos colegas" admite plural concordando com "colegas": verbo e predicativo no plural. |
 | XI-2 | **D** | Em "os números não fechavam", o verbo não pede complemento. |
 | XI-3 | **B** | Voz passiva sintética: "várias fraudes" é o sujeito, verbo no plural. |
-| XI-4 | **E** | Lei 8.429, art. 9º, IV: usar em obra particular o trabalho de servidores é enriquecimento ilícito. |
-| XI-5 | **A** | Lei 8.429, art. 10, V: permitir aquisição por preço superior ao de mercado, com perda efetiva, é lesão ao erário. |
-| XI-6 | **C** | Lei 8.429, art. 1º, §1º: só há improbidade em conduta dolosa. |
-| XI-7 | **B** | Lei 8.429, art. 9º, VII. A, C e E são do art. 10; D é do art. 11. |
-| XI-8 | **D** | CPC, art. 192, parágrafo único, e art. 189. |
+| XI-4 | **E** | Lei 8.429, artigo 9º, IV: usar em obra particular o trabalho de servidores é enriquecimento ilícito. |
+| XI-5 | **A** | Lei 8.429, artigo 10, V: permitir aquisição por preço superior ao de mercado, com perda efetiva, é lesão ao erário. |
+| XI-6 | **C** | Lei 8.429, artigo 1º, §1º: só há improbidade em conduta dolosa. |
+| XI-7 | **B** | Lei 8.429, artigo 9º, VII. A, C e E são do artigo 10; D é do artigo 11. |
+| XI-8 | **D** | CPC, artigo 192, parágrafo único, e artigo 189. |
 | XI-9 | **C** | Soma 2000; a média divide por 3 (o zero conta, a vazia não). |
 | XI-10 | **E** | CONCAT une o conteúdo de A2, o texto " - " e o conteúdo de B2. |
 | XI-11 | **A** | 1200 ÷ 7 = 171,428..., arredondado a 2 casas: 171,43. |

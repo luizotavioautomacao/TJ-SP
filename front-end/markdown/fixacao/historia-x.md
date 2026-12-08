@@ -10,5 +10,5 @@ Quadro para revisar a **[História X](?s=estudar/historia-x)** depois de respond
 > - **Estado (37, §6º):** objetiva; regresso por dolo ou culpa.
 > - **Estável (41, §2º):** demissão invalidada = **reintegração**.
 > - **Previdência (40):** efetivo no regime próprio; só comissionado no **RGPS**.
-> - **Art. 92:** o **CNJ** tem sede em Brasília, sem jurisdição.
+> - **Artigo 92:** o **CNJ** tem sede em Brasília, sem jurisdição.
 > - **Haver** (existir) e **fazer** (tempo): sempre no singular.

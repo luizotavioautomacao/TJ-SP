@@ -15,4 +15,4 @@ Quadro para revisar a **[História V — O plantão da Juíza Helena](?s=estudar
 > - **Prefeito:** afasta e **opta** × **vereador:** **acumula** se houver horário.
 > - **Reintegração** (o estável volta) × **recondução** (o ocupante volta ao de origem) × **disponibilidade** (proporcional).
 > - **Contribuição → aposentadoria** × **serviço → disponibilidade**. **Estável** (3 anos, PAD) × **vitalício** (só sentença).
-> - **Art. 92:** sede em Brasília **com** CNJ (§1º) × jurisdição nacional **sem** CNJ (§2º).
+> - **Artigo 92:** sede em Brasília **com** CNJ (§1º) × jurisdição nacional **sem** CNJ (§2º).

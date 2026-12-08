@@ -2,31 +2,31 @@
 
 Edital: **CPC, artigos 144 a 155; 188 a 275; 294 a 311; 318 a 538; 994 a 1.026**, **Lei 9.099/1995 (artigos 3º a 19)** e **Lei 12.153/2009** (inteira).
 
-> Peso estimado: **~5 questões**. No **núcleo 80/20**: **prazos**, **atos processuais**, **citação e intimação** e **JEC Cível** (Lei 9.099, arts. 3º a 19).
+> Peso estimado: **~5 questões**. No **núcleo 80/20**: **prazos**, **atos processuais**, **citação e intimação** e **JEC Cível** (Lei 9.099, artigos 3º a 19).
 > ⭐ = já caiu em prova do TJ-SP (marcação do material esquematizado).
 
 ## Legenda e regras gerais
 
-- **Prazos do CPC: só dias úteis** (art. 219), e só para prazos **processuais** fixados em dias.
-- **Recurso: 15 dias**, exceto **embargos de declaração (5 dias)** (art. 1.003, §5º).
-- **Recesso:** os prazos ficam **suspensos de 20/12 a 20/01**, inclusive (art. 220). Não há audiências nem sessões, mas juízes e servidores trabalham.
-- **Escrevente = escrivão no CPC:** os arts. 152, 153, 155, 206 a 211 e 228 descrevem o trabalho do cartório. Caem muito.
+- **Prazos do CPC: só dias úteis** (artigo 219), e só para prazos **processuais** fixados em dias.
+- **Recurso: 15 dias**, exceto **embargos de declaração (5 dias)** (artigo 1.003, §5º).
+- **Recesso:** os prazos ficam **suspensos de 20/12 a 20/01**, inclusive (artigo 220). Não há audiências nem sessões, mas juízes e servidores trabalham.
+- **Escrevente = escrivão no CPC:** os artigos 152, 153, 155, 206 a 211 e 228 descrevem o trabalho do cartório. Caem muito.
 
 ---
 
-## 1. Impedimento, suspeição e auxiliares da justiça (arts. 144 a 155)
+## 1. Impedimento, suspeição e auxiliares da justiça (artigos 144 a 155)
 
-### Impedimento (art. 144) x suspeição (art. 145) do juiz
+### Impedimento (artigo 144) x suspeição (artigo 145) do juiz
 
-| | **Impedimento (art. 144)** | **Suspeição (art. 145)** |
+| | **Impedimento (artigo 144)** | **Suspeição (artigo 145)** |
 |---|---|---|
 | Natureza | **Objetiva**, presunção absoluta. Gera até ação rescisória | **Subjetiva**. Se não alegada a tempo, preclui |
 | Hipóteses | I – atuou no processo como **mandatário, perito, MP ou testemunha**; II – decidiu o processo **em outro grau**; III – no processo postula seu **cônjuge, companheiro ou parente até 3º grau** como advogado, defensor ou MP; IV – é **parte** ele, cônjuge, companheiro ou parente até 3º grau; V – **sócio ou dirigente** de PJ parte; VI – **herdeiro presuntivo, donatário ou empregador** de parte; VII – parte é **instituição de ensino** com a qual tem vínculo; IX – **promove ação** contra a parte ou seu advogado | I – **amigo íntimo ou inimigo** de parte **ou de seu advogado**; II – **recebe presentes** de interessados, **aconselha** parte ou **custeia** o litígio; III – parte é **credora ou devedora** dele, do cônjuge ou de parentes (reta até 3º grau); IV – **interessado** no julgamento em favor de uma parte |
 | Foro íntimo | — | O juiz pode se declarar suspeito **por foro íntimo, sem dizer o motivo** (§1º) |
 
-> O inciso VIII do art. 144 (cliente do escritório de parente do juiz) foi declarado **inconstitucional** pelo STF (ADI 5.953, 2023).
+> O inciso VIII do artigo 144 (cliente do escritório de parente do juiz) foi declarado **inconstitucional** pelo STF (ADI 5.953, 2023).
 
-| Art. | Tema | Regra | Dicas Vunesp |
+| Artigo | Tema | Regra | Dicas Vunesp |
 |---|---|---|---|
 | 144, §1º | Advogado parente | O impedimento do inciso III só existe se o advogado **já estava no processo antes** do juiz | Advogado não pode entrar no processo para afastar o juiz |
 | 145, §2º | Suspeição ilegítima | Provocada por quem a alega, ou após ato de **aceitação** do juiz | — |
@@ -42,9 +42,9 @@ Edital: **CPC, artigos 144 a 155; 188 a 275; 294 a 311; 318 a 538; 994 a 1.026**
 
 ---
 
-## 2. 🔴 Atos processuais: forma, tempo e lugar (arts. 188 a 217)
+## 2. 🔴 Atos processuais: forma, tempo e lugar (artigos 188 a 217)
 
-| Art. | Tema | Regra | Dicas Vunesp |
+| Artigo | Tema | Regra | Dicas Vunesp |
 |---|---|---|---|
 | 188 | Forma | **Liberdade de forma**: válidos os atos que cumprem a finalidade, salvo forma exigida em lei | Instrumentalidade das formas |
 | 189 | **Segredo de justiça** | Interesse público ou social; **casamento, divórcio, união estável, filiação, alimentos e guarda**; dados protegidos pela intimidade; **arbitragem** com confidencialidade comprovada. Só **partes e procuradores** consultam os autos. Terceiro com interesse jurídico pode pedir certidão do **dispositivo** da sentença e do inventário e partilha do divórcio | — |
@@ -53,7 +53,7 @@ Edital: **CPC, artigos 144 a 155; 188 a 275; 294 a 311; 318 a 538; 994 a 1.026**
 | 192 | Idioma | **Português** obrigatório. Documento estrangeiro só com **tradução juramentada** (ou por via diplomática) | — |
 | 200 | Atos das partes | Produzem efeitos **imediatamente**. A **desistência da ação** só vale após **homologação** | — |
 | 202 | **Cotas marginais** | Vedado lançar **cotas marginais ou interlineares** nos autos. Multa de **metade do salário mínimo** | Mesma vedação das Normas da Corregedoria |
-| 203 | **Pronunciamentos do juiz** | **Sentença**: põe fim à fase de conhecimento ou extingue a execução (arts. 485 e 487). **Decisão interlocutória**: todo pronunciamento decisório que não é sentença. **Despacho**: todos os demais | — |
+| 203 | **Pronunciamentos do juiz** | **Sentença**: põe fim à fase de conhecimento ou extingue a execução (artigos 485 e 487). **Decisão interlocutória**: todo pronunciamento decisório que não é sentença. **Despacho**: todos os demais | — |
 | 203, §4º | **Atos ordinatórios** | **Juntada e vista obrigatória** independem de despacho: praticados **de ofício pelo servidor** e revistos pelo juiz se necessário | Típico do escrevente |
 | 204 | Acórdão | Julgamento **colegiado** dos tribunais | — |
 | 206 | Autuação | O escrivão autua a inicial com juízo, natureza, número, partes e data | — |
@@ -69,22 +69,22 @@ Edital: **CPC, artigos 144 a 155; 188 a 275; 294 a 311; 318 a 538; 994 a 1.026**
 
 ---
 
-## 3. 🔴 Prazos (arts. 218 a 235)
+## 3. 🔴 Prazos (artigos 218 a 235)
 
-| Art. | Tema | Regra | Dicas Vunesp |
+| Artigo | Tema | Regra | Dicas Vunesp |
 |---|---|---|---|
 | 218 ⭐ | **Prazo supletivo** | Lei omissa: o **juiz** fixa. Sem prazo na lei nem do juiz: comparecimento só obriga após **48 horas** da intimação; para ato da parte, **5 dias**. Ato praticado **antes** do termo inicial é **tempestivo** | 48 horas para comparecer · 5 dias para praticar ato |
 | 219 | **Dias úteis** | Só dias úteis, só prazos processuais | — |
 | 220 ⭐ | **Recesso** | Prazos suspensos de **20 de dezembro a 20 de janeiro, inclusive**. Sem audiências nem sessões | — |
-| 221 | Suspensão | Obstáculo criado contra a parte ou hipóteses do art. 313: o prazo é **restituído pelo tempo que faltava**. Suspende também durante programa de **autocomposição** do Judiciário | — |
+| 221 | Suspensão | Obstáculo criado contra a parte ou hipóteses do artigo 313: o prazo é **restituído pelo tempo que faltava**. Suspende também durante programa de **autocomposição** do Judiciário | — |
 | 222 ⭐ | Prorrogação | Comarca de **transporte difícil**: até **2 meses**. Calamidade: pode exceder. O juiz **não pode reduzir** prazo peremptório **sem anuência** das partes | — |
 | 223 | **Preclusão temporal** | Vencido o prazo, extingue-se o direito de praticar o ato, **independentemente de declaração judicial**, salvo **justa causa** (evento alheio à vontade da parte) | — |
 | 224 | **Contagem** | **Exclui o dia do começo e inclui o do vencimento**. Prorroga-se se o fórum abrir tarde, fechar cedo ou houver indisponibilidade. **Publicação no DJe** = primeiro dia útil após a disponibilização; o prazo começa no **dia útil seguinte à publicação** | Disponibilizou segunda → publicado terça → prazo começa quarta |
 | 225 | Renúncia | A parte pode **renunciar** ao prazo estabelecido **exclusivamente em seu favor**, de forma expressa | — |
 | 226 ⭐ | **Prazos do juiz** | **Despachos: 5 dias**; **decisões interlocutórias: 10 dias**; **sentenças: 30 dias** | Pode exceder por igual tempo com motivo justificado (227) |
-| 228 ⭐ | **Prazos do serventuário** | **Conclusão em 1 dia**; **execução dos atos em 5 dias**, contados de quando concluiu o ato anterior ou teve ciência da ordem. Nos autos eletrônicos, a juntada é **automática** | Igual às Normas da Corregedoria (art. 97) |
+| 228 ⭐ | **Prazos do serventuário** | **Conclusão em 1 dia**; **execução dos atos em 5 dias**, contados de quando concluiu o ato anterior ou teve ciência da ordem. Nos autos eletrônicos, a juntada é **automática** | Igual às Normas da Corregedoria (artigo 97) |
 | 229 ⭐ | **Prazo em dobro** | Litisconsortes com **procuradores diferentes, de escritórios distintos**: prazo em dobro para tudo, **sem requerimento** | **Não vale em autos eletrônicos**. Cessa se, com 2 réus, só um se defende |
-| 230 | Início | Conta da citação, intimação ou notificação | Fazenda, MP e Defensoria têm prazo em **dobro** (arts. 180, 183, 186) |
+| 230 | Início | Conta da citação, intimação ou notificação | Fazenda, MP e Defensoria têm prazo em **dobro** (artigos 180, 183, 186) |
 | 231 | **Dia do começo** | I – **correio**: juntada do **AR**; II – **oficial**: juntada do **mandado cumprido**; III – escrivão: data do ato; IV – **edital**: dia útil seguinte ao fim da **dilação**; V – **eletrônica (portal)**: dia útil seguinte à **consulta** ou ao fim do prazo para consultar; VI – carta: juntada do comunicado ou da carta cumprida; VII – **DJe**: data da publicação; VIII – **carga**: dia da carga; IX – citação **por meio eletrônico (e-mail)**: **5º dia útil** após a confirmação de recebimento | **Vários réus**: o prazo para contestar começa da **última** data. **Vários intimados**: prazo **individual** |
 | 233 | Controle | O juiz verifica se o serventuário excedeu o prazo; se sim, manda instaurar **processo administrativo** | — |
 | 234 | **Devolução dos autos** | Advogado, defensor e MP devolvem no prazo do ato. Intimado, se não devolver em **3 dias**: **perde a vista fora de cartório** e paga multa de **metade do salário mínimo** | — |
@@ -92,18 +92,18 @@ Edital: **CPC, artigos 144 a 155; 188 a 275; 294 a 311; 318 a 538; 994 a 1.026**
 
 ---
 
-## 4. 🔴 Comunicação dos atos: cartas, citação e intimação (arts. 236 a 275)
+## 4. 🔴 Comunicação dos atos: cartas, citação e intimação (artigos 236 a 275)
 
 ### Cartas
 
-| Art. | Carta | Para quê |
+| Artigo | Carta | Para quê |
 |---|---|---|
 | 237, I | **De ordem** | Do **tribunal** para juízo a ele vinculado |
 | 237, II | **Rogatória** | Cooperação jurídica **internacional** |
 | 237, III | **Precatória** | Para juízo brasileiro de **outra comarca** |
 | 237, IV | **Arbitral** | Do **juízo arbitral** para o Judiciário |
 
-| Art. | Regra |
+| Artigo | Regra |
 |---|---|
 | 236, §3º | Admite-se a prática de atos por **videoconferência** |
 | 262 | A carta tem caráter **itinerante** |
@@ -113,7 +113,7 @@ Edital: **CPC, artigos 144 a 155; 188 a 275; 294 a 311; 318 a 538; 994 a 1.026**
 
 ### Citação
 
-| Art. | Tema | Regra | Dicas Vunesp |
+| Artigo | Tema | Regra | Dicas Vunesp |
 |---|---|---|---|
 | 238 | **Conceito** | Ato que convoca **réu, executado ou interessado** para **integrar** a relação processual. Deve ocorrer em até **45 dias** da propositura | — |
 | 239 | Indispensável | Sem citação, não há processo válido (salvo indeferimento da inicial ou improcedência liminar). **Comparecimento espontâneo supre** a falta, e o prazo corre daí | — |
@@ -135,7 +135,7 @@ Edital: **CPC, artigos 144 a 155; 188 a 275; 294 a 311; 318 a 538; 994 a 1.026**
 
 ### Intimação
 
-| Art. | Tema | Regra | Dicas Vunesp |
+| Artigo | Tema | Regra | Dicas Vunesp |
 |---|---|---|---|
 | 269 | **Conceito** | Dá **ciência** a alguém dos atos e termos do processo. O advogado pode intimar o advogado da outra parte **pelo correio**, juntando cópia e AR | Citação **convoca**; intimação **dá ciência** |
 | 270 | Preferência | **Meio eletrônico**, sempre que possível | — |
@@ -146,9 +146,9 @@ Edital: **CPC, artigos 144 a 155; 188 a 275; 294 a 311; 318 a 538; 994 a 1.026**
 
 ---
 
-## 5. Tutela provisória (arts. 294 a 311)
+## 5. Tutela provisória (artigos 294 a 311)
 
-| | **Tutela de urgência** (art. 300) | **Tutela de evidência** (art. 311) |
+| | **Tutela de urgência** (artigo 300) | **Tutela de evidência** (artigo 311) |
 |---|---|---|
 | Requisitos | **Probabilidade do direito** + **perigo de dano** ou risco ao resultado útil | **Dispensa o perigo** |
 | Espécies | **Antecipada** (satisfativa) ou **cautelar** (conservativa) | — |
@@ -156,7 +156,7 @@ Edital: **CPC, artigos 144 a 155; 188 a 275; 294 a 311; 318 a 538; 994 a 1.026**
 | Liminar | Sim, ou após justificação prévia | Só nos incisos **II e III** |
 | Hipóteses | — | I – **abuso do direito de defesa** ou propósito protelatório; II – fatos provados **só por documentos** + tese de **repetitivos ou súmula vinculante**; III – pedido reipersecutório com **contrato de depósito**; IV – inicial com prova documental suficiente que o réu não consegue contestar com dúvida razoável |
 
-| Art. | Tema | Regra | Dicas Vunesp |
+| Artigo | Tema | Regra | Dicas Vunesp |
 |---|---|---|---|
 | 295 | Custas | Tutela **incidental independe de custas** | — |
 | 296 | Revogação | Conserva eficácia durante o processo (inclusive na suspensão), mas pode ser **revogada ou modificada a qualquer tempo** | — |
@@ -166,23 +166,23 @@ Edital: **CPC, artigos 144 a 155; 188 a 275; 294 a 311; 318 a 538; 994 a 1.026**
 | 302 | Responsabilidade | O requerente indeniza o réu se: a sentença for desfavorável; não promover a citação em **5 dias** (liminar antecedente); cessar a eficácia; o juiz reconhecer **decadência ou prescrição** | Responsabilidade **objetiva** |
 | 303 | **Antecipada antecedente** | Urgência contemporânea à ação: a inicial pode se limitar ao pedido de tutela. Concedida, o autor **adita a inicial em 15 dias** (ou prazo maior). Sem aditamento: extinção **sem mérito**. Indeferida: emenda em até **5 dias** | — |
 | 304 | **Estabilização** | A antecipada antecedente fica **estável** se o réu **não recorrer**. O processo é extinto. Qualquer parte pode pedir revisão em **2 anos**. **Não faz coisa julgada** | Só a **antecipada antecedente** estabiliza (a cautelar não) |
-| 305 a 307 | **Cautelar antecedente** | Réu citado para contestar em **5 dias**. Sem contestação, fatos presumidos verdadeiros e o juiz decide em **5 dias**. Fungibilidade: se for antecipada, segue o art. 303 | — |
+| 305 a 307 | **Cautelar antecedente** | Réu citado para contestar em **5 dias**. Sem contestação, fatos presumidos verdadeiros e o juiz decide em **5 dias**. Fungibilidade: se for antecipada, segue o artigo 303 | — |
 | 308 | Pedido principal | Efetivada a cautelar, o pedido principal vem em **30 dias**, **nos mesmos autos**, sem novas custas | — |
 | 309 | Cessação | Sem pedido principal em 30 dias; não efetivada em **30 dias**; pedido principal improcedente ou extinto. Cessada, **não se renova** salvo novo fundamento | — |
 | 310 | Indeferimento da cautelar | Não impede o pedido principal, **salvo** se o motivo for **decadência ou prescrição** | — |
 
 ---
 
-## 6. Procedimento comum (arts. 318 a 512)
+## 6. Procedimento comum (artigos 318 a 512)
 
-| Art. | Tema | Regra | Dicas Vunesp |
+| Artigo | Tema | Regra | Dicas Vunesp |
 |---|---|---|---|
 | 319 e 320 | Petição inicial | Juízo; qualificação das partes; fatos e fundamentos; pedido; **valor da causa**; provas; **opção pela audiência de conciliação**. Com os documentos indispensáveis | — |
 | 321 | **Emenda** | Juiz manda emendar em **15 dias**, indicando o defeito | — |
-| 330 | **Indeferimento** | Inépcia; parte **manifestamente ilegítima**; falta de **interesse**; emenda não feita. **Inepta**: sem pedido ou causa de pedir; pedido indeterminado (fora das exceções); conclusão ilógica; pedidos incompatíveis | Da sentença cabe apelação, com retratação em **5 dias** (art. 331) |
+| 330 | **Indeferimento** | Inépcia; parte **manifestamente ilegítima**; falta de **interesse**; emenda não feita. **Inepta**: sem pedido ou causa de pedir; pedido indeterminado (fora das exceções); conclusão ilógica; pedidos incompatíveis | Da sentença cabe apelação, com retratação em **5 dias** (artigo 331) |
 | 332 | **Improcedência liminar** | Sem citar o réu, quando o pedido contraria **súmula do STF ou STJ**, **repetitivo**, **IRDR ou IAC** ou **súmula de TJ sobre direito local**; também em **prescrição ou decadência** | Retratação em **5 dias** após a apelação |
 | 334 ⭐ | **Audiência de conciliação** | Designada com **30 dias** de antecedência; réu citado com **pelo menos 20 dias**. **Não ocorre** se **ambas** as partes recusarem expressamente ou se não couber autocomposição. O réu recusa por petição **10 dias antes**. Falta injustificada: **ato atentatório**, multa de até **2%** da vantagem pretendida ou do valor da causa (para a União ou o Estado). Pauta com intervalo mínimo de **20 minutos** | Mais de uma sessão: até **2 meses** da primeira |
-| 335 | **Contestação** | **15 dias**, contados da audiência (sem acordo ou com ausência), do pedido de cancelamento feito pelo réu, ou do art. 231 nos demais casos | — |
+| 335 | **Contestação** | **15 dias**, contados da audiência (sem acordo ou com ausência), do pedido de cancelamento feito pelo réu, ou do artigo 231 nos demais casos | — |
 | 336 | Eventualidade | O réu alega **toda** a matéria de defesa na contestação | — |
 | 337 | **Preliminares** | Citação nula; incompetência absoluta **e relativa**; valor da causa; inépcia; perempção; litispendência; coisa julgada; conexão; incapacidade ou defeito de representação; **convenção de arbitragem**; ilegitimidade ou falta de interesse; falta de caução; gratuidade indevida | O juiz conhece de ofício todas, **exceto** convenção de arbitragem e incompetência relativa |
 | 338 | Ilegitimidade | O autor pode **substituir o réu** em 15 dias | — |
@@ -212,17 +212,17 @@ Edital: **CPC, artigos 144 a 155; 188 a 275; 294 a 311; 318 a 538; 994 a 1.026**
 
 ---
 
-## 7. Cumprimento de sentença (arts. 513 a 538)
+## 7. Cumprimento de sentença (artigos 513 a 538)
 
-| Art. | Tema | Regra | Dicas Vunesp |
+| Artigo | Tema | Regra | Dicas Vunesp |
 |---|---|---|---|
 | 513 | Intimação do devedor | Pelo **DJ, na pessoa do advogado**; por carta com AR (Defensoria ou sem advogado); por meio eletrônico; por edital (revel citado por edital). Requerimento **mais de 1 ano** após o trânsito: intimação **pessoal** por carta | Cumprimento de quantia depende de **requerimento** do exequente |
 | 515 | **Títulos judiciais** | Decisões que reconhecem obrigação; homologação de **autocomposição judicial ou extrajudicial**; formal e certidão de partilha; crédito de auxiliar da justiça; **sentença penal condenatória** transitada; **sentença arbitral**; sentença e decisão estrangeiras homologadas pelo **STJ** | Penal, arbitral e estrangeira: o devedor é **citado** no cível (15 dias) |
 | 516 | Competência | Tribunal (competência originária); juízo que decidiu em 1º grau; juízo cível competente. O exequente pode optar pelo **domicílio atual do executado**, pelo **local dos bens** ou pelo local da obrigação de fazer | — |
 | 517 | Protesto | Decisão transitada pode ser **protestada** após o prazo de pagamento voluntário | — |
-| 520 e 521 | **Cumprimento provisório** | Por conta e risco do exequente. Levantar dinheiro ou alienar bens exige **caução**, dispensada em crédito **alimentar**, necessidade do credor, agravo do art. 1.042 pendente, ou sentença conforme súmula ou repetitivo | — |
+| 520 e 521 | **Cumprimento provisório** | Por conta e risco do exequente. Levantar dinheiro ou alienar bens exige **caução**, dispensada em crédito **alimentar**, necessidade do credor, agravo do artigo 1.042 pendente, ou sentença conforme súmula ou repetitivo | — |
 | 523 | **Pagamento voluntário** | **15 dias** para pagar. Sem pagamento: **multa de 10% + honorários de 10%**. Pagamento parcial: multa e honorários sobre o **restante**. Depois: penhora e avaliação | — |
-| 525 | **Impugnação** | **15 dias** após o prazo do art. 523, **sem penhora** e nos próprios autos. Matérias: citação nula na revelia; ilegitimidade; inexigibilidade; penhora ou avaliação errada; **excesso de execução**; incompetência; causa extintiva **superveniente** à sentença | **Não tem efeito suspensivo** automático (exige garantia do juízo e risco de dano grave) |
+| 525 | **Impugnação** | **15 dias** após o prazo do artigo 523, **sem penhora** e nos próprios autos. Matérias: citação nula na revelia; ilegitimidade; inexigibilidade; penhora ou avaliação errada; **excesso de execução**; incompetência; causa extintiva **superveniente** à sentença | **Não tem efeito suspensivo** automático (exige garantia do juízo e risco de dano grave) |
 | 526 | Execução invertida | O réu pode oferecer o pagamento **antes de ser intimado** | — |
 | 528 | **Alimentos** | Executado intimado **pessoalmente** para, em **3 dias**, pagar, provar que pagou ou justificar. Sem isso: **prisão de 1 a 3 meses**, em regime **fechado**, separado dos presos comuns. A prisão **não quita** a dívida. Autoriza prisão o débito das **3 prestações anteriores** ao ajuizamento e das que vencerem no processo | Súmula 309 STJ |
 | 535 | **Fazenda Pública** | Intimada pelo representante judicial para **impugnar em 30 dias**, nos próprios autos. Pagamento por **precatório ou RPV** | — |
@@ -231,11 +231,11 @@ Edital: **CPC, artigos 144 a 155; 188 a 275; 294 a 311; 318 a 538; 994 a 1.026**
 
 ---
 
-## 8. 🔴 Recursos (arts. 994 a 1.026)
+## 8. 🔴 Recursos (artigos 994 a 1.026)
 
 ### Regras gerais
 
-| Art. | Tema | Regra | Dicas Vunesp |
+| Artigo | Tema | Regra | Dicas Vunesp |
 |---|---|---|---|
 | 994 | **Recursos cabíveis** | Apelação; agravo de instrumento; agravo interno; embargos de declaração; recurso ordinário; recurso especial; recurso extraordinário; agravo em REsp/RE; embargos de divergência | Não existem mais embargos infringentes nem agravo retido no CPC |
 | 995 | Efeito | Recursos **não impedem a eficácia** da decisão, salvo lei ou decisão do relator (risco de dano grave + probabilidade de provimento) | Exceção principal: **apelação** tem efeito suspensivo |
@@ -262,11 +262,11 @@ Edital: **CPC, artigos 144 a 155; 188 a 275; 294 a 311; 318 a 538; 994 a 1.026**
 
 ---
 
-## 9. 🔴 Juizado Especial Cível — Lei 9.099/1995 (arts. 3º a 19)
+## 9. 🔴 Juizado Especial Cível — Lei 9.099/1995 (artigos 3º a 19)
 
-| Art. | Tema | Regra | Dicas Vunesp |
+| Artigo | Tema | Regra | Dicas Vunesp |
 |---|---|---|---|
-| 3º | **Competência** | Causas de **menor complexidade**: valor até **40 salários mínimos**; causas do antigo rito sumário (art. 275, II, CPC/73); **despejo para uso próprio**; **possessórias de imóveis** até 40 SM. Executa seus julgados e títulos extrajudiciais até 40 SM | — |
+| 3º | **Competência** | Causas de **menor complexidade**: valor até **40 salários mínimos**; causas do antigo rito sumário (artigo 275, II, CPC/73); **despejo para uso próprio**; **possessórias de imóveis** até 40 SM. Executa seus julgados e títulos extrajudiciais até 40 SM | — |
 | 3º, §2º | **Excluídas** | Causas de natureza **alimentar, falimentar, fiscal**, de interesse da **Fazenda Pública**, **acidentes de trabalho**, **resíduos** e **estado e capacidade** das pessoas | — |
 | 3º, §3º | Renúncia | Optar pelo Juizado = **renunciar ao que exceder** 40 SM, **salvo conciliação** | — |
 | 4º | **Foro** | Domicílio do réu (ou onde exerça atividade ou tenha estabelecimento); lugar do cumprimento da obrigação; **domicílio do autor ou local do fato** nas ações de reparação de dano. **Sempre** pode ser no domicílio do réu | — |
@@ -275,8 +275,8 @@ Edital: **CPC, artigos 144 a 155; 188 a 275; 294 a 311; 318 a 538; 994 a 1.026**
 | 8º ⭐ | **Partes: não podem** | **Incapaz, preso, PJ de direito público, empresa pública da União, massa falida e insolvente civil** | Mnemônico: "**IPPEMI**" (Incapaz, Preso, Pública, Empresa pública federal, Massa falida, Insolvente) |
 | 8º, §1º | **Podem ser autores** | **Pessoas físicas capazes** (não os cessionários de PJ); **MEI, ME e EPP**; **OSCIP**; sociedades de crédito ao microempreendedor | — |
 | 8º, §2º | Maior de 18 anos | Pode ser **autor sem assistência**, inclusive para conciliar | — |
-| 9º ⭐ | **Advogado** | Até **20 SM**: **facultativo**. Acima de **20 SM**: **obrigatório**. Se uma parte tiver advogado (ou o réu for PJ ou firma individual), a outra pode ter assistência judiciária. Mandato pode ser **verbal**, salvo poderes especiais. PJ pode mandar **preposto** com carta de preposição, **sem vínculo empregatício** | No **recurso** o advogado é sempre obrigatório (art. 41, §2º) |
-| 10 | **Intervenção de terceiros** | **Não se admite** intervenção de terceiros nem assistência. **Admite-se litisconsórcio** | Exceção: o **incidente de desconsideração** da personalidade jurídica cabe nos Juizados (art. 1.062 do CPC) |
+| 9º ⭐ | **Advogado** | Até **20 SM**: **facultativo**. Acima de **20 SM**: **obrigatório**. Se uma parte tiver advogado (ou o réu for PJ ou firma individual), a outra pode ter assistência judiciária. Mandato pode ser **verbal**, salvo poderes especiais. PJ pode mandar **preposto** com carta de preposição, **sem vínculo empregatício** | No **recurso** o advogado é sempre obrigatório (artigo 41, §2º) |
+| 10 | **Intervenção de terceiros** | **Não se admite** intervenção de terceiros nem assistência. **Admite-se litisconsórcio** | Exceção: o **incidente de desconsideração** da personalidade jurídica cabe nos Juizados (artigo 1.062 do CPC) |
 | 11 | MP | Intervém nos casos previstos em lei | — |
 | 12 e 12-A | Atos e prazos | Públicos; podem ser em **horário noturno**. Prazos em **dias úteis**, inclusive para recursos | — |
 | 13 | Validade | Atos válidos se cumprirem a finalidade; **sem prejuízo, sem nulidade**. Só os atos **essenciais** são registrados por escrito; o resto pode ser **gravado** e inutilizado após o trânsito | — |
@@ -291,7 +291,7 @@ Edital: **CPC, artigos 144 a 155; 188 a 275; 294 a 311; 318 a 538; 994 a 1.026**
 
 ## 10. Juizado Especial da Fazenda Pública — Lei 12.153/2009
 
-| Art. | Tema | Regra | Dicas Vunesp |
+| Artigo | Tema | Regra | Dicas Vunesp |
 |---|---|---|---|
 | 1º | Sistema | Juizados Especiais Cíveis, **Criminais** e da **Fazenda Pública** formam o Sistema dos Juizados dos Estados e do DF | — |
 | 2º | **Competência** | Causas cíveis de interesse de **Estados, DF, Territórios e Municípios** até **60 salários mínimos**. Prestações vincendas: **12 parcelas** + vencidas até 60 SM | — |
@@ -357,4 +357,4 @@ Edital: **CPC, artigos 144 a 155; 188 a 275; 294 a 311; 318 a 538; 994 a 1.026**
 | JEC (9.099) x JEFP (12.153) | 40 SM, competência relativa (opção), juiz leigo com 5 anos x 60 SM, competência **absoluta**, juiz leigo com 2 anos |
 | Partes no JEC x no JEFP | PJ de direito público **não pode** ser parte x entes públicos **só como réus** |
 | Indeferimento x improcedência liminar | Vício da inicial (sem mérito) x pedido contra súmula ou repetitivo (com mérito) |
-| Art. 485 x art. 487 | Sem mérito (pode repetir a ação) x com mérito (coisa julgada material) |
+| Artigo 485 x artigo 487 | Sem mérito (pode repetir a ação) x com mérito (coisa julgada material) |

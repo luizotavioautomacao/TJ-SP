@@ -17,7 +17,7 @@
 
 **I-1.** {Língua Portuguesa} De acordo com o texto, o esquema de Rui foi descoberto porque:
 
-> 📚 Os **eventos** do eproc equivalem à certidão: conclusão, publicação e trânsito em julgado **não são certificados à mão** (Res. 963/2025, art. 28). E a certidão narratória tem a mesma validade da certidão de objeto e pé (art. 31).
+> 📚 Os **eventos** do eproc equivalem à certidão: conclusão, publicação e trânsito em julgado **não são certificados à mão** (Res. 963/2025, artigo 28). E a certidão narratória tem a mesma validade da certidão de objeto e pé (artigo 31).
 
 - [ ] A) o primo de Rui confessou o pagamento à Corregedoria.
 - [ ] B) a produtividade de Rui caiu depois que a meta subiu.
@@ -27,7 +27,7 @@
 
 **I-2.** {Língua Portuguesa} A fala da juíza no período (10) sintetiza a ideia de que:
 
-> 📚 A independência tem exceção: a absolvição penal por **inexistência do fato** ou **negativa de autoria** repercute no administrativo (Lei 10.261, art. 250, § 2º) e na improbidade (Lei 8.429, art. 21, § 3º). Absolvição por **falta de provas** não repercute.
+> 📚 A independência tem exceção: a absolvição penal por **inexistência do fato** ou **negativa de autoria** repercute no administrativo (Lei 10.261, artigo 250, § 2º) e na improbidade (Lei 8.429, artigo 21, § 3º). Absolvição por **falta de provas** não repercute.
 
 - [ ] A) uma única conduta gerou responsabilização em esferas diferentes.
 - [ ] B) Rui foi condenado três vezes pelo mesmo crime.
@@ -77,9 +77,9 @@
 
 **I-7.** {Direito Penal} Ao receber os R$ 5.000,00 para antecipar as publicações, Rui e o advogado que lhe ofereceu o dinheiro cometeram, respectivamente, os crimes de:
 
-> 📚 Compare: corrupção passiva (**solicitar, receber, aceitar promessa**, art. 317) x concussão (**exigir**, art. 316) x excesso de exação (exigir **tributo** indevido ou cobrar por meio vexatório, art. 316, § 1º). Corrupção ativa (art. 333) é **oferecer ou prometer**; quem só **paga** o que o funcionário pediu não comete corrupção ativa.
+> 📚 Compare: corrupção passiva (**solicitar, receber, aceitar promessa**, artigo 317) x concussão (**exigir**, artigo 316) x excesso de exação (exigir **tributo** indevido ou cobrar por meio vexatório, artigo 316, § 1º). Corrupção ativa (artigo 333) é **oferecer ou prometer**; quem só **paga** o que o funcionário pediu não comete corrupção ativa.
 
-> 🔎 **CP, art. 317, §§ 1º e 2º, e art. 333, parágrafo único.** A pena aumenta de **1/3** se, por causa da vantagem, o funcionário **retarda ou deixa de praticar** ato de ofício, ou o pratica infringindo dever. O § 2º do art. 317 traz a corrupção **privilegiada**: ceder a **pedido ou influência** de outrem, sem vantagem (detenção de 3 meses a 1 ano).
+> 🔎 **CP, artigo 317, §§ 1º e 2º, e artigo 333, parágrafo único.** A pena aumenta de **1/3** se, por causa da vantagem, o funcionário **retarda ou deixa de praticar** ato de ofício, ou o pratica infringindo dever. O § 2º do artigo 317 traz a corrupção **privilegiada**: ceder a **pedido ou influência** de outrem, sem vantagem (detenção de 3 meses a 1 ano).
 
 - [ ] A) concussão e corrupção ativa.
 - [ ] B) corrupção passiva e corrupção ativa.
@@ -89,21 +89,21 @@
 
 **I-8.** {Direito Penal} Rui era usuário autorizado do eproc. Ao inserir no sistema a informação falsa de urgência, para manter a vantagem recebida, praticou especificamente o crime de:
 
-> 📚 Art. 313-A: funcionário **autorizado** insere ou facilita dado falso, ou altera ou exclui dado correto, com fim de vantagem ou dano (reclusão de 2 a 12 anos). Art. 313-B: **modificar ou alterar o sistema ou programa** sem autorização (detenção de 3 meses a 2 anos, aumentada se houver dano).
+> 📚 Artigo 313-A: funcionário **autorizado** insere ou facilita dado falso, ou altera ou exclui dado correto, com fim de vantagem ou dano (reclusão de 2 a 12 anos). Artigo 313-B: **modificar ou alterar o sistema ou programa** sem autorização (detenção de 3 meses a 2 anos, aumentada se houver dano).
 
-> 🔎 **CP, art. 327 (caput e § 2º) e art. 299.** Veja o conceito penal de funcionário público e o aumento de 1/3 para cargo em comissão ou função de direção. Compare com a **falsidade ideológica** (art. 299): o art. 313-A é a regra **especial** quando o dado falso entra em sistema da Administração por funcionário **autorizado**.
+> 🔎 **CP, artigo 327 (caput e § 2º) e artigo 299.** Veja o conceito penal de funcionário público e o aumento de 1/3 para cargo em comissão ou função de direção. Compare com a **falsidade ideológica** (artigo 299): o artigo 313-A é a regra **especial** quando o dado falso entra em sistema da Administração por funcionário **autorizado**.
 
-- [ ] A) falsificação de documento público (art. 297 do CP).
-- [ ] B) modificação ou alteração não autorizada de sistema de informações (art. 313-B do CP).
-- [ ] C) prevaricação (art. 319 do CP).
-- [ ] D) inserção de dados falsos em sistema de informações (art. 313-A do CP).
-- [ ] E) supressão de documento (art. 305 do CP).
+- [ ] A) falsificação de documento público (artigo 297 do CP).
+- [ ] B) modificação ou alteração não autorizada de sistema de informações (artigo 313-B do CP).
+- [ ] C) prevaricação (artigo 319 do CP).
+- [ ] D) inserção de dados falsos em sistema de informações (artigo 313-A do CP).
+- [ ] E) supressão de documento (artigo 305 do CP).
 
 **I-9.** {Legislação Interna} Sobre a conduta descrita no período (3), à luz da Resolução TJSP 850/2021 (teletrabalho), é correto afirmar que ela:
 
-> 📚 Outras **vedações** ao teletrabalho (Res. 850, art. 11): penalidade disciplinar nos **últimos 2 anos**; desligamento por descumprimento ou **remoção** nos **últimos 6 meses**; o **1º ano** do estágio probatório; contraindicação médica.
+> 📚 Outras **vedações** ao teletrabalho (Res. 850, artigo 11): penalidade disciplinar nos **últimos 2 anos**; desligamento por descumprimento ou **remoção** nos **últimos 6 meses**; o **1º ano** do estágio probatório; contraindicação médica.
 
-> 🔎 **Res. TJSP 850/2021, arts. 12, 13 e 19.** Deveres de quem está em teletrabalho (entre eles, é **vedado usar terceiros** para cumprir metas e falar com partes ou advogados sem ciência do gestor); esclarecimentos em **2 dias úteis** quando houver descumprimento; hipóteses de **desligamento**, com retorno ao presencial em até **5 dias**.
+> 🔎 **Res. TJSP 850/2021, artigos 12, 13 e 19.** Deveres de quem está em teletrabalho (entre eles, é **vedado usar terceiros** para cumprir metas e falar com partes ou advogados sem ciência do gestor); esclarecimentos em **2 dias úteis** quando houver descumprimento; hipóteses de **desligamento**, com retorno ao presencial em até **5 dias**.
 
 - [ ] A) é vedada, porque o servidor não pode utilizar terceiros para cumprir as metas; descumprido o dever, ele presta esclarecimentos ao gestor em 2 dias úteis e pode ter o teletrabalho suspenso.
 - [ ] B) é permitida, desde que o terceiro seja estudante de Direito supervisionado pelo servidor.
@@ -113,9 +113,9 @@
 
 **I-10.** {Direito Administrativo} No processo administrativo disciplinar, a penalidade prevista na Lei estadual 10.261/1968 para a conduta de Rui de receber vantagem indevida em razão do cargo é a:
 
-> 📚 Prescrição da pena disciplinar: **5 anos** para demissão. Se a falta também é crime, vale o prazo da prescrição penal **em abstrato**, quando superior a 5 anos (Lei 10.261, art. 261, III). A pena máxima da corrupção passiva é de 12 anos.
+> 📚 Prescrição da pena disciplinar: **5 anos** para demissão. Se a falta também é crime, vale o prazo da prescrição penal **em abstrato**, quando superior a 5 anos (Lei 10.261, artigo 261, III). A pena máxima da corrupção passiva é de 12 anos.
 
-> 🔎 **Lei 10.261/1968, arts. 257 e 307, parágrafo único.** Leia o rol da **demissão a bem do serviço público**: receber ou solicitar propina e crime contra a Administração estão nele. A demissão simples impede nova investidura por **5 anos**; a demissão a bem do serviço público, por **10 anos**.
+> 🔎 **Lei 10.261/1968, artigos 257 e 307, parágrafo único.** Leia o rol da **demissão a bem do serviço público**: receber ou solicitar propina e crime contra a Administração estão nele. A demissão simples impede nova investidura por **5 anos**; a demissão a bem do serviço público, por **10 anos**.
 
 - [ ] A) repreensão, por descumprimento do dever de zelo.
 - [ ] B) suspensão de até 90 dias, por se tratar da primeira falta.
@@ -125,21 +125,21 @@
 
 **I-11.** {Direito Administrativo} Na ação de improbidade (Lei 8.429/1992), o recebimento dos R$ 5.000,00 enquadra-se como ato que:
 
-> 📚 O **ressarcimento** do dano não é pena. A indisponibilidade de bens garante só o ressarcimento, **não a multa** (Lei 8.429, art. 16, § 10). A ação prescreve em **8 anos** do fato (art. 23).
+> 📚 O **ressarcimento** do dano não é pena. A indisponibilidade de bens garante só o ressarcimento, **não a multa** (Lei 8.429, artigo 16, § 10). A ação prescreve em **8 anos** do fato (artigo 23).
 
-> 🔎 **Lei 8.429/1992, art. 1º, §§ 1º a 3º, e arts. 9º, 10 e 11.** Desde a Lei 14.230/2021, **todo** ato de improbidade exige **dolo** (vontade livre e consciente de alcançar o resultado ilícito). Não basta a voluntariedade, e o mero exercício da função não configura improbidade. O rol do art. 11 passou a ser **taxativo**.
+> 🔎 **Lei 8.429/1992, artigo 1º, §§ 1º a 3º, e artigos 9º, 10 e 11.** Desde a Lei 14.230/2021, **todo** ato de improbidade exige **dolo** (vontade livre e consciente de alcançar o resultado ilícito). Não basta a voluntariedade, e o mero exercício da função não configura improbidade. O rol do artigo 11 passou a ser **taxativo**.
 
-- [ ] A) causa lesão ao erário (art. 10), com suspensão dos direitos políticos de até 12 anos.
-- [ ] B) atenta contra os princípios (art. 11), com multa de até 24 vezes a remuneração e sem perda da função.
-- [ ] C) importa enriquecimento ilícito (art. 9º), com perda da função, suspensão dos direitos políticos de até 14 anos e multa equivalente ao valor do acréscimo patrimonial.
-- [ ] D) importa enriquecimento ilícito (art. 9º), punível também na modalidade culposa.
+- [ ] A) causa lesão ao erário (artigo 10), com suspensão dos direitos políticos de até 12 anos.
+- [ ] B) atenta contra os princípios (artigo 11), com multa de até 24 vezes a remuneração e sem perda da função.
+- [ ] C) importa enriquecimento ilícito (artigo 9º), com perda da função, suspensão dos direitos políticos de até 14 anos e multa equivalente ao valor do acréscimo patrimonial.
+- [ ] D) importa enriquecimento ilícito (artigo 9º), punível também na modalidade culposa.
 - [ ] E) não configura improbidade, porque o mesmo fato já é objeto de ação penal.
 
-**I-12.** {Direito Constitucional} Supondo que Rui fosse servidor estável, a Constituição Federal (art. 41, § 1º) prevê que ele só perderia o cargo:
+**I-12.** {Direito Constitucional} Supondo que Rui fosse servidor estável, a Constituição Federal (artigo 41, § 1º) prevê que ele só perderia o cargo:
 
-> 📚 Além do art. 41, § 1º, o estável pode perder o cargo por **excesso de despesa com pessoal** (CF, art. 169, § 4º), depois de cortados os cargos em comissão e os não estáveis. Para adquirir a estabilidade, a avaliação especial de desempenho é **obrigatória** (art. 41, § 4º).
+> 📚 Além do artigo 41, § 1º, o estável pode perder o cargo por **excesso de despesa com pessoal** (CF, artigo 169, § 4º), depois de cortados os cargos em comissão e os não estáveis. Para adquirir a estabilidade, a avaliação especial de desempenho é **obrigatória** (artigo 41, § 4º).
 
-> 🔎 **CF, art. 41, §§ 2º e 3º.** Invalidada a demissão do estável, ele é **reintegrado**. Quem ocupava a vaga volta ao cargo de origem **sem indenização**, é aproveitado em outro cargo ou fica em disponibilidade. Extinto o cargo, o estável fica em **disponibilidade** com remuneração **proporcional** ao tempo de serviço.
+> 🔎 **CF, artigo 41, §§ 2º e 3º.** Invalidada a demissão do estável, ele é **reintegrado**. Quem ocupava a vaga volta ao cargo de origem **sem indenização**, é aproveitado em outro cargo ou fica em disponibilidade. Extinto o cargo, o estável fica em **disponibilidade** com remuneração **proporcional** ao tempo de serviço.
 
 - [ ] A) em virtude de sentença judicial transitada em julgado, e em nenhum outro caso.
 - [ ] B) em virtude de sentença judicial transitada em julgado, mediante processo administrativo com ampla defesa ou mediante avaliação periódica de desempenho, na forma de lei complementar, assegurada ampla defesa.
@@ -147,11 +147,11 @@
 - [ ] D) por decisão do juiz corregedor da vara, independentemente de processo.
 - [ ] E) se condenado por improbidade, porque a estabilidade impede a demissão administrativa.
 
-**I-13.** {Direito Processual Penal} Conforme o período (8), Rui foi citado por edital e não compareceu nem constituiu advogado. Segundo o Código de Processo Penal (art. 366):
+**I-13.** {Direito Processual Penal} Conforme o período (8), Rui foi citado por edital e não compareceu nem constituiu advogado. Segundo o Código de Processo Penal (artigo 366):
 
-> 📚 Compare: a citação por **hora certa** no CPP **não** suspende o processo; nomeia-se defensor dativo (art. 362). Súmula 415 do STJ: a suspensão da prescrição do art. 366 dura, no máximo, o prazo prescricional da pena máxima cominada.
+> 📚 Compare: a citação por **hora certa** no CPP **não** suspende o processo; nomeia-se defensor dativo (artigo 362). Súmula 415 do STJ: a suspensão da prescrição do artigo 366 dura, no máximo, o prazo prescricional da pena máxima cominada.
 
-> 🔎 **CPP, arts. 361 a 368.** Edital com prazo de **15 dias** (361); acusado no **estrangeiro** em lugar sabido: carta rogatória, com suspensão da prescrição até o cumprimento (368); o processo segue **sem o acusado** que, citado ou intimado pessoalmente, deixa de comparecer sem motivo (367).
+> 🔎 **CPP, artigos 361 a 368.** Edital com prazo de **15 dias** (361); acusado no **estrangeiro** em lugar sabido: carta rogatória, com suspensão da prescrição até o cumprimento (368); o processo segue **sem o acusado** que, citado ou intimado pessoalmente, deixa de comparecer sem motivo (367).
 
 - [ ] A) o processo prosseguirá à revelia, com a nomeação de defensor dativo.
 - [ ] B) o processo ficará suspenso, mas o prazo prescricional continuará correndo.
@@ -159,7 +159,7 @@
 - [ ] D) ficarão suspensos o processo e o curso do prazo prescricional, podendo o juiz determinar a produção antecipada das provas urgentes e, se for o caso, decretar a prisão preventiva.
 - [ ] E) Rui deverá ser citado por hora certa, pois se ocultou.
 
-**I-14.** {Raciocínio Lógico} Segundo o art. 250, § 2º, da Lei 10.261/1968, é verdadeira a afirmação: "Se o servidor for absolvido criminalmente por negativa do fato ou da autoria, então será reintegrado". Uma afirmação **logicamente equivalente** a essa é:
+**I-14.** {Raciocínio Lógico} Segundo o artigo 250, § 2º, da Lei 10.261/1968, é verdadeira a afirmação: "Se o servidor for absolvido criminalmente por negativa do fato ou da autoria, então será reintegrado". Uma afirmação **logicamente equivalente** a essa é:
 
 > 📚 Equivalências da condicional: **P → Q ≡ ¬Q → ¬P ≡ ¬P ∨ Q**. A recíproca (Q → P) e a inversa (¬P → ¬Q) são equivalentes **entre si**, mas não à original.
 
@@ -191,11 +191,11 @@
 
 **I-17.** {Matemática} A unidade de Rui, de primeiro grau, tem 13 escreventes. Aplicando os limites de teletrabalho da Resolução TJSP 850/2021, quantos escreventes **a mais** poderiam estar em teletrabalho se a mesma equipe estivesse numa unidade vinculada à Presidência do Tribunal?
 
-> 💡 **Res. TJSP 850/2021, art. 9º, II e III:** podem ficar em teletrabalho até **50%** do quadro nas unidades de **1º grau** e até **70%** nas unidades ligadas à **Presidência, Vice-Presidência, Corregedoria e Presidências de Seção**. Nos dois casos, a fração é arredondada **para cima**.
+> 💡 **Res. TJSP 850/2021, artigo 9º, II e III:** podem ficar em teletrabalho até **50%** do quadro nas unidades de **1º grau** e até **70%** nas unidades ligadas à **Presidência, Vice-Presidência, Corregedoria e Presidências de Seção**. Nos dois casos, a fração é arredondada **para cima**.
 
-> 📚 Os servidores em teletrabalho pelo **Capítulo IV** (PcD, doença grave ou filhos e dependentes nessa condição) **entram** no cálculo dos limites de 70% e 50% (Res. 850, art. 28).
+> 📚 Os servidores em teletrabalho pelo **Capítulo IV** (PcD, doença grave ou filhos e dependentes nessa condição) **entram** no cálculo dos limites de 70% e 50% (Res. 850, artigo 28).
 
-> 🔎 **Res. TJSP 850/2021, arts. 9º e 10.** O teletrabalho é **facultativo**, no interesse e a critério da Administração; deve ser comunicado à SGP em **10 dias úteis** e publicado no DJE. Cumprir a meta equivale a cumprir a jornada, e superá-la **não gera** hora extra nem banco de horas (art. 9º, X).
+> 🔎 **Res. TJSP 850/2021, artigos 9º e 10.** O teletrabalho é **facultativo**, no interesse e a critério da Administração; deve ser comunicado à SGP em **10 dias úteis** e publicado no DJE. Cumprir a meta equivale a cumprir a jornada, e superá-la **não gera** hora extra nem banco de horas (artigo 9º, X).
 
 - [ ] A) 1
 - [ ] B) 2
@@ -213,13 +213,13 @@
 - [ ] D) 10
 - [ ] E) 15
 
-**I-19.** {Matemática} Na ação de improbidade, o acréscimo patrimonial de Rui foi de R$ 5.000,00. O juiz aplicou a multa civil máxima prevista para o art. 9º, já com o aumento máximo permitido quando a multa seria ineficaz diante da situação econômica do réu. Essa multa corresponde a que porcentagem do salário mensal de Rui, de R$ 8.000,00?
+**I-19.** {Matemática} Na ação de improbidade, o acréscimo patrimonial de Rui foi de R$ 5.000,00. O juiz aplicou a multa civil máxima prevista para o artigo 9º, já com o aumento máximo permitido quando a multa seria ineficaz diante da situação econômica do réu. Essa multa corresponde a que porcentagem do salário mensal de Rui, de R$ 8.000,00?
 
-> 💡 **Lei 8.429/1992, art. 12, I, e § 2º:** no art. 9º (enriquecimento ilícito), a multa civil é **equivalente ao valor do acréscimo patrimonial** e pode ser **aumentada até o dobro** se for ineficaz pela situação econômica do réu.
+> 💡 **Lei 8.429/1992, artigo 12, I, e § 2º:** no artigo 9º (enriquecimento ilícito), a multa civil é **equivalente ao valor do acréscimo patrimonial** e pode ser **aumentada até o dobro** se for ineficaz pela situação econômica do réu.
 
-> 📚 Sanções do art. 12 da Lei 8.429 (macete **14–12–4**): proibição de contratar por 14, 12 ou 4 anos; suspensão dos direitos políticos de até 14 e até 12 anos (o art. 11 não tem). Multa: equivalente ao acréscimo, equivalente ao dano, ou até 24 vezes a remuneração.
+> 📚 Sanções do artigo 12 da Lei 8.429 (macete **14–12–4**): proibição de contratar por 14, 12 ou 4 anos; suspensão dos direitos políticos de até 14 e até 12 anos (o artigo 11 não tem). Multa: equivalente ao acréscimo, equivalente ao dano, ou até 24 vezes a remuneração.
 
-> 🔎 **Lei 8.429/1992, art. 12, caput e § 2º.** As sanções podem ser aplicadas **isolada ou cumulativamente**, conforme a gravidade. A multa pode ser **aumentada até o dobro** se o juiz a considerar ineficaz diante da situação econômica do réu.
+> 🔎 **Lei 8.429/1992, artigo 12, caput e § 2º.** As sanções podem ser aplicadas **isolada ou cumulativamente**, conforme a gravidade. A multa pode ser **aumentada até o dobro** se o juiz a considerar ineficaz diante da situação econômica do réu.
 
 - [ ] A) 125%
 - [ ] B) 62,5%
@@ -240,25 +240,25 @@
 
 | Q | Resposta | Por quê |
 |---|---|---|
-| I-1 | **C** | Período (7): "cada movimentação trazia data, hora e o usuário responsável". É a **rastreabilidade** do eproc (Res. 963/2025, art. 27): a responsabilidade é **exclusiva** do usuário identificado, e por isso usar o próprio login com o primo também o compromete. |
-| I-2 | **A** | O mesmo fato gerou ação penal, PAD e ação de improbidade. As esferas são **independentes** (Lei 10.261, art. 250, § 1º; CF, art. 37, § 4º: "sem prejuízo da ação penal cabível"). Ninguém foi condenado três vezes pelo mesmo crime. |
+| I-1 | **C** | Período (7): "cada movimentação trazia data, hora e o usuário responsável". É a **rastreabilidade** do eproc (Res. 963/2025, artigo 27): a responsabilidade é **exclusiva** do usuário identificado, e por isso usar o próprio login com o primo também o compromete. |
+| I-2 | **A** | O mesmo fato gerou ação penal, PAD e ação de improbidade. As esferas são **independentes** (Lei 10.261, artigo 250, § 1º; CF, artigo 37, § 4º: "sem prejuízo da ação penal cabível"). Ninguém foi condenado três vezes pelo mesmo crime. |
 | I-3 | **D** | "Para + infinitivo" introduz oração **final**: o pagamento tinha o objetivo de que o primo minutasse as certidões. |
 | I-4 | **B** | "Aceitou" está no pretérito perfeito, então a passiva usa **foi** + particípio. A muda o tempo (imperfeito), C é passiva sintética com agente (inadequada), D usa o mais-que-perfeito e E inverte o sentido. |
 | I-5 | **E** | "Enviar algo **a** alguém" + "a juíza" = **à**. "Referir-se **a**" + "a meta" = **à**. Antes de verbo (**trabalhar**) não há crase. |
 | I-6 | **C** | "Fazer" indicando tempo decorrido é **impessoal** e fica no singular. Também é impessoal o "haver" de existência (B errada), inclusive como auxiliar (D: "**Deve** haver"). "Existir" concorda com o sujeito: "**Existem** treze escreventes" (E errada). |
-| I-7 | **B** | Rui **recebeu** vantagem indevida em razão da função: **corrupção passiva** (art. 317), com a pena aumentada de 1/3 porque praticou o ato infringindo dever funcional (§ 1º). O advogado **ofereceu** a vantagem para que o funcionário praticasse o ato: **corrupção ativa** (art. 333), crime do particular. Concussão exigiria que Rui **exigisse** o dinheiro. |
-| I-8 | **D** | Art. 313-A (peculato eletrônico): funcionário **autorizado** que insere dados falsos em sistema da Administração para obter vantagem. Reclusão de 2 a 12 anos e multa. Prevalece sobre a falsidade ideológica genérica pela **especialidade**. O 313-B é **modificar o sistema ou programa** sem autorização, e não inserir dado falso. |
-| I-9 | **A** | Res. 850/2021, art. 12: é **vedado utilizar terceiros** para cumprir metas. Art. 13: descumprido dever, o servidor tem **2 dias úteis** para esclarecer ao gestor, que pode suspender o teletrabalho. Não há demissão automática: pena disciplinar exige processo. |
-| I-10 | **E** | Lei 10.261, art. 257: cabe **demissão a bem do serviço público** por crime contra a Administração, a fé pública ou a Fazenda. Corrupção passiva é crime contra a Administração. A demissão simples (art. 256) cobre outras hipóteses, como inassiduidade. |
-| I-11 | **C** | Art. 9º: auferir vantagem patrimonial indevida em razão do cargo. Sanções (art. 12, I): perda dos bens acrescidos, **perda da função**, suspensão dos direitos políticos **até 14 anos**, multa **equivalente ao acréscimo** e proibição de contratar até 14 anos. Improbidade **só existe com dolo** (D errada), e a ação penal não impede a de improbidade (E errada). |
-| I-12 | **B** | CF, art. 41, § 1º: o estável perde o cargo por **sentença transitada em julgado**, **processo administrativo** com ampla defesa ou **avaliação periódica de desempenho** (lei complementar). O PAD **não depende** da ação penal. |
-| I-13 | **D** | CPP, art. 366: citado por edital (prazo de 15 dias), sem comparecimento nem advogado constituído, **suspendem-se o processo e a prescrição**. O juiz pode antecipar provas urgentes e decretar a preventiva. Hora certa (E) é para quem **se oculta** no endereço conhecido, e Rui sumiu sem deixar endereço. |
+| I-7 | **B** | Rui **recebeu** vantagem indevida em razão da função: **corrupção passiva** (artigo 317), com a pena aumentada de 1/3 porque praticou o ato infringindo dever funcional (§ 1º). O advogado **ofereceu** a vantagem para que o funcionário praticasse o ato: **corrupção ativa** (artigo 333), crime do particular. Concussão exigiria que Rui **exigisse** o dinheiro. |
+| I-8 | **D** | Artigo 313-A (peculato eletrônico): funcionário **autorizado** que insere dados falsos em sistema da Administração para obter vantagem. Reclusão de 2 a 12 anos e multa. Prevalece sobre a falsidade ideológica genérica pela **especialidade**. O 313-B é **modificar o sistema ou programa** sem autorização, e não inserir dado falso. |
+| I-9 | **A** | Res. 850/2021, artigo 12: é **vedado utilizar terceiros** para cumprir metas. Artigo 13: descumprido dever, o servidor tem **2 dias úteis** para esclarecer ao gestor, que pode suspender o teletrabalho. Não há demissão automática: pena disciplinar exige processo. |
+| I-10 | **E** | Lei 10.261, artigo 257: cabe **demissão a bem do serviço público** por crime contra a Administração, a fé pública ou a Fazenda. Corrupção passiva é crime contra a Administração. A demissão simples (artigo 256) cobre outras hipóteses, como inassiduidade. |
+| I-11 | **C** | Artigo 9º: auferir vantagem patrimonial indevida em razão do cargo. Sanções (artigo 12, I): perda dos bens acrescidos, **perda da função**, suspensão dos direitos políticos **até 14 anos**, multa **equivalente ao acréscimo** e proibição de contratar até 14 anos. Improbidade **só existe com dolo** (D errada), e a ação penal não impede a de improbidade (E errada). |
+| I-12 | **B** | CF, artigo 41, § 1º: o estável perde o cargo por **sentença transitada em julgado**, **processo administrativo** com ampla defesa ou **avaliação periódica de desempenho** (lei complementar). O PAD **não depende** da ação penal. |
+| I-13 | **D** | CPP, artigo 366: citado por edital (prazo de 15 dias), sem comparecimento nem advogado constituído, **suspendem-se o processo e a prescrição**. O juiz pode antecipar provas urgentes e decretar a preventiva. Hora certa (E) é para quem **se oculta** no endereço conhecido, e Rui sumiu sem deixar endereço. |
 | I-14 | **A** | **Contrapositiva**: "Se P, então Q" equivale a "Se não Q, então não P". B é a recíproca, C é a inversa (nenhuma das duas é equivalente), D é a **negação** e E transforma a condicional em bicondicional. |
 | I-15 | **E** | Lei de De Morgan: a negação de "P **e** Q" é "não P **ou** não Q". A nega as duas partes e mantém o "e", que é o erro mais comum. |
-| I-16 | **B** | A negação de "**Todo** A é B" é "**Algum** A não é B". "Nenhum" (A) é o **contrário**, e não a negação. A afirmação original é verdadeira: Lei 8.429, art. 1º, §§ 1º a 3º. |
-| I-17 | **C** | Res. 850, art. 9º: 1º grau, até **50%**: 13 × 0,5 = 6,5 → **7**. Unidades da Presidência, Vice, Corregedoria e Presidências de Seção, até **70%**: 13 × 0,7 = 9,1 → **10**. Diferença: 10 − 7 = **3**. |
+| I-16 | **B** | A negação de "**Todo** A é B" é "**Algum** A não é B". "Nenhum" (A) é o **contrário**, e não a negação. A afirmação original é verdadeira: Lei 8.429, artigo 1º, §§ 1º a 3º. |
+| I-17 | **C** | Res. 850, artigo 9º: 1º grau, até **50%**: 13 × 0,5 = 6,5 → **7**. Unidades da Presidência, Vice, Corregedoria e Presidências de Seção, até **70%**: 13 × 0,7 = 9,1 → **10**. Diferença: 10 − 7 = **3**. |
 | I-18 | **D** | Regra de três composta: 180 certidões ÷ (6 dias × 5 h) = **6 certidões por hora**. 240 ÷ (6 × 4 h por dia) = **10 dias**. |
-| I-19 | **A** | Multa máxima = 5.000 × 2 = 10.000 (art. 12, § 2º: aumento até o dobro). 10.000 ÷ 8.000 = 1,25 = **125%**. |
+| I-19 | **A** | Multa máxima = 5.000 × 2 = 10.000 (artigo 12, § 2º: aumento até o dobro). 10.000 ÷ 8.000 = 1,25 = **125%**. |
 
 ## Fontes
 

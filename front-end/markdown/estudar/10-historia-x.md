@@ -1,6 +1,6 @@
 # História X — O gabinete do juiz Álvaro
 
-> Aulas de 04 a 07/12: **Constituição Federal** (arts. 37, 38, 40, 41 e 92), **CPC** (arts. 144 a 155), **Língua Portuguesa** (predicação verbal e concordância) e **razão e proporção**.
+> Aulas de 04 a 07/12: **Constituição Federal** (artigos 37, 38, 40, 41 e 92), **CPC** (artigos 144 a 155), **Língua Portuguesa** (predicação verbal e concordância) e **razão e proporção**.
 > Leia, responda as 13 questões e confira. Personagens e lugares são fictícios (Fórum de Vila Esperança).
 > Para usar em uma prova, simulado ou aula, ponha numa linha do arquivo: `<!-- historia: X -->`.
 
@@ -48,7 +48,7 @@
 
 > 📚 O parentesco do impedimento vai até o **3º grau** (sobrinhos e tios entram; primos, que são 4º grau, não). Se o advogado entrasse **depois** do juiz, só para afastá-lo, o ingresso não criaria o impedimento.
 
-> 🔎 **CPC, arts. 144, §§1º a 3º, e 147:** leia a vedação de criar impedimento e o caso dos juízes parentes.
+> 🔎 **CPC, artigos 144, §§1º a 3º, e 147:** leia a vedação de criar impedimento e o caso dos juízes parentes.
 
 - [ ] A) suspeito, porque a sobrinha é parente colateral.
 - [ ] B) desimpedido, pois o impedimento só alcança parentes até o 2º grau.
@@ -60,7 +60,7 @@
 
 > 📚 Impedimento é **objetivo** (presunção absoluta, cabe até ação rescisória); suspeição é **subjetiva** e preclui se não alegada a tempo.
 
-> 🔎 **CPC, arts. 145 e 146:** leia as quatro hipóteses, o foro íntimo e o prazo da arguição.
+> 🔎 **CPC, artigos 145 e 146:** leia as quatro hipóteses, o foro íntimo e o prazo da arguição.
 
 - [ ] A) impedimento, alegável em qualquer tempo, até por ação rescisória.
 - [ ] B) suspeição, a ser alegada em 15 dias do conhecimento do fato.
@@ -72,7 +72,7 @@
 
 > 📚 A palavra da pegadinha é **preferencialmente**. Ficam fora da fila os atos urgentes reconhecidos pelo juiz e as preferências legais, e a parte preterida pode reclamar.
 
-> 🔎 **CPC, arts. 152, 153 e 155:** leia as incumbências, a lista pública e a responsabilidade regressiva.
+> 🔎 **CPC, artigos 152, 153 e 155:** leia as incumbências, a lista pública e a responsabilidade regressiva.
 
 - [ ] A) siga obrigatoriamente a ordem cronológica, sem exceções.
 - [ ] B) só dê certidão de ato do processo depois de despacho do juiz.
@@ -84,7 +84,7 @@
 
 > 📚 Só o **vereador** pode acumular. Mandato federal, estadual ou distrital afasta; Prefeito afasta e **opta** pela remuneração. No afastamento, o tempo conta para tudo, menos promoção por merecimento.
 
-> 🔎 **CF, art. 38:** leia os cinco incisos.
+> 🔎 **CF, artigo 38:** leia os cinco incisos.
 
 - [ ] A) havendo compatibilidade de horários, exercerá os dois e receberá as duas remunerações.
 - [ ] B) será obrigatoriamente afastado do cargo, sem poder optar pela remuneração.
@@ -96,7 +96,7 @@
 
 > 📚 STF, Tema 940: a vítima aciona o **Estado**, não o agente. No regresso, a responsabilidade do servidor é **subjetiva**.
 
-> 🔎 **CF, art. 37, §6º:** leia quem responde objetivamente.
+> 🔎 **CF, artigo 37, §6º:** leia quem responde objetivamente.
 
 - [ ] A) o Estado só responde se o morador provar a culpa de Olga.
 - [ ] B) o morador deve processar apenas Olga.
@@ -108,7 +108,7 @@
 
 > 📚 O ocupante da vaga, se estável, é **reconduzido** (sem indenização), **aproveitado** ou posto em **disponibilidade proporcional**. Não confunda reintegração com recondução.
 
-> 🔎 **CF, art. 41, §§1º a 4º:** leia as formas de perda do cargo e a disponibilidade.
+> 🔎 **CF, artigo 41, §§1º a 4º:** leia as formas de perda do cargo e a disponibilidade.
 
 - [ ] A) reconduzido ao cargo, sem direito a nada mais.
 - [ ] B) readaptado em cargo compatível.
@@ -118,9 +118,9 @@
 
 **X-10.** {Direito Constitucional} Assinale a alternativa que indica um órgão do Poder Judiciário que tem sede na Capital Federal, mas **não** tem jurisdição em todo o território nacional.
 
-> 📚 Ministério Público, Tribunal de Contas e Defensoria **não** estão no art. 92. TSE e STM são superiores, embora sem inciso próprio.
+> 📚 Ministério Público, Tribunal de Contas e Defensoria **não** estão no artigo 92. TSE e STM são superiores, embora sem inciso próprio.
 
-> 🔎 **CF, art. 92, §§1º e 2º:** compare sede e jurisdição.
+> 🔎 **CF, artigo 92, §§1º e 2º:** compare sede e jurisdição.
 
 - [ ] A) Supremo Tribunal Federal.
 - [ ] B) Conselho Nacional de Justiça.
@@ -152,7 +152,7 @@
 
 > 📚 Vão para o Regime Geral também o contratado temporário, o empregado público e o ocupante de mandato eletivo. Tempo de **contribuição** conta para aposentadoria; o de **serviço**, para disponibilidade.
 
-> 🔎 **CF, art. 40, caput e §§9º e 13:** leia quem entra no regime próprio e a contagem de tempo.
+> 🔎 **CF, artigo 40, caput e §§9º e 13:** leia quem entra no regime próprio e a contagem de tempo.
 
 - [ ] A) os dois se vinculam ao regime próprio dos servidores.
 - [ ] B) Davi se vincula ao regime próprio, e Lia, ao Regime Geral de Previdência Social.
@@ -173,16 +173,16 @@
 | X-1 | **C** | "Preocupantes" atribui qualidade ao objeto direto "as duas situações": predicativo do objeto. |
 | X-2 | **A** | "Organizava" pede complemento sem preposição: "a fila de publicações". "Chegaram" é intransitivo, "era" e "permaneciam" são de ligação, "advogava" não tem objeto direto. |
 | X-3 | **B** | "Fazer" indicando tempo e "haver" no sentido de existir são impessoais: ficam no singular. |
-| X-4 | **E** | CPC, art. 144, III e §1º: advogado parente até o 3º grau que já integrava o processo gera impedimento. |
-| X-5 | **B** | CPC, arts. 145, I, e 146: amizade íntima é suspeição, arguida em 15 dias do conhecimento do fato. |
-| X-6 | **D** | CPC, art. 153: o escrivão atende preferencialmente à ordem cronológica. |
-| X-7 | **A** | CF, art. 38, III: vereador com horários compatíveis acumula e recebe as duas. |
-| X-8 | **C** | CF, art. 37, §6º: responsabilidade objetiva do Estado e regresso por dolo ou culpa. |
-| X-9 | **E** | CF, art. 41, §2º: invalidada a demissão por sentença, o estável é reintegrado. |
-| X-10 | **B** | CF, art. 92, §§1º e 2º: o CNJ tem sede em Brasília, mas não tem jurisdição. |
+| X-4 | **E** | CPC, artigo 144, III e §1º: advogado parente até o 3º grau que já integrava o processo gera impedimento. |
+| X-5 | **B** | CPC, artigos 145, I, e 146: amizade íntima é suspeição, arguida em 15 dias do conhecimento do fato. |
+| X-6 | **D** | CPC, artigo 153: o escrivão atende preferencialmente à ordem cronológica. |
+| X-7 | **A** | CF, artigo 38, III: vereador com horários compatíveis acumula e recebe as duas. |
+| X-8 | **C** | CF, artigo 37, §6º: responsabilidade objetiva do Estado e regresso por dolo ou culpa. |
+| X-9 | **E** | CF, artigo 41, §2º: invalidada a demissão por sentença, o estável é reintegrado. |
+| X-10 | **B** | CF, artigo 92, §§1º e 2º: o CNJ tem sede em Brasília, mas não tem jurisdição. |
 | X-11 | **D** | Contrapositiva de "P → Q" é "não Q → não P". |
 | X-12 | **A** | 96 ÷ 8 = 12; 60 publicações − 36 mandados = 24. |
-| X-13 | **B** | CF, art. 40, caput e §13: o regime próprio é dos efetivos; quem ocupa só cargo em comissão segue o Regime Geral. |
+| X-13 | **B** | CF, artigo 40, caput e §13: o regime próprio é dos efetivos; quem ocupa só cargo em comissão segue o Regime Geral. |
 
 ## Fontes
 

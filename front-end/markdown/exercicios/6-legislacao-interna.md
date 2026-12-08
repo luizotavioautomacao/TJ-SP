@@ -678,84 +678,84 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 
 | Questão | Resposta | Comentário |
 |---|---|---|
-| LI-1 | **A** | NSCGJ, art. 8º. |
-| LI-2 | **A** | Art. 9º. |
-| LI-3 | **C** | Art. 13. |
-| LI-4 | **D** | Art. 11. |
-| LI-5 | **E** | Art. 10. |
-| LI-6 | **D** | Art. 15. |
-| LI-7 | **C** | Art. 27. |
-| LI-8 | **D** | Art. 29. |
-| LI-9 | **A** | Art. 51. |
-| LI-10 | **E** | Art. 57. |
-| LI-11 | **C** | Art. 58. |
-| LI-12 | **D** | Art. 69. |
-| LI-13 | **D** | Art. 62. |
-| LI-14 | **C** | NSCGJ, art. 48. |
-| LI-15 | **E** | Art. 47. |
-| LI-16 | **C** | Art. 80. |
-| LI-17 | **C** | Art. 82. |
-| LI-18 | **E** | Art. 81. |
-| LI-19 | **A** | Art. 84. |
-| LI-20 | **B** | Art. 85. |
-| LI-21 | **E** | Art. 82. |
-| LI-22 | **E** | NSCGJ, art. 87. |
-| LI-23 | **E** | NSCGJ, art. 89. |
-| LI-24 | **C** | NSCGJ, arts. 95 e 96. |
-| LI-25 | **C** | Art. 88. |
-| LI-26 | **A** | Art. 92. |
-| LI-27 | **B** | Art. 97. |
-| LI-28 | **D** | Art. 97. |
-| LI-29 | **B** | Art. 99. |
-| LI-30 | **E** | Art. 99. |
-| LI-31 | **A** | Art. 111. |
-| LI-32 | **B** | Art. 94. |
-| LI-33 | **D** | Arts. 95 e 96. |
-| LI-34 | **A** | Art. 89. |
-| LI-35 | **B** | NSCGJ, art. 161. |
-| LI-36 | **A** | Art. 157. |
-| LI-37 | **C** | Art. 158. |
-| LI-38 | **A** | Art. 160. |
-| LI-39 | **D** | Art. 161. |
-| LI-40 | **C** | Art. 165. |
-| LI-41 | **C** | Art. 166. |
-| LI-42 | **E** | Art. 167. |
-| LI-43 | **B** | Art. 174. |
-| LI-44 | **B** | Arts. 180 e 181. |
-| LI-45 | **A** | Art. 1.193. |
-| LI-46 | **A** | Art. 1.195. |
-| LI-47 | **B** | Art. 1.222. |
-| LI-48 | **E** | Art. 1.226-A. |
-| LI-49 | **E** | Art. 1.226. |
-| LI-50 | **D** | Art. 1.224. |
-| LI-51 | **B** | Art. 1.237. |
-| LI-52 | **B** | NSCGJ, art. 164. |
-| LI-53 | **A** | Art. 170. |
-| LI-54 | **B** | Res. 850, arts. 3º e 8º. |
-| LI-55 | **A** | Res. 850, art. 9º, III. |
-| LI-56 | **C** | Res. 850, art. 11. |
-| LI-57 | **B** | Res. 850, arts. 4º e 5º. |
-| LI-58 | **C** | Art. 9º, II. |
-| LI-59 | **D** | Art. 9º, X. |
-| LI-60 | **C** | Art. 10. |
-| LI-61 | **D** | Art. 13. |
-| LI-62 | **E** | Art. 15. |
-| LI-63 | **D** | Art. 12. |
-| LI-64 | **B** | Res. 850, art. 10. |
-| LI-65 | **E** | Res. 850, art. 9º, VI. |
-| LI-66 | **D** | Res. 963, art. 11. |
-| LI-67 | **A** | Res. 963, art. 21. |
-| LI-68 | **B** | Res. 963, art. 26. |
-| LI-69 | **A** | Res. 963, art. 14. |
-| LI-70 | **A** | Art. 16. |
-| LI-71 | **C** | Art. 31. |
-| LI-72 | **E** | Art. 34. |
-| LI-73 | **A** | Res. 963, art. 9º. |
-| LI-74 | **C** | Res. 963, art. 28. |
-| LI-75 | **B** | LC 1.111, art. 11. |
-| LI-76 | **E** | LC 1.111, art. 2º. |
-| LI-77 | **D** | LC 1.111, arts. 13 e 14. |
-| LI-78 | **B** | Regimento Interno, art. 8º. |
-| LI-79 | **D** | Regimento Interno, art. 30. |
-| LI-80 | **D** | Regimento Interno, art. 34. |
-| LI-81 | **E** | LC 1.111, art. 14. |
+| LI-1 | **A** | NSCGJ, artigo 8º. |
+| LI-2 | **A** | Artigo 9º. |
+| LI-3 | **C** | Artigo 13. |
+| LI-4 | **D** | Artigo 11. |
+| LI-5 | **E** | Artigo 10. |
+| LI-6 | **D** | Artigo 15. |
+| LI-7 | **C** | Artigo 27. |
+| LI-8 | **D** | Artigo 29. |
+| LI-9 | **A** | Artigo 51. |
+| LI-10 | **E** | Artigo 57. |
+| LI-11 | **C** | Artigo 58. |
+| LI-12 | **D** | Artigo 69. |
+| LI-13 | **D** | Artigo 62. |
+| LI-14 | **C** | NSCGJ, artigo 48. |
+| LI-15 | **E** | Artigo 47. |
+| LI-16 | **C** | Artigo 80. |
+| LI-17 | **C** | Artigo 82. |
+| LI-18 | **E** | Artigo 81. |
+| LI-19 | **A** | Artigo 84. |
+| LI-20 | **B** | Artigo 85. |
+| LI-21 | **E** | Artigo 82. |
+| LI-22 | **E** | NSCGJ, artigo 87. |
+| LI-23 | **E** | NSCGJ, artigo 89. |
+| LI-24 | **C** | NSCGJ, artigos 95 e 96. |
+| LI-25 | **C** | Artigo 88. |
+| LI-26 | **A** | Artigo 92. |
+| LI-27 | **B** | Artigo 97. |
+| LI-28 | **D** | Artigo 97. |
+| LI-29 | **B** | Artigo 99. |
+| LI-30 | **E** | Artigo 99. |
+| LI-31 | **A** | Artigo 111. |
+| LI-32 | **B** | Artigo 94. |
+| LI-33 | **D** | Artigos 95 e 96. |
+| LI-34 | **A** | Artigo 89. |
+| LI-35 | **B** | NSCGJ, artigo 161. |
+| LI-36 | **A** | Artigo 157. |
+| LI-37 | **C** | Artigo 158. |
+| LI-38 | **A** | Artigo 160. |
+| LI-39 | **D** | Artigo 161. |
+| LI-40 | **C** | Artigo 165. |
+| LI-41 | **C** | Artigo 166. |
+| LI-42 | **E** | Artigo 167. |
+| LI-43 | **B** | Artigo 174. |
+| LI-44 | **B** | Artigos 180 e 181. |
+| LI-45 | **A** | Artigo 1.193. |
+| LI-46 | **A** | Artigo 1.195. |
+| LI-47 | **B** | Artigo 1.222. |
+| LI-48 | **E** | Artigo 1.226-A. |
+| LI-49 | **E** | Artigo 1.226. |
+| LI-50 | **D** | Artigo 1.224. |
+| LI-51 | **B** | Artigo 1.237. |
+| LI-52 | **B** | NSCGJ, artigo 164. |
+| LI-53 | **A** | Artigo 170. |
+| LI-54 | **B** | Res. 850, artigos 3º e 8º. |
+| LI-55 | **A** | Res. 850, artigo 9º, III. |
+| LI-56 | **C** | Res. 850, artigo 11. |
+| LI-57 | **B** | Res. 850, artigos 4º e 5º. |
+| LI-58 | **C** | Artigo 9º, II. |
+| LI-59 | **D** | Artigo 9º, X. |
+| LI-60 | **C** | Artigo 10. |
+| LI-61 | **D** | Artigo 13. |
+| LI-62 | **E** | Artigo 15. |
+| LI-63 | **D** | Artigo 12. |
+| LI-64 | **B** | Res. 850, artigo 10. |
+| LI-65 | **E** | Res. 850, artigo 9º, VI. |
+| LI-66 | **D** | Res. 963, artigo 11. |
+| LI-67 | **A** | Res. 963, artigo 21. |
+| LI-68 | **B** | Res. 963, artigo 26. |
+| LI-69 | **A** | Res. 963, artigo 14. |
+| LI-70 | **A** | Artigo 16. |
+| LI-71 | **C** | Artigo 31. |
+| LI-72 | **E** | Artigo 34. |
+| LI-73 | **A** | Res. 963, artigo 9º. |
+| LI-74 | **C** | Res. 963, artigo 28. |
+| LI-75 | **B** | LC 1.111, artigo 11. |
+| LI-76 | **E** | LC 1.111, artigo 2º. |
+| LI-77 | **D** | LC 1.111, artigos 13 e 14. |
+| LI-78 | **B** | Regimento Interno, artigo 8º. |
+| LI-79 | **D** | Regimento Interno, artigo 30. |
+| LI-80 | **D** | Regimento Interno, artigo 34. |
+| LI-81 | **E** | LC 1.111, artigo 14. |

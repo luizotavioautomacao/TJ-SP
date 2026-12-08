@@ -8,7 +8,7 @@
 
 <a id="cp-art-293"></a>
 
-### Art. 293 · Falsificação de papéis públicos ⟨⭐⟩
+### Artigo 293 · Falsificação de papéis públicos ⟨⭐⟩
 
 > ⭐ Caiu: [2025 · Q17](?s=tjsp2025#q-Q17)
 
@@ -80,7 +80,7 @@ Pena - **reclusão**, de **um a quatro anos**, e **multa**.
 
 <a id="cp-art-294"></a>
 
-### Art. 294 · Petrechos de falsificação ⟨⭐×3⟩
+### Artigo 294 · Petrechos de falsificação ⟨⭐×3⟩
 
 > ⭐ Caiu: [2017 · Q25](?s=tjsp2017#q-Q25) · [2021 · Q26](?s=tjsp2021#q-Q26) · [2024 · Q25](?s=tjsp2024#q-Q25)
 
@@ -90,7 +90,7 @@ Pena - **reclusão**, de **um a três anos**, e **multa**.
 
 <a id="cp-art-295"></a>
 
-### Art. 295 ⟨⭐⟩
+### Artigo 295 ⟨⭐⟩
 
 > ⭐ Caiu: [2017 · Q25](?s=tjsp2017#q-Q25)
 
@@ -98,7 +98,7 @@ Se o agente é funcionário público, e comete o crime prevalecendo-se do cargo,
 
 <a id="cp-art-296"></a>
 
-### Art. 296 · Falsificação do selo ou sinal público ⟨⭐⟩
+### Artigo 296 · Falsificação do selo ou sinal público ⟨⭐⟩
 
 > ⭐ Caiu: [2024 (reaplicação) · Q25](?s=tjsp2024r#q-Q25)
 
@@ -136,7 +136,7 @@ Pena - **reclusão**, de **dois a seis anos**, e **multa**.
 
 <a id="cp-art-297"></a>
 
-### Art. 297 · Falsificação de documento público ⟨⭐×2⟩
+### Artigo 297 · Falsificação de documento público ⟨⭐×2⟩
 
 > ⭐ Caiu: [2023 · Q25](?s=tjsp2023#q-Q25) · [2024 (reaplicação) · Q26](?s=tjsp2024r#q-Q26)
 
@@ -174,7 +174,7 @@ Pena - **reclusão**, de **dois a seis anos**, e **multa**.
 
 <a id="cp-art-298"></a>
 
-### Art. 298 · Falsificação de documento particular ⟨⭐⟩
+### Artigo 298 · Falsificação de documento particular ⟨⭐⟩
 
 > ⭐ Caiu: [2023 · Q25](?s=tjsp2023#q-Q25)
 
@@ -188,7 +188,7 @@ Parágrafo único. Para fins do disposto no caput, equipara-se a documento parti
 
 <a id="cp-art-299"></a>
 
-### Art. 299 · Falsidade ideológica ⟨⭐×2 80/20 🔥⟩
+### Artigo 299 · Falsidade ideológica ⟨⭐×2 80/20 🔥⟩
 
 > ⭐ Caiu: [2021 · Q25](?s=tjsp2021#q-Q25) · [2023 · Q25](?s=tjsp2023#q-Q25)
 
@@ -202,7 +202,7 @@ Parágrafo único. Se o agente é funcionário público, e comete o crime preval
 
 <a id="cp-art-300"></a>
 
-### Art. 300 · Falso reconhecimento de firma ou letra
+### Artigo 300 · Falso reconhecimento de firma ou letra
 
 Reconhecer, como verdadeira, no exercício de função pública, firma ou letra que o não seja:
 
@@ -210,7 +210,7 @@ Pena - **reclusão**, de **um a cinco anos**, e **multa**, se o documento é pú
 
 <a id="cp-art-301"></a>
 
-### Art. 301 · Certidão ou atestado ideologicamente falso
+### Artigo 301 · Certidão ou atestado ideologicamente falso
 
 Atestar ou certificar falsamente, em razão de função pública, fato ou circunstância que habilite alguém a obter cargo público, isenção de ônus ou de serviço de caráter público, ou qualquer outra vantagem:
 
@@ -228,7 +228,7 @@ Pena - **detenção**, de **três meses** a **dois anos**.
 
 <a id="cp-art-302"></a>
 
-### Art. 302 · Falsidade de atestado médico
+### Artigo 302 · Falsidade de atestado médico
 
 Dar o médico, no exercício da sua profissão, atestado falso:
 
@@ -240,7 +240,7 @@ Parágrafo único. Se o crime é cometido com o fim de lucro, aplica-se também 
 
 <a id="cp-art-303"></a>
 
-### Art. 303 · Reprodução ou adulteração de selo ou peça filatélica
+### Artigo 303 · Reprodução ou adulteração de selo ou peça filatélica
 
 Reproduzir ou alterar selo ou peça filatélica que tenha valor para coleção, **salvo** quando a reprodução ou a alteração está visivelmente anotada na face ou no verso do selo ou peça:
 
@@ -252,7 +252,7 @@ Parágrafo único. Na mesma pena incorre quem, para fins de comércio, faz uso d
 
 <a id="cp-art-304"></a>
 
-### Art. 304 · Uso de documento falso ⟨⭐ 80/20 🔥⟩
+### Artigo 304 · Uso de documento falso ⟨⭐ 80/20 🔥⟩
 
 > ⭐ Caiu: [2021 · Q27](?s=tjsp2021#q-Q27)
 
@@ -262,7 +262,7 @@ Pena - a cominada à falsificação ou à alteração.
 
 <a id="cp-art-305"></a>
 
-### Art. 305 · Supressão de documento ⟨⭐⟩
+### Artigo 305 · Supressão de documento ⟨⭐⟩
 
 > ⭐ Caiu: [2018 · Q25](?s=tjsp2018#q-Q25)
 
@@ -272,7 +272,7 @@ Pena - **reclusão**, de **dois a seis anos**, e **multa**, se o documento é p�
 
 <a id="cp-art-307"></a>
 
-### Art. 307 · Falsa identidade ⟨⭐⟩
+### Artigo 307 · Falsa identidade ⟨⭐⟩
 
 > ⭐ Caiu: [2025 · Q18](?s=tjsp2025#q-Q18)
 
@@ -282,7 +282,7 @@ Pena - **detenção**, de **três meses** a **um ano**, ou **multa**, se o fato 
 
 <a id="cp-art-308"></a>
 
-### Art. 308 ⟨⭐×2⟩
+### Artigo 308 ⟨⭐×2⟩
 
 > ⭐ Caiu: [2021 · Q28](?s=tjsp2021#q-Q28) · [2024 · Q27](?s=tjsp2024#q-Q27)
 
@@ -292,7 +292,7 @@ Pena - **detenção**, de **quatro meses** a **dois anos**, e **multa**, se o fa
 
 <a id="cp-art-311-a"></a>
 
-### Art. 311-A · Fraudes em certames de interesse público ⟨⭐×5 80/20 🔥⟩
+### Artigo 311-A · Fraudes em certames de interesse público ⟨⭐×5 80/20 🔥⟩
 
 > ⭐ Caiu: [2018 · Q26](?s=tjsp2018#q-Q26) · [2021 · Q29](?s=tjsp2021#q-Q29) · [2023 · Q28](?s=tjsp2023#q-Q28) · [2024 · Q28](?s=tjsp2024#q-Q28) · [2024 (reaplicação) · Q27](?s=tjsp2024r#q-Q27)
 
@@ -334,7 +334,7 @@ Pena - **reclusão**, de **2 (dois) a 6 (seis) anos**, e **multa**.
 
 <a id="cp-art-312"></a>
 
-### Art. 312 · Peculato ⟨⭐×2 80/20 🔥⟩
+### Artigo 312 · Peculato ⟨⭐×2 80/20 🔥⟩
 
 > ⭐ Caiu: [2017 · Q26](?s=tjsp2017#q-Q26) · [2024 · Q29](?s=tjsp2024#q-Q29)
 
@@ -358,7 +358,7 @@ Pena - **detenção**, de **três meses** a **um ano**.
 
 <a id="cp-art-313"></a>
 
-### Art. 313 · Peculato mediante erro de outrem ⟨80/20⟩
+### Artigo 313 · Peculato mediante erro de outrem ⟨80/20⟩
 
 Apropriar-se de dinheiro ou qualquer utilidade que, no exercício do cargo, recebeu por erro de outrem:
 
@@ -366,7 +366,7 @@ Pena - **reclusão**, de **um a quatro anos**, e **multa**.
 
 <a id="cp-art-313-a"></a>
 
-### Art. 313-A · Inserção de dados falsos em sistema de informações ⟨⭐ 80/20⟩
+### Artigo 313-A · Inserção de dados falsos em sistema de informações ⟨⭐ 80/20⟩
 
 > ⭐ Caiu: [2025 · Q19](?s=tjsp2025#q-Q19)
 
@@ -376,7 +376,7 @@ Pena - **reclusão**, de **2 (dois) a 12 (doze) anos**, e **multa**.
 
 <a id="cp-art-313-b"></a>
 
-### Art. 313-B · Modificação ou alteração não autorizada de sistema de informações ⟨80/20⟩
+### Artigo 313-B · Modificação ou alteração não autorizada de sistema de informações ⟨80/20⟩
 
 Modificar ou alterar, o funcionário, sistema de informações ou programa de informática sem autorização ou solicitação de autoridade competente:
 
@@ -388,7 +388,7 @@ Parágrafo único. As penas são aumentadas de **um terço** até a **metade** s
 
 <a id="cp-art-314"></a>
 
-### Art. 314 · Extravio, sonegação ou inutilização de livro ou documento ⟨80/20⟩
+### Artigo 314 · Extravio, sonegação ou inutilização de livro ou documento ⟨80/20⟩
 
 Extraviar livro oficial ou qualquer documento, de que tem a guarda em razão do cargo; sonegá-lo ou inutilizá-lo, total ou parcialmente:
 
@@ -396,7 +396,7 @@ Pena - **reclusão**, de **um a quatro anos**, se o fato não constitui crime ma
 
 <a id="cp-art-315"></a>
 
-### Art. 315 · Emprego irregular de verbas ou rendas públicas ⟨⭐ 80/20⟩
+### Artigo 315 · Emprego irregular de verbas ou rendas públicas ⟨⭐ 80/20⟩
 
 > ⭐ Caiu: [2018 · Q27](?s=tjsp2018#q-Q27)
 
@@ -406,7 +406,7 @@ Pena - **detenção**, de **um a três meses**, ou **multa**.
 
 <a id="cp-art-316"></a>
 
-### Art. 316 · Concussão ⟨⭐ 80/20 🔥⟩
+### Artigo 316 · Concussão ⟨⭐ 80/20 🔥⟩
 
 > ⭐ Caiu: [2024 (reaplicação) · Q28](?s=tjsp2024r#q-Q28)
 
@@ -428,7 +428,7 @@ Pena - **reclusão**, de **dois a doze anos**, e **multa**.
 
 <a id="cp-art-317"></a>
 
-### Art. 317 · Corrupção passiva ⟨⭐ 80/20⟩
+### Artigo 317 · Corrupção passiva ⟨⭐ 80/20⟩
 
 > ⭐ Caiu: [2023 · Q26](?s=tjsp2023#q-Q26)
 
@@ -448,7 +448,7 @@ Pena - **detenção**, de **três meses** a **um ano**, ou **multa**.
 
 <a id="cp-art-319"></a>
 
-### Art. 319 · Prevaricação ⟨80/20⟩
+### Artigo 319 · Prevaricação ⟨80/20⟩
 
 Retardar ou deixar de praticar, indevidamente, ato de ofício, ou praticá-lo contra disposição expressa de lei, para satisfazer interesse ou sentimento pessoal:
 
@@ -456,7 +456,7 @@ Pena - **detenção**, de **três meses** a **um ano**, e **multa**.
 
 <a id="cp-art-319-a"></a>
 
-### Art. 319-A ⟨80/20⟩
+### Artigo 319-A ⟨80/20⟩
 
 Deixar o Diretor de Penitenciária e/ou agente público, de cumprir seu dever de vedar ao preso o acesso a aparelho telefônico, de rádio ou similar, que permita a comunicação com outros presos ou com o ambiente externo:
 
@@ -464,7 +464,7 @@ Pena: **detenção**, de **3 (três) meses** a **1 (um) ano**.
 
 <a id="cp-art-320"></a>
 
-### Art. 320 · Condescendência criminosa ⟨⭐ 80/20 🔥⟩
+### Artigo 320 · Condescendência criminosa ⟨⭐ 80/20 🔥⟩
 
 > ⭐ Caiu: [2025 · Q20](?s=tjsp2025#q-Q20)
 
@@ -474,7 +474,7 @@ Pena - **detenção**, de **quinze dias** a **um mês**, ou **multa**.
 
 <a id="cp-art-321"></a>
 
-### Art. 321 · Advocacia administrativa ⟨80/20⟩
+### Artigo 321 · Advocacia administrativa ⟨80/20⟩
 
 Patrocinar, direta ou indiretamente, interesse privado perante a administração pública, valendo-se da qualidade de funcionário:
 
@@ -488,7 +488,7 @@ Pena - **detenção** de **três meses** a **um ano**, além da **multa**.
 
 <a id="cp-art-322"></a>
 
-### Art. 322 · Violência arbitrária ⟨80/20⟩
+### Artigo 322 · Violência arbitrária ⟨80/20⟩
 
 Praticar violência, no exercício de função ou a pretexto de exercê-la:
 
@@ -496,7 +496,7 @@ Pena - **detenção**, de **seis meses** a **três anos**, além da pena corresp
 
 <a id="cp-art-323"></a>
 
-### Art. 323 · Abandono de função ⟨⭐ 80/20⟩
+### Artigo 323 · Abandono de função ⟨⭐ 80/20⟩
 
 > ⭐ Caiu: [2017 · Q29](?s=tjsp2017#q-Q29)
 
@@ -518,7 +518,7 @@ Pena - **detenção** de **um a três anos**, e **multa**.
 
 <a id="cp-art-324"></a>
 
-### Art. 324 · Exercício funcional ilegalmente antecipado ou prolongado ⟨80/20⟩
+### Artigo 324 · Exercício funcional ilegalmente antecipado ou prolongado ⟨80/20⟩
 
 Entrar no exercício de função pública antes de satisfeitas as exigências legais, ou continuar a exercê-la, sem autorização, depois de saber oficialmente que foi exonerado, removido, substituído ou suspenso:
 
@@ -526,7 +526,7 @@ Pena - **detenção**, de **quinze dias** a **um mês**, ou **multa**.
 
 <a id="cp-art-325"></a>
 
-### Art. 325 · Violação de sigilo funcional ⟨80/20⟩
+### Artigo 325 · Violação de sigilo funcional ⟨80/20⟩
 
 Revelar fato de que tem ciência em razão do cargo e que deva permanecer em segredo, ou facilitar-lhe a revelação:
 
@@ -552,7 +552,7 @@ Pena - **reclusão**, de **2 (dois) a 6 (seis) anos**, e **multa**.
 
 <a id="cp-art-326"></a>
 
-### Art. 326 · Violação do sigilo de proposta de concorrência ⟨80/20⟩
+### Artigo 326 · Violação do sigilo de proposta de concorrência ⟨80/20⟩
 
 Devassar o sigilo de proposta de concorrência pública, ou proporcionar a terceiro o ensejo de devassá-lo:
 
@@ -560,7 +560,7 @@ Pena - **detenção**, de **três meses** **um ano**, e **multa**.
 
 <a id="cp-art-327"></a>
 
-### Art. 327 · Funcionário público ⟨80/20⟩
+### Artigo 327 · Funcionário público ⟨80/20⟩
 
 Considera-se funcionário público, para os efeitos penais, quem, embora transitoriamente ou sem remuneração, exerce cargo, emprego ou função pública.
 
@@ -576,7 +576,7 @@ Considera-se funcionário público, para os efeitos penais, quem, embora transit
 
 <a id="cp-art-328"></a>
 
-### Art. 328 · Usurpação de função pública ⟨80/20⟩
+### Artigo 328 · Usurpação de função pública ⟨80/20⟩
 
 Usurpar o exercício de função pública:
 
@@ -590,7 +590,7 @@ Pena - **reclusão**, de **dois a cinco anos**, e **multa**.
 
 <a id="cp-art-329"></a>
 
-### Art. 329 · Resistência ⟨80/20⟩
+### Artigo 329 · Resistência ⟨80/20⟩
 
 Opor-se à execução de ato legal, mediante violência ou ameaça a funcionário competente para executá-lo ou a quem lhe esteja prestando auxílio:
 
@@ -608,7 +608,7 @@ Pena - **reclusão**, de **um a três anos**.
 
 <a id="cp-art-330"></a>
 
-### Art. 330 · Desobediência ⟨80/20⟩
+### Artigo 330 · Desobediência ⟨80/20⟩
 
 Desobedecer a ordem legal de funcionário público:
 
@@ -616,7 +616,7 @@ Pena - **detenção**, de **quinze dias** a **seis meses**, e **multa**.
 
 <a id="cp-art-331"></a>
 
-### Art. 331 · Desacato ⟨80/20⟩
+### Artigo 331 · Desacato ⟨80/20⟩
 
 Desacatar funcionário público no exercício da função ou em razão dela:
 
@@ -624,7 +624,7 @@ Pena - **detenção**, de **seis meses** a **dois anos**, ou **multa**.
 
 <a id="cp-art-332"></a>
 
-### Art. 332 · Tráfico de influência ⟨80/20⟩
+### Artigo 332 · Tráfico de influência ⟨80/20⟩
 
 Solicitar, exigir, cobrar ou obter, para si ou para outrem, vantagem ou promessa de vantagem, a pretexto de influir em ato praticado por funcionário público no exercício da função.
 
@@ -636,7 +636,7 @@ Parágrafo único. A pena é aumentada da **metade**, se o agente alega ou insin
 
 <a id="cp-art-333"></a>
 
-### Art. 333 · Corrupção ativa ⟨80/20⟩
+### Artigo 333 · Corrupção ativa ⟨80/20⟩
 
 Oferecer ou prometer vantagem indevida a funcionário público, para determiná-lo a praticar, omitir ou retardar ato de ofício:
 
@@ -648,7 +648,7 @@ Parágrafo único. A pena é aumentada de **um terço**, se, em razão da vantag
 
 <a id="cp-art-336"></a>
 
-### Art. 336 · Inutilização de edital ou de sinal ⟨⭐×2 80/20⟩
+### Artigo 336 · Inutilização de edital ou de sinal ⟨⭐×2 80/20⟩
 
 > ⭐ Caiu: [2023 · Q29](?s=tjsp2023#q-Q29) · [2024 (reaplicação) · Q29](?s=tjsp2024r#q-Q29)
 
@@ -658,7 +658,7 @@ Pena - **detenção**, de **um mês** a **um ano**, ou **multa**.
 
 <a id="cp-art-337"></a>
 
-### Art. 337 · Subtração ou inutilização de livro ou documento ⟨⭐ 80/20⟩
+### Artigo 337 · Subtração ou inutilização de livro ou documento ⟨⭐ 80/20⟩
 
 > ⭐ Caiu: [2023 · Q29](?s=tjsp2023#q-Q29)
 
@@ -670,7 +670,7 @@ Pena - **reclusão**, de **dois a cinco anos**, se o fato não constitui crime g
 
 <a id="cp-art-339"></a>
 
-### Art. 339 · Denunciação caluniosa ⟨⭐×3 80/20 🔥⟩
+### Artigo 339 · Denunciação caluniosa ⟨⭐×3 80/20 🔥⟩
 
 > ⭐ Caiu: [2017 · Q27](?s=tjsp2017#q-Q27) · [2018 · Q29](?s=tjsp2018#q-Q29) · [2021 · Q30](?s=tjsp2021#q-Q30)
 
@@ -688,7 +688,7 @@ Pena - **reclusão**, de **dois a oito anos**, e **multa**.
 
 <a id="cp-art-340"></a>
 
-### Art. 340 · Comunicação falsa de crime ou de contravenção
+### Artigo 340 · Comunicação falsa de crime ou de contravenção
 
 Provocar a ação de autoridade, comunicando-lhe a ocorrência de crime ou de contravenção que sabe não se ter verificado:
 
@@ -696,7 +696,7 @@ Pena - **detenção**, de **um a seis meses**, ou **multa**.
 
 <a id="cp-art-341"></a>
 
-### Art. 341 · Auto-acusação falsa
+### Artigo 341 · Auto-acusação falsa
 
 Acusar-se, perante a autoridade, de crime inexistente ou praticado por outrem:
 
@@ -704,7 +704,7 @@ Pena - **detenção**, de **três meses** a **dois anos**, ou **multa**.
 
 <a id="cp-art-342"></a>
 
-### Art. 342 · Falso testemunho ou falsa perícia ⟨⭐⟩
+### Artigo 342 · Falso testemunho ou falsa perícia ⟨⭐⟩
 
 > ⭐ Caiu: [2017 · Q30](?s=tjsp2017#q-Q30)
 
@@ -722,7 +722,7 @@ Pena - **reclusão**, de **2 (dois) a 4 (quatro) anos**, e **multa**.
 
 <a id="cp-art-343"></a>
 
-### Art. 343
+### Artigo 343
 
 Dar, oferecer ou prometer dinheiro ou qualquer outra vantagem a testemunha, perito, contador, tradutor ou intérprete, para fazer afirmação falsa, negar ou calar a verdade em depoimento, perícia, cálculos, tradução ou interpretação:
 
@@ -734,7 +734,7 @@ Parágrafo único. As penas aumentam-se de **um sexto** a **um terço**, se o cr
 
 <a id="cp-art-344"></a>
 
-### Art. 344 · Coação no curso do processo
+### Artigo 344 · Coação no curso do processo
 
 Usar de violência ou grave ameaça, com o fim de favorecer interesse próprio ou alheio, contra autoridade, parte, ou qualquer outra pessoa que funciona ou é chamada a intervir em processo judicial, policial ou administrativo, ou em juízo arbitral:
 
@@ -746,7 +746,7 @@ Parágrafo único. A pena aumenta-se de 1/3 (**um terço**) até a **metade** se
 
 <a id="cp-art-345"></a>
 
-### Art. 345 · Exercício arbitrário das próprias razões ⟨⭐⟩
+### Artigo 345 · Exercício arbitrário das próprias razões ⟨⭐⟩
 
 > ⭐ Caiu: [2023 · Q27](?s=tjsp2023#q-Q27)
 
@@ -760,7 +760,7 @@ Parágrafo único. Se não há emprego de violência, **somente** se procede med
 
 <a id="cp-art-346"></a>
 
-### Art. 346
+### Artigo 346
 
 Tirar, suprimir, destruir ou danificar coisa própria, que se acha em poder de terceiro por determinação judicial ou convenção:
 
@@ -768,7 +768,7 @@ Pena - **detenção**, de **seis meses** a **dois anos**, e **multa**.
 
 <a id="cp-art-347"></a>
 
-### Art. 347 · Fraude processual ⟨⭐ 80/20 🔥⟩
+### Artigo 347 · Fraude processual ⟨⭐ 80/20 🔥⟩
 
 > ⭐ Caiu: [2024 (reaplicação) · Q30](?s=tjsp2024r#q-Q30)
 
@@ -782,7 +782,7 @@ Parágrafo único. Se a inovação se destina a produzir efeito em processo pena
 
 <a id="cp-art-357"></a>
 
-### Art. 357 · Exploração de prestígio ⟨⭐⟩
+### Artigo 357 · Exploração de prestígio ⟨⭐⟩
 
 > ⭐ Caiu: [2018 · Q30](?s=tjsp2018#q-Q30)
 
@@ -796,7 +796,7 @@ Parágrafo único. As penas aumentam-se de **um terço**, se o agente alega ou i
 
 <a id="cp-art-359"></a>
 
-### Art. 359 · Desobediência a decisão judicial sobre perda ou suspensão de direito ⟨⭐⟩
+### Artigo 359 · Desobediência a decisão judicial sobre perda ou suspensão de direito ⟨⭐⟩
 
 > ⭐ Caiu: [2023 · Q30](?s=tjsp2023#q-Q30)
 

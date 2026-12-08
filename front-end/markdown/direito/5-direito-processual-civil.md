@@ -8,7 +8,7 @@
 
 <a id="cpc-art-144"></a>
 
-### Art. 144 ⟨⭐⟩
+### Artigo 144 ⟨⭐⟩
 
 > ⭐ Caiu: [2023 · Q38](?s=tjsp2023#q-Q38)
 
@@ -64,7 +64,7 @@ Há impedimento do juiz, sendo-lhe **vedado** exercer suas funções no processo
 
 <a id="cpc-art-145"></a>
 
-### Art. 145 ⟨⭐⟩
+### Artigo 145 ⟨⭐⟩
 
 > ⭐ Caiu: [2021 · Q38](?s=tjsp2021#q-Q38)
 
@@ -104,7 +104,7 @@ Há suspeição do juiz:
 
 <a id="cpc-art-146"></a>
 
-### Art. 146
+### Artigo 146
 
 No prazo de **15 (quinze) dias**, a contar do conhecimento do fato, a parte alegará o impedimento ou a suspeição, em petição específica dirigida ao juiz do processo, na qual indicará o fundamento da recusa, podendo instruí-la com documentos em que se fundar a alegação e com rol de testemunhas.
 
@@ -146,13 +146,13 @@ No prazo de **15 (quinze) dias**, a contar do conhecimento do fato, a parte aleg
 
 <a id="cpc-art-147"></a>
 
-### Art. 147
+### Artigo 147
 
 Quando 2 (dois) ou mais juízes forem parentes, consanguíneos ou afins, em linha reta ou colateral, até o terceiro grau, inclusive, o primeiro que conhecer do processo impede que o outro nele atue, caso em que o segundo se escusará, remetendo os autos ao seu substituto legal.
 
 <a id="cpc-art-148"></a>
 
-### Art. 148 ⟨⭐×2⟩
+### Artigo 148 ⟨⭐×2⟩
 
 > ⭐ Caiu: [2021 · Q38](?s=tjsp2021#q-Q38) · [2023 · Q38](?s=tjsp2023#q-Q38)
 
@@ -188,25 +188,25 @@ Aplicam-se os motivos de impedimento e de suspeição:
 
 <a id="cpc-art-149"></a>
 
-### Art. 149
+### Artigo 149
 
 São auxiliares da Justiça, além de outros cujas atribuições sejam determinadas pelas normas de organização judiciária, o escrivão, o chefe de secretaria, o oficial de justiça, o perito, o depositário, o administrador, o intérprete, o tradutor, o mediador, o conciliador judicial, o partidor, o distribuidor, o contabilista e o regulador de avarias.
 
 <a id="cpc-art-150"></a>
 
-### Art. 150 · Do Escrivão, do Chefe de Secretaria e do Oficial de Justiça
+### Artigo 150 · Do Escrivão, do Chefe de Secretaria e do Oficial de Justiça
 
 Em cada juízo haverá um ou mais ofícios de justiça, cujas atribuições serão determinadas pelas normas de organização judiciária.
 
 <a id="cpc-art-151"></a>
 
-### Art. 151
+### Artigo 151
 
 Em cada comarca, seção ou subseção judiciária haverá, no mínimo, tantos oficiais de justiça quantos sejam os juízos.
 
 <a id="cpc-art-152"></a>
 
-### Art. 152 ⟨⭐⟩
+### Artigo 152 ⟨⭐⟩
 
 > ⭐ Caiu: [2018 · Q38](?s=tjsp2018#q-Q38)
 
@@ -254,7 +254,7 @@ d) quando forem remetidos a outro juízo em razão da modificação da competên
 
 <a id="cpc-art-153"></a>
 
-### Art. 153 ⟨⭐⟩
+### Artigo 153 ⟨⭐⟩
 
 > ⭐ Caiu: [2024 (reaplicação) · Q38](?s=tjsp2024r#q-Q38)
 
@@ -290,7 +290,7 @@ O escrivão ou o chefe de secretaria atenderá, preferencialmente, à ordem cron
 
 <a id="cpc-art-154"></a>
 
-### Art. 154
+### Artigo 154
 
 Incumbe ao oficial de justiça:
 
@@ -324,7 +324,7 @@ Parágrafo único. Certificada a proposta de autocomposição prevista no inciso
 
 <a id="cpc-art-155"></a>
 
-### Art. 155 ⟨⭐⟩
+### Artigo 155 ⟨⭐⟩
 
 > ⭐ Caiu: [2024 · Q38](?s=tjsp2024#q-Q38)
 
@@ -342,13 +342,13 @@ O escrivão, o chefe de secretaria e o oficial de justiça são responsáveis, c
 
 <a id="cpc-art-188"></a>
 
-### Art. 188 · Dos Atos em Geral ⟨80/20 🔥⟩
+### Artigo 188 · Dos Atos em Geral ⟨80/20 🔥⟩
 
 Os atos e os termos processuais independem de forma determinada, **salvo** quando a lei expressamente a exigir, considerando-se válidos os que, realizados de outro modo, lhe preencham a finalidade essencial.
 
 <a id="cpc-art-189"></a>
 
-### Art. 189 ⟨80/20 🔥⟩
+### Artigo 189 ⟨80/20 🔥⟩
 
 Os atos processuais são públicos, todavia tramitam em segredo de justiça os processos:
 
@@ -378,7 +378,7 @@ Os atos processuais são públicos, todavia tramitam em segredo de justiça os p
 
 <a id="cpc-art-190"></a>
 
-### Art. 190 ⟨80/20 🔥⟩
+### Artigo 190 ⟨80/20 🔥⟩
 
 Versando o processo sobre direitos que admitam autocomposição, é lícito às partes plenamente capazes estipular mudanças no procedimento para ajustá-lo às especificidades da causa e convencionar sobre os seus ônus, poderes, faculdades e deveres processuais, antes ou durante o processo.
 
@@ -388,7 +388,7 @@ Parágrafo único. De ofício ou a requerimento, o juiz controlará a validade d
 
 <a id="cpc-art-191"></a>
 
-### Art. 191 ⟨80/20 🔥⟩
+### Artigo 191 ⟨80/20 🔥⟩
 
 De comum acordo, o juiz e as partes podem fixar calendário para a prática dos atos processuais, quando for o caso.
 
@@ -402,7 +402,7 @@ De comum acordo, o juiz e as partes podem fixar calendário para a prática dos 
 
 <a id="cpc-art-192"></a>
 
-### Art. 192 ⟨80/20 🔥⟩
+### Artigo 192 ⟨80/20 🔥⟩
 
 Em todos os atos e termos do processo é **obrigatório** o uso da língua portuguesa.
 
@@ -412,7 +412,7 @@ Parágrafo único. O documento redigido em língua estrangeira **somente** poder
 
 <a id="cpc-art-193"></a>
 
-### Art. 193 · Da Prática Eletrônica de Atos Processuais ⟨80/20 🔥⟩
+### Artigo 193 · Da Prática Eletrônica de Atos Processuais ⟨80/20 🔥⟩
 
 Os atos processuais podem ser total ou parcialmente digitais, de forma a permitir que sejam produzidos, comunicados, armazenados e validados por meio eletrônico, na forma da lei.
 
@@ -422,35 +422,35 @@ Parágrafo único. O disposto nesta Seção aplica-se, no que for cabível, à p
 
 <a id="cpc-art-194"></a>
 
-### Art. 194 ⟨80/20 🔥⟩
+### Artigo 194 ⟨80/20 🔥⟩
 
 Os sistemas de automação processual respeitarão a publicidade dos atos, o acesso e a participação das partes e de seus procuradores, inclusive nas audiências e sessões de julgamento, observadas as garantias da disponibilidade, independência da plataforma computacional, acessibilidade e interoperabilidade dos sistemas, serviços, dados e informações que o Poder Judiciário administre no exercício de suas funções.
 
 <a id="cpc-art-195"></a>
 
-### Art. 195 ⟨80/20 🔥⟩
+### Artigo 195 ⟨80/20 🔥⟩
 
 O registro de ato processual eletrônico deverá ser feito em padrões abertos, que atenderão aos requisitos de autenticidade, integridade, temporalidade, não repúdio, conservação e, nos casos que tramitem em segredo de justiça, confidencialidade, observada a infraestrutura de chaves públicas unificada nacionalmente, nos termos da lei.
 
 <a id="cpc-art-196"></a>
 
-### Art. 196 ⟨80/20 🔥⟩
+### Artigo 196 ⟨80/20 🔥⟩
 
 Compete ao Conselho Nacional de Justiça e, supletivamente, aos tribunais, regulamentar a prática e a comunicação oficial de atos processuais por meio eletrônico e velar pela compatibilidade dos sistemas, disciplinando a incorporação progressiva de novos avanços tecnológicos e editando, para esse fim, os atos que forem necessários, respeitadas as normas fundamentais deste Código.
 
 <a id="cpc-art-197"></a>
 
-### Art. 197 ⟨80/20 🔥⟩
+### Artigo 197 ⟨80/20 🔥⟩
 
 Os tribunais divulgarão as informações constantes de seu sistema de automação em página própria na rede mundial de computadores, gozando a divulgação de presunção de veracidade e confiabilidade.
 
 <a id="cpc-art-197-p-u"></a>
 
-Parágrafo único. Nos casos de problema técnico do sistema e de erro ou omissão do auxiliar da justiça responsável pelo registro dos andamentos, poderá ser configurada a justa causa prevista no [art. 223](#cpc-art-223), caput e § 1º.
+Parágrafo único. Nos casos de problema técnico do sistema e de erro ou omissão do auxiliar da justiça responsável pelo registro dos andamentos, poderá ser configurada a justa causa prevista no [artigo 223](#cpc-art-223), caput e § 1º.
 
 <a id="cpc-art-198"></a>
 
-### Art. 198 ⟨80/20 🔥⟩
+### Artigo 198 ⟨80/20 🔥⟩
 
 As unidades do Poder Judiciário deverão manter gratuitamente, à disposição dos interessados, equipamentos necessários à prática de atos processuais e à consulta e ao acesso ao sistema e aos documentos dele constantes.
 
@@ -460,13 +460,13 @@ Parágrafo único. Será admitida a prática de atos por meio não eletrônico n
 
 <a id="cpc-art-199"></a>
 
-### Art. 199 ⟨80/20 🔥⟩
+### Artigo 199 ⟨80/20 🔥⟩
 
 As unidades do Poder Judiciário assegurarão às pessoas com deficiência acessibilidade aos seus sítios na rede mundial de computadores, ao meio eletrônico de prática de atos judiciais, à comunicação eletrônica dos atos processuais e à assinatura eletrônica.
 
 <a id="cpc-art-200"></a>
 
-### Art. 200 · Dos Atos das Partes ⟨80/20 🔥⟩
+### Artigo 200 · Dos Atos das Partes ⟨80/20 🔥⟩
 
 Os atos das partes consistentes em declarações unilaterais ou bilaterais de vontade produzem imediatamente a constituição, modificação ou extinção de direitos processuais.
 
@@ -476,25 +476,25 @@ Parágrafo único. A desistência da ação só produzirá efeitos após homolog
 
 <a id="cpc-art-201"></a>
 
-### Art. 201 ⟨80/20 🔥⟩
+### Artigo 201 ⟨80/20 🔥⟩
 
 As partes poderão exigir recibo de petições, arrazoados, papéis e documentos que entregarem em cartório.
 
 <a id="cpc-art-202"></a>
 
-### Art. 202 ⟨80/20 🔥⟩
+### Artigo 202 ⟨80/20 🔥⟩
 
 **É vedado** lançar nos autos cotas marginais ou interlineares, as quais o juiz mandará riscar, impondo a quem as escrever **multa** correspondente à **metade** do salário-mínimo.
 
 <a id="cpc-art-203"></a>
 
-### Art. 203 · Dos Pronunciamentos do Juiz ⟨80/20 🔥⟩
+### Artigo 203 · Dos Pronunciamentos do Juiz ⟨80/20 🔥⟩
 
 Os pronunciamentos do juiz consistirão em sentenças, decisões interlocutórias e despachos.
 
 <a id="cpc-art-203-p-1"></a>
 
-§ 1º **Ressalvadas** as disposições expressas dos procedimentos especiais, sentença é o pronunciamento por meio do qual o juiz, com fundamento nos arts. [485](#cpc-art-485) e [487](#cpc-art-487), põe fim à fase cognitiva do procedimento comum, bem como extingue a execução.
+§ 1º **Ressalvadas** as disposições expressas dos procedimentos especiais, sentença é o pronunciamento por meio do qual o juiz, com fundamento nos artigos [485](#cpc-art-485) e [487](#cpc-art-487), põe fim à fase cognitiva do procedimento comum, bem como extingue a execução.
 
 <a id="cpc-art-203-p-2"></a>
 
@@ -510,13 +510,13 @@ Os pronunciamentos do juiz consistirão em sentenças, decisões interlocutória
 
 <a id="cpc-art-204"></a>
 
-### Art. 204 ⟨80/20 🔥⟩
+### Artigo 204 ⟨80/20 🔥⟩
 
 Acórdão é o julgamento colegiado proferido pelos tribunais.
 
 <a id="cpc-art-205"></a>
 
-### Art. 205 ⟨80/20 🔥⟩
+### Artigo 205 ⟨80/20 🔥⟩
 
 Os despachos, as decisões, as sentenças e os acórdãos serão redigidos, datados e assinados pelos juízes.
 
@@ -534,13 +534,13 @@ Os despachos, as decisões, as sentenças e os acórdãos serão redigidos, data
 
 <a id="cpc-art-206"></a>
 
-### Art. 206 · Dos Atos do Escrivão ou do Chefe de Secretaria ⟨80/20 🔥⟩
+### Artigo 206 · Dos Atos do Escrivão ou do Chefe de Secretaria ⟨80/20 🔥⟩
 
 Ao receber a petição inicial de processo, o escrivão ou o chefe de secretaria a autuará, mencionando o juízo, a natureza do processo, o número de seu registro, os nomes das partes e a data de seu início, e procederá do mesmo modo em relação aos volumes em formação.
 
 <a id="cpc-art-207"></a>
 
-### Art. 207 ⟨80/20 🔥⟩
+### Artigo 207 ⟨80/20 🔥⟩
 
 O escrivão ou o chefe de secretaria numerará e rubricará todas as folhas dos autos.
 
@@ -550,13 +550,13 @@ Parágrafo único. À parte, ao procurador, ao membro do Ministério Público, a
 
 <a id="cpc-art-208"></a>
 
-### Art. 208 ⟨80/20 🔥⟩
+### Artigo 208 ⟨80/20 🔥⟩
 
 Os termos de juntada, vista, conclusão e outros semelhantes constarão de notas datadas e rubricadas pelo escrivão ou pelo chefe de secretaria.
 
 <a id="cpc-art-209"></a>
 
-### Art. 209 ⟨80/20 🔥⟩
+### Artigo 209 ⟨80/20 🔥⟩
 
 Os atos e os termos do processo serão assinados pelas pessoas que neles intervierem, todavia, quando essas não puderem ou não quiserem firmá-los, o escrivão ou o chefe de secretaria certificará a ocorrência.
 
@@ -570,19 +570,19 @@ Os atos e os termos do processo serão assinados pelas pessoas que neles intervi
 
 <a id="cpc-art-210"></a>
 
-### Art. 210 ⟨80/20 🔥⟩
+### Artigo 210 ⟨80/20 🔥⟩
 
 É lícito o uso da taquigrafia, da estenotipia ou de outro método idôneo em qualquer juízo ou tribunal.
 
 <a id="cpc-art-211"></a>
 
-### Art. 211 ⟨80/20 🔥⟩
+### Artigo 211 ⟨80/20 🔥⟩
 
 Não se admitem nos atos e termos processuais espaços em branco, **salvo** os que forem inutilizados, assim como entrelinhas, emendas ou rasuras, **exceto** quando expressamente **ressalvadas**.
 
 <a id="cpc-art-212"></a>
 
-### Art. 212 · Do Tempo ⟨⭐ 80/20 🔥⟩
+### Artigo 212 · Do Tempo ⟨⭐ 80/20 🔥⟩
 
 > ⭐ Caiu: [2025 · Q26](?s=tjsp2025#q-Q26)
 
@@ -594,7 +594,7 @@ Os atos processuais serão realizados em dias úteis, das 6 (seis) às **20 (vin
 
 <a id="cpc-art-212-p-2"></a>
 
-§ 2º **Independentemente** de autorização judicial, as citações, intimações e penhoras poderão realizar-se no período de férias forenses, onde as houver, e nos feriados ou dias úteis fora do horário estabelecido neste artigo, observado o disposto no [art. 5º](?doc=direito/1-direito-constitucional#cf-art-5), inciso 11, da Constituição Federal.
+§ 2º **Independentemente** de autorização judicial, as citações, intimações e penhoras poderão realizar-se no período de férias forenses, onde as houver, e nos feriados ou dias úteis fora do horário estabelecido neste artigo, observado o disposto no [artigo 5º](?doc=direito/1-direito-constitucional#cf-art-5), inciso 11, da Constituição Federal.
 
 <a id="cpc-art-212-p-3"></a>
 
@@ -602,7 +602,7 @@ Os atos processuais serão realizados em dias úteis, das 6 (seis) às **20 (vin
 
 <a id="cpc-art-213"></a>
 
-### Art. 213 ⟨80/20 🔥⟩
+### Artigo 213 ⟨80/20 🔥⟩
 
 A prática eletrônica de ato processual pode ocorrer em qualquer horário até as **24 (vinte e quatro) horas** do último dia do prazo.
 
@@ -612,13 +612,13 @@ Parágrafo único. O horário vigente no juízo perante o qual o ato deve ser pr
 
 <a id="cpc-art-214"></a>
 
-### Art. 214 ⟨80/20 🔥⟩
+### Artigo 214 ⟨80/20 🔥⟩
 
 Durante as férias forenses e nos feriados, não se praticarão atos processuais, excetuando-se:
 
 <a id="cpc-art-214-inc-1"></a>
 
-1 - os atos previstos no [art. 212](#cpc-art-212), [§ 2º](#cpc-art-212-p-2);
+1 - os atos previstos no [artigo 212](#cpc-art-212), [§ 2º](#cpc-art-212-p-2);
 
 <a id="cpc-art-214-inc-2"></a>
 
@@ -626,7 +626,7 @@ Durante as férias forenses e nos feriados, não se praticarão atos processuais
 
 <a id="cpc-art-215"></a>
 
-### Art. 215 ⟨⭐ 80/20 🔥⟩
+### Artigo 215 ⟨⭐ 80/20 🔥⟩
 
 > ⭐ Caiu: [2018 · Q41](?s=tjsp2018#q-Q41)
 
@@ -646,19 +646,19 @@ Processam-se durante as férias forenses, onde as houver, e não se suspendem pe
 
 <a id="cpc-art-216"></a>
 
-### Art. 216 ⟨80/20 🔥⟩
+### Artigo 216 ⟨80/20 🔥⟩
 
 Além dos declarados em lei, são feriados, para efeito forense, os sábados, os domingos e os dias em que não haja expediente forense.
 
 <a id="cpc-art-217"></a>
 
-### Art. 217 · Do Lugar ⟨80/20 🔥⟩
+### Artigo 217 · Do Lugar ⟨80/20 🔥⟩
 
 Os atos processuais realizar-se-ão ordinariamente na sede do juízo, ou, excepcionalmente, em outro lugar em razão de deferência, de interesse da justiça, da natureza do ato ou de obstáculo arguido pelo interessado e acolhido pelo juiz.
 
 <a id="cpc-art-218"></a>
 
-### Art. 218 · Disposições Gerais ⟨80/20 🔥⟩
+### Artigo 218 · Disposições Gerais ⟨80/20 🔥⟩
 
 Os atos processuais serão realizados nos prazos prescritos em lei.
 
@@ -680,7 +680,7 @@ Os atos processuais serão realizados nos prazos prescritos em lei.
 
 <a id="cpc-art-219"></a>
 
-### Art. 219 ⟨80/20 🔥⟩
+### Artigo 219 ⟨80/20 🔥⟩
 
 Na contagem de prazo em dias, estabelecido por lei ou pelo juiz, computar-se-ão **somente** os dias úteis.
 
@@ -690,7 +690,7 @@ Parágrafo único. O disposto neste artigo aplica-se **somente** aos prazos proc
 
 <a id="cpc-art-220"></a>
 
-### Art. 220 ⟨80/20 🔥⟩
+### Artigo 220 ⟨80/20 🔥⟩
 
 Suspende-se o curso do prazo processual nos dias compreendidos entre 20 de dezembro e 20 de janeiro, inclusive.
 
@@ -704,9 +704,9 @@ Suspende-se o curso do prazo processual nos dias compreendidos entre 20 de dezem
 
 <a id="cpc-art-221"></a>
 
-### Art. 221 ⟨80/20 🔥⟩
+### Artigo 221 ⟨80/20 🔥⟩
 
-Suspende-se o curso do prazo por obstáculo criado em detrimento da parte ou ocorrendo qualquer das hipóteses do art. 313, devendo o prazo ser restituído por tempo igual ao que faltava para sua complementação.
+Suspende-se o curso do prazo por obstáculo criado em detrimento da parte ou ocorrendo qualquer das hipóteses do artigo 313, devendo o prazo ser restituído por tempo igual ao que faltava para sua complementação.
 
 <a id="cpc-art-221-p-u"></a>
 
@@ -714,7 +714,7 @@ Parágrafo único. Suspendem-se os prazos durante a execução de programa insti
 
 <a id="cpc-art-222"></a>
 
-### Art. 222 ⟨80/20 🔥⟩
+### Artigo 222 ⟨80/20 🔥⟩
 
 Na comarca, seção ou subseção judiciária onde for difícil o transporte, o juiz poderá prorrogar os prazos por até **2 (dois) meses**.
 
@@ -728,7 +728,7 @@ Na comarca, seção ou subseção judiciária onde for difícil o transporte, o 
 
 <a id="cpc-art-223"></a>
 
-### Art. 223 ⟨80/20 🔥⟩
+### Artigo 223 ⟨80/20 🔥⟩
 
 Decorrido o prazo, extingue-se o direito de praticar ou de emendar o ato processual, **independentemente** de declaração judicial, ficando assegurado, porém, à parte provar que não o realizou por justa causa.
 
@@ -742,7 +742,7 @@ Decorrido o prazo, extingue-se o direito de praticar ou de emendar o ato process
 
 <a id="cpc-art-224"></a>
 
-### Art. 224 ⟨80/20 🔥⟩
+### Artigo 224 ⟨80/20 🔥⟩
 
 **Salvo** disposição em contrário, os prazos serão contados excluindo o dia do começo e incluindo o dia do vencimento.
 
@@ -760,13 +760,13 @@ Decorrido o prazo, extingue-se o direito de praticar ou de emendar o ato process
 
 <a id="cpc-art-225"></a>
 
-### Art. 225 ⟨80/20 🔥⟩
+### Artigo 225 ⟨80/20 🔥⟩
 
 A parte poderá renunciar ao prazo estabelecido **exclusivamente** em seu favor, desde que o faça de maneira expressa.
 
 <a id="cpc-art-226"></a>
 
-### Art. 226 ⟨80/20 🔥⟩
+### Artigo 226 ⟨80/20 🔥⟩
 
 O juiz proferirá:
 
@@ -784,13 +784,13 @@ O juiz proferirá:
 
 <a id="cpc-art-227"></a>
 
-### Art. 227 ⟨80/20 🔥⟩
+### Artigo 227 ⟨80/20 🔥⟩
 
 Em qualquer grau de jurisdição, havendo motivo justificado, pode o juiz exceder, por igual tempo, os prazos a que está submetido.
 
 <a id="cpc-art-228"></a>
 
-### Art. 228 ⟨80/20 🔥⟩
+### Artigo 228 ⟨80/20 🔥⟩
 
 Incumbirá ao serventuário remeter os autos conclusos no prazo de **1 (um) dia** e executar os atos processuais no prazo de **5 (cinco) dias**, contado da data em que:
 
@@ -812,7 +812,7 @@ Incumbirá ao serventuário remeter os autos conclusos no prazo de **1 (um) dia*
 
 <a id="cpc-art-229"></a>
 
-### Art. 229 ⟨80/20 🔥⟩
+### Artigo 229 ⟨80/20 🔥⟩
 
 Os litisconsortes que tiverem diferentes procuradores, de escritórios de advocacia distintos, terão prazos contados **em dobro** para todas as suas manifestações, em qualquer juízo ou tribunal, **independentemente** de requerimento.
 
@@ -826,13 +826,13 @@ Os litisconsortes que tiverem diferentes procuradores, de escritórios de advoca
 
 <a id="cpc-art-230"></a>
 
-### Art. 230 ⟨80/20 🔥⟩
+### Artigo 230 ⟨80/20 🔥⟩
 
 O prazo para a parte, o procurador, a Advocacia Pública, a Defensoria Pública e o Ministério Público será contado da citação, da intimação ou da notificação.
 
 <a id="cpc-art-231"></a>
 
-### Art. 231 ⟨⭐ 80/20 🔥⟩
+### Artigo 231 ⟨⭐ 80/20 🔥⟩
 
 > ⭐ Caiu: [2023 · Q39](?s=tjsp2023#q-Q39)
 
@@ -860,7 +860,7 @@ O prazo para a parte, o procurador, a Advocacia Pública, a Defensoria Pública 
 
 <a id="cpc-art-231-inc-6"></a>
 
-6 - a data de juntada do comunicado de que trata o [art. 232](#cpc-art-232) ou, não havendo esse, a data de juntada da carta aos autos de origem devidamente cumprida, quando a citação ou a intimação se realizar em cumprimento de carta;
+6 - a data de juntada do comunicado de que trata o [artigo 232](#cpc-art-232) ou, não havendo esse, a data de juntada da carta aos autos de origem devidamente cumprida, quando a citação ou a intimação se realizar em cumprimento de carta;
 
 <a id="cpc-art-231-inc-7"></a>
 
@@ -892,13 +892,13 @@ O prazo para a parte, o procurador, a Advocacia Pública, a Defensoria Pública 
 
 <a id="cpc-art-232"></a>
 
-### Art. 232 ⟨80/20 🔥⟩
+### Artigo 232 ⟨80/20 🔥⟩
 
 Nos atos de comunicação por carta precatória, rogatória ou de ordem, a realização da citação ou da intimação será imediatamente informada, por meio eletrônico, pelo juiz deprecado ao juiz deprecante.
 
 <a id="cpc-art-233"></a>
 
-### Art. 233 · Da Verificação dos Prazos e das Penalidades ⟨80/20 🔥⟩
+### Artigo 233 · Da Verificação dos Prazos e das Penalidades ⟨80/20 🔥⟩
 
 Incumbe ao juiz verificar se o serventuário excedeu, sem motivo legítimo, os prazos estabelecidos em lei.
 
@@ -912,7 +912,7 @@ Incumbe ao juiz verificar se o serventuário excedeu, sem motivo legítimo, os p
 
 <a id="cpc-art-234"></a>
 
-### Art. 234 ⟨80/20 🔥⟩
+### Artigo 234 ⟨80/20 🔥⟩
 
 Os advogados públicos ou privados, o defensor público e o membro do Ministério Público devem restituir os autos no prazo do ato a ser praticado.
 
@@ -938,7 +938,7 @@ Os advogados públicos ou privados, o defensor público e o membro do Ministéri
 
 <a id="cpc-art-235"></a>
 
-### Art. 235 ⟨⭐ 80/20 🔥⟩
+### Artigo 235 ⟨⭐ 80/20 🔥⟩
 
 > ⭐ Caiu: [2024 (reaplicação) · Q39](?s=tjsp2024r#q-Q39)
 
@@ -960,7 +960,7 @@ Qualquer parte, o Ministério Público ou a Defensoria Pública poderá represen
 
 <a id="cpc-art-236"></a>
 
-### Art. 236 ⟨80/20 🔥⟩
+### Artigo 236 ⟨80/20 🔥⟩
 
 Os atos processuais serão cumpridos por ordem judicial.
 
@@ -978,13 +978,13 @@ Os atos processuais serão cumpridos por ordem judicial.
 
 <a id="cpc-art-237"></a>
 
-### Art. 237 ⟨80/20 🔥⟩
+### Artigo 237 ⟨80/20 🔥⟩
 
 Será expedida carta:
 
 <a id="cpc-art-237-inc-1"></a>
 
-1 - de ordem, pelo tribunal, na hipótese do § [2º](#cpc-art-236-p-2) do [art. 236](#cpc-art-236);
+1 - de ordem, pelo tribunal, na hipótese do § [2º](#cpc-art-236-p-2) do [artigo 236](#cpc-art-236);
 
 <a id="cpc-art-237-inc-2"></a>
 
@@ -1004,7 +1004,7 @@ Parágrafo único. Se o ato relativo a processo em curso na justiça federal ou 
 
 <a id="cpc-art-238"></a>
 
-### Art. 238 ⟨80/20 🔥⟩
+### Artigo 238 ⟨80/20 🔥⟩
 
 Citação é o ato pelo qual são convocados o réu, o executado ou o interessado para integrar a relação processual.
 
@@ -1014,7 +1014,7 @@ Parágrafo único. A citação será efetivada em até **45 (quarenta e cinco) d
 
 <a id="cpc-art-239"></a>
 
-### Art. 239 ⟨80/20 🔥⟩
+### Artigo 239 ⟨80/20 🔥⟩
 
 Para a validade do processo é indispensável a citação do réu ou do executado, **ressalvadas** as hipóteses de indeferimento da petição inicial ou de improcedência liminar do pedido.
 
@@ -1036,9 +1036,9 @@ Para a validade do processo é indispensável a citação do réu ou do executad
 
 <a id="cpc-art-240"></a>
 
-### Art. 240 ⟨80/20 🔥⟩
+### Artigo 240 ⟨80/20 🔥⟩
 
-A citação válida, ainda quando ordenada por juízo incompetente, induz litispendência, torna litigiosa a coisa e constitui em mora o devedor, **ressalvado** o disposto nos arts. 397 e 398 da Lei nº 10.406, de 10 de janeiro de 2002 (Código Civil).
+A citação válida, ainda quando ordenada por juízo incompetente, induz litispendência, torna litigiosa a coisa e constitui em mora o devedor, **ressalvado** o disposto nos artigos 397 e 398 da Lei nº 10.406, de 10 de janeiro de 2002 (Código Civil).
 
 <a id="cpc-art-240-p-1"></a>
 
@@ -1058,13 +1058,13 @@ A citação válida, ainda quando ordenada por juízo incompetente, induz litisp
 
 <a id="cpc-art-241"></a>
 
-### Art. 241 ⟨80/20 🔥⟩
+### Artigo 241 ⟨80/20 🔥⟩
 
 Transitada em julgado a sentença de mérito proferida em favor do réu antes da citação, incumbe ao escrivão ou ao chefe de secretaria comunicar-lhe o resultado do julgamento.
 
 <a id="cpc-art-242"></a>
 
-### Art. 242 ⟨80/20 🔥⟩
+### Artigo 242 ⟨80/20 🔥⟩
 
 A citação será pessoal, podendo, no entanto, ser feita na pessoa do representante legal ou do procurador do réu, do executado ou do interessado.
 
@@ -1082,7 +1082,7 @@ A citação será pessoal, podendo, no entanto, ser feita na pessoa do represent
 
 <a id="cpc-art-243"></a>
 
-### Art. 243 ⟨80/20 🔥⟩
+### Artigo 243 ⟨80/20 🔥⟩
 
 A citação poderá ser feita em qualquer lugar em que se encontre o réu, o executado ou o interessado.
 
@@ -1092,7 +1092,7 @@ Parágrafo único. O militar em serviço ativo será citado na unidade em que es
 
 <a id="cpc-art-244"></a>
 
-### Art. 244 ⟨⭐ 80/20 🔥⟩
+### Artigo 244 ⟨⭐ 80/20 🔥⟩
 
 > ⭐ Caiu: [2021 · Q39](?s=tjsp2021#q-Q39)
 
@@ -1116,7 +1116,7 @@ Não se fará a citação, **salvo** para evitar o perecimento do direito:
 
 <a id="cpc-art-245"></a>
 
-### Art. 245 ⟨80/20 🔥⟩
+### Artigo 245 ⟨80/20 🔥⟩
 
 Não se fará citação quando se verificar que o citando é mentalmente incapaz ou está impossibilitado de recebê-la.
 
@@ -1142,19 +1142,19 @@ Não se fará citação quando se verificar que o citando é mentalmente incapaz
 
 <a id="cpc-art-246"></a>
 
-### Art. 246 ⟨80/20 🔥⟩
+### Artigo 246 ⟨80/20 🔥⟩
 
 A citação será feita preferencialmente por meio eletrônico, no prazo de até **2 (dois) dias úteis**, contado da decisão que a determinar, por meio dos endereços eletrônicos indicados pelo citando no banco de dados do Poder Judiciário, conforme regulamento do Conselho Nacional de Justiça.
 
 <a id="cpc-art-247"></a>
 
-### Art. 247 ⟨80/20 🔥⟩
+### Artigo 247 ⟨80/20 🔥⟩
 
 A citação será feita por meio eletrônico ou pelo correio para qualquer comarca do País, **exceto**:
 
 <a id="cpc-art-247-inc-1"></a>
 
-1 - nas ações de estado, observado o disposto no art. 695, § 3º;
+1 - nas ações de estado, observado o disposto no artigo 695, § 3º;
 
 <a id="cpc-art-247-inc-2"></a>
 
@@ -1174,7 +1174,7 @@ A citação será feita por meio eletrônico ou pelo correio para qualquer comar
 
 <a id="cpc-art-248"></a>
 
-### Art. 248 ⟨80/20 🔥⟩
+### Artigo 248 ⟨80/20 🔥⟩
 
 Deferida a citação pelo correio, o escrivão ou o chefe de secretaria remeterá ao citando cópias da petição inicial e do despacho do juiz e comunicará o prazo para resposta, o endereço do juízo e o respectivo cartório.
 
@@ -1188,7 +1188,7 @@ Deferida a citação pelo correio, o escrivão ou o chefe de secretaria remeter�
 
 <a id="cpc-art-248-p-3"></a>
 
-§ 3º Da carta de citação no processo de conhecimento constarão os requisitos do [art. 250](#cpc-art-250).
+§ 3º Da carta de citação no processo de conhecimento constarão os requisitos do [artigo 250](#cpc-art-250).
 
 <a id="cpc-art-248-p-4"></a>
 
@@ -1196,13 +1196,13 @@ Deferida a citação pelo correio, o escrivão ou o chefe de secretaria remeter�
 
 <a id="cpc-art-249"></a>
 
-### Art. 249 ⟨80/20 🔥⟩
+### Artigo 249 ⟨80/20 🔥⟩
 
 A citação será feita por meio de oficial de justiça nas hipóteses previstas neste Código ou em lei, ou quando frustrada a citação pelo correio.
 
 <a id="cpc-art-250"></a>
 
-### Art. 250 ⟨80/20 🔥⟩
+### Artigo 250 ⟨80/20 🔥⟩
 
 O mandado que o oficial de justiça tiver de cumprir conterá:
 
@@ -1232,7 +1232,7 @@ O mandado que o oficial de justiça tiver de cumprir conterá:
 
 <a id="cpc-art-251"></a>
 
-### Art. 251 ⟨80/20 🔥⟩
+### Artigo 251 ⟨80/20 🔥⟩
 
 Incumbe ao oficial de justiça procurar o citando e, onde o encontrar, citá-lo:
 
@@ -1250,7 +1250,7 @@ Incumbe ao oficial de justiça procurar o citando e, onde o encontrar, citá-lo:
 
 <a id="cpc-art-252"></a>
 
-### Art. 252 ⟨80/20 🔥⟩
+### Artigo 252 ⟨80/20 🔥⟩
 
 Quando, por 2 (duas) vezes, o oficial de justiça houver procurado o citando em seu domicílio ou residência sem o encontrar, deverá, havendo suspeita de ocultação, intimar qualquer pessoa da família ou, em sua falta, qualquer vizinho de que, no dia útil imediato, voltará a fim de efetuar a citação, na hora que designar.
 
@@ -1260,7 +1260,7 @@ Parágrafo único. Nos condomínios edilícios ou nos loteamentos com controle d
 
 <a id="cpc-art-253"></a>
 
-### Art. 253 ⟨80/20 🔥⟩
+### Artigo 253 ⟨80/20 🔥⟩
 
 No dia e na hora designados, o oficial de justiça, **independentemente** de novo despacho, comparecerá ao domicílio ou à residência do citando a fim de realizar a diligência.
 
@@ -1282,19 +1282,19 @@ No dia e na hora designados, o oficial de justiça, **independentemente** de nov
 
 <a id="cpc-art-254"></a>
 
-### Art. 254 ⟨80/20 🔥⟩
+### Artigo 254 ⟨80/20 🔥⟩
 
 Feita a citação com hora certa, o escrivão ou chefe de secretaria enviará ao réu, executado ou interessado, no prazo de **10 (dez) dias**, contado da data da juntada do mandado aos autos, carta, telegrama ou correspondência eletrônica, dando-lhe de tudo ciência.
 
 <a id="cpc-art-255"></a>
 
-### Art. 255 ⟨80/20 🔥⟩
+### Artigo 255 ⟨80/20 🔥⟩
 
 Nas comarcas contíguas de fácil comunicação e nas que se situem na mesma região metropolitana, o oficial de justiça poderá efetuar, em qualquer delas, citações, intimações, notificações, penhoras e quaisquer outros atos executivos.
 
 <a id="cpc-art-256"></a>
 
-### Art. 256 ⟨80/20 🔥⟩
+### Artigo 256 ⟨80/20 🔥⟩
 
 A citação por edital será feita:
 
@@ -1324,7 +1324,7 @@ A citação por edital será feita:
 
 <a id="cpc-art-257"></a>
 
-### Art. 257 ⟨80/20 🔥⟩
+### Artigo 257 ⟨80/20 🔥⟩
 
 São requisitos da citação por edital:
 
@@ -1350,7 +1350,7 @@ Parágrafo único. O juiz poderá determinar que a publicação do edital seja f
 
 <a id="cpc-art-258"></a>
 
-### Art. 258 ⟨80/20 🔥⟩
+### Artigo 258 ⟨80/20 🔥⟩
 
 A parte que requerer a citação por edital, alegando dolosamente a ocorrência das circunstâncias autorizadoras para sua realização, incorrerá em **multa** de 5 (cinco) vezes o salário-mínimo.
 
@@ -1360,7 +1360,7 @@ Parágrafo único. A **multa** reverterá em benefício do citando.
 
 <a id="cpc-art-259"></a>
 
-### Art. 259 ⟨80/20 🔥⟩
+### Artigo 259 ⟨80/20 🔥⟩
 
 Serão publicados editais:
 
@@ -1378,7 +1378,7 @@ Serão publicados editais:
 
 <a id="cpc-art-260"></a>
 
-### Art. 260 ⟨80/20 🔥⟩
+### Artigo 260 ⟨80/20 🔥⟩
 
 São requisitos das cartas de ordem, precatória e rogatória:
 
@@ -1412,7 +1412,7 @@ São requisitos das cartas de ordem, precatória e rogatória:
 
 <a id="cpc-art-261"></a>
 
-### Art. 261 ⟨80/20 🔥⟩
+### Artigo 261 ⟨80/20 🔥⟩
 
 Em todas as cartas o juiz fixará o prazo para cumprimento, atendendo à facilidade das comunicações e à natureza da diligência.
 
@@ -1430,7 +1430,7 @@ Em todas as cartas o juiz fixará o prazo para cumprimento, atendendo à facilid
 
 <a id="cpc-art-262"></a>
 
-### Art. 262 ⟨80/20 🔥⟩
+### Artigo 262 ⟨80/20 🔥⟩
 
 A carta tem caráter itinerante, podendo, antes ou depois de lhe ser ordenado o cumprimento, ser encaminhada a juízo diverso do que dela consta, a fim de se praticar o ato.
 
@@ -1440,21 +1440,21 @@ Parágrafo único. O encaminhamento da carta a outro juízo será imediatamente 
 
 <a id="cpc-art-263"></a>
 
-### Art. 263 ⟨80/20 🔥⟩
+### Artigo 263 ⟨80/20 🔥⟩
 
 As cartas deverão, preferencialmente, ser expedidas por meio eletrônico, caso em que a assinatura do juiz deverá ser eletrônica, na forma da lei.
 
 <a id="cpc-art-264"></a>
 
-### Art. 264 ⟨80/20 🔥⟩
+### Artigo 264 ⟨80/20 🔥⟩
 
-A carta de ordem e a carta precatória por meio eletrônico, por telefone ou por telegrama conterão, em resumo substancial, os requisitos mencionados no [art. 250](#cpc-art-250), especialmente no que se refere à aferição da autenticidade.
+A carta de ordem e a carta precatória por meio eletrônico, por telefone ou por telegrama conterão, em resumo substancial, os requisitos mencionados no [artigo 250](#cpc-art-250), especialmente no que se refere à aferição da autenticidade.
 
 <a id="cpc-art-265"></a>
 
-### Art. 265 ⟨80/20 🔥⟩
+### Artigo 265 ⟨80/20 🔥⟩
 
-O secretário do tribunal, o escrivão ou o chefe de secretaria do juízo deprecante transmitirá, por telefone, a carta de ordem ou a carta precatória ao juízo em que houver de se cumprir o ato, por intermédio do escrivão do primeiro ofício da primeira vara, se houver na comarca mais de um ofício ou de uma vara, observando-se, quanto aos requisitos, o disposto no [art. 264](#cpc-art-264).
+O secretário do tribunal, o escrivão ou o chefe de secretaria do juízo deprecante transmitirá, por telefone, a carta de ordem ou a carta precatória ao juízo em que houver de se cumprir o ato, por intermédio do escrivão do primeiro ofício da primeira vara, se houver na comarca mais de um ofício ou de uma vara, observando-se, quanto aos requisitos, o disposto no [artigo 264](#cpc-art-264).
 
 <a id="cpc-art-265-p-1"></a>
 
@@ -1466,13 +1466,13 @@ O secretário do tribunal, o escrivão ou o chefe de secretaria do juízo deprec
 
 <a id="cpc-art-266"></a>
 
-### Art. 266 ⟨80/20 🔥⟩
+### Artigo 266 ⟨80/20 🔥⟩
 
 Serão praticados de ofício os atos requisitados por meio eletrônico e de telegrama, devendo a parte depositar, contudo, na secretaria do tribunal ou no cartório do juízo deprecante, a importância correspondente às despesas que serão feitas no juízo em que houver de praticar-se o ato.
 
 <a id="cpc-art-267"></a>
 
-### Art. 267 ⟨80/20 🔥⟩
+### Artigo 267 ⟨80/20 🔥⟩
 
 O juiz recusará cumprimento a carta precatória ou arbitral, devolvendo-a com decisão motivada quando:
 
@@ -1494,13 +1494,13 @@ Parágrafo único. No caso de incompetência em razão da matéria ou da hierarq
 
 <a id="cpc-art-268"></a>
 
-### Art. 268 ⟨80/20 🔥⟩
+### Artigo 268 ⟨80/20 🔥⟩
 
 Cumprida a carta, será devolvida ao juízo de origem no prazo de **10 (dez) dias**, **independentemente** de traslado, pagas as custas pela parte.
 
 <a id="cpc-art-269"></a>
 
-### Art. 269 ⟨80/20 🔥⟩
+### Artigo 269 ⟨80/20 🔥⟩
 
 Intimação é o ato pelo qual se dá ciência a alguém dos atos e dos termos do processo.
 
@@ -1518,23 +1518,23 @@ Intimação é o ato pelo qual se dá ciência a alguém dos atos e dos termos d
 
 <a id="cpc-art-270"></a>
 
-### Art. 270 ⟨80/20 🔥⟩
+### Artigo 270 ⟨80/20 🔥⟩
 
 As intimações realizam-se, sempre que possível, por meio eletrônico, na forma da lei.
 
 <a id="cpc-art-270-p-u"></a>
 
-Parágrafo único. Aplica-se ao Ministério Público, à Defensoria Pública e à Advocacia Pública o disposto no § 1º do [art. 246](#cpc-art-246).
+Parágrafo único. Aplica-se ao Ministério Público, à Defensoria Pública e à Advocacia Pública o disposto no § 1º do [artigo 246](#cpc-art-246).
 
 <a id="cpc-art-271"></a>
 
-### Art. 271 ⟨80/20 🔥⟩
+### Artigo 271 ⟨80/20 🔥⟩
 
 O juiz determinará de ofício as intimações em processos pendentes, **salvo** disposição em contrário.
 
 <a id="cpc-art-272"></a>
 
-### Art. 272 ⟨⭐ 80/20 🔥⟩
+### Artigo 272 ⟨⭐ 80/20 🔥⟩
 
 > ⭐ Caiu: [2024 · Q39](?s=tjsp2024#q-Q39)
 
@@ -1578,7 +1578,7 @@ Quando não realizadas por meio eletrônico, consideram-se feitas as intimaçõe
 
 <a id="cpc-art-273"></a>
 
-### Art. 273 ⟨80/20 🔥⟩
+### Artigo 273 ⟨80/20 🔥⟩
 
 Se inviável a intimação por meio eletrônico e não houver na localidade publicação em órgão oficial, incumbirá ao escrivão ou chefe de secretaria intimar de todos os atos do processo os advogados das partes:
 
@@ -1592,7 +1592,7 @@ Se inviável a intimação por meio eletrônico e não houver na localidade publ
 
 <a id="cpc-art-274"></a>
 
-### Art. 274 ⟨80/20 🔥⟩
+### Artigo 274 ⟨80/20 🔥⟩
 
 Não dispondo a lei de outro modo, as intimações serão feitas às partes, aos seus representantes legais, aos advogados e aos demais sujeitos do processo pelo correio ou, se presentes em cartório, diretamente pelo escrivão ou chefe de secretaria.
 
@@ -1602,7 +1602,7 @@ Parágrafo único. Presumem-se válidas as intimações dirigidas ao endereço c
 
 <a id="cpc-art-275"></a>
 
-### Art. 275 ⟨80/20 🔥⟩
+### Artigo 275 ⟨80/20 🔥⟩
 
 A intimação será feita por oficial de justiça quando frustrada a realização por meio eletrônico ou pelo correio.
 
@@ -1630,7 +1630,7 @@ A intimação será feita por oficial de justiça quando frustrada a realizaçã
 
 <a id="cpc-art-294"></a>
 
-### Art. 294 ⟨⭐⟩
+### Artigo 294 ⟨⭐⟩
 
 > ⭐ Caiu: [2023 · Q40](?s=tjsp2023#q-Q40)
 
@@ -1642,13 +1642,13 @@ Parágrafo único. A tutela provisória de urgência, cautelar ou antecipada, po
 
 <a id="cpc-art-295"></a>
 
-### Art. 295
+### Artigo 295
 
 A tutela provisória requerida em caráter incidental independe do pagamento de custas.
 
 <a id="cpc-art-296"></a>
 
-### Art. 296
+### Artigo 296
 
 A tutela provisória conserva sua eficácia na pendência do processo, mas pode, a qualquer tempo, ser revogada ou modificada.
 
@@ -1658,7 +1658,7 @@ Parágrafo único. **Salvo** decisão judicial em contrário, a tutela provisór
 
 <a id="cpc-art-297"></a>
 
-### Art. 297
+### Artigo 297
 
 O juiz poderá determinar as medidas que considerar adequadas para efetivação da tutela provisória.
 
@@ -1668,13 +1668,13 @@ Parágrafo único. A efetivação da tutela provisória observará as normas ref
 
 <a id="cpc-art-298"></a>
 
-### Art. 298
+### Artigo 298
 
 Na decisão que conceder, negar, modificar ou revogar a tutela provisória, o juiz motivará seu convencimento de modo claro e preciso.
 
 <a id="cpc-art-299"></a>
 
-### Art. 299
+### Artigo 299
 
 A tutela provisória será requerida ao juízo da causa e, quando antecedente, ao juízo competente para conhecer do pedido principal.
 
@@ -1684,7 +1684,7 @@ Parágrafo único. **Ressalvada** disposição especial, na ação de competênc
 
 <a id="cpc-art-300"></a>
 
-### Art. 300 ⟨⭐⟩
+### Artigo 300 ⟨⭐⟩
 
 > ⭐ Caiu: [2023 · Q40](?s=tjsp2023#q-Q40)
 
@@ -1704,13 +1704,13 @@ A tutela de urgência será concedida quando houver elementos que evidenciem a p
 
 <a id="cpc-art-301"></a>
 
-### Art. 301
+### Artigo 301
 
 A tutela de urgência de natureza cautelar pode ser efetivada mediante arresto, sequestro, arrolamento de bens, registro de protesto contra alienação de bem e qualquer outra medida idônea para asseguração do direito.
 
 <a id="cpc-art-302"></a>
 
-### Art. 302
+### Artigo 302
 
 **Independentemente** da reparação por dano processual, a parte responde pelo prejuízo que a efetivação da tutela de urgência causar à parte adversa, se:
 
@@ -1736,7 +1736,7 @@ Parágrafo único. A indenização será liquidada nos autos em que a medida tiv
 
 <a id="cpc-art-303"></a>
 
-### Art. 303
+### Artigo 303
 
 Nos casos em que a urgência for contemporânea à propositura da ação, a petição inicial pode limitar-se ao requerimento da tutela antecipada e à indicação do pedido de tutela final, com a exposição da lide, do direito que se busca realizar e do perigo de dano ou do risco ao resultado útil do processo.
 
@@ -1750,11 +1750,11 @@ Nos casos em que a urgência for contemporânea à propositura da ação, a peti
 
 <a id="cpc-art-303-p-1-inc-2"></a>
 
-2 - o réu será citado e intimado para a audiência de conciliação ou de mediação na forma do [art. 334](#cpc-art-334);
+2 - o réu será citado e intimado para a audiência de conciliação ou de mediação na forma do [artigo 334](#cpc-art-334);
 
 <a id="cpc-art-303-p-1-inc-3"></a>
 
-3 - não havendo autocomposição, o prazo para contestação será contado na forma do [art. 335](#cpc-art-335).
+3 - não havendo autocomposição, o prazo para contestação será contado na forma do [artigo 335](#cpc-art-335).
 
 <a id="cpc-art-303-p-2"></a>
 
@@ -1778,11 +1778,11 @@ Nos casos em que a urgência for contemporânea à propositura da ação, a peti
 
 <a id="cpc-art-304"></a>
 
-### Art. 304 ⟨⭐×2⟩
+### Artigo 304 ⟨⭐×2⟩
 
 > ⭐ Caiu: [2018 · Q40](?s=tjsp2018#q-Q40) · [2024 · Q40](?s=tjsp2024#q-Q40)
 
-A tutela antecipada, concedida nos termos do [art. 303](#cpc-art-303), torna-se estável se da decisão que a conceder não for interposto o respectivo recurso.
+A tutela antecipada, concedida nos termos do [artigo 303](#cpc-art-303), torna-se estável se da decisão que a conceder não for interposto o respectivo recurso.
 
 <a id="cpc-art-304-p-1"></a>
 
@@ -1810,23 +1810,23 @@ A tutela antecipada, concedida nos termos do [art. 303](#cpc-art-303), torna-se 
 
 <a id="cpc-art-305"></a>
 
-### Art. 305
+### Artigo 305
 
 A petição inicial da ação que visa à prestação de tutela cautelar em caráter antecedente indicará a lide e seu fundamento, a exposição sumária do direito que se objetiva assegurar e o perigo de dano ou o risco ao resultado útil do processo.
 
 <a id="cpc-art-305-p-u"></a>
 
-Parágrafo único. Caso entenda que o pedido a que se refere o caput tem natureza antecipada, o juiz observará o disposto no [art. 303](#cpc-art-303).
+Parágrafo único. Caso entenda que o pedido a que se refere o caput tem natureza antecipada, o juiz observará o disposto no [artigo 303](#cpc-art-303).
 
 <a id="cpc-art-306"></a>
 
-### Art. 306
+### Artigo 306
 
 O réu será citado para, no prazo de **5 (cinco) dias**, contestar o pedido e indicar as provas que pretende produzir.
 
 <a id="cpc-art-307"></a>
 
-### Art. 307
+### Artigo 307
 
 Não sendo contestado o pedido, os fatos alegados pelo autor presumir-se-ão aceitos pelo réu como ocorridos, caso em que o juiz decidirá dentro de **5 (cinco) dias**.
 
@@ -1836,7 +1836,7 @@ Parágrafo único. Contestado o pedido no prazo legal, observar-se-á o procedim
 
 <a id="cpc-art-308"></a>
 
-### Art. 308 ⟨⭐⟩
+### Artigo 308 ⟨⭐⟩
 
 > ⭐ Caiu: [2021 · Q40](?s=tjsp2021#q-Q40)
 
@@ -1852,15 +1852,15 @@ Efetivada a tutela cautelar, o pedido principal terá de ser formulado pelo auto
 
 <a id="cpc-art-308-p-3"></a>
 
-§ 3º Apresentado o pedido principal, as partes serão intimadas para a audiência de conciliação ou de mediação, na forma do [art. 334](#cpc-art-334), por seus advogados ou pessoalmente, sem necessidade de nova citação do réu.
+§ 3º Apresentado o pedido principal, as partes serão intimadas para a audiência de conciliação ou de mediação, na forma do [artigo 334](#cpc-art-334), por seus advogados ou pessoalmente, sem necessidade de nova citação do réu.
 
 <a id="cpc-art-308-p-4"></a>
 
-§ 4º Não havendo autocomposição, o prazo para contestação será contado na forma do [art. 335](#cpc-art-335).
+§ 4º Não havendo autocomposição, o prazo para contestação será contado na forma do [artigo 335](#cpc-art-335).
 
 <a id="cpc-art-309"></a>
 
-### Art. 309
+### Artigo 309
 
 Cessa a eficácia da tutela concedida em caráter antecedente, se:
 
@@ -1882,13 +1882,13 @@ Parágrafo único. Se por qualquer motivo cessar a eficácia da tutela cautelar,
 
 <a id="cpc-art-310"></a>
 
-### Art. 310
+### Artigo 310
 
 O indeferimento da tutela cautelar não obsta a que a parte formule o pedido principal, nem influi no julgamento desse, **salvo** se o motivo do indeferimento for o reconhecimento de decadência ou de prescrição.
 
 <a id="cpc-art-311"></a>
 
-### Art. 311 ⟨⭐×2⟩
+### Artigo 311 ⟨⭐×2⟩
 
 > ⭐ Caiu: [2017 · Q41](?s=tjsp2017#q-Q41) · [2024 (reaplicação) · Q40](?s=tjsp2024r#q-Q40)
 
@@ -1918,7 +1918,7 @@ Parágrafo único. Nas hipóteses dos incisos [2 ](#cpc-art-311-inc-2)e [3](#cpc
 
 <a id="cpc-art-318"></a>
 
-### Art. 318
+### Artigo 318
 
 Aplica-se a todas as causas o procedimento comum, **salvo** disposição em contrário deste Código ou de lei.
 
@@ -1928,7 +1928,7 @@ Parágrafo único. O procedimento comum aplica-se subsidiariamente aos demais pr
 
 <a id="cpc-art-319"></a>
 
-### Art. 319 · Dos Requisitos da Petição Inicial
+### Artigo 319 · Dos Requisitos da Petição Inicial
 
 A petição inicial indicará:
 
@@ -1974,15 +1974,15 @@ A petição inicial indicará:
 
 <a id="cpc-art-320"></a>
 
-### Art. 320
+### Artigo 320
 
 A petição inicial será instruída com os documentos indispensáveis à propositura da ação.
 
 <a id="cpc-art-321"></a>
 
-### Art. 321
+### Artigo 321
 
-O juiz, ao verificar que a petição inicial não preenche os requisitos dos arts. [319](#cpc-art-319) e [320](#cpc-art-320) ou que apresenta defeitos e irregularidades capazes de dificultar o julgamento de mérito, determinará que o autor, no prazo de **15 (quinze) dias**, a emende ou a complete, indicando com precisão o que deve ser corrigido ou completado.
+O juiz, ao verificar que a petição inicial não preenche os requisitos dos artigos [319](#cpc-art-319) e [320](#cpc-art-320) ou que apresenta defeitos e irregularidades capazes de dificultar o julgamento de mérito, determinará que o autor, no prazo de **15 (quinze) dias**, a emende ou a complete, indicando com precisão o que deve ser corrigido ou completado.
 
 <a id="cpc-art-321-p-u"></a>
 
@@ -1990,7 +1990,7 @@ Parágrafo único. Se o autor não cumprir a diligência, o juiz indeferirá a p
 
 <a id="cpc-art-322"></a>
 
-### Art. 322 · Do Pedido
+### Artigo 322 · Do Pedido
 
 O pedido deve ser certo.
 
@@ -2004,13 +2004,13 @@ O pedido deve ser certo.
 
 <a id="cpc-art-323"></a>
 
-### Art. 323
+### Artigo 323
 
 Na ação que tiver por objeto cumprimento de obrigação em prestações sucessivas, essas serão consideradas incluídas no pedido, **independentemente** de declaração expressa do autor, e serão incluídas na condenação, enquanto durar a obrigação, se o devedor, no curso do processo, deixar de pagá-las ou de consigná-las.
 
 <a id="cpc-art-324"></a>
 
-### Art. 324
+### Artigo 324
 
 O pedido deve ser determinado.
 
@@ -2036,7 +2036,7 @@ O pedido deve ser determinado.
 
 <a id="cpc-art-325"></a>
 
-### Art. 325 ⟨⭐⟩
+### Artigo 325 ⟨⭐⟩
 
 > ⭐ Caiu: [2021 · Q41](?s=tjsp2021#q-Q41)
 
@@ -2048,7 +2048,7 @@ Parágrafo único. Quando, pela lei ou pelo contrato, a escolha couber ao devedo
 
 <a id="cpc-art-326"></a>
 
-### Art. 326
+### Artigo 326
 
 É lícito formular mais de um pedido em ordem subsidiária, a fim de que o juiz conheça do posterior, quando não acolher o anterior.
 
@@ -2058,7 +2058,7 @@ Parágrafo único. É lícito formular mais de um pedido, alternativamente, para
 
 <a id="cpc-art-327"></a>
 
-### Art. 327
+### Artigo 327
 
 É lícita a cumulação, em um único processo, contra o mesmo réu, de vários pedidos, ainda que entre eles não haja conexão.
 
@@ -2084,17 +2084,17 @@ Parágrafo único. É lícito formular mais de um pedido, alternativamente, para
 
 <a id="cpc-art-327-p-3"></a>
 
-§ 3º O inciso 1 do § [1º](#cpc-art-327-p-1) não se aplica às cumulações de pedidos de que trata o [art. 326](#cpc-art-326).
+§ 3º O inciso 1 do § [1º](#cpc-art-327-p-1) não se aplica às cumulações de pedidos de que trata o [artigo 326](#cpc-art-326).
 
 <a id="cpc-art-328"></a>
 
-### Art. 328
+### Artigo 328
 
 Na obrigação indivisível com pluralidade de credores, aquele que não participou do processo receberá sua parte, deduzidas as despesas na proporção de seu crédito.
 
 <a id="cpc-art-329"></a>
 
-### Art. 329
+### Artigo 329
 
 O autor poderá:
 
@@ -2112,7 +2112,7 @@ Parágrafo único. Aplica-se o disposto neste artigo à reconvenção e à respe
 
 <a id="cpc-art-330"></a>
 
-### Art. 330 · Do Indeferimento da Petição Inicial
+### Artigo 330 · Do Indeferimento da Petição Inicial
 
 A petição inicial será indeferida quando:
 
@@ -2130,7 +2130,7 @@ A petição inicial será indeferida quando:
 
 <a id="cpc-art-330-inc-4"></a>
 
-4 - não atendidas as prescrições dos arts. 106 e [321](#cpc-art-321).
+4 - não atendidas as prescrições dos artigos 106 e [321](#cpc-art-321).
 
 <a id="cpc-art-330-p-1"></a>
 
@@ -2162,7 +2162,7 @@ A petição inicial será indeferida quando:
 
 <a id="cpc-art-331"></a>
 
-### Art. 331
+### Artigo 331
 
 Indeferida a petição inicial, o autor poderá apelar, **facultado** ao juiz, no prazo de **5 (cinco) dias**, retratar-se.
 
@@ -2172,7 +2172,7 @@ Indeferida a petição inicial, o autor poderá apelar, **facultado** ao juiz, n
 
 <a id="cpc-art-331-p-2"></a>
 
-§ 2º Sendo a sentença reformada pelo tribunal, o prazo para a contestação começará a correr da intimação do retorno dos autos, observado o disposto no [art. 334](#cpc-art-334).
+§ 2º Sendo a sentença reformada pelo tribunal, o prazo para a contestação começará a correr da intimação do retorno dos autos, observado o disposto no [artigo 334](#cpc-art-334).
 
 <a id="cpc-art-331-p-3"></a>
 
@@ -2180,7 +2180,7 @@ Indeferida a petição inicial, o autor poderá apelar, **facultado** ao juiz, n
 
 <a id="cpc-art-332"></a>
 
-### Art. 332 ⟨⭐⟩
+### Artigo 332 ⟨⭐⟩
 
 > ⭐ Caiu: [2018 · Q44](?s=tjsp2018#q-Q44)
 
@@ -2208,7 +2208,7 @@ Nas causas que dispensem a fase instrutória, o juiz, **independentemente** da c
 
 <a id="cpc-art-332-p-2"></a>
 
-§ 2º Não interposta a apelação, o réu será intimado do trânsito em julgado da sentença, nos termos do [art. 241](#cpc-art-241).
+§ 2º Não interposta a apelação, o réu será intimado do trânsito em julgado da sentença, nos termos do [artigo 241](#cpc-art-241).
 
 <a id="cpc-art-332-p-3"></a>
 
@@ -2220,11 +2220,11 @@ Nas causas que dispensem a fase instrutória, o juiz, **independentemente** da c
 
 <a id="cpc-art-333"></a>
 
-### Art. 333
+### Artigo 333
 
 <a id="cpc-art-334"></a>
 
-### Art. 334 ⟨⭐⟩
+### Artigo 334 ⟨⭐⟩
 
 > ⭐ Caiu: [2024 · Q41](?s=tjsp2024#q-Q41)
 
@@ -2288,7 +2288,7 @@ Se a petição inicial preencher os requisitos essenciais e não for o caso de i
 
 <a id="cpc-art-335"></a>
 
-### Art. 335
+### Artigo 335
 
 O réu poderá oferecer contestação, por petição, no prazo de **15 (quinze) dias**, cujo termo inicial será a data:
 
@@ -2298,29 +2298,29 @@ O réu poderá oferecer contestação, por petição, no prazo de **15 (quinze) 
 
 <a id="cpc-art-335-inc-2"></a>
 
-2 - do protocolo do pedido de cancelamento da audiência de conciliação ou de mediação apresentado pelo réu, quando ocorrer a hipótese do [art. 334](#cpc-art-334), [§ 4º](#cpc-art-334-p-4), inciso [1](#cpc-art-335-inc-1);
+2 - do protocolo do pedido de cancelamento da audiência de conciliação ou de mediação apresentado pelo réu, quando ocorrer a hipótese do [artigo 334](#cpc-art-334), [§ 4º](#cpc-art-334-p-4), inciso [1](#cpc-art-335-inc-1);
 
 <a id="cpc-art-335-inc-3"></a>
 
-3 - prevista no [art. 231](#cpc-art-231), de acordo com o modo como foi feita a citação, nos demais casos.
+3 - prevista no [artigo 231](#cpc-art-231), de acordo com o modo como foi feita a citação, nos demais casos.
 
 <a id="cpc-art-335-p-1"></a>
 
-§ 1º No caso de litisconsórcio passivo, ocorrendo a hipótese do [art. 334](#cpc-art-334), [§ 6º](#cpc-art-334-p-6), o termo inicial previsto no inciso [2](#cpc-art-335-inc-2) será, para cada um dos réus, a data de apresentação de seu respectivo pedido de cancelamento da audiência.
+§ 1º No caso de litisconsórcio passivo, ocorrendo a hipótese do [artigo 334](#cpc-art-334), [§ 6º](#cpc-art-334-p-6), o termo inicial previsto no inciso [2](#cpc-art-335-inc-2) será, para cada um dos réus, a data de apresentação de seu respectivo pedido de cancelamento da audiência.
 
 <a id="cpc-art-335-p-2"></a>
 
-§ 2º Quando ocorrer a hipótese do [art. 334](#cpc-art-334), [§ 4º](#cpc-art-334-p-4), inciso [2](#cpc-art-335-inc-2), havendo litisconsórcio passivo e o autor desistir da ação em relação a réu ainda não citado, o prazo para resposta correrá da data de intimação da decisão que homologar a desistência.
+§ 2º Quando ocorrer a hipótese do [artigo 334](#cpc-art-334), [§ 4º](#cpc-art-334-p-4), inciso [2](#cpc-art-335-inc-2), havendo litisconsórcio passivo e o autor desistir da ação em relação a réu ainda não citado, o prazo para resposta correrá da data de intimação da decisão que homologar a desistência.
 
 <a id="cpc-art-336"></a>
 
-### Art. 336
+### Artigo 336
 
 Incumbe ao réu alegar, na contestação, toda a matéria de defesa, expondo as razões de fato e de direito com que impugna o pedido do autor e especificando as provas que pretende produzir.
 
 <a id="cpc-art-337"></a>
 
-### Art. 337
+### Artigo 337
 
 Incumbe ao réu, antes de discutir o mérito, alegar:
 
@@ -2402,23 +2402,23 @@ Incumbe ao réu, antes de discutir o mérito, alegar:
 
 <a id="cpc-art-338"></a>
 
-### Art. 338
+### Artigo 338
 
 Alegando o réu, na contestação, ser parte ilegítima ou não ser o responsável pelo prejuízo invocado, o juiz facultará ao autor, em **15 (quinze) dias**, a alteração da petição inicial para substituição do réu.
 
 <a id="cpc-art-338-p-u"></a>
 
-Parágrafo único. Realizada a substituição, o autor reembolsará as despesas e pagará os honorários ao procurador do réu excluído, que serão fixados entre três e cinco por cento do valor da causa ou, sendo este irrisório, nos termos do art. 85, § 8º.
+Parágrafo único. Realizada a substituição, o autor reembolsará as despesas e pagará os honorários ao procurador do réu excluído, que serão fixados entre três e cinco por cento do valor da causa ou, sendo este irrisório, nos termos do artigo 85, § 8º.
 
 <a id="cpc-art-339"></a>
 
-### Art. 339
+### Artigo 339
 
 Quando alegar sua ilegitimidade, incumbe ao réu indicar o sujeito passivo da relação jurídica discutida sempre que tiver conhecimento, **sob pena de** arcar com as despesas processuais e de indenizar o autor pelos prejuízos decorrentes da falta de indicação.
 
 <a id="cpc-art-339-p-1"></a>
 
-§ 1º O autor, ao aceitar a indicação, procederá, no prazo de **15 (quinze) dias**, à alteração da petição inicial para a substituição do réu, observando-se, ainda, o parágrafo único do [art. 338](#cpc-art-338).
+§ 1º O autor, ao aceitar a indicação, procederá, no prazo de **15 (quinze) dias**, à alteração da petição inicial para a substituição do réu, observando-se, ainda, o parágrafo único do [artigo 338](#cpc-art-338).
 
 <a id="cpc-art-339-p-2"></a>
 
@@ -2426,7 +2426,7 @@ Quando alegar sua ilegitimidade, incumbe ao réu indicar o sujeito passivo da re
 
 <a id="cpc-art-340"></a>
 
-### Art. 340
+### Artigo 340
 
 Havendo alegação de incompetência relativa ou absoluta, a contestação poderá ser protocolada no foro de domicílio do réu, fato que será imediatamente comunicado ao juiz da causa, preferencialmente por meio eletrônico.
 
@@ -2448,7 +2448,7 @@ Havendo alegação de incompetência relativa ou absoluta, a contestação poder
 
 <a id="cpc-art-341"></a>
 
-### Art. 341
+### Artigo 341
 
 Incumbe também ao réu manifestar-se precisamente sobre as alegações de fato constantes da petição inicial, presumindo-se verdadeiras as não impugnadas, **salvo** se:
 
@@ -2470,7 +2470,7 @@ Parágrafo único. O ônus da impugnação especificada dos fatos não se aplica
 
 <a id="cpc-art-342"></a>
 
-### Art. 342
+### Artigo 342
 
 Depois da contestação, só é lícito ao réu deduzir novas alegações quando:
 
@@ -2488,7 +2488,7 @@ Depois da contestação, só é lícito ao réu deduzir novas alegações quando
 
 <a id="cpc-art-343"></a>
 
-### Art. 343
+### Artigo 343
 
 Na contestação, é lícito ao réu propor reconvenção para manifestar pretensão própria, conexa com a ação principal ou com o fundamento da defesa.
 
@@ -2518,15 +2518,15 @@ Na contestação, é lícito ao réu propor reconvenção para manifestar preten
 
 <a id="cpc-art-344"></a>
 
-### Art. 344
+### Artigo 344
 
 Se o réu não contestar a ação, será considerado revel e presumir-se-ão verdadeiras as alegações de fato formuladas pelo autor.
 
 <a id="cpc-art-345"></a>
 
-### Art. 345
+### Artigo 345
 
-A revelia não produz o efeito mencionado no [art. 344](#cpc-art-344) se:
+A revelia não produz o efeito mencionado no [artigo 344](#cpc-art-344) se:
 
 <a id="cpc-art-345-inc-1"></a>
 
@@ -2546,7 +2546,7 @@ A revelia não produz o efeito mencionado no [art. 344](#cpc-art-344) se:
 
 <a id="cpc-art-346"></a>
 
-### Art. 346
+### Artigo 346
 
 Os prazos contra o revel que não tenha patrono nos autos fluirão da data de publicação do ato decisório no órgão oficial.
 
@@ -2556,51 +2556,51 @@ Parágrafo único. O revel poderá intervir no processo em qualquer fase, recebe
 
 <a id="cpc-art-347"></a>
 
-### Art. 347
+### Artigo 347
 
 Findo o prazo para a contestação, o juiz tomará, conforme o caso, as providências preliminares constantes das seções deste Capítulo.
 
 <a id="cpc-art-348"></a>
 
-### Art. 348 · Da Não Incidência dos Efeitos da Revelia
+### Artigo 348 · Da Não Incidência dos Efeitos da Revelia
 
-Se o réu não contestar a ação, o juiz, verificando a inocorrência do efeito da revelia previsto no [art. 344](#cpc-art-344), ordenará que o autor especifique as provas que pretenda produzir, se ainda não as tiver indicado.
+Se o réu não contestar a ação, o juiz, verificando a inocorrência do efeito da revelia previsto no [artigo 344](#cpc-art-344), ordenará que o autor especifique as provas que pretenda produzir, se ainda não as tiver indicado.
 
 <a id="cpc-art-349"></a>
 
-### Art. 349
+### Artigo 349
 
 Ao réu revel será lícita a produção de provas, contrapostas às alegações do autor, desde que se faça representar nos autos a tempo de praticar os atos processuais indispensáveis a essa produção.
 
 <a id="cpc-art-350"></a>
 
-### Art. 350 · Do Fato Impeditivo, Modificativo ou Extintivo do Direito do Autor
+### Artigo 350 · Do Fato Impeditivo, Modificativo ou Extintivo do Direito do Autor
 
 Se o réu alegar fato impeditivo, modificativo ou extintivo do direito do autor, este será ouvido no prazo de **15 (quinze) dias**, permitindo-lhe o juiz a produção de prova.
 
 <a id="cpc-art-351"></a>
 
-### Art. 351 · Das Alegações do Réu
+### Artigo 351 · Das Alegações do Réu
 
-Se o réu alegar qualquer das matérias enumeradas no [art. 337](#cpc-art-337), o juiz determinará a oitiva do autor no prazo de **15 (quinze) dias**, permitindo-lhe a produção de prova.
+Se o réu alegar qualquer das matérias enumeradas no [artigo 337](#cpc-art-337), o juiz determinará a oitiva do autor no prazo de **15 (quinze) dias**, permitindo-lhe a produção de prova.
 
 <a id="cpc-art-352"></a>
 
-### Art. 352
+### Artigo 352
 
 Verificando a existência de irregularidades ou de vícios sanáveis, o juiz determinará sua correção em prazo nunca superior a **30 (trinta) dias**.
 
 <a id="cpc-art-353"></a>
 
-### Art. 353
+### Artigo 353
 
 Cumpridas as providências preliminares ou não havendo necessidade delas, o juiz proferirá julgamento conforme o estado do processo, observando o que dispõe o Capítulo 10.
 
 <a id="cpc-art-354"></a>
 
-### Art. 354 · Da Extinção do Processo
+### Artigo 354 · Da Extinção do Processo
 
-Ocorrendo qualquer das hipóteses previstas nos arts. [485](#cpc-art-485) e [487](#cpc-art-487), incisos 2 e 3, o juiz proferirá sentença.
+Ocorrendo qualquer das hipóteses previstas nos artigos [485](#cpc-art-485) e [487](#cpc-art-487), incisos 2 e 3, o juiz proferirá sentença.
 
 <a id="cpc-art-354-p-u"></a>
 
@@ -2608,7 +2608,7 @@ Parágrafo único. A decisão a que se refere o caput pode dizer respeito a apen
 
 <a id="cpc-art-355"></a>
 
-### Art. 355 · Do Julgamento Antecipado do Mérito
+### Artigo 355 · Do Julgamento Antecipado do Mérito
 
 O juiz julgará antecipadamente o pedido, proferindo sentença com resolução de mérito, quando:
 
@@ -2618,11 +2618,11 @@ O juiz julgará antecipadamente o pedido, proferindo sentença com resolução d
 
 <a id="cpc-art-355-inc-2"></a>
 
-2 - o réu for revel, ocorrer o efeito previsto no [art. 344](#cpc-art-344) e não houver requerimento de prova, na forma do [art. 349](#cpc-art-349).
+2 - o réu for revel, ocorrer o efeito previsto no [artigo 344](#cpc-art-344) e não houver requerimento de prova, na forma do [artigo 349](#cpc-art-349).
 
 <a id="cpc-art-356"></a>
 
-### Art. 356 · Do Julgamento Antecipado Parcial do Mérito ⟨⭐⟩
+### Artigo 356 · Do Julgamento Antecipado Parcial do Mérito ⟨⭐⟩
 
 > ⭐ Caiu: [2024 (reaplicação) · Q41](?s=tjsp2024r#q-Q41)
 
@@ -2634,7 +2634,7 @@ O juiz decidirá parcialmente o mérito quando um ou mais dos pedidos formulados
 
 <a id="cpc-art-356-inc-2"></a>
 
-2 - estiver em condições de imediato julgamento, nos termos do [art. 355](#cpc-art-355).
+2 - estiver em condições de imediato julgamento, nos termos do [artigo 355](#cpc-art-355).
 
 <a id="cpc-art-356-p-1"></a>
 
@@ -2658,7 +2658,7 @@ O juiz decidirá parcialmente o mérito quando um ou mais dos pedidos formulados
 
 <a id="cpc-art-357"></a>
 
-### Art. 357 · Do Saneamento e da Organização do Processo
+### Artigo 357 · Do Saneamento e da Organização do Processo
 
 Não ocorrendo nenhuma das hipóteses deste Capítulo, deverá o juiz, em decisão de saneamento e de organização do processo:
 
@@ -2672,7 +2672,7 @@ Não ocorrendo nenhuma das hipóteses deste Capítulo, deverá o juiz, em decis�
 
 <a id="cpc-art-357-inc-3"></a>
 
-3 - definir a distribuição do ônus da prova, observado o [art. 373](#cpc-art-373);
+3 - definir a distribuição do ônus da prova, observado o [artigo 373](#cpc-art-373);
 
 <a id="cpc-art-357-inc-4"></a>
 
@@ -2712,7 +2712,7 @@ Não ocorrendo nenhuma das hipóteses deste Capítulo, deverá o juiz, em decis�
 
 <a id="cpc-art-357-p-8"></a>
 
-§ 8º Caso tenha sido determinada a produção de prova pericial, o juiz deve observar o disposto no [art. 465](#cpc-art-465) e, se possível, estabelecer, desde logo, calendário para sua realização.
+§ 8º Caso tenha sido determinada a produção de prova pericial, o juiz deve observar o disposto no [artigo 465](#cpc-art-465) e, se possível, estabelecer, desde logo, calendário para sua realização.
 
 <a id="cpc-art-357-p-9"></a>
 
@@ -2720,19 +2720,19 @@ Não ocorrendo nenhuma das hipóteses deste Capítulo, deverá o juiz, em decis�
 
 <a id="cpc-art-358"></a>
 
-### Art. 358
+### Artigo 358
 
 No dia e na hora designados, o juiz declarará aberta a audiência de instrução e julgamento e mandará apregoar as partes e os respectivos advogados, bem como outras pessoas que dela devam participar.
 
 <a id="cpc-art-359"></a>
 
-### Art. 359
+### Artigo 359
 
 Instalada a audiência, o juiz tentará conciliar as partes, **independentemente** do emprego anterior de outros métodos de solução consensual de conflitos, como a mediação e a arbitragem.
 
 <a id="cpc-art-360"></a>
 
-### Art. 360
+### Artigo 360
 
 O juiz exerce o poder de polícia, incumbindo-lhe:
 
@@ -2758,7 +2758,7 @@ O juiz exerce o poder de polícia, incumbindo-lhe:
 
 <a id="cpc-art-361"></a>
 
-### Art. 361 ⟨⭐⟩
+### Artigo 361 ⟨⭐⟩
 
 > ⭐ Caiu: [2017 · Q42](?s=tjsp2017#q-Q42)
 
@@ -2766,7 +2766,7 @@ As provas orais serão produzidas em audiência, ouvindo-se nesta ordem, prefere
 
 <a id="cpc-art-361-inc-1"></a>
 
-1 - o perito e os assistentes técnicos, que responderão aos quesitos de esclarecimentos requeridos no prazo e na forma do [art. 477](#cpc-art-477), caso não respondidos anteriormente por escrito;
+1 - o perito e os assistentes técnicos, que responderão aos quesitos de esclarecimentos requeridos no prazo e na forma do [artigo 477](#cpc-art-477), caso não respondidos anteriormente por escrito;
 
 <a id="cpc-art-361-inc-2"></a>
 
@@ -2782,7 +2782,7 @@ Parágrafo único. Enquanto depuserem o perito, os assistentes técnicos, as par
 
 <a id="cpc-art-362"></a>
 
-### Art. 362
+### Artigo 362
 
 A audiência poderá ser adiada:
 
@@ -2812,13 +2812,13 @@ A audiência poderá ser adiada:
 
 <a id="cpc-art-363"></a>
 
-### Art. 363
+### Artigo 363
 
 Havendo antecipação ou adiamento da audiência, o juiz, de ofício ou a requerimento da parte, determinará a intimação dos advogados ou da sociedade de advogados para ciência da nova designação.
 
 <a id="cpc-art-364"></a>
 
-### Art. 364
+### Artigo 364
 
 Finda a instrução, o juiz dará a palavra ao advogado do autor e do réu, bem como ao membro do Ministério Público, se for o caso de sua intervenção, sucessivamente, pelo prazo de 20 (vinte) minutos para cada um, prorrogável por 10 (dez) minutos, a critério do juiz.
 
@@ -2832,7 +2832,7 @@ Finda a instrução, o juiz dará a palavra ao advogado do autor e do réu, bem 
 
 <a id="cpc-art-365"></a>
 
-### Art. 365
+### Artigo 365
 
 A audiência é una e contínua, podendo ser excepcional e justificadamente cindida na ausência de perito ou de testemunha, desde que haja concordância das partes.
 
@@ -2842,13 +2842,13 @@ Parágrafo único. Diante da impossibilidade de realização da instrução, do 
 
 <a id="cpc-art-366"></a>
 
-### Art. 366
+### Artigo 366
 
 Encerrado o debate ou oferecidas as razões finais, o juiz proferirá sentença em audiência ou no prazo de **30 (trinta) dias**.
 
 <a id="cpc-art-367"></a>
 
-### Art. 367
+### Artigo 367
 
 O servidor lavrará, sob ditado do juiz, termo que conterá, em resumo, o ocorrido na audiência, bem como, por extenso, os despachos, as decisões e a sentença, se proferida no ato.
 
@@ -2878,19 +2878,19 @@ O servidor lavrará, sob ditado do juiz, termo que conterá, em resumo, o ocorri
 
 <a id="cpc-art-368"></a>
 
-### Art. 368
+### Artigo 368
 
 A audiência será pública, **ressalvadas** as exceções legais.
 
 <a id="cpc-art-369"></a>
 
-### Art. 369 · Disposições Gerais
+### Artigo 369 · Disposições Gerais
 
 As partes têm o direito de empregar todos os meios legais, bem como os moralmente legítimos, ainda que não especificados neste Código, para provar a verdade dos fatos em que se funda o pedido ou a defesa e influir eficazmente na convicção do juiz.
 
 <a id="cpc-art-370"></a>
 
-### Art. 370
+### Artigo 370
 
 Caberá ao juiz, de ofício ou a requerimento da parte, determinar as provas necessárias ao julgamento do mérito.
 
@@ -2900,19 +2900,19 @@ Parágrafo único. O juiz indeferirá, em decisão fundamentada, as diligências
 
 <a id="cpc-art-371"></a>
 
-### Art. 371
+### Artigo 371
 
 O juiz apreciará a prova constante dos autos, **independentemente** do sujeito que a tiver promovido, e indicará na decisão as razões da formação de seu convencimento.
 
 <a id="cpc-art-372"></a>
 
-### Art. 372
+### Artigo 372
 
 O juiz poderá admitir a utilização de prova produzida em outro processo, atribuindo-lhe o valor que considerar adequado, observado o contraditório.
 
 <a id="cpc-art-373"></a>
 
-### Art. 373
+### Artigo 373
 
 O ônus da prova incumbe:
 
@@ -2950,7 +2950,7 @@ O ônus da prova incumbe:
 
 <a id="cpc-art-374"></a>
 
-### Art. 374
+### Artigo 374
 
 Não dependem de prova os fatos:
 
@@ -2972,21 +2972,21 @@ Não dependem de prova os fatos:
 
 <a id="cpc-art-375"></a>
 
-### Art. 375
+### Artigo 375
 
 O juiz aplicará as regras de experiência comum subministradas pela observação do que ordinariamente acontece e, ainda, as regras de experiência técnica, **ressalvado**, quanto a estas, o exame pericial.
 
 <a id="cpc-art-376"></a>
 
-### Art. 376
+### Artigo 376
 
 A parte que alegar direito municipal, estadual, estrangeiro ou consuetudinário provar-lhe-á o teor e a vigência, se assim o juiz determinar.
 
 <a id="cpc-art-377"></a>
 
-### Art. 377
+### Artigo 377
 
-A carta precatória, a carta rogatória e o auxílio direto suspenderão o julgamento da causa no caso previsto no art. 313, inciso 5, alínea "b", quando, tendo sido requeridos antes da decisão de saneamento, a prova neles solicitada for imprescindível.
+A carta precatória, a carta rogatória e o auxílio direto suspenderão o julgamento da causa no caso previsto no artigo 313, inciso 5, alínea "b", quando, tendo sido requeridos antes da decisão de saneamento, a prova neles solicitada for imprescindível.
 
 <a id="cpc-art-377-p-u"></a>
 
@@ -2994,13 +2994,13 @@ Parágrafo único. A carta precatória e a carta rogatória não devolvidas no p
 
 <a id="cpc-art-378"></a>
 
-### Art. 378
+### Artigo 378
 
 Ninguém se exime do dever de colaborar com o Poder Judiciário para o descobrimento da verdade.
 
 <a id="cpc-art-379"></a>
 
-### Art. 379
+### Artigo 379
 
 Preservado o direito de não produzir prova contra si própria, incumbe à parte:
 
@@ -3018,7 +3018,7 @@ Preservado o direito de não produzir prova contra si própria, incumbe à parte
 
 <a id="cpc-art-380"></a>
 
-### Art. 380
+### Artigo 380
 
 Incumbe ao terceiro, em relação a qualquer causa:
 
@@ -3036,7 +3036,7 @@ Parágrafo único. Poderá o juiz, em caso de descumprimento, determinar, além 
 
 <a id="cpc-art-381"></a>
 
-### Art. 381 · Da Produção Antecipada da Prova ⟨⭐⟩
+### Artigo 381 · Da Produção Antecipada da Prova ⟨⭐⟩
 
 > ⭐ Caiu: [2023 · Q41](?s=tjsp2023#q-Q41)
 
@@ -3076,7 +3076,7 @@ A produção antecipada da prova será admitida nos casos em que:
 
 <a id="cpc-art-382"></a>
 
-### Art. 382 ⟨⭐⟩
+### Artigo 382 ⟨⭐⟩
 
 > ⭐ Caiu: [2023 · Q41](?s=tjsp2023#q-Q41)
 
@@ -3100,7 +3100,7 @@ Na petição, o requerente apresentará as razões que justificam a necessidade 
 
 <a id="cpc-art-383"></a>
 
-### Art. 383
+### Artigo 383
 
 Os autos permanecerão em cartório durante **1 (um) mês** para extração de cópias e certidões pelos interessados.
 
@@ -3110,7 +3110,7 @@ Parágrafo único. Findo o prazo, os autos serão entregues ao promovente da med
 
 <a id="cpc-art-384"></a>
 
-### Art. 384 · Da Ata Notarial
+### Artigo 384 · Da Ata Notarial
 
 A existência e o modo de existir de algum fato podem ser atestados ou documentados, a requerimento do interessado, mediante ata lavrada por tabelião.
 
@@ -3120,7 +3120,7 @@ Parágrafo único. Dados representados por imagem ou som gravados em arquivos el
 
 <a id="cpc-art-385"></a>
 
-### Art. 385 · Do Depoimento Pessoal
+### Artigo 385 · Do Depoimento Pessoal
 
 Cabe à parte requerer o depoimento pessoal da outra parte, a fim de que esta seja interrogada na audiência de instrução e julgamento, sem prejuízo do poder do juiz de ordená-lo de ofício.
 
@@ -3138,19 +3138,19 @@ Cabe à parte requerer o depoimento pessoal da outra parte, a fim de que esta se
 
 <a id="cpc-art-386"></a>
 
-### Art. 386
+### Artigo 386
 
 Quando a parte, sem motivo justificado, deixar de responder ao que lhe for perguntado ou empregar evasivas, o juiz, apreciando as demais circunstâncias e os elementos de prova, declarará, na sentença, se houve recusa de depor.
 
 <a id="cpc-art-387"></a>
 
-### Art. 387
+### Artigo 387
 
 A parte responderá pessoalmente sobre os fatos articulados, não podendo servir-se de escritos anteriormente preparados, permitindo-lhe o juiz, todavia, a consulta a notas breves, desde que objetivem completar esclarecimentos.
 
 <a id="cpc-art-388"></a>
 
-### Art. 388
+### Artigo 388
 
 A parte não é obrigada a depor sobre fatos:
 
@@ -3176,13 +3176,13 @@ Parágrafo único. Esta disposição não se aplica às ações de estado e de f
 
 <a id="cpc-art-389"></a>
 
-### Art. 389 · Da Confissão
+### Artigo 389 · Da Confissão
 
 Há confissão, judicial ou extrajudicial, quando a parte admite a verdade de fato contrário ao seu interesse e favorável ao do adversário.
 
 <a id="cpc-art-390"></a>
 
-### Art. 390
+### Artigo 390
 
 A confissão judicial pode ser espontânea ou provocada.
 
@@ -3196,7 +3196,7 @@ A confissão judicial pode ser espontânea ou provocada.
 
 <a id="cpc-art-391"></a>
 
-### Art. 391
+### Artigo 391
 
 A confissão judicial faz prova contra o confitente, não prejudicando, todavia, os litisconsortes.
 
@@ -3206,7 +3206,7 @@ Parágrafo único. Nas ações que versarem sobre bens imóveis ou direitos reai
 
 <a id="cpc-art-392"></a>
 
-### Art. 392
+### Artigo 392
 
 Não vale como confissão a admissão, em juízo, de fatos relativos a direitos indisponíveis.
 
@@ -3220,7 +3220,7 @@ Não vale como confissão a admissão, em juízo, de fatos relativos a direitos 
 
 <a id="cpc-art-393"></a>
 
-### Art. 393
+### Artigo 393
 
 A confissão é irrevogável, mas pode ser anulada se decorreu de erro de fato ou de coação.
 
@@ -3230,25 +3230,25 @@ Parágrafo único. A legitimidade para a ação prevista no caput é exclusiva d
 
 <a id="cpc-art-394"></a>
 
-### Art. 394
+### Artigo 394
 
 A confissão extrajudicial, quando feita oralmente, só terá eficácia nos casos em que a lei não exija prova literal.
 
 <a id="cpc-art-395"></a>
 
-### Art. 395
+### Artigo 395
 
 A confissão é, em regra, indivisível, não podendo a parte que a quiser invocar como prova aceitá-la no tópico que a beneficiar e rejeitá-la no que lhe for desfavorável, porém cindir-se-á quando o confitente a ela aduzir fatos novos, capazes de constituir fundamento de defesa de direito material ou de reconvenção.
 
 <a id="cpc-art-396"></a>
 
-### Art. 396 · Da Exibição de Documento ou Coisa
+### Artigo 396 · Da Exibição de Documento ou Coisa
 
 O juiz pode ordenar que a parte exiba documento ou coisa que se encontre em seu poder.
 
 <a id="cpc-art-397"></a>
 
-### Art. 397
+### Artigo 397
 
 O pedido formulado pela parte conterá:
 
@@ -3266,7 +3266,7 @@ O pedido formulado pela parte conterá:
 
 <a id="cpc-art-398"></a>
 
-### Art. 398
+### Artigo 398
 
 O requerido dará sua resposta nos **5 (cinco) dias** subsequentes à sua intimação.
 
@@ -3276,7 +3276,7 @@ Parágrafo único. Se o requerido afirmar que não possui o documento ou a coisa
 
 <a id="cpc-art-399"></a>
 
-### Art. 399
+### Artigo 399
 
 O juiz não admitirá a recusa se:
 
@@ -3294,13 +3294,13 @@ O juiz não admitirá a recusa se:
 
 <a id="cpc-art-400"></a>
 
-### Art. 400
+### Artigo 400
 
 Ao decidir o pedido, o juiz admitirá como verdadeiros os fatos que, por meio do documento ou da coisa, a parte pretendia provar se:
 
 <a id="cpc-art-400-inc-1"></a>
 
-1 - o requerido não efetuar a exibição nem fizer nenhuma declaração no prazo do [art. 398](#cpc-art-398);
+1 - o requerido não efetuar a exibição nem fizer nenhuma declaração no prazo do [artigo 398](#cpc-art-398);
 
 <a id="cpc-art-400-inc-2"></a>
 
@@ -3312,19 +3312,19 @@ Parágrafo único. Sendo necessário, o juiz pode adotar medidas indutivas, coer
 
 <a id="cpc-art-401"></a>
 
-### Art. 401
+### Artigo 401
 
 Quando o documento ou a coisa estiver em poder de terceiro, o juiz ordenará sua citação para responder no prazo de **15 (quinze) dias**.
 
 <a id="cpc-art-402"></a>
 
-### Art. 402
+### Artigo 402
 
 Se o terceiro negar a obrigação de exibir ou a posse do documento ou da coisa, o juiz designará audiência especial, tomando-lhe o depoimento, bem como o das partes e, se necessário, o de testemunhas, e em seguida proferirá decisão.
 
 <a id="cpc-art-403"></a>
 
-### Art. 403
+### Artigo 403
 
 Se o terceiro, sem justo motivo, se recusar a efetuar a exibição, o juiz ordenar-lhe-á que proceda ao respectivo depósito em cartório ou em outro lugar designado, no prazo de **5 (cinco) dias**, impondo ao requerente que o ressarça pelas despesas que tiver.
 
@@ -3334,7 +3334,7 @@ Parágrafo único. Se o terceiro descumprir a ordem, o juiz expedirá mandado de
 
 <a id="cpc-art-404"></a>
 
-### Art. 404
+### Artigo 404
 
 A parte e o terceiro se escusam de exibir, em juízo, o documento ou a coisa se:
 
@@ -3368,25 +3368,25 @@ Parágrafo único. Se os motivos de que tratam os incisos [1 ](#cpc-art-404-inc-
 
 <a id="cpc-art-405"></a>
 
-### Art. 405 · Da Força Probante dos Documentos
+### Artigo 405 · Da Força Probante dos Documentos
 
 O documento público faz prova não só da sua formação, mas também dos fatos que o escrivão, o chefe de secretaria, o tabelião ou o servidor declarar que ocorreram em sua presença.
 
 <a id="cpc-art-406"></a>
 
-### Art. 406
+### Artigo 406
 
 Quando a lei exigir instrumento público como da substância do ato, nenhuma outra prova, por mais especial que seja, pode suprir-lhe a falta.
 
 <a id="cpc-art-407"></a>
 
-### Art. 407
+### Artigo 407
 
 O documento feito por oficial público incompetente ou sem a observância das formalidades legais, sendo subscrito pelas partes, tem a mesma eficácia probatória do documento particular.
 
 <a id="cpc-art-408"></a>
 
-### Art. 408
+### Artigo 408
 
 As declarações constantes do documento particular escrito e assinado ou **somente** assinado presumem-se verdadeiras em relação ao signatário.
 
@@ -3396,7 +3396,7 @@ Parágrafo único. Quando, todavia, contiver declaração de ciência de determi
 
 <a id="cpc-art-409"></a>
 
-### Art. 409
+### Artigo 409
 
 A data do documento particular, quando a seu respeito surgir dúvida ou impugnação entre os litigantes, provar-se-á por todos os meios de direito.
 
@@ -3426,7 +3426,7 @@ Parágrafo único. Em relação a terceiros, considerar-se-á datado o documento
 
 <a id="cpc-art-410"></a>
 
-### Art. 410
+### Artigo 410
 
 Considera-se autor do documento particular:
 
@@ -3444,7 +3444,7 @@ Considera-se autor do documento particular:
 
 <a id="cpc-art-411"></a>
 
-### Art. 411
+### Artigo 411
 
 Considera-se autêntico o documento quando:
 
@@ -3462,7 +3462,7 @@ Considera-se autêntico o documento quando:
 
 <a id="cpc-art-412"></a>
 
-### Art. 412
+### Artigo 412
 
 O documento particular de cuja autenticidade não se duvida prova que o seu autor fez a declaração que lhe é atribuída.
 
@@ -3472,7 +3472,7 @@ Parágrafo único. O documento particular admitido expressa ou tacitamente é in
 
 <a id="cpc-art-413"></a>
 
-### Art. 413
+### Artigo 413
 
 O telegrama, o radiograma ou qualquer outro meio de transmissão tem a mesma força probatória do documento particular se o original constante da estação expedidora tiver sido assinado pelo remetente.
 
@@ -3482,13 +3482,13 @@ Parágrafo único. A firma do remetente poderá ser reconhecida pelo tabelião, 
 
 <a id="cpc-art-414"></a>
 
-### Art. 414
+### Artigo 414
 
 O telegrama ou o radiograma presume-se conforme com o original, provando as datas de sua expedição e de seu recebimento pelo destinatário.
 
 <a id="cpc-art-415"></a>
 
-### Art. 415
+### Artigo 415
 
 As cartas e os registros domésticos provam contra quem os escreveu quando:
 
@@ -3506,7 +3506,7 @@ As cartas e os registros domésticos provam contra quem os escreveu quando:
 
 <a id="cpc-art-416"></a>
 
-### Art. 416
+### Artigo 416
 
 A nota escrita pelo credor em qualquer parte de documento representativo de obrigação, ainda que não assinada, faz prova em benefício do devedor.
 
@@ -3516,25 +3516,25 @@ Parágrafo único. Aplica-se essa regra tanto para o documento que o credor cons
 
 <a id="cpc-art-417"></a>
 
-### Art. 417
+### Artigo 417
 
 Os livros empresariais provam contra seu autor, sendo lícito ao empresário, todavia, demonstrar, por todos os meios permitidos em direito, que os lançamentos não correspondem à verdade dos fatos.
 
 <a id="cpc-art-418"></a>
 
-### Art. 418
+### Artigo 418
 
 Os livros empresariais que preencham os requisitos exigidos por lei provam a favor de seu autor no litígio entre empresários.
 
 <a id="cpc-art-419"></a>
 
-### Art. 419
+### Artigo 419
 
 A escrituração contábil é indivisível, e, se dos fatos que resultam dos lançamentos, uns são favoráveis ao interesse de seu autor e outros lhe são contrários, ambos serão considerados em conjunto, como unidade.
 
 <a id="cpc-art-420"></a>
 
-### Art. 420
+### Artigo 420
 
 O juiz pode ordenar, a requerimento da parte, a exibição integral dos livros empresariais e dos documentos do arquivo:
 
@@ -3552,13 +3552,13 @@ O juiz pode ordenar, a requerimento da parte, a exibição integral dos livros e
 
 <a id="cpc-art-421"></a>
 
-### Art. 421
+### Artigo 421
 
 O juiz pode, de ofício, ordenar à parte a exibição parcial dos livros e dos documentos, extraindo-se deles a suma que interessar ao litígio, bem como reproduções autenticadas.
 
 <a id="cpc-art-422"></a>
 
-### Art. 422
+### Artigo 422
 
 Qualquer reprodução mecânica, como a fotográfica, a cinematográfica, a fonográfica ou de outra espécie, tem aptidão para fazer prova dos fatos ou das coisas representadas, se a sua conformidade com o documento original não for impugnada por aquele contra quem foi produzida.
 
@@ -3576,19 +3576,19 @@ Qualquer reprodução mecânica, como a fotográfica, a cinematográfica, a fono
 
 <a id="cpc-art-423"></a>
 
-### Art. 423
+### Artigo 423
 
 As reproduções dos documentos particulares, fotográficas ou obtidas por outros processos de repetição, valem como certidões sempre que o escrivão ou o chefe de secretaria certificar sua conformidade com o original.
 
 <a id="cpc-art-424"></a>
 
-### Art. 424
+### Artigo 424
 
 A cópia de documento particular tem o mesmo valor probante que o original, cabendo ao escrivão, intimadas as partes, proceder à conferência e certificar a conformidade entre a cópia e o original.
 
 <a id="cpc-art-425"></a>
 
-### Art. 425
+### Artigo 425
 
 Fazem a mesma prova que os originais:
 
@@ -3626,13 +3626,13 @@ Fazem a mesma prova que os originais:
 
 <a id="cpc-art-426"></a>
 
-### Art. 426
+### Artigo 426
 
 O juiz apreciará fundamentadamente a fé que deva merecer o documento, quando em ponto substancial e sem ressalva contiver entrelinha, emenda, borrão ou cancelamento.
 
 <a id="cpc-art-427"></a>
 
-### Art. 427
+### Artigo 427
 
 Cessa a fé do documento público ou particular sendo-lhe declarada judicialmente a falsidade.
 
@@ -3650,7 +3650,7 @@ Parágrafo único. A falsidade consiste em:
 
 <a id="cpc-art-428"></a>
 
-### Art. 428
+### Artigo 428
 
 Cessa a fé do documento particular quando:
 
@@ -3668,7 +3668,7 @@ Parágrafo único. Dar-se-á abuso quando aquele que recebeu documento assinado 
 
 <a id="cpc-art-429"></a>
 
-### Art. 429
+### Artigo 429
 
 Incumbe o ônus da prova quando:
 
@@ -3682,23 +3682,23 @@ Incumbe o ônus da prova quando:
 
 <a id="cpc-art-430"></a>
 
-### Art. 430 · Da Arguição de Falsidade
+### Artigo 430 · Da Arguição de Falsidade
 
 A falsidade deve ser suscitada na contestação, na réplica ou no prazo de **15 (quinze) dias**, contado a partir da intimação da juntada do documento aos autos.
 
 <a id="cpc-art-430-p-u"></a>
 
-Parágrafo único. Uma vez arguida, a falsidade será resolvida como questão incidental, **salvo** se a parte requerer que o juiz a decida como questão principal, nos termos do inciso 2 do art. 19.
+Parágrafo único. Uma vez arguida, a falsidade será resolvida como questão incidental, **salvo** se a parte requerer que o juiz a decida como questão principal, nos termos do inciso 2 do artigo 19.
 
 <a id="cpc-art-431"></a>
 
-### Art. 431
+### Artigo 431
 
 A parte arguirá a falsidade expondo os motivos em que funda a sua pretensão e os meios com que provará o alegado.
 
 <a id="cpc-art-432"></a>
 
-### Art. 432
+### Artigo 432
 
 Depois de ouvida a outra parte no prazo de **15 (quinze) dias**, será realizado o exame pericial.
 
@@ -3708,13 +3708,13 @@ Parágrafo único. Não se procederá ao exame pericial se a parte que produziu 
 
 <a id="cpc-art-433"></a>
 
-### Art. 433
+### Artigo 433
 
 A declaração sobre a falsidade do documento, quando suscitada como questão principal, constará da parte dispositiva da sentença e sobre ela incidirá também a autoridade da coisa julgada.
 
 <a id="cpc-art-434"></a>
 
-### Art. 434 · Da Produção da Prova Documental
+### Artigo 434 · Da Produção da Prova Documental
 
 Incumbe à parte instruir a petição inicial ou a contestação com os documentos destinados a provar suas alegações.
 
@@ -3724,17 +3724,17 @@ Parágrafo único. Quando o documento consistir em reprodução cinematográfica
 
 <a id="cpc-art-435"></a>
 
-### Art. 435
+### Artigo 435
 
 É lícito às partes, em qualquer tempo, juntar aos autos documentos novos, quando destinados a fazer prova de fatos ocorridos depois dos articulados ou para contrapô-los aos que foram produzidos nos autos.
 
 <a id="cpc-art-435-p-u"></a>
 
-Parágrafo único. Admite-se também a juntada posterior de documentos formados após a petição inicial ou a contestação, bem como dos que se tornaram conhecidos, acessíveis ou disponíveis após esses atos, cabendo à parte que os produzir comprovar o motivo que a impediu de juntá-los anteriormente e incumbindo ao juiz, em qualquer caso, avaliar a conduta da parte de acordo com o art. 5º.
+Parágrafo único. Admite-se também a juntada posterior de documentos formados após a petição inicial ou a contestação, bem como dos que se tornaram conhecidos, acessíveis ou disponíveis após esses atos, cabendo à parte que os produzir comprovar o motivo que a impediu de juntá-los anteriormente e incumbindo ao juiz, em qualquer caso, avaliar a conduta da parte de acordo com o artigo 5º.
 
 <a id="cpc-art-436"></a>
 
-### Art. 436
+### Artigo 436
 
 A parte, intimada a falar sobre documento constante dos autos, poderá:
 
@@ -3760,13 +3760,13 @@ Parágrafo único. Nas hipóteses dos incisos [2 ](#cpc-art-436-inc-2)e [3](#cpc
 
 <a id="cpc-art-437"></a>
 
-### Art. 437
+### Artigo 437
 
 O réu manifestar-se-á na contestação sobre os documentos anexados à inicial, e o autor manifestar-se-á na réplica sobre os documentos anexados à contestação.
 
 <a id="cpc-art-437-p-1"></a>
 
-§ 1º Sempre que uma das partes requerer a juntada de documento aos autos, o juiz ouvirá, a seu respeito, a outra parte, que disporá do prazo de **15 (quinze) dias** para adotar qualquer das posturas indicadas no [art. 436](#cpc-art-436).
+§ 1º Sempre que uma das partes requerer a juntada de documento aos autos, o juiz ouvirá, a seu respeito, a outra parte, que disporá do prazo de **15 (quinze) dias** para adotar qualquer das posturas indicadas no [artigo 436](#cpc-art-436).
 
 <a id="cpc-art-437-p-2"></a>
 
@@ -3774,7 +3774,7 @@ O réu manifestar-se-á na contestação sobre os documentos anexados à inicial
 
 <a id="cpc-art-438"></a>
 
-### Art. 438
+### Artigo 438
 
 O juiz requisitará às repartições públicas, em qualquer tempo ou grau de jurisdição:
 
@@ -3796,31 +3796,31 @@ O juiz requisitará às repartições públicas, em qualquer tempo ou grau de ju
 
 <a id="cpc-art-439"></a>
 
-### Art. 439 · Dos Documentos Eletrônicos
+### Artigo 439 · Dos Documentos Eletrônicos
 
 A utilização de documentos eletrônicos no processo convencional dependerá de sua conversão à forma impressa e da verificação de sua autenticidade, na forma da lei.
 
 <a id="cpc-art-440"></a>
 
-### Art. 440
+### Artigo 440
 
 O juiz apreciará o valor probante do documento eletrônico não convertido, assegurado às partes o acesso ao seu teor.
 
 <a id="cpc-art-441"></a>
 
-### Art. 441
+### Artigo 441
 
 Serão admitidos documentos eletrônicos produzidos e conservados com a observância da legislação específica.
 
 <a id="cpc-art-442"></a>
 
-### Art. 442 · Da Admissibilidade e do Valor da Prova Testemunhal
+### Artigo 442 · Da Admissibilidade e do Valor da Prova Testemunhal
 
 A prova testemunhal é sempre admissível, não dispondo a lei de modo diverso.
 
 <a id="cpc-art-443"></a>
 
-### Art. 443
+### Artigo 443
 
 O juiz indeferirá a inquirição de testemunhas sobre fatos:
 
@@ -3834,19 +3834,19 @@ O juiz indeferirá a inquirição de testemunhas sobre fatos:
 
 <a id="cpc-art-444"></a>
 
-### Art. 444
+### Artigo 444
 
 Nos casos em que a lei exigir prova escrita da obrigação, é admissível a prova testemunhal quando houver começo de prova por escrito, emanado da parte contra a qual se pretende produzir a prova.
 
 <a id="cpc-art-445"></a>
 
-### Art. 445
+### Artigo 445
 
 Também se admite a prova testemunhal quando o credor não pode ou não podia, moral ou materialmente, obter a prova escrita da obrigação, em casos como o de parentesco, de depósito necessário ou de hospedagem em hotel ou em razão das práticas comerciais do local onde contraída a obrigação.
 
 <a id="cpc-art-446"></a>
 
-### Art. 446
+### Artigo 446
 
 É lícito à parte provar com testemunhas:
 
@@ -3860,7 +3860,7 @@ Também se admite a prova testemunhal quando o credor não pode ou não podia, m
 
 <a id="cpc-art-447"></a>
 
-### Art. 447
+### Artigo 447
 
 Podem depor como testemunhas todas as pessoas, **exceto** as incapazes, impedidas ou suspeitas.
 
@@ -3922,7 +3922,7 @@ Podem depor como testemunhas todas as pessoas, **exceto** as incapazes, impedida
 
 <a id="cpc-art-448"></a>
 
-### Art. 448
+### Artigo 448
 
 A testemunha não é obrigada a depor sobre fatos:
 
@@ -3936,7 +3936,7 @@ A testemunha não é obrigada a depor sobre fatos:
 
 <a id="cpc-art-449"></a>
 
-### Art. 449
+### Artigo 449
 
 **Salvo** disposição especial em contrário, as testemunhas devem ser ouvidas na sede do juízo.
 
@@ -3946,15 +3946,15 @@ Parágrafo único. Quando a parte ou a testemunha, por enfermidade ou por outro 
 
 <a id="cpc-art-450"></a>
 
-### Art. 450 · Da Produção da Prova Testemunhal
+### Artigo 450 · Da Produção da Prova Testemunhal
 
 O rol de testemunhas conterá, sempre que possível, o nome, a profissão, o estado civil, a idade, o número de inscrição no Cadastro de Pessoas Físicas, o número de registro de identidade e o endereço completo da residência e do local de trabalho.
 
 <a id="cpc-art-451"></a>
 
-### Art. 451
+### Artigo 451
 
-Depois de apresentado o rol de que tratam os §§ [4º](#cpc-art-357-p-4) e [5º](#cpc-art-357-p-5) do [art. 357](#cpc-art-357), a parte só pode substituir a testemunha:
+Depois de apresentado o rol de que tratam os §§ [4º](#cpc-art-357-p-4) e [5º](#cpc-art-357-p-5) do [artigo 357](#cpc-art-357), a parte só pode substituir a testemunha:
 
 <a id="cpc-art-451-inc-1"></a>
 
@@ -3970,7 +3970,7 @@ Depois de apresentado o rol de que tratam os §§ [4º](#cpc-art-357-p-4) e [5º
 
 <a id="cpc-art-452"></a>
 
-### Art. 452
+### Artigo 452
 
 Quando for arrolado como testemunha, o juiz da causa:
 
@@ -3984,7 +3984,7 @@ Quando for arrolado como testemunha, o juiz da causa:
 
 <a id="cpc-art-453"></a>
 
-### Art. 453
+### Artigo 453
 
 As testemunhas depõem, na audiência de instrução e julgamento, perante o juiz da causa, **exceto**:
 
@@ -4006,7 +4006,7 @@ As testemunhas depõem, na audiência de instrução e julgamento, perante o jui
 
 <a id="cpc-art-454"></a>
 
-### Art. 454
+### Artigo 454
 
 São inquiridos em sua residência ou onde exercem sua função:
 
@@ -4072,7 +4072,7 @@ São inquiridos em sua residência ou onde exercem sua função:
 
 <a id="cpc-art-455"></a>
 
-### Art. 455
+### Artigo 455
 
 Cabe ao advogado da parte informar ou intimar a testemunha por ele arrolada do dia, da hora e do local da audiência designada, dispensando-se a intimação do juízo.
 
@@ -4110,7 +4110,7 @@ Cabe ao advogado da parte informar ou intimar a testemunha por ele arrolada do d
 
 <a id="cpc-art-455-p-4-inc-5"></a>
 
-5 - a testemunha for uma daquelas previstas no [art. 454](#cpc-art-454).
+5 - a testemunha for uma daquelas previstas no [artigo 454](#cpc-art-454).
 
 <a id="cpc-art-455-p-5"></a>
 
@@ -4118,7 +4118,7 @@ Cabe ao advogado da parte informar ou intimar a testemunha por ele arrolada do d
 
 <a id="cpc-art-456"></a>
 
-### Art. 456
+### Artigo 456
 
 O juiz inquirirá as testemunhas separada e sucessivamente, primeiro as do autor e depois as do réu, e providenciará para que uma não ouça o depoimento das outras.
 
@@ -4128,7 +4128,7 @@ Parágrafo único. O juiz poderá alterar a ordem estabelecida no caput se as pa
 
 <a id="cpc-art-457"></a>
 
-### Art. 457
+### Artigo 457
 
 Antes de depor, a testemunha será qualificada, declarará ou confirmará seus dados e informará se tem relações de parentesco com a parte ou interesse no objeto do processo.
 
@@ -4146,7 +4146,7 @@ Antes de depor, a testemunha será qualificada, declarará ou confirmará seus d
 
 <a id="cpc-art-458"></a>
 
-### Art. 458
+### Artigo 458
 
 Ao início da inquirição, a testemunha prestará o compromisso de dizer a verdade do que souber e lhe for perguntado.
 
@@ -4156,7 +4156,7 @@ Parágrafo único. O juiz advertirá à testemunha que incorre em sanção penal
 
 <a id="cpc-art-459"></a>
 
-### Art. 459
+### Artigo 459
 
 As perguntas serão formuladas pelas partes diretamente à testemunha, começando pela que a arrolou, não admitindo o juiz aquelas que puderem induzir a resposta, não tiverem relação com as questões de fato objeto da atividade probatória ou importarem repetição de outra já respondida.
 
@@ -4174,7 +4174,7 @@ As perguntas serão formuladas pelas partes diretamente à testemunha, começand
 
 <a id="cpc-art-460"></a>
 
-### Art. 460
+### Artigo 460
 
 O depoimento poderá ser documentado por meio de gravação.
 
@@ -4192,7 +4192,7 @@ O depoimento poderá ser documentado por meio de gravação.
 
 <a id="cpc-art-461"></a>
 
-### Art. 461
+### Artigo 461
 
 O juiz pode ordenar, de ofício ou a requerimento da parte:
 
@@ -4214,13 +4214,13 @@ O juiz pode ordenar, de ofício ou a requerimento da parte:
 
 <a id="cpc-art-462"></a>
 
-### Art. 462
+### Artigo 462
 
 A testemunha pode requerer ao juiz o pagamento da despesa que efetuou para comparecimento à audiência, devendo a parte pagá-la logo que arbitrada ou depositá-la em cartório dentro de **3 (três) dias**.
 
 <a id="cpc-art-463"></a>
 
-### Art. 463
+### Artigo 463
 
 O depoimento prestado em juízo é considerado serviço público.
 
@@ -4230,7 +4230,7 @@ Parágrafo único. A testemunha, quando sujeita ao regime da legislação trabal
 
 <a id="cpc-art-464"></a>
 
-### Art. 464 · Da Prova Pericial
+### Artigo 464 · Da Prova Pericial
 
 A prova pericial consiste em exame, vistoria ou avaliação.
 
@@ -4264,7 +4264,7 @@ A prova pericial consiste em exame, vistoria ou avaliação.
 
 <a id="cpc-art-465"></a>
 
-### Art. 465
+### Artigo 465
 
 O juiz nomeará perito especializado no objeto da perícia e fixará de imediato o prazo para a entrega do laudo.
 
@@ -4302,7 +4302,7 @@ O juiz nomeará perito especializado no objeto da perícia e fixará de imediato
 
 <a id="cpc-art-465-p-3"></a>
 
-§ 3º As partes serão intimadas da proposta de honorários para, querendo, manifestar-se no prazo comum de **5 (cinco) dias**, após o que o juiz arbitrará o valor, intimando-se as partes para os fins do art. 95.
+§ 3º As partes serão intimadas da proposta de honorários para, querendo, manifestar-se no prazo comum de **5 (cinco) dias**, após o que o juiz arbitrará o valor, intimando-se as partes para os fins do artigo 95.
 
 <a id="cpc-art-465-p-4"></a>
 
@@ -4318,7 +4318,7 @@ O juiz nomeará perito especializado no objeto da perícia e fixará de imediato
 
 <a id="cpc-art-466"></a>
 
-### Art. 466
+### Artigo 466
 
 O perito cumprirá escrupulosamente o encargo que lhe foi cometido, **independentemente** de termo de compromisso.
 
@@ -4332,7 +4332,7 @@ O perito cumprirá escrupulosamente o encargo que lhe foi cometido, **independen
 
 <a id="cpc-art-467"></a>
 
-### Art. 467
+### Artigo 467
 
 O perito pode escusar-se ou ser recusado por impedimento ou suspeição.
 
@@ -4342,7 +4342,7 @@ Parágrafo único. O juiz, ao aceitar a escusa ou ao julgar procedente a impugna
 
 <a id="cpc-art-468"></a>
 
-### Art. 468
+### Artigo 468
 
 O perito pode ser substituído quando:
 
@@ -4364,11 +4364,11 @@ O perito pode ser substituído quando:
 
 <a id="cpc-art-468-p-3"></a>
 
-§ 3º Não ocorrendo a restituição voluntária de que trata o § [2º](#cpc-art-468-p-2), a parte que tiver realizado o adiantamento dos honorários poderá promover execução contra o perito, na forma dos arts. [513](#cpc-art-513) e seguintes deste Código, com fundamento na decisão que determinar a devolução do numerário.
+§ 3º Não ocorrendo a restituição voluntária de que trata o § [2º](#cpc-art-468-p-2), a parte que tiver realizado o adiantamento dos honorários poderá promover execução contra o perito, na forma dos artigos [513](#cpc-art-513) e seguintes deste Código, com fundamento na decisão que determinar a devolução do numerário.
 
 <a id="cpc-art-469"></a>
 
-### Art. 469
+### Artigo 469
 
 As partes poderão apresentar quesitos suplementares durante a diligência, que poderão ser respondidos pelo perito previamente ou na audiência de instrução e julgamento.
 
@@ -4378,7 +4378,7 @@ Parágrafo único. O escrivão dará à parte contrária ciência da juntada dos
 
 <a id="cpc-art-470"></a>
 
-### Art. 470
+### Artigo 470
 
 Incumbe ao juiz:
 
@@ -4392,7 +4392,7 @@ Incumbe ao juiz:
 
 <a id="cpc-art-471"></a>
 
-### Art. 471
+### Artigo 471
 
 As partes podem, de comum acordo, escolher o perito, indicando-o mediante requerimento, desde que:
 
@@ -4418,13 +4418,13 @@ As partes podem, de comum acordo, escolher o perito, indicando-o mediante requer
 
 <a id="cpc-art-472"></a>
 
-### Art. 472
+### Artigo 472
 
 O juiz poderá dispensar prova pericial quando as partes, na inicial e na contestação, apresentarem, sobre as questões de fato, pareceres técnicos ou documentos elucidativos que considerar suficientes.
 
 <a id="cpc-art-473"></a>
 
-### Art. 473
+### Artigo 473
 
 O laudo pericial deverá conter:
 
@@ -4458,25 +4458,25 @@ O laudo pericial deverá conter:
 
 <a id="cpc-art-474"></a>
 
-### Art. 474
+### Artigo 474
 
 As partes terão ciência da data e do local designados pelo juiz ou indicados pelo perito para ter início a produção da prova.
 
 <a id="cpc-art-475"></a>
 
-### Art. 475
+### Artigo 475
 
 Tratando-se de perícia complexa que abranja mais de uma área de conhecimento especializado, o juiz poderá nomear mais de um perito, e a parte, indicar mais de um assistente técnico.
 
 <a id="cpc-art-476"></a>
 
-### Art. 476
+### Artigo 476
 
 Se o perito, por motivo justificado, não puder apresentar o laudo dentro do prazo, o juiz poderá conceder-lhe, por uma vez, prorrogação pela **metade** do prazo originalmente fixado.
 
 <a id="cpc-art-477"></a>
 
-### Art. 477
+### Artigo 477
 
 O perito protocolará o laudo em juízo, no prazo fixado pelo juiz, pelo menos **20 (vinte) dias** antes da audiência de instrução e julgamento.
 
@@ -4506,7 +4506,7 @@ O perito protocolará o laudo em juízo, no prazo fixado pelo juiz, pelo menos *
 
 <a id="cpc-art-478"></a>
 
-### Art. 478
+### Artigo 478
 
 Quando o exame tiver por objeto a autenticidade ou a falsidade de documento ou for de natureza médico-legal, o perito será escolhido, de preferência, entre os técnicos dos estabelecimentos oficiais especializados, a cujos diretores o juiz autorizará a remessa dos autos, bem como do material sujeito a exame.
 
@@ -4524,13 +4524,13 @@ Quando o exame tiver por objeto a autenticidade ou a falsidade de documento ou f
 
 <a id="cpc-art-479"></a>
 
-### Art. 479
+### Artigo 479
 
-O juiz apreciará a prova pericial de acordo com o disposto no [art. 371](#cpc-art-371), indicando na sentença os motivos que o levaram a considerar ou a deixar de considerar as conclusões do laudo, levando em conta o método utilizado pelo perito.
+O juiz apreciará a prova pericial de acordo com o disposto no [artigo 371](#cpc-art-371), indicando na sentença os motivos que o levaram a considerar ou a deixar de considerar as conclusões do laudo, levando em conta o método utilizado pelo perito.
 
 <a id="cpc-art-480"></a>
 
-### Art. 480
+### Artigo 480
 
 O juiz determinará, de ofício ou a requerimento da parte, a realização de nova perícia quando a matéria não estiver suficientemente esclarecida.
 
@@ -4548,19 +4548,19 @@ O juiz determinará, de ofício ou a requerimento da parte, a realização de no
 
 <a id="cpc-art-481"></a>
 
-### Art. 481 · Da Inspeção Judicial
+### Artigo 481 · Da Inspeção Judicial
 
 O juiz, de ofício ou a requerimento da parte, pode, em qualquer fase do processo, inspecionar pessoas ou coisas, a fim de se esclarecer sobre fato que interesse à decisão da causa.
 
 <a id="cpc-art-482"></a>
 
-### Art. 482
+### Artigo 482
 
 Ao realizar a inspeção, o juiz poderá ser assistido por um ou mais peritos.
 
 <a id="cpc-art-483"></a>
 
-### Art. 483
+### Artigo 483
 
 O juiz irá ao local onde se encontre a pessoa ou a coisa quando:
 
@@ -4582,7 +4582,7 @@ Parágrafo único. As partes têm sempre direito a assistir à inspeção, prest
 
 <a id="cpc-art-484"></a>
 
-### Art. 484
+### Artigo 484
 
 Concluída a diligência, o juiz mandará lavrar auto circunstanciado, mencionando nele tudo quanto for útil ao julgamento da causa.
 
@@ -4592,7 +4592,7 @@ Parágrafo único. O auto poderá ser instruído com desenho, gráfico ou fotogr
 
 <a id="cpc-art-485"></a>
 
-### Art. 485 · Disposições Gerais
+### Artigo 485 · Disposições Gerais
 
 O juiz não resolverá o mérito quando:
 
@@ -4666,13 +4666,13 @@ O juiz não resolverá o mérito quando:
 
 <a id="cpc-art-486"></a>
 
-### Art. 486
+### Artigo 486
 
 O pronunciamento judicial que não resolve o mérito não obsta a que a parte proponha de novo a ação.
 
 <a id="cpc-art-486-p-1"></a>
 
-§ 1º No caso de extinção em razão de litispendência e nos casos dos incisos [1](#cpc-art-485-inc-1), [4](#cpc-art-485-inc-4), [6 ](#cpc-art-485-inc-6)e [7](#cpc-art-485-inc-7) do [art. 485](#cpc-art-485), a propositura da nova ação depende da correção do vício que levou à sentença sem resolução do mérito.
+§ 1º No caso de extinção em razão de litispendência e nos casos dos incisos [1](#cpc-art-485-inc-1), [4](#cpc-art-485-inc-4), [6 ](#cpc-art-485-inc-6)e [7](#cpc-art-485-inc-7) do [artigo 485](#cpc-art-485), a propositura da nova ação depende da correção do vício que levou à sentença sem resolução do mérito.
 
 <a id="cpc-art-486-p-2"></a>
 
@@ -4684,7 +4684,7 @@ O pronunciamento judicial que não resolve o mérito não obsta a que a parte pr
 
 <a id="cpc-art-487"></a>
 
-### Art. 487
+### Artigo 487
 
 Haverá resolução de mérito quando o juiz:
 
@@ -4708,17 +4708,17 @@ c) a renúncia à pretensão formulada na ação ou na reconvenção.
 
 <a id="cpc-art-487-p-u"></a>
 
-Parágrafo único. **Ressalvada** a hipótese do § [1º](#cpc-art-332-p-1) do [art. 332](#cpc-art-332), a prescrição e a decadência **não serão** reconhecidas sem que antes seja dada às partes oportunidade de manifestar-se.
+Parágrafo único. **Ressalvada** a hipótese do § [1º](#cpc-art-332-p-1) do [artigo 332](#cpc-art-332), a prescrição e a decadência **não serão** reconhecidas sem que antes seja dada às partes oportunidade de manifestar-se.
 
 <a id="cpc-art-488"></a>
 
-### Art. 488
+### Artigo 488
 
-Desde que possível, o juiz resolverá o mérito sempre que a decisão for favorável à parte a quem aproveitaria eventual pronunciamento nos termos do [art. 485](#cpc-art-485).
+Desde que possível, o juiz resolverá o mérito sempre que a decisão for favorável à parte a quem aproveitaria eventual pronunciamento nos termos do [artigo 485](#cpc-art-485).
 
 <a id="cpc-art-489"></a>
 
-### Art. 489 · Dos Elementos e dos Efeitos da Sentença
+### Artigo 489 · Dos Elementos e dos Efeitos da Sentença
 
 São elementos essenciais da sentença:
 
@@ -4772,13 +4772,13 @@ São elementos essenciais da sentença:
 
 <a id="cpc-art-490"></a>
 
-### Art. 490
+### Artigo 490
 
 O juiz resolverá o mérito acolhendo ou rejeitando, no todo ou em parte, os pedidos formulados pelas partes.
 
 <a id="cpc-art-491"></a>
 
-### Art. 491
+### Artigo 491
 
 Na ação relativa à obrigação de pagar quantia, ainda que formulado pedido genérico, a decisão definirá desde logo a extensão da obrigação, o índice de correção monetária, a taxa de juros, o termo inicial de ambos e a periodicidade da capitalização dos juros, se for o caso, **salvo** quando:
 
@@ -4800,7 +4800,7 @@ Na ação relativa à obrigação de pagar quantia, ainda que formulado pedido g
 
 <a id="cpc-art-492"></a>
 
-### Art. 492
+### Artigo 492
 
 **É vedado** ao juiz proferir decisão de natureza diversa da pedida, bem como condenar a parte em quantidade superior ou em objeto diverso do que lhe foi demandado.
 
@@ -4810,7 +4810,7 @@ Parágrafo único. A decisão deve ser certa, ainda que resolva relação juríd
 
 <a id="cpc-art-493"></a>
 
-### Art. 493
+### Artigo 493
 
 Se, depois da propositura da ação, algum fato constitutivo, modificativo ou extintivo do direito influir no julgamento do mérito, caberá ao juiz tomá-lo em consideração, de ofício ou a requerimento da parte, no momento de proferir a decisão.
 
@@ -4820,7 +4820,7 @@ Parágrafo único. Se constatar de ofício o fato novo, o juiz ouvirá as partes
 
 <a id="cpc-art-494"></a>
 
-### Art. 494
+### Artigo 494
 
 Publicada a sentença, o juiz só poderá alterá-la:
 
@@ -4834,7 +4834,7 @@ Publicada a sentença, o juiz só poderá alterá-la:
 
 <a id="cpc-art-495"></a>
 
-### Art. 495
+### Artigo 495
 
 A decisão que condenar o réu ao pagamento de prestação consistente em dinheiro e a que determinar a conversão de prestação de fazer, de não fazer ou de dar coisa em prestação pecuniária valerão como título constitutivo de hipoteca judiciária.
 
@@ -4872,7 +4872,7 @@ A decisão que condenar o réu ao pagamento de prestação consistente em dinhei
 
 <a id="cpc-art-496"></a>
 
-### Art. 496 · Da Remessa Necessária
+### Artigo 496 · Da Remessa Necessária
 
 Está sujeita ao duplo grau de jurisdição, não produzindo efeito senão depois de confirmada pelo tribunal, a sentença:
 
@@ -4930,7 +4930,7 @@ Está sujeita ao duplo grau de jurisdição, não produzindo efeito senão depoi
 
 <a id="cpc-art-497"></a>
 
-### Art. 497 · de Não Fazer e de Entregar Coisa
+### Artigo 497 · de Não Fazer e de Entregar Coisa
 
 Na ação que tenha por objeto a prestação de fazer ou de não fazer, o juiz, se procedente o pedido, concederá a tutela específica ou determinará providências que assegurem a obtenção de tutela pelo resultado prático equivalente.
 
@@ -4940,7 +4940,7 @@ Parágrafo único. Para a concessão da tutela específica destinada a inibir a 
 
 <a id="cpc-art-498"></a>
 
-### Art. 498
+### Artigo 498
 
 Na ação que tenha por objeto a entrega de coisa, o juiz, ao conceder a tutela específica, fixará o prazo para o cumprimento da obrigação.
 
@@ -4950,35 +4950,35 @@ Parágrafo único. Tratando-se de entrega de coisa determinada pelo gênero e pe
 
 <a id="cpc-art-499"></a>
 
-### Art. 499
+### Artigo 499
 
 A obrigação **somente** será convertida em perdas e danos se o autor o requerer ou se impossível a tutela específica ou a obtenção de tutela pelo resultado prático equivalente.
 
 <a id="cpc-art-499-p-u"></a>
 
-Parágrafo único. Nas hipóteses de responsabilidade contratual previstas nos arts. 441, 618 e 757 da Lei nº 10.406, de 10 de janeiro de 2002 (Código Civil), e de responsabilidade subsidiária e solidária, se requerida a conversão da obrigação em perdas e danos, o juiz concederá, primeiramente, a faculdade para o cumprimento da tutela específica.
+Parágrafo único. Nas hipóteses de responsabilidade contratual previstas nos artigos 441, 618 e 757 da Lei nº 10.406, de 10 de janeiro de 2002 (Código Civil), e de responsabilidade subsidiária e solidária, se requerida a conversão da obrigação em perdas e danos, o juiz concederá, primeiramente, a faculdade para o cumprimento da tutela específica.
 
 <a id="cpc-art-500"></a>
 
-### Art. 500
+### Artigo 500
 
 A indenização por perdas e danos dar-se-á sem prejuízo da **multa** fixada periodicamente para compelir o réu ao cumprimento específico da obrigação.
 
 <a id="cpc-art-501"></a>
 
-### Art. 501
+### Artigo 501
 
 Na ação que tenha por objeto a emissão de declaração de vontade, a sentença que julgar procedente o pedido, uma vez transitada em julgado, produzirá todos os efeitos da declaração não emitida.
 
 <a id="cpc-art-502"></a>
 
-### Art. 502 · Da Coisa Julgada
+### Artigo 502 · Da Coisa Julgada
 
 Denomina-se coisa julgada material a autoridade que torna imutável e indiscutível a decisão de mérito não mais sujeita a recurso.
 
 <a id="cpc-art-503"></a>
 
-### Art. 503
+### Artigo 503
 
 A decisão que julgar total ou parcialmente o mérito tem força de lei nos limites da questão principal expressamente decidida.
 
@@ -5004,7 +5004,7 @@ A decisão que julgar total ou parcialmente o mérito tem força de lei nos limi
 
 <a id="cpc-art-504"></a>
 
-### Art. 504
+### Artigo 504
 
 Não fazem coisa julgada:
 
@@ -5018,7 +5018,7 @@ Não fazem coisa julgada:
 
 <a id="cpc-art-505"></a>
 
-### Art. 505
+### Artigo 505
 
 Nenhum juiz decidirá novamente as questões já decididas relativas à mesma lide, **salvo**:
 
@@ -5032,25 +5032,25 @@ Nenhum juiz decidirá novamente as questões já decididas relativas à mesma li
 
 <a id="cpc-art-506"></a>
 
-### Art. 506
+### Artigo 506
 
 A sentença faz coisa julgada às partes entre as quais é dada, não prejudicando terceiros.
 
 <a id="cpc-art-507"></a>
 
-### Art. 507
+### Artigo 507
 
 **É vedado** à parte discutir no curso do processo as questões já decididas a cujo respeito se operou a preclusão.
 
 <a id="cpc-art-508"></a>
 
-### Art. 508
+### Artigo 508
 
 Transitada em julgado a decisão de mérito, considerar-se-ão deduzidas e repelidas todas as alegações e as defesas que a parte poderia opor tanto ao acolhimento quanto à rejeição do pedido.
 
 <a id="cpc-art-509"></a>
 
-### Art. 509
+### Artigo 509
 
 Quando a sentença condenar ao pagamento de quantia ilíquida, proceder-se-á à sua liquidação, a requerimento do credor ou do devedor:
 
@@ -5080,19 +5080,19 @@ Quando a sentença condenar ao pagamento de quantia ilíquida, proceder-se-á à
 
 <a id="cpc-art-510"></a>
 
-### Art. 510
+### Artigo 510
 
 Na liquidação por arbitramento, o juiz intimará as partes para a apresentação de pareceres ou documentos elucidativos, no prazo que fixar, e, caso não possa decidir de plano, nomeará perito, observando-se, no que couber, o procedimento da prova pericial.
 
 <a id="cpc-art-511"></a>
 
-### Art. 511
+### Artigo 511
 
 Na liquidação pelo procedimento comum, o juiz determinará a intimação do requerido, na pessoa de seu advogado ou da sociedade de advogados a que estiver vinculado, para, querendo, apresentar contestação no prazo de **15 (quinze) dias**, observando-se, a seguir, no que couber, o disposto no Livro 1 da Parte Especial deste Código.
 
 <a id="cpc-art-512"></a>
 
-### Art. 512
+### Artigo 512
 
 A liquidação poderá ser realizada na pendência de recurso, processando-se em autos apartados no juízo de origem, cumprindo ao liquidante instruir o pedido com cópias das peças processuais pertinentes.
 
@@ -5100,7 +5100,7 @@ A liquidação poderá ser realizada na pendência de recurso, processando-se em
 
 <a id="cpc-art-513"></a>
 
-### Art. 513
+### Artigo 513
 
 O cumprimento da sentença será feito segundo as regras deste Título, observando-se, no que couber e conforme a natureza da obrigação, o disposto no Livro 2 da Parte Especial deste Código.
 
@@ -5122,19 +5122,19 @@ O cumprimento da sentença será feito segundo as regras deste Título, observan
 
 <a id="cpc-art-513-p-2-inc-3"></a>
 
-3 - por meio eletrônico, quando, no caso do § 1º do [art. 246](#cpc-art-246), não tiver procurador constituído nos autos;
+3 - por meio eletrônico, quando, no caso do § 1º do [artigo 246](#cpc-art-246), não tiver procurador constituído nos autos;
 
 <a id="cpc-art-513-p-2-inc-4"></a>
 
-4 - por edital, quando, citado na forma do [art. 256](#cpc-art-256), tiver sido revel na fase de conhecimento.
+4 - por edital, quando, citado na forma do [artigo 256](#cpc-art-256), tiver sido revel na fase de conhecimento.
 
 <a id="cpc-art-513-p-3"></a>
 
-§ 3º Na hipótese do § [2º](#cpc-art-513-p-2), incisos 2 e 3, considera-se realizada a intimação quando o devedor houver mudado de endereço sem prévia comunicação ao juízo, observado o disposto no parágrafo único do [art. 274](#cpc-art-274).
+§ 3º Na hipótese do § [2º](#cpc-art-513-p-2), incisos 2 e 3, considera-se realizada a intimação quando o devedor houver mudado de endereço sem prévia comunicação ao juízo, observado o disposto no parágrafo único do [artigo 274](#cpc-art-274).
 
 <a id="cpc-art-513-p-4"></a>
 
-§ 4º Se o requerimento a que alude o § [1º](#cpc-art-513-p-1) for formulado após **1 (um) ano** do trânsito em julgado da sentença, a intimação será feita na pessoa do devedor, por meio de carta com aviso de recebimento encaminhada ao endereço constante dos autos, observado o disposto no parágrafo único do [art. 274](#cpc-art-274) e no § [3º](#cpc-art-513-p-3) deste artigo.
+§ 4º Se o requerimento a que alude o § [1º](#cpc-art-513-p-1) for formulado após **1 (um) ano** do trânsito em julgado da sentença, a intimação será feita na pessoa do devedor, por meio de carta com aviso de recebimento encaminhada ao endereço constante dos autos, observado o disposto no parágrafo único do [artigo 274](#cpc-art-274) e no § [3º](#cpc-art-513-p-3) deste artigo.
 
 <a id="cpc-art-513-p-5"></a>
 
@@ -5142,13 +5142,13 @@ O cumprimento da sentença será feito segundo as regras deste Título, observan
 
 <a id="cpc-art-514"></a>
 
-### Art. 514
+### Artigo 514
 
 Quando o juiz decidir relação jurídica sujeita a condição ou termo, o cumprimento da sentença dependerá de demonstração de que se realizou a condição ou de que ocorreu o termo.
 
 <a id="cpc-art-515"></a>
 
-### Art. 515
+### Artigo 515
 
 São títulos executivos judiciais, cujo cumprimento dar-se-á de acordo com os artigos previstos neste Título:
 
@@ -5190,7 +5190,7 @@ São títulos executivos judiciais, cujo cumprimento dar-se-á de acordo com os 
 
 <a id="cpc-art-516"></a>
 
-### Art. 516
+### Artigo 516
 
 O cumprimento da sentença efetuar-se-á perante:
 
@@ -5212,9 +5212,9 @@ Parágrafo único. Nas hipóteses dos incisos [2 ](#cpc-art-516-inc-2)e [3](#cpc
 
 <a id="cpc-art-517"></a>
 
-### Art. 517
+### Artigo 517
 
-A decisão judicial transitada em julgado poderá ser levada a protesto, nos termos da lei, depois de transcorrido o prazo para pagamento voluntário previsto no [art. 523](#cpc-art-523).
+A decisão judicial transitada em julgado poderá ser levada a protesto, nos termos da lei, depois de transcorrido o prazo para pagamento voluntário previsto no [artigo 523](#cpc-art-523).
 
 <a id="cpc-art-517-p-1"></a>
 
@@ -5234,19 +5234,19 @@ A decisão judicial transitada em julgado poderá ser levada a protesto, nos ter
 
 <a id="cpc-art-518"></a>
 
-### Art. 518
+### Artigo 518
 
 Todas as questões relativas à validade do procedimento de cumprimento da sentença e dos atos executivos subsequentes poderão ser arguidas pelo executado nos próprios autos e nestes serão decididas pelo juiz.
 
 <a id="cpc-art-519"></a>
 
-### Art. 519
+### Artigo 519
 
 Aplicam-se as disposições relativas ao cumprimento da sentença, provisório ou definitivo, e à liquidação, no que couber, às decisões que concederem tutela provisória.
 
 <a id="cpc-art-520"></a>
 
-### Art. 520
+### Artigo 520
 
 O cumprimento provisório da sentença impugnada por recurso desprovido de efeito suspensivo será realizado da mesma forma que o cumprimento definitivo, sujeitando-se ao seguinte regime:
 
@@ -5268,11 +5268,11 @@ O cumprimento provisório da sentença impugnada por recurso desprovido de efeit
 
 <a id="cpc-art-520-p-1"></a>
 
-§ 1º No cumprimento provisório da sentença, o executado poderá apresentar impugnação, se quiser, nos termos do [art. 525](#cpc-art-525).
+§ 1º No cumprimento provisório da sentença, o executado poderá apresentar impugnação, se quiser, nos termos do [artigo 525](#cpc-art-525).
 
 <a id="cpc-art-520-p-2"></a>
 
-§ 2º A **multa** e os honorários a que se refere o § [1º](#cpc-art-523-p-1) do [art. 523](#cpc-art-523) são devidos no cumprimento provisório de sentença condenatória ao pagamento de quantia certa.
+§ 2º A **multa** e os honorários a que se refere o § [1º](#cpc-art-523-p-1) do [artigo 523](#cpc-art-523) são devidos no cumprimento provisório de sentença condenatória ao pagamento de quantia certa.
 
 <a id="cpc-art-520-p-3"></a>
 
@@ -5288,9 +5288,9 @@ O cumprimento provisório da sentença impugnada por recurso desprovido de efeit
 
 <a id="cpc-art-521"></a>
 
-### Art. 521
+### Artigo 521
 
-A caução prevista no inciso [4](#cpc-art-520-inc-4) do [art. 520](#cpc-art-520) poderá ser dispensada nos casos em que:
+A caução prevista no inciso [4](#cpc-art-520-inc-4) do [artigo 520](#cpc-art-520) poderá ser dispensada nos casos em que:
 
 <a id="cpc-art-521-inc-1"></a>
 
@@ -5302,7 +5302,7 @@ A caução prevista no inciso [4](#cpc-art-520-inc-4) do [art. 520](#cpc-art-520
 
 <a id="cpc-art-521-inc-3"></a>
 
-3 - pender o agravo do art. 1.042;
+3 - pender o agravo do artigo 1.042;
 
 <a id="cpc-art-521-inc-4"></a>
 
@@ -5314,7 +5314,7 @@ Parágrafo único. A exigência de caução será mantida quando da dispensa pos
 
 <a id="cpc-art-522"></a>
 
-### Art. 522
+### Artigo 522
 
 O cumprimento provisório da sentença será requerido por petição dirigida ao juízo competente.
 
@@ -5344,7 +5344,7 @@ Parágrafo único. Não sendo eletrônicos os autos, a petição será acompanha
 
 <a id="cpc-art-523"></a>
 
-### Art. 523
+### Artigo 523
 
 No caso de condenação em quantia certa, ou já fixada em liquidação, e no caso de decisão sobre parcela incontroversa, o cumprimento definitivo da sentença far-se-á a requerimento do exequente, sendo o executado intimado para pagar o débito, no prazo de **15 (quinze) dias**, acrescido de custas, se houver.
 
@@ -5362,13 +5362,13 @@ No caso de condenação em quantia certa, ou já fixada em liquidação, e no ca
 
 <a id="cpc-art-524"></a>
 
-### Art. 524
+### Artigo 524
 
-O requerimento previsto no [art. 523](#cpc-art-523) será instruído com demonstrativo discriminado e atualizado do crédito, devendo a petição conter:
+O requerimento previsto no [artigo 523](#cpc-art-523) será instruído com demonstrativo discriminado e atualizado do crédito, devendo a petição conter:
 
 <a id="cpc-art-524-inc-1"></a>
 
-1 - o nome completo, o número de inscrição no Cadastro de Pessoas Físicas ou no Cadastro Nacional da Pessoa Jurídica do exequente e do executado, observado o disposto no [art. 319](#cpc-art-319), §§ [1º](#cpc-art-524-p-1) a [3º](#cpc-art-524-p-3);
+1 - o nome completo, o número de inscrição no Cadastro de Pessoas Físicas ou no Cadastro Nacional da Pessoa Jurídica do exequente e do executado, observado o disposto no [artigo 319](#cpc-art-319), §§ [1º](#cpc-art-524-p-1) a [3º](#cpc-art-524-p-3);
 
 <a id="cpc-art-524-inc-2"></a>
 
@@ -5416,9 +5416,9 @@ O requerimento previsto no [art. 523](#cpc-art-523) será instruído com demonst
 
 <a id="cpc-art-525"></a>
 
-### Art. 525
+### Artigo 525
 
-Transcorrido o prazo previsto no [art. 523](#cpc-art-523) sem o pagamento voluntário, inicia-se o prazo de **15 (quinze) dias** para que o executado, **independentemente** de penhora ou nova intimação, apresente, nos próprios autos, sua impugnação.
+Transcorrido o prazo previsto no [artigo 523](#cpc-art-523) sem o pagamento voluntário, inicia-se o prazo de **15 (quinze) dias** para que o executado, **independentemente** de penhora ou nova intimação, apresente, nos próprios autos, sua impugnação.
 
 <a id="cpc-art-525-p-1"></a>
 
@@ -5454,11 +5454,11 @@ Transcorrido o prazo previsto no [art. 523](#cpc-art-523) sem o pagamento volunt
 
 <a id="cpc-art-525-p-2"></a>
 
-§ 2º A alegação de impedimento ou suspeição observará o disposto nos arts. [146](#cpc-art-146) e [148](#cpc-art-148).
+§ 2º A alegação de impedimento ou suspeição observará o disposto nos artigos [146](#cpc-art-146) e [148](#cpc-art-148).
 
 <a id="cpc-art-525-p-3"></a>
 
-§ 3º Aplica-se à impugnação o disposto no [art. 229](#cpc-art-229).
+§ 3º Aplica-se à impugnação o disposto no [artigo 229](#cpc-art-229).
 
 <a id="cpc-art-525-p-4"></a>
 
@@ -5510,7 +5510,7 @@ Transcorrido o prazo previsto no [art. 523](#cpc-art-523) sem o pagamento volunt
 
 <a id="cpc-art-526"></a>
 
-### Art. 526
+### Artigo 526
 
 É lícito ao réu, antes de ser intimado para o cumprimento da sentença, comparecer em juízo e oferecer em pagamento o valor que entender devido, apresentando memória discriminada do cálculo.
 
@@ -5528,19 +5528,19 @@ Transcorrido o prazo previsto no [art. 523](#cpc-art-523) sem o pagamento volunt
 
 <a id="cpc-art-527"></a>
 
-### Art. 527
+### Artigo 527
 
 Aplicam-se as disposições deste Capítulo ao cumprimento provisório da sentença, no que couber.
 
 <a id="cpc-art-528"></a>
 
-### Art. 528
+### Artigo 528
 
 No cumprimento de sentença que condene ao pagamento de prestação alimentícia ou de decisão interlocutória que fixe alimentos, o juiz, a requerimento do exequente, mandará intimar o executado pessoalmente para, em **3 (três) dias**, pagar o débito, provar que o fez ou justificar a impossibilidade de efetuá-lo.
 
 <a id="cpc-art-528-p-1"></a>
 
-§ 1º Caso o executado, no prazo referido no caput, não efetue o pagamento, não prove que o efetuou ou não apresente justificativa da impossibilidade de efetuá-lo, o juiz mandará protestar o pronunciamento judicial, aplicando-se, no que couber, o disposto no [art. 517](#cpc-art-517).
+§ 1º Caso o executado, no prazo referido no caput, não efetue o pagamento, não prove que o efetuou ou não apresente justificativa da impossibilidade de efetuá-lo, o juiz mandará protestar o pronunciamento judicial, aplicando-se, no que couber, o disposto no [artigo 517](#cpc-art-517).
 
 <a id="cpc-art-528-p-2"></a>
 
@@ -5572,11 +5572,11 @@ No cumprimento de sentença que condene ao pagamento de prestação alimentícia
 
 <a id="cpc-art-528-p-9"></a>
 
-§ 9º Além das opções previstas no [art. 516](#cpc-art-516), parágrafo único, o exequente pode promover o cumprimento da sentença ou decisão que condena ao pagamento de prestação alimentícia no juízo de seu domicílio.
+§ 9º Além das opções previstas no [artigo 516](#cpc-art-516), parágrafo único, o exequente pode promover o cumprimento da sentença ou decisão que condena ao pagamento de prestação alimentícia no juízo de seu domicílio.
 
 <a id="cpc-art-529"></a>
 
-### Art. 529 ⟨⭐⟩
+### Artigo 529 ⟨⭐⟩
 
 > ⭐ Caiu: [2025 · Q27](?s=tjsp2025#q-Q27)
 
@@ -5596,17 +5596,17 @@ Quando o executado for funcionário público, militar, diretor ou gerente de emp
 
 <a id="cpc-art-529-a"></a>
 
-### Art. 529-A
+### Artigo 529-A
 
 <a id="cpc-art-530"></a>
 
-### Art. 530
+### Artigo 530
 
-Não cumprida a obrigação, observar-se-á o disposto nos arts. 831 e seguintes.
+Não cumprida a obrigação, observar-se-á o disposto nos artigos 831 e seguintes.
 
 <a id="cpc-art-531"></a>
 
-### Art. 531
+### Artigo 531
 
 O disposto neste Capítulo aplica-se aos alimentos definitivos ou provisórios.
 
@@ -5620,13 +5620,13 @@ O disposto neste Capítulo aplica-se aos alimentos definitivos ou provisórios.
 
 <a id="cpc-art-532"></a>
 
-### Art. 532
+### Artigo 532
 
 Verificada a conduta procrastinatória do executado, o juiz deverá, se for o caso, dar ciência ao Ministério Público dos indícios da prática do crime de abandono material.
 
 <a id="cpc-art-533"></a>
 
-### Art. 533
+### Artigo 533
 
 Quando a indenização por ato ilícito incluir prestação de alimentos, caberá ao executado, a requerimento do exequente, constituir capital cuja renda assegure o pagamento do valor mensal da pensão.
 
@@ -5652,7 +5652,7 @@ Quando a indenização por ato ilícito incluir prestação de alimentos, caber�
 
 <a id="cpc-art-534"></a>
 
-### Art. 534
+### Artigo 534
 
 No cumprimento de sentença que impuser à Fazenda Pública o dever de pagar quantia certa, o exequente apresentará demonstrativo discriminado e atualizado do crédito contendo:
 
@@ -5682,15 +5682,15 @@ No cumprimento de sentença que impuser à Fazenda Pública o dever de pagar qua
 
 <a id="cpc-art-534-p-1"></a>
 
-§ 1º Havendo pluralidade de exequentes, cada um deverá apresentar o seu próprio demonstrativo, aplicando-se à hipótese, se for o caso, o disposto nos §§ 1º e 2º do art. 113.
+§ 1º Havendo pluralidade de exequentes, cada um deverá apresentar o seu próprio demonstrativo, aplicando-se à hipótese, se for o caso, o disposto nos §§ 1º e 2º do artigo 113.
 
 <a id="cpc-art-534-p-2"></a>
 
-§ 2º A **multa** prevista no § [1º](#cpc-art-523-p-1) do [art. 523](#cpc-art-523) não se aplica à Fazenda Pública.
+§ 2º A **multa** prevista no § [1º](#cpc-art-523-p-1) do [artigo 523](#cpc-art-523) não se aplica à Fazenda Pública.
 
 <a id="cpc-art-535"></a>
 
-### Art. 535
+### Artigo 535
 
 A Fazenda Pública será intimada na pessoa de seu representante judicial, por carga, remessa ou meio eletrônico, para, querendo, no prazo de **30 (trinta) dias** e nos próprios autos, impugnar a execução, podendo arguir:
 
@@ -5720,7 +5720,7 @@ A Fazenda Pública será intimada na pessoa de seu representante judicial, por c
 
 <a id="cpc-art-535-p-1"></a>
 
-§ 1º A alegação de impedimento ou suspeição observará o disposto nos arts. [146](#cpc-art-146) e [148](#cpc-art-148).
+§ 1º A alegação de impedimento ou suspeição observará o disposto nos artigos [146](#cpc-art-146) e [148](#cpc-art-148).
 
 <a id="cpc-art-535-p-2"></a>
 
@@ -5760,7 +5760,7 @@ A Fazenda Pública será intimada na pessoa de seu representante judicial, por c
 
 <a id="cpc-art-536"></a>
 
-### Art. 536 · de Obrigação de Fazer ou de Não Fazer
+### Artigo 536 · de Obrigação de Fazer ou de Não Fazer
 
 No cumprimento de sentença que reconheça a exigibilidade de obrigação de fazer ou de não fazer, o juiz poderá, de ofício ou a requerimento, para a efetivação da tutela específica ou a obtenção de tutela pelo resultado prático equivalente, determinar as medidas necessárias à satisfação do exequente.
 
@@ -5770,7 +5770,7 @@ No cumprimento de sentença que reconheça a exigibilidade de obrigação de faz
 
 <a id="cpc-art-536-p-2"></a>
 
-§ 2º O mandado de busca e apreensão de pessoas e coisas será cumprido por 2 (dois) oficiais de justiça, observando-se o disposto no art. 846, §§ [1º](#cpc-art-536-p-1) a [4º](#cpc-art-536-p-4), se houver necessidade de arrombamento.
+§ 2º O mandado de busca e apreensão de pessoas e coisas será cumprido por 2 (dois) oficiais de justiça, observando-se o disposto no artigo 846, §§ [1º](#cpc-art-536-p-1) a [4º](#cpc-art-536-p-4), se houver necessidade de arrombamento.
 
 <a id="cpc-art-536-p-3"></a>
 
@@ -5778,7 +5778,7 @@ No cumprimento de sentença que reconheça a exigibilidade de obrigação de faz
 
 <a id="cpc-art-536-p-4"></a>
 
-§ 4º No cumprimento de sentença que reconheça a exigibilidade de obrigação de fazer ou de não fazer, aplica-se o [art. 525](#cpc-art-525), no que couber.
+§ 4º No cumprimento de sentença que reconheça a exigibilidade de obrigação de fazer ou de não fazer, aplica-se o [artigo 525](#cpc-art-525), no que couber.
 
 <a id="cpc-art-536-p-5"></a>
 
@@ -5786,7 +5786,7 @@ No cumprimento de sentença que reconheça a exigibilidade de obrigação de faz
 
 <a id="cpc-art-537"></a>
 
-### Art. 537
+### Artigo 537
 
 A **multa** independe de requerimento da parte e poderá ser aplicada na fase de conhecimento, em tutela provisória ou na sentença, ou na fase de execução, desde que seja suficiente e compatível com a obrigação e que se determine prazo razoável para cumprimento do preceito.
 
@@ -5820,7 +5820,7 @@ A **multa** independe de requerimento da parte e poderá ser aplicada na fase de
 
 <a id="cpc-art-538"></a>
 
-### Art. 538 · de Obrigação de Entregar Coisa
+### Artigo 538 · de Obrigação de Entregar Coisa
 
 Não cumprida a obrigação de entregar coisa no prazo estabelecido na sentença, será expedido mandado de busca e apreensão ou de imissão na posse em favor do credor, conforme se tratar de coisa móvel ou imóvel.
 
@@ -5840,7 +5840,7 @@ Não cumprida a obrigação de entregar coisa no prazo estabelecido na sentença
 
 <a id="cpc-art-994"></a>
 
-### Art. 994
+### Artigo 994
 
 São cabíveis os seguintes recursos:
 
@@ -5882,7 +5882,7 @@ São cabíveis os seguintes recursos:
 
 <a id="cpc-art-995"></a>
 
-### Art. 995
+### Artigo 995
 
 Os recursos não impedem a eficácia da decisão, **salvo** disposição legal ou decisão judicial em sentido diverso.
 
@@ -5892,7 +5892,7 @@ Parágrafo único. A eficácia da decisão recorrida poderá ser suspensa por de
 
 <a id="cpc-art-996"></a>
 
-### Art. 996
+### Artigo 996
 
 O recurso pode ser interposto pela parte vencida, pelo terceiro prejudicado e pelo Ministério Público, como parte ou como fiscal da ordem jurídica.
 
@@ -5902,7 +5902,7 @@ Parágrafo único. Cumpre ao terceiro demonstrar a possibilidade de a decisão s
 
 <a id="cpc-art-997"></a>
 
-### Art. 997 ⟨⭐⟩
+### Artigo 997 ⟨⭐⟩
 
 > ⭐ Caiu: [2023 · Q42](?s=tjsp2023#q-Q42)
 
@@ -5930,7 +5930,7 @@ Cada parte interporá o recurso **independentemente**, no prazo e com observânc
 
 <a id="cpc-art-998"></a>
 
-### Art. 998 ⟨⭐⟩
+### Artigo 998 ⟨⭐⟩
 
 > ⭐ Caiu: [2018 · Q42](?s=tjsp2018#q-Q42)
 
@@ -5942,13 +5942,13 @@ Parágrafo único. A desistência do recurso não impede a análise de questão 
 
 <a id="cpc-art-999"></a>
 
-### Art. 999
+### Artigo 999
 
 A renúncia ao direito de recorrer independe da aceitação da outra parte.
 
 <a id="cpc-art-1000"></a>
 
-### Art. 1000
+### Artigo 1000
 
 A parte que aceitar expressa ou tacitamente a decisão **não poderá** recorrer.
 
@@ -5958,19 +5958,19 @@ Parágrafo único. Considera-se aceitação tácita a prática, sem nenhuma rese
 
 <a id="cpc-art-1001"></a>
 
-### Art. 1001
+### Artigo 1001
 
 Dos despachos não cabe recurso.
 
 <a id="cpc-art-1002"></a>
 
-### Art. 1002
+### Artigo 1002
 
 A decisão pode ser impugnada no todo ou em parte.
 
 <a id="cpc-art-1003"></a>
 
-### Art. 1003 ⟨⭐⟩
+### Artigo 1003 ⟨⭐⟩
 
 > ⭐ Caiu: [2017 · Q39](?s=tjsp2017#q-Q39)
 
@@ -5982,7 +5982,7 @@ O prazo para interposição de recurso conta-se da data em que os advogados, a s
 
 <a id="cpc-art-1003-p-2"></a>
 
-§ 2º Aplica-se o disposto no [art. 231](#cpc-art-231), incisos 1 a 6, ao prazo de interposição de recurso pelo réu contra decisão proferida anteriormente à citação.
+§ 2º Aplica-se o disposto no [artigo 231](#cpc-art-231), incisos 1 a 6, ao prazo de interposição de recurso pelo réu contra decisão proferida anteriormente à citação.
 
 <a id="cpc-art-1003-p-3"></a>
 
@@ -6002,7 +6002,7 @@ O prazo para interposição de recurso conta-se da data em que os advogados, a s
 
 <a id="cpc-art-1004"></a>
 
-### Art. 1004 ⟨⭐⟩
+### Artigo 1004 ⟨⭐⟩
 
 > ⭐ Caiu: [2025 · Q28](?s=tjsp2025#q-Q28)
 
@@ -6010,7 +6010,7 @@ Se, durante o prazo para a interposição do recurso, sobrevier o falecimento da
 
 <a id="cpc-art-1005"></a>
 
-### Art. 1005
+### Artigo 1005
 
 O recurso interposto por um dos litisconsortes a todos aproveita, **salvo** se distintos ou opostos os seus interesses.
 
@@ -6020,13 +6020,13 @@ Parágrafo único. Havendo solidariedade passiva, o recurso interposto por um de
 
 <a id="cpc-art-1006"></a>
 
-### Art. 1006
+### Artigo 1006
 
 Certificado o trânsito em julgado, com menção expressa da data de sua ocorrência, o escrivão ou o chefe de secretaria, **independentemente** de despacho, providenciará a baixa dos autos ao juízo de origem, no prazo de **5 (cinco) dias**.
 
 <a id="cpc-art-1007"></a>
 
-### Art. 1007
+### Artigo 1007
 
 No ato de interposição do recurso, o recorrente comprovará, quando exigido pela legislação pertinente, o respectivo preparo, inclusive porte de remessa e de retorno, **sob pena de** deserção.
 
@@ -6060,13 +6060,13 @@ No ato de interposição do recurso, o recorrente comprovará, quando exigido pe
 
 <a id="cpc-art-1008"></a>
 
-### Art. 1008
+### Artigo 1008
 
 O julgamento proferido pelo tribunal substituirá a decisão impugnada no que tiver sido objeto de recurso.
 
 <a id="cpc-art-1009"></a>
 
-### Art. 1009
+### Artigo 1009
 
 Da sentença cabe apelação.
 
@@ -6080,11 +6080,11 @@ Da sentença cabe apelação.
 
 <a id="cpc-art-1009-p-3"></a>
 
-§ 3º O disposto no caput deste artigo aplica-se mesmo quando as questões mencionadas no [art. 1.015](#cpc-art-1015) integrarem capítulo da sentença.
+§ 3º O disposto no caput deste artigo aplica-se mesmo quando as questões mencionadas no [artigo 1.015](#cpc-art-1015) integrarem capítulo da sentença.
 
 <a id="cpc-art-1010"></a>
 
-### Art. 1010
+### Artigo 1010
 
 A apelação, interposta por petição dirigida ao juízo de primeiro grau, conterá:
 
@@ -6118,13 +6118,13 @@ A apelação, interposta por petição dirigida ao juízo de primeiro grau, cont
 
 <a id="cpc-art-1011"></a>
 
-### Art. 1011
+### Artigo 1011
 
 Recebido o recurso de apelação no tribunal e distribuído imediatamente, o relator:
 
 <a id="cpc-art-1011-inc-1"></a>
 
-1 - decidi-lo-á monocraticamente apenas nas hipóteses do art. 932, incisos 3 a 5;
+1 - decidi-lo-á monocraticamente apenas nas hipóteses do artigo 932, incisos 3 a 5;
 
 <a id="cpc-art-1011-inc-2"></a>
 
@@ -6132,7 +6132,7 @@ Recebido o recurso de apelação no tribunal e distribuído imediatamente, o rel
 
 <a id="cpc-art-1012"></a>
 
-### Art. 1012 ⟨⭐⟩
+### Artigo 1012 ⟨⭐⟩
 
 > ⭐ Caiu: [2024 · Q42](?s=tjsp2024#q-Q42)
 
@@ -6188,7 +6188,7 @@ A apelação terá efeito suspensivo.
 
 <a id="cpc-art-1013"></a>
 
-### Art. 1013
+### Artigo 1013
 
 A apelação devolverá ao tribunal o conhecimento da matéria impugnada.
 
@@ -6206,7 +6206,7 @@ A apelação devolverá ao tribunal o conhecimento da matéria impugnada.
 
 <a id="cpc-art-1013-p-3-inc-1"></a>
 
-1 - reformar sentença fundada no [art. 485](#cpc-art-485);
+1 - reformar sentença fundada no [artigo 485](#cpc-art-485);
 
 <a id="cpc-art-1013-p-3-inc-2"></a>
 
@@ -6230,13 +6230,13 @@ A apelação devolverá ao tribunal o conhecimento da matéria impugnada.
 
 <a id="cpc-art-1014"></a>
 
-### Art. 1014
+### Artigo 1014
 
 As questões de fato não propostas no juízo inferior poderão ser suscitadas na apelação, se a parte provar que deixou de fazê-lo por motivo de força maior.
 
 <a id="cpc-art-1015"></a>
 
-### Art. 1015
+### Artigo 1015
 
 Cabe agravo de instrumento contra as decisões interlocutórias que versarem sobre:
 
@@ -6282,11 +6282,11 @@ Cabe agravo de instrumento contra as decisões interlocutórias que versarem sob
 
 <a id="cpc-art-1015-inc-11"></a>
 
-11 - redistribuição do ônus da prova nos termos do [art. 373](#cpc-art-373), [§ 1º](#cpc-art-373-p-1);
+11 - redistribuição do ônus da prova nos termos do [artigo 373](#cpc-art-373), [§ 1º](#cpc-art-373-p-1);
 
 <a id="cpc-art-1016"></a>
 
-### Art. 1016
+### Artigo 1016
 
 O agravo de instrumento será dirigido diretamente ao tribunal competente, por meio de petição com os seguintes requisitos:
 
@@ -6308,7 +6308,7 @@ O agravo de instrumento será dirigido diretamente ao tribunal competente, por m
 
 <a id="cpc-art-1017"></a>
 
-### Art. 1017
+### Artigo 1017
 
 A petição de agravo de instrumento será instruída:
 
@@ -6354,7 +6354,7 @@ A petição de agravo de instrumento será instruída:
 
 <a id="cpc-art-1017-p-3"></a>
 
-§ 3º Na falta da cópia de qualquer peça ou no caso de algum outro vício que comprometa a admissibilidade do agravo de instrumento, deve o relator aplicar o disposto no art. 932, parágrafo único.
+§ 3º Na falta da cópia de qualquer peça ou no caso de algum outro vício que comprometa a admissibilidade do agravo de instrumento, deve o relator aplicar o disposto no artigo 932, parágrafo único.
 
 <a id="cpc-art-1017-p-4"></a>
 
@@ -6366,7 +6366,7 @@ A petição de agravo de instrumento será instruída:
 
 <a id="cpc-art-1018"></a>
 
-### Art. 1018
+### Artigo 1018
 
 O agravante poderá requerer a juntada, aos autos do processo, de cópia da petição do agravo de instrumento, do comprovante de sua interposição e da relação dos documentos que instruíram o recurso.
 
@@ -6384,9 +6384,9 @@ O agravante poderá requerer a juntada, aos autos do processo, de cópia da peti
 
 <a id="cpc-art-1019"></a>
 
-### Art. 1019
+### Artigo 1019
 
-Recebido o agravo de instrumento no tribunal e distribuído imediatamente, se não for o caso de aplicação do art. 932, incisos [3 ](#cpc-art-1019-inc-3)e 4, o relator, no prazo de **5 (cinco) dias**:
+Recebido o agravo de instrumento no tribunal e distribuído imediatamente, se não for o caso de aplicação do artigo 932, incisos [3 ](#cpc-art-1019-inc-3)e 4, o relator, no prazo de **5 (cinco) dias**:
 
 <a id="cpc-art-1019-inc-1"></a>
 
@@ -6402,13 +6402,13 @@ Recebido o agravo de instrumento no tribunal e distribuído imediatamente, se n�
 
 <a id="cpc-art-1020"></a>
 
-### Art. 1020
+### Artigo 1020
 
 O relator solicitará dia para julgamento em prazo não superior a **1 (um) mês** da intimação do agravado.
 
 <a id="cpc-art-1021"></a>
 
-### Art. 1021 ⟨⭐×2⟩
+### Artigo 1021 ⟨⭐×2⟩
 
 > ⭐ Caiu: [2017 · Q43](?s=tjsp2017#q-Q43) · [2024 (reaplicação) · Q42](?s=tjsp2024r#q-Q42)
 
@@ -6436,7 +6436,7 @@ Contra decisão proferida pelo relator caberá agravo interno para o respectivo 
 
 <a id="cpc-art-1022"></a>
 
-### Art. 1022
+### Artigo 1022
 
 Cabem embargos de declaração contra qualquer decisão judicial para:
 
@@ -6462,17 +6462,17 @@ Parágrafo único. Considera-se omissa a decisão que:
 
 <a id="cpc-art-1022-p-u-inc-2"></a>
 
-2 - incorra em qualquer das condutas descritas no [art. 489](#cpc-art-489), [§ 1º](#cpc-art-489-p-1).
+2 - incorra em qualquer das condutas descritas no [artigo 489](#cpc-art-489), [§ 1º](#cpc-art-489-p-1).
 
 <a id="cpc-art-1023"></a>
 
-### Art. 1023
+### Artigo 1023
 
 Os embargos serão opostos, no prazo de **5 (cinco) dias**, em petição dirigida ao juiz, com indicação do erro, obscuridade, contradição ou omissão, e não se sujeitam a preparo.
 
 <a id="cpc-art-1023-p-1"></a>
 
-§ 1º Aplica-se aos embargos de declaração o [art. 229](#cpc-art-229).
+§ 1º Aplica-se aos embargos de declaração o [artigo 229](#cpc-art-229).
 
 <a id="cpc-art-1023-p-2"></a>
 
@@ -6480,7 +6480,7 @@ Os embargos serão opostos, no prazo de **5 (cinco) dias**, em petição dirigid
 
 <a id="cpc-art-1024"></a>
 
-### Art. 1024
+### Artigo 1024
 
 O juiz julgará os embargos em **5 (cinco) dias**.
 
@@ -6494,7 +6494,7 @@ O juiz julgará os embargos em **5 (cinco) dias**.
 
 <a id="cpc-art-1024-p-3"></a>
 
-§ 3º O órgão julgador conhecerá dos embargos de declaração como agravo interno se entender ser este o recurso cabível, desde que determine previamente a intimação do recorrente para, no prazo de **5 (cinco) dias**, complementar as razões recursais, de modo a ajustá-las às exigências do [art. 1.021](#cpc-art-1021), [§ 1º](#cpc-art-1021-p-1).
+§ 3º O órgão julgador conhecerá dos embargos de declaração como agravo interno se entender ser este o recurso cabível, desde que determine previamente a intimação do recorrente para, no prazo de **5 (cinco) dias**, complementar as razões recursais, de modo a ajustá-las às exigências do [artigo 1.021](#cpc-art-1021), [§ 1º](#cpc-art-1021-p-1).
 
 <a id="cpc-art-1024-p-4"></a>
 
@@ -6506,13 +6506,13 @@ O juiz julgará os embargos em **5 (cinco) dias**.
 
 <a id="cpc-art-1025"></a>
 
-### Art. 1025
+### Artigo 1025
 
 Consideram-se incluídos no acórdão os elementos que o embargante suscitou, para fins de pré-questionamento, ainda que os embargos de declaração sejam inadmitidos ou rejeitados, caso o tribunal superior considere existentes erro, omissão, contradição ou obscuridade.
 
 <a id="cpc-art-1026"></a>
 
-### Art. 1026 ⟨⭐⟩
+### Artigo 1026 ⟨⭐⟩
 
 > ⭐ Caiu: [2021 · Q42](?s=tjsp2021#q-Q42)
 
@@ -6538,7 +6538,7 @@ Os embargos de declaração não possuem efeito suspensivo e interrompem o prazo
 
 <a id="je5-art-3"></a>
 
-### Art. 3º · Da competência ⟨⭐×2 80/20 🔥⟩
+### Artigo 3º · Da competência ⟨⭐×2 80/20 🔥⟩
 
 > ⭐ Caiu: [2023 · Q43](?s=tjsp2023#q-Q43) · [2024 · Q43](?s=tjsp2024#q-Q43)
 
@@ -6550,7 +6550,7 @@ O Juizado Especial Cível tem competência para conciliação, processo e julgam
 
 <a id="je5-art-3-inc-2"></a>
 
-2 - as enumeradas no [art. 275](#cpc-art-275), inciso [2](#je5-art-3-inc-2), do Código de Processo Civil;
+2 - as enumeradas no [artigo 275](#cpc-art-275), inciso [2](#je5-art-3-inc-2), do Código de Processo Civil;
 
 <a id="je5-art-3-inc-3"></a>
 
@@ -6570,7 +6570,7 @@ O Juizado Especial Cível tem competência para conciliação, processo e julgam
 
 <a id="je5-art-3-p-1-inc-2"></a>
 
-2 - dos títulos executivos extrajudiciais, no valor de até quarenta vezes o salário mínimo, observado o disposto no § [1º](#je5-art-8-p-1) do [art. 8º](#je5-art-8) desta Lei.
+2 - dos títulos executivos extrajudiciais, no valor de até quarenta vezes o salário mínimo, observado o disposto no § [1º](#je5-art-8-p-1) do [artigo 8º](#je5-art-8) desta Lei.
 
 <a id="je5-art-3-p-2"></a>
 
@@ -6582,7 +6582,7 @@ O Juizado Especial Cível tem competência para conciliação, processo e julgam
 
 <a id="je5-art-4"></a>
 
-### Art. 4º ⟨80/20 🔥⟩
+### Artigo 4º ⟨80/20 🔥⟩
 
 É competente, para as causas previstas nesta Lei, o Juizado do foro:
 
@@ -6604,19 +6604,19 @@ Parágrafo único. Em qualquer hipótese, poderá a ação ser proposta no foro 
 
 <a id="je5-art-5"></a>
 
-### Art. 5º · Do Juiz, dos conciliadores e dos Juízes leigos ⟨80/20 🔥⟩
+### Artigo 5º · Do Juiz, dos conciliadores e dos Juízes leigos ⟨80/20 🔥⟩
 
 O Juiz dirigirá o processo com liberdade para determinar as provas a serem produzidas, para apreciá-las e para dar especial valor às regras de experiência comum ou técnica.
 
 <a id="je5-art-6"></a>
 
-### Art. 6º ⟨80/20 🔥⟩
+### Artigo 6º ⟨80/20 🔥⟩
 
 O Juiz adotará em cada caso a decisão que reputar mais justa e equânime, atendendo aos fins sociais da lei e às exigências do bem comum.
 
 <a id="je5-art-7"></a>
 
-### Art. 7º ⟨80/20 🔥⟩
+### Artigo 7º ⟨80/20 🔥⟩
 
 Os conciliadores e Juízes leigos são auxiliares da Justiça, recrutados, os primeiros, preferentemente, entre os bacharéis em Direito, e os segundos, entre advogados com mais de **cinco anos** de experiência.
 
@@ -6626,7 +6626,7 @@ Parágrafo único. Os Juízes leigos ficarão impedidos de exercer a advocacia p
 
 <a id="je5-art-8"></a>
 
-### Art. 8º · Das partes ⟨⭐ 80/20 🔥⟩
+### Artigo 8º · Das partes ⟨⭐ 80/20 🔥⟩
 
 > ⭐ Caiu: [2018 · Q39](?s=tjsp2018#q-Q39)
 
@@ -6650,7 +6650,7 @@ Parágrafo único. Os Juízes leigos ficarão impedidos de exercer a advocacia p
 
 <a id="je5-art-8-p-1-inc-4"></a>
 
-4 - as sociedades de crédito ao microempreendedor, nos termos do art. 1º da Lei nº 10.194, de 14 de fevereiro de 2001.
+4 - as sociedades de crédito ao microempreendedor, nos termos do artigo 1º da Lei nº 10.194, de 14 de fevereiro de 2001.
 
 <a id="je5-art-8-p-2"></a>
 
@@ -6658,7 +6658,7 @@ Parágrafo único. Os Juízes leigos ficarão impedidos de exercer a advocacia p
 
 <a id="je5-art-9"></a>
 
-### Art. 9º ⟨⭐×2 80/20 🔥⟩
+### Artigo 9º ⟨⭐×2 80/20 🔥⟩
 
 > ⭐ Caiu: [2017 · Q44](?s=tjsp2017#q-Q44) · [2024 (reaplicação) · Q43](?s=tjsp2024r#q-Q43)
 
@@ -6682,19 +6682,19 @@ Nas causas de valor até **vinte salários mínimos**, as partes comparecerão p
 
 <a id="je5-art-10"></a>
 
-### Art. 10 ⟨80/20 🔥⟩
+### Artigo 10 ⟨80/20 🔥⟩
 
 Não se admitirá, no processo, qualquer forma de intervenção de terceiro nem de assistência. Admitir-se-á o litisconsórcio.
 
 <a id="je5-art-11"></a>
 
-### Art. 11 ⟨80/20 🔥⟩
+### Artigo 11 ⟨80/20 🔥⟩
 
 O Ministério Público intervirá nos casos previstos em lei.
 
 <a id="je5-art-12"></a>
 
-### Art. 12 · Dos atos processuais ⟨⭐ 80/20 🔥⟩
+### Artigo 12 · Dos atos processuais ⟨⭐ 80/20 🔥⟩
 
 > ⭐ Caiu: [2021 · Q43](?s=tjsp2021#q-Q43)
 
@@ -6702,17 +6702,17 @@ Os atos processuais serão públicos e poderão realizar-se em horário noturno,
 
 <a id="je5-art-12-a"></a>
 
-### Art. 12-A ⟨80/20 🔥⟩
+### Artigo 12-A ⟨80/20 🔥⟩
 
 Na contagem de prazo em dias, estabelecido por lei ou pelo juiz, para a prática de qualquer ato processual, inclusive para a interposição de recursos, computar-se-ão **somente** os dias úteis.
 
 <a id="je5-art-13"></a>
 
-### Art. 13 ⟨⭐ 80/20 🔥⟩
+### Artigo 13 ⟨⭐ 80/20 🔥⟩
 
 > ⭐ Caiu: [2021 · Q43](?s=tjsp2021#q-Q43)
 
-Os atos processuais serão válidos sempre que preencherem as finalidades para as quais forem realizados, atendidos os critérios indicados no art. 2º desta Lei.
+Os atos processuais serão válidos sempre que preencherem as finalidades para as quais forem realizados, atendidos os critérios indicados no artigo 2º desta Lei.
 
 <a id="je5-art-13-p-1"></a>
 
@@ -6732,7 +6732,7 @@ Os atos processuais serão válidos sempre que preencherem as finalidades para a
 
 <a id="je5-art-14"></a>
 
-### Art. 14 · Do pedido ⟨80/20 🔥⟩
+### Artigo 14 · Do pedido ⟨80/20 🔥⟩
 
 O processo instaurar-se-á com a apresentação do pedido, escrito ou oral, à Secretaria do Juizado.
 
@@ -6762,13 +6762,13 @@ O processo instaurar-se-á com a apresentação do pedido, escrito ou oral, à S
 
 <a id="je5-art-15"></a>
 
-### Art. 15 ⟨80/20 🔥⟩
+### Artigo 15 ⟨80/20 🔥⟩
 
-Os pedidos mencionados no [art. 3º](#je5-art-3) desta Lei poderão ser alternativos ou cumulados; nesta última hipótese, desde que conexos e a soma não ultrapasse o limite fixado naquele dispositivo.
+Os pedidos mencionados no [artigo 3º](#je5-art-3) desta Lei poderão ser alternativos ou cumulados; nesta última hipótese, desde que conexos e a soma não ultrapasse o limite fixado naquele dispositivo.
 
 <a id="je5-art-16"></a>
 
-### Art. 16 ⟨⭐ 80/20 🔥⟩
+### Artigo 16 ⟨⭐ 80/20 🔥⟩
 
 > ⭐ Caiu: [2025 · Q29](?s=tjsp2025#q-Q29)
 
@@ -6776,7 +6776,7 @@ Registrado o pedido, **independentemente** de distribuição e autuação, a Sec
 
 <a id="je5-art-17"></a>
 
-### Art. 17 ⟨80/20 🔥⟩
+### Artigo 17 ⟨80/20 🔥⟩
 
 Comparecendo inicialmente ambas as partes, instaurar-se-á, desde logo, a sessão de conciliação, dispensados o registro prévio de pedido e a citação.
 
@@ -6786,7 +6786,7 @@ Parágrafo único. Havendo pedidos contrapostos, poderá ser dispensada a contes
 
 <a id="je5-art-18"></a>
 
-### Art. 18 · Das citações e intimações ⟨80/20 🔥⟩
+### Artigo 18 · Das citações e intimações ⟨80/20 🔥⟩
 
 A citação far-se-á:
 
@@ -6816,7 +6816,7 @@ A citação far-se-á:
 
 <a id="je5-art-19"></a>
 
-### Art. 19 ⟨80/20 🔥⟩
+### Artigo 19 ⟨80/20 🔥⟩
 
 As intimações serão feitas na forma prevista para citação, ou por qualquer outro meio idôneo de comunicação.
 
@@ -6832,7 +6832,7 @@ As intimações serão feitas na forma prevista para citação, ou por qualquer 
 
 <a id="jf-art-1"></a>
 
-### Art. 1º
+### Artigo 1º
 
 Os Juizados Especiais da Fazenda Pública, órgãos da justiça comum e integrantes do Sistema dos Juizados Especiais, serão criados pela União, no Distrito Federal e nos Territórios, e pelos Estados, para conciliação, processo, julgamento e execução, nas causas de sua competência.
 
@@ -6842,7 +6842,7 @@ Parágrafo único. O sistema dos Juizados Especiais dos Estados e do Distrito Fe
 
 <a id="jf-art-2"></a>
 
-### Art. 2º ⟨⭐⟩
+### Artigo 2º ⟨⭐⟩
 
 > ⭐ Caiu: [2021 · Q44](?s=tjsp2021#q-Q44)
 
@@ -6874,7 +6874,7 @@ Parágrafo único. O sistema dos Juizados Especiais dos Estados e do Distrito Fe
 
 <a id="jf-art-3"></a>
 
-### Art. 3º ⟨⭐⟩
+### Artigo 3º ⟨⭐⟩
 
 > ⭐ Caiu: [2018 · Q43](?s=tjsp2018#q-Q43)
 
@@ -6882,13 +6882,13 @@ O juiz poderá, de ofício ou a requerimento das partes, deferir quaisquer provi
 
 <a id="jf-art-4"></a>
 
-### Art. 4º
+### Artigo 4º
 
-**Exceto** nos casos do [art. 3º](#jf-art-3), **somente** será admitido recurso contra a sentença.
+**Exceto** nos casos do [artigo 3º](#jf-art-3), **somente** será admitido recurso contra a sentença.
 
 <a id="jf-art-5"></a>
 
-### Art. 5º
+### Artigo 5º
 
 Podem ser partes no Juizado Especial da Fazenda Pública:
 
@@ -6902,13 +6902,13 @@ Podem ser partes no Juizado Especial da Fazenda Pública:
 
 <a id="jf-art-6"></a>
 
-### Art. 6º
+### Artigo 6º
 
 Quanto às citações e intimações, aplicam-se as disposições contidas na Lei nº 5.869, de 11 de janeiro de 1973 - Código de Processo Civil.
 
 <a id="jf-art-7"></a>
 
-### Art. 7º ⟨⭐⟩
+### Artigo 7º ⟨⭐⟩
 
 > ⭐ Caiu: [2025 · Q30](?s=tjsp2025#q-Q30)
 
@@ -6916,7 +6916,7 @@ Quanto às citações e intimações, aplicam-se as disposições contidas na Le
 
 <a id="jf-art-8"></a>
 
-### Art. 8º ⟨⭐⟩
+### Artigo 8º ⟨⭐⟩
 
 > ⭐ Caiu: [2024 · Q44](?s=tjsp2024#q-Q44)
 
@@ -6924,31 +6924,31 @@ Os representantes judiciais dos réus presentes à audiência poderão conciliar
 
 <a id="jf-art-9"></a>
 
-### Art. 9º
+### Artigo 9º
 
 A entidade ré deverá fornecer ao Juizado a documentação de que disponha para o esclarecimento da causa, apresentando- a até a instalação da audiência de conciliação.
 
 <a id="jf-art-10"></a>
 
-### Art. 10
+### Artigo 10
 
 Para efetuar o exame técnico necessário à conciliação ou ao julgamento da causa, o juiz nomeará pessoa habilitada, que apresentará o laudo até **5 (cinco) dias** antes da audiência.
 
 <a id="jf-art-11"></a>
 
-### Art. 11
+### Artigo 11
 
 Nas causas de que trata esta Lei, **não haverá** reexame necessário.
 
 <a id="jf-art-12"></a>
 
-### Art. 12
+### Artigo 12
 
 O cumprimento do acordo ou da sentença, com trânsito em julgado, que imponham obrigação de fazer, não fazer ou entrega de coisa certa, será efetuado mediante ofício do juiz à autoridade citada para a causa, com cópia da sentença ou do acordo.
 
 <a id="jf-art-13"></a>
 
-### Art. 13 ⟨⭐⟩
+### Artigo 13 ⟨⭐⟩
 
 > ⭐ Caiu: [2023 · Q44](?s=tjsp2023#q-Q44)
 
@@ -6956,7 +6956,7 @@ Tratando-se de obrigação de pagar quantia certa, após o trânsito em julgado 
 
 <a id="jf-art-13-inc-1"></a>
 
-1 - no prazo máximo de **60 (sessenta) dias**, contado da entrega da requisição do juiz à autoridade citada para a causa, **independentemente** de precatório, na hipótese do § 3º do art. 100 da Constituição Federal; ou
+1 - no prazo máximo de **60 (sessenta) dias**, contado da entrega da requisição do juiz à autoridade citada para a causa, **independentemente** de precatório, na hipótese do § 3º do artigo 100 da Constituição Federal; ou
 
 <a id="jf-art-13-inc-2"></a>
 
@@ -7000,7 +7000,7 @@ Tratando-se de obrigação de pagar quantia certa, após o trânsito em julgado 
 
 <a id="jf-art-14"></a>
 
-### Art. 14
+### Artigo 14
 
 Os Juizados Especiais da Fazenda Pública serão instalados pelos Tribunais de Justiça dos Estados e do Distrito Federal.
 
@@ -7010,9 +7010,9 @@ Parágrafo único. Poderão ser instalados Juizados Especiais Adjuntos, cabendo 
 
 <a id="jf-art-15"></a>
 
-### Art. 15
+### Artigo 15
 
-Serão designados, na forma da legislação dos Estados e do Distrito Federal, conciliadores e juízes leigos dos Juizados Especiais da Fazenda Pública, observadas as atribuições previstas nos arts. 22, 37 e 40 da Lei nº 9.099, de 26 de setembro de 1995.
+Serão designados, na forma da legislação dos Estados e do Distrito Federal, conciliadores e juízes leigos dos Juizados Especiais da Fazenda Pública, observadas as atribuições previstas nos artigos 22, 37 e 40 da Lei nº 9.099, de 26 de setembro de 1995.
 
 <a id="jf-art-15-p-1"></a>
 
@@ -7024,7 +7024,7 @@ Serão designados, na forma da legislação dos Estados e do Distrito Federal, c
 
 <a id="jf-art-16"></a>
 
-### Art. 16
+### Artigo 16
 
 Cabe ao conciliador, sob a supervisão do juiz, conduzir a audiência de conciliação.
 
@@ -7038,7 +7038,7 @@ Cabe ao conciliador, sob a supervisão do juiz, conduzir a audiência de concili
 
 <a id="jf-art-17"></a>
 
-### Art. 17
+### Artigo 17
 
 As Turmas Recursais do Sistema dos Juizados Especiais são compostas por juízes em exercício no primeiro grau de jurisdição, na forma da legislação dos Estados e do Distrito Federal, com mandato de **2 (dois) anos**, e integradas, preferencialmente, por juízes do Sistema dos Juizados Especiais.
 
@@ -7052,7 +7052,7 @@ As Turmas Recursais do Sistema dos Juizados Especiais são compostas por juízes
 
 <a id="jf-art-18"></a>
 
-### Art. 18 ⟨⭐⟩
+### Artigo 18 ⟨⭐⟩
 
 > ⭐ Caiu: [2024 (reaplicação) · Q44](?s=tjsp2024r#q-Q44)
 
@@ -7072,11 +7072,11 @@ Caberá pedido de uniformização de interpretação de lei quando houver diverg
 
 <a id="jf-art-19"></a>
 
-### Art. 19 ⟨⭐⟩
+### Artigo 19 ⟨⭐⟩
 
 > ⭐ Caiu: [2024 (reaplicação) · Q44](?s=tjsp2024r#q-Q44)
 
-Quando a orientação acolhida pelas Turmas de Uniformização de que trata o § [1º](#jf-art-18-p-1) do [art. 18](#jf-art-18) contrariar súmula do Superior Tribunal de Justiça, a parte interessada poderá provocar a manifestação deste, que dirimirá a divergência.
+Quando a orientação acolhida pelas Turmas de Uniformização de que trata o § [1º](#jf-art-18-p-1) do [artigo 18](#jf-art-18) contrariar súmula do Superior Tribunal de Justiça, a parte interessada poderá provocar a manifestação deste, que dirimirá a divergência.
 
 <a id="jf-art-19-p-1"></a>
 
@@ -7084,7 +7084,7 @@ Quando a orientação acolhida pelas Turmas de Uniformização de que trata o §
 
 <a id="jf-art-19-p-2"></a>
 
-§ 2º Nos casos do caput deste artigo e do § [3º](#jf-art-18-p-3) do [art. 18](#jf-art-18), presente a plausibilidade do direito invocado e havendo fundado receio de dano de difícil reparação, poderá o relator conceder, de ofício ou a requerimento do interessado, medida liminar determinando a suspensão dos processos nos quais a controvérsia esteja estabelecida.
+§ 2º Nos casos do caput deste artigo e do § [3º](#jf-art-18-p-3) do [artigo 18](#jf-art-18), presente a plausibilidade do direito invocado e havendo fundado receio de dano de difícil reparação, poderá o relator conceder, de ofício ou a requerimento do interessado, medida liminar determinando a suspensão dos processos nos quais a controvérsia esteja estabelecida.
 
 <a id="jf-art-19-p-3"></a>
 
@@ -7100,48 +7100,48 @@ Quando a orientação acolhida pelas Turmas de Uniformização de que trata o §
 
 <a id="jf-art-20"></a>
 
-### Art. 20
+### Artigo 20
 
 Os Tribunais de Justiça, o Superior Tribunal de Justiça e o Supremo Tribunal Federal, no âmbito de suas competências, expedirão normas regulamentando os procedimentos a serem adotados para o processamento e o julgamento do pedido de uniformização e do recurso extraordinário.
 
 <a id="jf-art-21"></a>
 
-### Art. 21
+### Artigo 21
 
-O recurso extraordinário, para os efeitos desta Lei, será processado e julgado segundo o estabelecido no [art. 19](#jf-art-19), além da observância das normas do Regimento.
+O recurso extraordinário, para os efeitos desta Lei, será processado e julgado segundo o estabelecido no [artigo 19](#jf-art-19), além da observância das normas do Regimento.
 
 <a id="jf-art-22"></a>
 
-### Art. 22
+### Artigo 22
 
 Os Juizados Especiais da Fazenda Pública serão instalados no prazo de até **2 (dois) anos** da vigência desta Lei, podendo haver o aproveitamento total ou parcial das estruturas das atuais Varas da Fazenda Pública.
 
 <a id="jf-art-23"></a>
 
-### Art. 23
+### Artigo 23
 
 Os Tribunais de Justiça poderão limitar, por até **5 (cinco) anos**, a partir da entrada em vigor desta Lei, a competência dos Juizados Especiais da Fazenda Pública, atendendo à necessidade da organização dos serviços judiciários e administrativos.
 
 <a id="jf-art-24"></a>
 
-### Art. 24
+### Artigo 24
 
-**Não serão** remetidas aos Juizados Especiais da Fazenda Pública as demandas ajuizadas até a data de sua instalação, assim como as ajuizadas fora do Juizado Especial por força do disposto no [art. 23](#jf-art-23).
+**Não serão** remetidas aos Juizados Especiais da Fazenda Pública as demandas ajuizadas até a data de sua instalação, assim como as ajuizadas fora do Juizado Especial por força do disposto no [artigo 23](#jf-art-23).
 
 <a id="jf-art-25"></a>
 
-### Art. 25
+### Artigo 25
 
 Competirá aos Tribunais de Justiça prestar o suporte administrativo necessário ao funcionamento dos Juizados Especiais.
 
 <a id="jf-art-26"></a>
 
-### Art. 26
+### Artigo 26
 
-O disposto no [art. 16](#jf-art-16) aplica-se aos Juizados Especiais Federais instituídos pela Lei nº 10.259, de 12 de julho de 2001.
+O disposto no [artigo 16](#jf-art-16) aplica-se aos Juizados Especiais Federais instituídos pela Lei nº 10.259, de 12 de julho de 2001.
 
 <a id="jf-art-27"></a>
 
-### Art. 27
+### Artigo 27
 
 Aplica-se subsidiariamente o disposto nas Leis nºs 5.869, de 11 de janeiro de 1973 - Código de Processo Civil, 9.099, de 26 de setembro de 1995, e 10.259, de 12 de julho de 2001.

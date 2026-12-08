@@ -266,7 +266,7 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 - [ ] D) decretará a nulidade da citação.
 - [ ] E) publicará edital de 90 dias.
 
-**PP-33.** Suspenso o processo pelo art. 366, o juiz pode
+**PP-33.** Suspenso o processo pelo artigo 366, o juiz pode
 
 - [ ] A) aplicar pena provisória.
 - [ ] B) dispensar o defensor para sempre.
@@ -896,112 +896,112 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 
 | Questão | Resposta | Comentário |
 |---|---|---|
-| PP-1 | **B** | CPP, art. 254. As demais são impedimento (art. 252). |
-| PP-2 | **E** | Art. 261. |
-| PP-3 | **B** | CPP, art. 252, II. |
-| PP-4 | **A** | Art. 254, IV. |
-| PP-5 | **B** | Art. 253. |
-| PP-6 | **D** | Art. 256. |
-| PP-7 | **C** | Art. 255. |
-| PP-8 | **D** | Art. 257, I. |
-| PP-9 | **C** | Art. 263. |
-| PP-10 | **C** | Art. 263, parágrafo único. |
-| PP-11 | **C** | Art. 266. |
-| PP-12 | **D** | Art. 265, redação da Lei 14.752/2023. |
-| PP-13 | **B** | Art. 265, §2º. |
-| PP-14 | **C** | Art. 264. |
-| PP-15 | **E** | Art. 274. |
+| PP-1 | **B** | CPP, artigo 254. As demais são impedimento (artigo 252). |
+| PP-2 | **E** | Artigo 261. |
+| PP-3 | **B** | CPP, artigo 252, II. |
+| PP-4 | **A** | Artigo 254, IV. |
+| PP-5 | **B** | Artigo 253. |
+| PP-6 | **D** | Artigo 256. |
+| PP-7 | **C** | Artigo 255. |
+| PP-8 | **D** | Artigo 257, I. |
+| PP-9 | **C** | Artigo 263. |
+| PP-10 | **C** | Artigo 263, parágrafo único. |
+| PP-11 | **C** | Artigo 266. |
+| PP-12 | **D** | Artigo 265, redação da Lei 14.752/2023. |
+| PP-13 | **B** | Artigo 265, §2º. |
+| PP-14 | **C** | Artigo 264. |
+| PP-15 | **E** | Artigo 274. |
 | PP-16 | **C** | Súmula 523 do STF. |
-| PP-17 | **A** | Art. 267. |
-| PP-18 | **A** | Art. 362. |
-| PP-19 | **E** | Art. 366. |
-| PP-20 | **E** | Art. 351. |
-| PP-21 | **E** | Art. 353. |
-| PP-22 | **C** | Art. 358. |
-| PP-23 | **B** | Art. 359. |
-| PP-24 | **C** | Art. 360. |
-| PP-25 | **E** | Art. 361. |
-| PP-26 | **D** | Art. 363. |
-| PP-27 | **B** | Art. 368. |
-| PP-28 | **A** | Art. 367. |
-| PP-29 | **D** | Art. 370, §1º. |
-| PP-30 | **A** | Art. 370, §4º. |
+| PP-17 | **A** | Artigo 267. |
+| PP-18 | **A** | Artigo 362. |
+| PP-19 | **E** | Artigo 366. |
+| PP-20 | **E** | Artigo 351. |
+| PP-21 | **E** | Artigo 353. |
+| PP-22 | **C** | Artigo 358. |
+| PP-23 | **B** | Artigo 359. |
+| PP-24 | **C** | Artigo 360. |
+| PP-25 | **E** | Artigo 361. |
+| PP-26 | **D** | Artigo 363. |
+| PP-27 | **B** | Artigo 368. |
+| PP-28 | **A** | Artigo 367. |
+| PP-29 | **D** | Artigo 370, §1º. |
+| PP-30 | **A** | Artigo 370, §4º. |
 | PP-31 | **A** | Súmula 351 do STF. |
-| PP-32 | **B** | Art. 362, parágrafo único. |
-| PP-33 | **E** | Art. 366. |
-| PP-34 | **C** | Art. 394, §1º. |
-| PP-35 | **D** | Art. 396. |
-| PP-36 | **C** | Art. 400. |
-| PP-37 | **E** | Art. 394, §1º, II. |
-| PP-38 | **C** | Art. 395. |
-| PP-39 | **E** | Art. 397, III. |
-| PP-40 | **B** | Art. 401. |
-| PP-41 | **D** | Art. 532. |
-| PP-42 | **E** | Art. 400. |
-| PP-43 | **E** | Art. 531. |
-| PP-44 | **D** | Art. 403. |
-| PP-45 | **C** | Art. 403, §3º. |
-| PP-46 | **B** | Art. 399, §2º. |
-| PP-47 | **A** | Art. 538. |
-| PP-48 | **E** | Art. 541. |
-| PP-49 | **C** | Art. 547. |
-| PP-50 | **C** | Art. 406. |
-| PP-51 | **C** | Art. 412. |
-| PP-52 | **B** | Art. 413. |
-| PP-53 | **B** | Art. 414. |
-| PP-54 | **B** | Art. 415, II. |
-| PP-55 | **D** | Art. 581, IV. |
-| PP-56 | **B** | Art. 416. |
-| PP-57 | **A** | Art. 419. |
-| PP-58 | **D** | Art. 420, parágrafo único. |
-| PP-59 | **E** | Art. 422. |
-| PP-60 | **B** | Art. 433. |
-| PP-61 | **B** | Art. 463. |
-| PP-62 | **D** | Art. 447. |
-| PP-63 | **D** | Art. 436. |
-| PP-64 | **B** | Art. 468. |
-| PP-65 | **E** | Art. 473, §2º. |
-| PP-66 | **A** | Art. 477. |
-| PP-67 | **D** | Art. 479. |
-| PP-68 | **A** | Art. 478, II. |
-| PP-69 | **A** | Art. 483. |
-| PP-70 | **E** | Art. 489. |
-| PP-71 | **B** | Art. 563. |
-| PP-72 | **A** | Art. 565. |
-| PP-73 | **D** | Art. 576. |
-| PP-74 | **D** | Art. 579. |
-| PP-75 | **B** | Art. 580. |
-| PP-76 | **D** | Art. 581, I. |
-| PP-77 | **C** | Art. 586. |
-| PP-78 | **A** | Art. 588. |
-| PP-79 | **D** | Art. 589. |
-| PP-80 | **B** | Art. 593. |
-| PP-81 | **A** | Art. 600. |
-| PP-82 | **C** | Art. 598. |
-| PP-83 | **E** | Art. 617. |
-| PP-84 | **D** | Art. 609, parágrafo único. |
-| PP-85 | **A** | Art. 619. |
-| PP-86 | **B** | Art. 622. |
-| PP-87 | **E** | Art. 626, parágrafo único. |
-| PP-88 | **E** | Art. 640. |
-| PP-89 | **B** | Art. 646. |
-| PP-90 | **A** | Art. 654. |
-| PP-91 | **E** | Lei 9.099, art. 61. |
-| PP-92 | **D** | Art. 66, parágrafo único: não há edital no JECrim. |
-| PP-93 | **A** | Art. 89. |
-| PP-94 | **A** | Lei 9.099, art. 62. |
-| PP-95 | **A** | Art. 63. |
-| PP-96 | **A** | Art. 69, parágrafo único. |
-| PP-97 | **B** | Art. 74. |
-| PP-98 | **C** | Art. 74, parágrafo único. |
-| PP-99 | **D** | Art. 75. |
-| PP-100 | **D** | Art. 76. |
-| PP-101 | **E** | Art. 76, §2º, II. |
-| PP-102 | **C** | Art. 77, §2º. |
-| PP-103 | **C** | Art. 82, §1º. |
-| PP-104 | **C** | Art. 83, §1º. |
-| PP-105 | **A** | Art. 82. |
-| PP-106 | **C** | Art. 88. |
-| PP-107 | **D** | Art. 89. |
-| PP-108 | **E** | Art. 89, §3º. |
-| PP-109 | **A** | Art. 89, §5º. |
+| PP-32 | **B** | Artigo 362, parágrafo único. |
+| PP-33 | **E** | Artigo 366. |
+| PP-34 | **C** | Artigo 394, §1º. |
+| PP-35 | **D** | Artigo 396. |
+| PP-36 | **C** | Artigo 400. |
+| PP-37 | **E** | Artigo 394, §1º, II. |
+| PP-38 | **C** | Artigo 395. |
+| PP-39 | **E** | Artigo 397, III. |
+| PP-40 | **B** | Artigo 401. |
+| PP-41 | **D** | Artigo 532. |
+| PP-42 | **E** | Artigo 400. |
+| PP-43 | **E** | Artigo 531. |
+| PP-44 | **D** | Artigo 403. |
+| PP-45 | **C** | Artigo 403, §3º. |
+| PP-46 | **B** | Artigo 399, §2º. |
+| PP-47 | **A** | Artigo 538. |
+| PP-48 | **E** | Artigo 541. |
+| PP-49 | **C** | Artigo 547. |
+| PP-50 | **C** | Artigo 406. |
+| PP-51 | **C** | Artigo 412. |
+| PP-52 | **B** | Artigo 413. |
+| PP-53 | **B** | Artigo 414. |
+| PP-54 | **B** | Artigo 415, II. |
+| PP-55 | **D** | Artigo 581, IV. |
+| PP-56 | **B** | Artigo 416. |
+| PP-57 | **A** | Artigo 419. |
+| PP-58 | **D** | Artigo 420, parágrafo único. |
+| PP-59 | **E** | Artigo 422. |
+| PP-60 | **B** | Artigo 433. |
+| PP-61 | **B** | Artigo 463. |
+| PP-62 | **D** | Artigo 447. |
+| PP-63 | **D** | Artigo 436. |
+| PP-64 | **B** | Artigo 468. |
+| PP-65 | **E** | Artigo 473, §2º. |
+| PP-66 | **A** | Artigo 477. |
+| PP-67 | **D** | Artigo 479. |
+| PP-68 | **A** | Artigo 478, II. |
+| PP-69 | **A** | Artigo 483. |
+| PP-70 | **E** | Artigo 489. |
+| PP-71 | **B** | Artigo 563. |
+| PP-72 | **A** | Artigo 565. |
+| PP-73 | **D** | Artigo 576. |
+| PP-74 | **D** | Artigo 579. |
+| PP-75 | **B** | Artigo 580. |
+| PP-76 | **D** | Artigo 581, I. |
+| PP-77 | **C** | Artigo 586. |
+| PP-78 | **A** | Artigo 588. |
+| PP-79 | **D** | Artigo 589. |
+| PP-80 | **B** | Artigo 593. |
+| PP-81 | **A** | Artigo 600. |
+| PP-82 | **C** | Artigo 598. |
+| PP-83 | **E** | Artigo 617. |
+| PP-84 | **D** | Artigo 609, parágrafo único. |
+| PP-85 | **A** | Artigo 619. |
+| PP-86 | **B** | Artigo 622. |
+| PP-87 | **E** | Artigo 626, parágrafo único. |
+| PP-88 | **E** | Artigo 640. |
+| PP-89 | **B** | Artigo 646. |
+| PP-90 | **A** | Artigo 654. |
+| PP-91 | **E** | Lei 9.099, artigo 61. |
+| PP-92 | **D** | Artigo 66, parágrafo único: não há edital no JECrim. |
+| PP-93 | **A** | Artigo 89. |
+| PP-94 | **A** | Lei 9.099, artigo 62. |
+| PP-95 | **A** | Artigo 63. |
+| PP-96 | **A** | Artigo 69, parágrafo único. |
+| PP-97 | **B** | Artigo 74. |
+| PP-98 | **C** | Artigo 74, parágrafo único. |
+| PP-99 | **D** | Artigo 75. |
+| PP-100 | **D** | Artigo 76. |
+| PP-101 | **E** | Artigo 76, §2º, II. |
+| PP-102 | **C** | Artigo 77, §2º. |
+| PP-103 | **C** | Artigo 82, §1º. |
+| PP-104 | **C** | Artigo 83, §1º. |
+| PP-105 | **A** | Artigo 82. |
+| PP-106 | **C** | Artigo 88. |
+| PP-107 | **D** | Artigo 89. |
+| PP-108 | **E** | Artigo 89, §3º. |
+| PP-109 | **A** | Artigo 89, §5º. |

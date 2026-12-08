@@ -4,11 +4,11 @@ Quadro para revisar a **[História VIII — Três ações de improbidade](?s=est
 
 ## 🧠 Fixe
 
-> - **Três tipos:** art. 9º **enriquecimento** (propina; não exige dano) · art. 10 **lesão ao erário** (perda **efetiva e comprovada**) · art. 11 **princípios** (rol **taxativo**; nepotismo até **3º grau**, inclusive cruzado).
-> - **Macete 14 – 12 – 4:** direitos políticos 14 / 12 / **não há**; contratar 14 / 12 / 4. O art. 11 **não** tem perda da função.
+> - **Três tipos:** artigo 9º **enriquecimento** (propina; não exige dano) · artigo 10 **lesão ao erário** (perda **efetiva e comprovada**) · artigo 11 **princípios** (rol **taxativo**; nepotismo até **3º grau**, inclusive cruzado).
+> - **Macete 14 – 12 – 4:** direitos políticos 14 / 12 / **não há**; contratar 14 / 12 / 4. O artigo 11 **não** tem perda da função.
 > - **Multa:** acréscimo (9º) · dano (10) · **até 24×** a remuneração (11). Parcelamento: **até 48** parcelas.
 > - **Indisponibilidade:** só o ressarcimento; protege **40 salários mínimos** e o **bem de família**.
 > - **Afastamento:** **90 dias**, prorroga uma vez, com remuneração (na 10.261, 180).
 > - **Prescrição:** **8 anos**; interrompida, **4**; inquérito civil suspende por **180 dias**.
 > - **ANPC:** ressarcimento integral + oitiva do ente + homologação judicial.
-> - **Crime (art. 19):** representar sabendo da inocência, **6 a 10 meses**.
+> - **Crime (artigo 19):** representar sabendo da inocência, **6 a 10 meses**.

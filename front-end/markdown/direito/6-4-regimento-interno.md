@@ -6,7 +6,7 @@
 
 <a id="ri-art-1"></a>
 
-### Art. 1º
+### Artigo 1º
 
 Este Regimento trata do funcionamento do Tribunal de Justiça, regulando a competência de seus órgãos, a instrução e julgamento dos processos e a disciplina de seus serviços.
 
@@ -14,7 +14,7 @@ Este Regimento trata do funcionamento do Tribunal de Justiça, regulando a compe
 
 <a id="ri-art-2"></a>
 
-### Art. 2º
+### Artigo 2º
 
 Compõem o Tribunal:
 
@@ -92,7 +92,7 @@ Compõem o Tribunal:
 
 <a id="ri-art-3"></a>
 
-### Art. 3º
+### Artigo 3º
 
 O Presidente do Tribunal terá assento especial em todas as sessões a que presidir. No Órgão Especial, nas Turmas Especiais, nos Grupos de Câmaras e nas Câmaras, o desembargador mais antigo, segundo lista geral, ocupará, na bancada, a primeira cadeira à direita do presidente respectivo e seu imediato a primeira à esquerda, em sequência alternada.
 
@@ -108,7 +108,7 @@ O Presidente do Tribunal terá assento especial em todas as sessões a que presi
 
 <a id="ri-art-4"></a>
 
-### Art. 4º
+### Artigo 4º
 
 O Tribunal Pleno é composto por todos os desembargadores, competindo-lhe:
 
@@ -134,13 +134,13 @@ Parágrafo único. Na vacância de cargo eletivo no Órgão Especial, qualquer q
 
 <a id="ri-art-5"></a>
 
-### Art. 5º
+### Artigo 5º
 
 O Tribunal Pleno será convocado, previamente, pelo Presidente do Tribunal, que fará publicar edital no órgão oficial, ou, havendo omissão, pelo Vice-Presidente.
 
 <a id="ri-art-6"></a>
 
-### Art. 6º
+### Artigo 6º
 
 A Mesa será composta pelo Presidente do Tribunal, pelo Vice-Presidente, pelo Corregedor Geral da Justiça e por um ou dois desembargadores dentre os mais modernos presentes, que ficarão encarregados de secretariar a sessão.
 
@@ -150,7 +150,7 @@ Parágrafo único. A substituição da Presidência ou de seu substituto, nos tr
 
 <a id="ri-art-7"></a>
 
-### Art. 7º
+### Artigo 7º
 
 As questões de ordem serão solucionadas de imediato pelo Presidente, ouvidos o Vice-Presidente e o Corregedor Geral da Justiça.
 
@@ -162,7 +162,7 @@ Parágrafo único. Qualquer desembargador poderá requerer que se consigne em at
 
 <a id="ri-art-8"></a>
 
-### Art. 8º
+### Artigo 8º
 
 O Órgão Especial, constituído por vinte e cinco desembargadores, é composto pelo Presidente, Vice-Presidente e o Corregedor Geral da Justiça, na condição de membros natos, segundo as classes a que pertençam, e pelos desembargadores das classes de antiguidade e de eleitos, na forma da lei e disposições regulamentares.
 
@@ -176,13 +176,13 @@ O Órgão Especial, constituído por vinte e cinco desembargadores, é composto 
 
 <a id="ri-art-9"></a>
 
-### Art. 9º
+### Artigo 9º
 
 **Salvo** impedimento ou justificativa, os desembargadores **não poderão** recusar convocação para substituir na classe da antiguidade.
 
 <a id="ri-art-10"></a>
 
-### Art. 10
+### Artigo 10
 
 Na eleição dos desembargadores ao Órgão Especial, observar-se-á o seguinte:
 
@@ -220,13 +220,13 @@ Na eleição dos desembargadores ao Órgão Especial, observar-se-á o seguinte:
 
 <a id="ri-art-11"></a>
 
-### Art. 11
+### Artigo 11
 
 O Órgão Especial instalar-se-á com a presença de, no mínimo, treze desembargadores.
 
 <a id="ri-art-12"></a>
 
-### Art. 12
+### Artigo 12
 
 O Órgão Especial poderá examinar proposta administrativa arquivada pelo Presidente, se, por maioria simples, acolher representação de qualquer de seus integrantes.
 
@@ -244,7 +244,7 @@ Parágrafo único. Também terá cabimento esse procedimento:
 
 <a id="ri-art-13"></a>
 
-### Art. 13
+### Artigo 13
 
 Compete ao Órgão Especial:
 
@@ -290,7 +290,7 @@ b) estabelecer regras para as eleições aos cargos de direção e de cúpula e 
 
 c) aprovar a indicação de desembargadores para integrar as comissões permanentes, **ressalvados** os membros natos;
 
-d) eleger os juízes substitutos do Tribunal Regional Eleitoral e apreciar sua recondução, dentre os inscritos na classe dos magistrados do Estado, e indicar os da classe dos advogados, bem como apreciar a recondução dos desembargadores substitutos, eleitos na forma do [art. 4º](#ri-art-4), inciso 4. (Redação dada pelo Assento Regimental nº 425/2013)
+d) eleger os juízes substitutos do Tribunal Regional Eleitoral e apreciar sua recondução, dentre os inscritos na classe dos magistrados do Estado, e indicar os da classe dos advogados, bem como apreciar a recondução dos desembargadores substitutos, eleitos na forma do [artigo 4º](#ri-art-4), inciso 4. (Redação dada pelo Assento Regimental nº 425/2013)
 
 e) deliberar sobre a competência das Seções, a criação e a especialização de Câmaras e organização judiciária, inclusive em relação aos juizados especiais e seus colégios ou turmas recursais;
 
@@ -328,7 +328,7 @@ u) aprovar a escala de plantão de segundo grau;
 
 v) apreciar a indicação do Conselho Superior da Magistratura para convocação de juízes assessores dos cargos de direção, de cúpula e do decanato, observadas as vedações deste Regimento;
 
-w) processar e julgar a representação contra desembargador por excesso de prazo prevista na lei processual civil ([art. 235](#ri-art-235) do CPC); (Redação dada pelo Assento Regimental nº 552/2016)
+w) processar e julgar a representação contra desembargador por excesso de prazo prevista na lei processual civil ([artigo 235](#ri-art-235) do CPC); (Redação dada pelo Assento Regimental nº 552/2016)
 
 x) aprovar o plano plurianual de gestão, com o prazo de **cinco anos**, suas alterações e os relatórios semestrais de execução, ouvida a Comissão de Assuntos Administrativos;
 
@@ -336,7 +336,7 @@ y) deliberar sobre outros assuntos de ordem administrativa.
 
 <a id="ri-art-14"></a>
 
-### Art. 14
+### Artigo 14
 
 A critério do Órgão Especial, poderá ser reduzida, suspensa ou interrompida, por prazo determinado ou indeterminado, a distribuição a seus integrantes dos processos das Câmaras e demais órgãos fracionários.
 
@@ -344,7 +344,7 @@ A critério do Órgão Especial, poderá ser reduzida, suspensa ou interrompida,
 
 <a id="ri-art-15"></a>
 
-### Art. 15
+### Artigo 15
 
 O Conselho Superior da Magistratura é composto pelo Presidente do Tribunal, que o preside, pelo Vice-Presidente, pelo Corregedor Geral da Justiça, pelo Decano e pelos Presidentes das Seções.
 
@@ -358,7 +358,7 @@ O Conselho Superior da Magistratura é composto pelo Presidente do Tribunal, que
 
 <a id="ri-art-16"></a>
 
-### Art. 16
+### Artigo 16
 
 Compete ao Conselho Superior da Magistratura:
 
@@ -444,13 +444,13 @@ c) resolução específica do Órgão Especial;
 
 <a id="ri-art-17"></a>
 
-### Art. 17
+### Artigo 17
 
 Para a eleição do Presidente, Vice-Presidente e Corregedor Geral da Justiça, cujos cargos são considerados de direção, o Tribunal, em sua composição plenária e mediante prévia convocação, reunir-se-á na segunda quarta-feira de novembro do ano em que findarem os mandatos, sob a presidência do Presidente do Tribunal. (Redação dada pelo Assento Regimental nº 578/2020)
 
 <a id="ri-art-18"></a>
 
-### Art. 18
+### Artigo 18
 
 Vinte e **cinco dias** antes da data prevista para a eleição, será aberto o prazo de **dez dias**, para renúncia expressa dos candidatos elegíveis.
 
@@ -460,7 +460,7 @@ Parágrafo único. Por ofício ou meio eletrônico, todos os desembargadores ser
 
 <a id="ri-art-19"></a>
 
-### Art. 19
+### Artigo 19
 
 Haverá segundo escrutínio, se nenhum dos candidatos alcançar a maioria absoluta dos votos dos integrantes efetivos do Tribunal. No segundo escrutínio, concorrerão os dois candidatos mais votados, elegendo-se o que obtiver a maioria dos votantes, computados os votos brancos e nulos.
 
@@ -478,7 +478,7 @@ Haverá segundo escrutínio, se nenhum dos candidatos alcançar a maioria absolu
 
 <a id="ri-art-20"></a>
 
-### Art. 20
+### Artigo 20
 
 No mesmo dia da eleição para os cargos de direção, as Seções elegerão seus Presidentes, cujos cargos são considerados de cúpula. São elegíveis, mediante inscrição, no prazo do [artigo 18](#ri-art-18), todos os desembargadores que as integrem.
 
@@ -500,7 +500,7 @@ No mesmo dia da eleição para os cargos de direção, as Seções elegerão seu
 
 <a id="ri-art-21"></a>
 
-### Art. 21
+### Artigo 21
 
 Vagando, no curso do mandato, cargo de direção ou de cúpula, será convocada eleição para o período restante, na forma do § [1º](#ri-art-10-p-1) do [artigo 10](#ri-art-10).
 
@@ -510,19 +510,19 @@ Parágrafo único: **Não haverá** eleição se restar menos de **seis meses** 
 
 <a id="ri-art-22"></a>
 
-### Art. 22
+### Artigo 22
 
 A votação será secreta e, preferencialmente, por meio eletrônico.
 
 <a id="ri-art-23"></a>
 
-### Art. 23
+### Artigo 23
 
 O Presidente comunicará a posse dos eleitos às cortes superiores, tribunais e representantes de outros Poderes.
 
 <a id="ri-art-24"></a>
 
-### Art. 24
+### Artigo 24
 
 Nos afastamentos, ausências e impedimentos, o Presidente é substituído pelo Vice-Presidente e, na falta, pelo Decano.
 
@@ -552,7 +552,7 @@ Nos afastamentos, ausências e impedimentos, o Presidente é substituído pelo V
 
 <a id="ri-art-25"></a>
 
-### Art. 25
+### Artigo 25
 
 Os ocupantes dos cargos de direção e de cúpula e o Decano **somente** exercerão a jurisdição própria do cargo, **ressalvados** os votos que devam lançar no Órgão Especial e vinculação precedente.
 
@@ -560,7 +560,7 @@ Os ocupantes dos cargos de direção e de cúpula e o Decano **somente** exercer
 
 <a id="ri-art-26"></a>
 
-### Art. 26
+### Artigo 26
 
 Compete ao Presidente do Tribunal:
 
@@ -618,7 +618,7 @@ n) votar em todas as questões administrativas e disciplinares submetidas ao Ór
 
 o) oficiar como relator:
 
-1) nas reclamações sobre a antiguidade de desembargadores e juízes; 2) nos expedientes administrativos de interesse dos desembargadores, **salvo** quando, atuando comissão, o relator também integre o Órgão Especial; 3) nos procedimentos contra desembargadores, por excesso de prazo para decisão, na forma da lei processual civil ([art. 235](#ri-art-235), "caput", do CPC); (Redação dada pelo Assento Regimental nº 552/2016) 4) da proposta orçamentária do Poder Judiciário; 5) nos feitos que envolvam interesse do Poder Judiciário, se assim entender;
+1) nas reclamações sobre a antiguidade de desembargadores e juízes; 2) nos expedientes administrativos de interesse dos desembargadores, **salvo** quando, atuando comissão, o relator também integre o Órgão Especial; 3) nos procedimentos contra desembargadores, por excesso de prazo para decisão, na forma da lei processual civil ([artigo 235](#ri-art-235), "caput", do CPC); (Redação dada pelo Assento Regimental nº 552/2016) 4) da proposta orçamentária do Poder Judiciário; 5) nos feitos que envolvam interesse do Poder Judiciário, se assim entender;
 
 p) executar e fazer executar este Regimento, as decisões do Plenário, do Órgão Especial e do Conselho Superior da Magistratura;
 
@@ -646,7 +646,7 @@ z) receber, e, se for o caso, processar as reclamações e instaurar sindicânci
 
 <a id="ri-art-27"></a>
 
-### Art. 27
+### Artigo 27
 
 Compete ao Vice-Presidente do Tribunal:
 
@@ -680,7 +680,7 @@ d) integrar e presidir comissão permanente, conforme disposição deste Regimen
 
 <a id="ri-art-28"></a>
 
-### Art. 28
+### Artigo 28
 
 Compete ao Corregedor Geral da Justiça:
 
@@ -836,7 +836,7 @@ pelos corregedores permanentes e reexaminar as decisões proferidas, ou, da mesm
 
 <a id="ri-art-29"></a>
 
-### Art. 29
+### Artigo 29
 
 Compete ao Decano:
 
@@ -856,7 +856,7 @@ Compete ao Decano:
 
 <a id="ri-art-29-a"></a>
 
-### Art. 29-A
+### Artigo 29-A
 
 O Ouvidor do Tribunal de Justiça do Estado de São Paulo e seu Substituto serão eleitos pelo Órgão Especial, para o período de **2 (dois) anos**, cujos mandatos deverão coincidir com o do Presidente do Tribunal de Justiça, permitida uma reeleição, garantida a participação de todos os desembargadores nos pleitos, a serem realizados, para cada biênio, na última sessão antes das eleições para os cargos de direção e cúpula, precedido de edital de **10 (dez) dias** para a efetivação das inscrições dos interessados. (Incluído pelo Assento Regimental nº 589/2024)
 
@@ -884,31 +884,31 @@ Substituto(a) que obtiver o maior número de votos. Em caso de empate, adotar-se
 
 <a id="ri-art-29-b"></a>
 
-### Art. 29-B
+### Artigo 29-B
 
-A missão da Ouvidoria Judicial é aquela definida pelo [art. 4°](#ri-art-4) da Resolução nº 432/21 do Conselho Nacional de Justiça. (Incluído pelo Assento Regimental nº 589/2024)
+A missão da Ouvidoria Judicial é aquela definida pelo [artigo 4°](#ri-art-4) da Resolução nº 432/21 do Conselho Nacional de Justiça. (Incluído pelo Assento Regimental nº 589/2024)
 
 <a id="ri-art-29-c"></a>
 
-### Art. 29-C
+### Artigo 29-C
 
 A Ouvidoria do Poder Judiciário de São Paulo, órgão autônomo, integrante da alta administração do Tribunal, essencial à administração da Justiça, detém independência funcional em relação às outras áreas do Poder Judiciário, atuando em regime de cooperação, com vistas à avaliação da efetividade e ao aprimoramento da gestão. (Incluído pelo Assento Regimental nº 589/2024)
 
 <a id="ri-art-29-d"></a>
 
-### Art. 29-D
+### Artigo 29-D
 
-A competência da Ouvidoria Judicial é aquela disciplinada pelo [art. 5°](#ri-art-5) da Resolução nº 432/21 do Conselho Nacional de Justiça. (Incluído pelo Assento Regimental nº 589/2024)
+A competência da Ouvidoria Judicial é aquela disciplinada pelo [artigo 5°](#ri-art-5) da Resolução nº 432/21 do Conselho Nacional de Justiça. (Incluído pelo Assento Regimental nº 589/2024)
 
 <a id="ri-art-29-e"></a>
 
-### Art. 29-E
+### Artigo 29-E
 
 A Ouvidoria terá acesso a todas as áreas do Tribunal de Justiça e das Comarcas, tendo os magistrados e servidores o dever de apoiá-la e de prestar, em caráter prioritário e emergencial, as informações e os documentos que sejam solicitados no desempenho de suas atribuições legais. (Incluído pelo Assento Regimental nº 589/2024)
 
 <a id="ri-art-29-f"></a>
 
-### Art. 29-F
+### Artigo 29-F
 
 O Serviço de Informação ao Cidadão (SIC) e a Ouvidoria da Mulher, instituída no âmbito do Tribunal de Justiça de São Paulo
 
@@ -916,13 +916,13 @@ pela Portaria nº 10.567/2025, serão dirigidos pelo(a) Ouvidor(a), podendo ser 
 
 <a id="ri-art-29-f-p-1"></a>
 
-§ 1º do [art. 29-A](#ri-art-29-a). (Incluído pelo Assento Regimental nº 595/2026)
+§ 1º do [artigo 29-A](#ri-art-29-a). (Incluído pelo Assento Regimental nº 595/2026)
 
 ## Capítulo 2 Das Seções e Órgãos Fracionários · Seção 1 Da Estrutura
 
 <a id="ri-art-30"></a>
 
-### Art. 30
+### Artigo 30
 
 O Tribunal é composto por uma Seção de Direito Criminal, uma de Direito Privado e uma de Direito Público, representadas por seus Presidentes e constituídas pelas Turmas Especiais, pelos Grupos de Câmaras, pelas Câmaras ordinárias, especializadas, reservadas e pelos desembargadores, bem como, no âmbito administrativo, por comissões permanentes e temporárias. Haverá também uma Câmara Especial e uma Câmara Especial de Presidentes, com competências previstas neste Regimento, desvinculadas das Seções. (Redação dada pelo Assento Regimental nº 565/2017)
 
@@ -932,7 +932,7 @@ Parágrafo único. O Órgão Especial fixará, por resolução, a competência d
 
 <a id="ri-art-31"></a>
 
-### Art. 31
+### Artigo 31
 
 As Turmas Especiais das Seções de Direito Público e Criminal serão compostas pelo desembargador mais antigo de cada Câmara ordinária da respectiva Seção e um suplente. Integrarão também a Turma Especial da Seção de Direito Público o desembargador mais antigo e um suplente de cada uma das Câmaras Reservadas ao Meio Ambiente. (Redação dada pelo Assento Regimental nº 597/2026)
 
@@ -956,7 +956,7 @@ Câmaras de Família e Sucessões; (Redação dada pelo Assento Regimental nº 5
 
 <a id="ri-art-32"></a>
 
-### Art. 32
+### Artigo 32
 
 **Ressalvado** o disposto no § [2º](#ri-art-32-p-2), compete às Turmas Especiais das Seções de Direito Privado, Público e Criminal: (Redação dada pelo Assento Regimental nº 597/2026)
 
@@ -966,7 +966,7 @@ Câmaras de Família e Sucessões; (Redação dada pelo Assento Regimental nº 5
 
 <a id="ri-art-32-inc-2"></a>
 
-2 - a assunção de competência prevista na lei processual civil (art. 947 do CPC) referente à matéria de competência exclusiva de sua Seção; (Redação dada pelo Assento Regimental nº 597/2026)
+2 - a assunção de competência prevista na lei processual civil (artigo 947 do CPC) referente à matéria de competência exclusiva de sua Seção; (Redação dada pelo Assento Regimental nº 597/2026)
 
 <a id="ri-art-32-inc-3"></a>
 
@@ -994,7 +994,7 @@ Câmaras de Família e Sucessões; (Redação dada pelo Assento Regimental nº 5
 
 <a id="ri-art-33"></a>
 
-### Art. 33
+### Artigo 33
 
 A Câmara Especial, presidida pelo Vice-Presidente do Tribunal, é integrada pelos Presidentes das Seções e pelo Decano.
 
@@ -1028,7 +1028,7 @@ b) nos processos de aferição de incapacidade permanente de titulares de delega
 
 <a id="ri-art-33-a"></a>
 
-### Art. 33-A
+### Artigo 33-A
 
 A Câmara Especial de Presidentes é integrada pelo Presidente do Tribunal, que a presidirá, pelo Vice-Presidente e pelos Presidentes das Seções. (Incluído pelo Assento Regimental nº 565/2017)
 
@@ -1038,15 +1038,15 @@ A Câmara Especial de Presidentes é integrada pelo Presidente do Tribunal, que 
 
 <a id="ri-art-33-a-p-1-inc-1"></a>
 
-1 - neguem seguimento a recurso extraordinário ou a recurso especial, na forma do art. 1.030, 1, “a” e “b” do Código de Processo Civil;
+1 - neguem seguimento a recurso extraordinário ou a recurso especial, na forma do artigo 1.030, 1, “a” e “b” do Código de Processo Civil;
 
 <a id="ri-art-33-a-p-1-inc-2"></a>
 
-2 – deliberem o sobrestamento de recursos extraordinário ou especial com fundamento no art. 1.030, 3, do Código de Processo Civil;
+2 – deliberem o sobrestamento de recursos extraordinário ou especial com fundamento no artigo 1.030, 3, do Código de Processo Civil;
 
 <a id="ri-art-33-a-p-1-inc-3"></a>
 
-3 – Indefiram requerimentos de exclusão de sobrestamento de recursos extraordinário ou especial na forma dos arts. 1.035, §§ 6º e 7º, e 1.036, §§ [2º](#ri-art-33-a-p-2) e [3º](#ri-art-33-a-p-3), do Código de Processo Civil.
+3 – Indefiram requerimentos de exclusão de sobrestamento de recursos extraordinário ou especial na forma dos artigos 1.035, §§ 6º e 7º, e 1.036, §§ [2º](#ri-art-33-a-p-2) e [3º](#ri-art-33-a-p-3), do Código de Processo Civil.
 
 <a id="ri-art-33-a-p-2"></a>
 
@@ -1054,15 +1054,15 @@ A Câmara Especial de Presidentes é integrada pelo Presidente do Tribunal, que 
 
 <a id="ri-art-33-a-p-2-inc-1"></a>
 
-1 - as decisões monocráticas dos Presidentes das Seções de Direito Público, Privado e Criminal, que, na fase de processamento de recursos especial e/ou extraordinário, possam causar prejuízo ao direito da parte ([art. 253](#ri-art-253), caput); (Incluído pelo Assento Regimental nº 572/2019)
+1 - as decisões monocráticas dos Presidentes das Seções de Direito Público, Privado e Criminal, que, na fase de processamento de recursos especial e/ou extraordinário, possam causar prejuízo ao direito da parte ([artigo 253](#ri-art-253), caput); (Incluído pelo Assento Regimental nº 572/2019)
 
 <a id="ri-art-33-a-p-2-inc-2"></a>
 
-2 - as decisões monocráticas dos Presidentes das Seções, na execução de acórdãos relativos a feitos ou ações de competência originária das respectivas Turmas Especiais, Grupos e Câmaras ([art. 45](#ri-art-45), [5](#ri-art-45-inc-5)), que igualmente possam causar prejuízo à parte. (Incluído pelo Assento Regimental nº 572/2019)
+2 - as decisões monocráticas dos Presidentes das Seções, na execução de acórdãos relativos a feitos ou ações de competência originária das respectivas Turmas Especiais, Grupos e Câmaras ([artigo 45](#ri-art-45), [5](#ri-art-45-inc-5)), que igualmente possam causar prejuízo à parte. (Incluído pelo Assento Regimental nº 572/2019)
 
 <a id="ri-art-33-a-p-3"></a>
 
-§ 3º - Competirá, ainda, à Câmara Especial de Presidentes o julgamento das reclamações contra o descumprimento de tutelas de urgência deferidas pelos Presidentes das Seções de Direito Público, Privado e Criminal, em recursos especiais e extraordinários ([art. 102](#ri-art-102)9,
+§ 3º - Competirá, ainda, à Câmara Especial de Presidentes o julgamento das reclamações contra o descumprimento de tutelas de urgência deferidas pelos Presidentes das Seções de Direito Público, Privado e Criminal, em recursos especiais e extraordinários ([artigo 102](#ri-art-102)9,
 
 <a id="ri-art-33-a-p-5"></a>
 
@@ -1074,7 +1074,7 @@ A Câmara Especial de Presidentes é integrada pelo Presidente do Tribunal, que 
 
 <a id="ri-art-34"></a>
 
-### Art. 34
+### Artigo 34
 
 As Câmaras terão designação ordinal e cada uma será composta por cinco desembargadores.
 
@@ -1092,19 +1092,19 @@ As Câmaras terão designação ordinal e cada uma será composta por cinco dese
 
 <a id="ri-art-35"></a>
 
-### Art. 35
+### Artigo 35
 
 As Câmaras julgam os recursos das decisões de primeiro grau, os embargos declaratórios e os infringentes no processo criminal opostos a seus acórdãos, as ações rescisórias, as reclamações por descumprimento de seus julgados, os agravos internos e regimentais, “habeas corpus”, mandados de segurança e demais feitos de competência originária. (Redação dada pelo Assento Regimental nº 562/2017)
 
 <a id="ri-art-36"></a>
 
-### Art. 36
+### Artigo 36
 
 Os Grupos de Câmaras, também designados em sequência ordinal, são compostos pela reunião de duas Câmaras, segundo a ordem crescente, ou, sendo ímpar o número, o primeiro grupo ou o último será composto das três primeiras ou das três últimas. As Câmaras especializadas e temporárias seguirão a mesma regra e pertencerão à Seção cuja matéria guarde semelhança com a de sua competência.
 
 <a id="ri-art-37"></a>
 
-### Art. 37
+### Artigo 37
 
 A competência que exceder à das Câmaras cabe aos Grupos, **ressalvada** a das Turmas Especiais e a do Órgão Especial, conforme dispuserem a legislação e este Regimento.
 
@@ -1118,7 +1118,7 @@ A competência que exceder à das Câmaras cabe aos Grupos, **ressalvada** a das
 
 <a id="ri-art-38"></a>
 
-### Art. 38
+### Artigo 38
 
 Os integrantes das Turmas Especiais, Grupos e Câmaras elegerão seus Presidentes, por período que acordarem, de **seis meses** a **um ano**, observada alternância, no Grupo, quanto à escolha de integrantes de uma e outra Câmara. A substituição se dará pelo desembargador mais antigo, se, de comum acordo, não for escolhido outro.
 
@@ -1126,7 +1126,7 @@ Os integrantes das Turmas Especiais, Grupos e Câmaras elegerão seus Presidente
 
 <a id="ri-art-39"></a>
 
-### Art. 39
+### Artigo 39
 
 Os feitos de competência do Órgão Especial e das Turmas Especiais são julgados por um relator, um revisor, quando for o caso, e
 
@@ -1146,7 +1146,7 @@ pelos demais integrantes do respectivo órgão. (Redação dada pelo Assento Reg
 
 <a id="ri-art-40"></a>
 
-### Art. 40
+### Artigo 40
 
 Os feitos de competência dos Grupos são julgados por:
 
@@ -1190,7 +1190,7 @@ h) (Renumerada para alínea “d” pelo Assento Regimental nº 552/2016)
 
 <a id="ri-art-41"></a>
 
-### Art. 41
+### Artigo 41
 
 Os feitos de competência das Câmaras são julgados por turma de três desembargadores, ou, em se tratando de embargos infringentes no processo criminal ou de julgamento realizado na forma do artigo 942 do CPC, pelos cinco integrantes da Câmara, neste último caso, preferencialmente na mesma sessão ou em sessão a ser designada. (Redação dada pelo Assento Regimental nº 562/2017)
 
@@ -1200,15 +1200,15 @@ Parágrafo único. Nos embargos infringentes julgados pela Câmara, a escolha do
 
 <a id="ri-art-41-a"></a>
 
-### Art. 41-A
+### Artigo 41-A
 
-Em caso de julgamento em forma virtual, a turma julgadora inicialmente formada prevalecerá até a conclusão, **ressalvado** o afastamento de integrante, que ainda não tenha votado, do órgão fracionário, bem como o disposto no [art. 134](#ri-art-134), [§1º](#ri-art-134-p-1). (Incluído pelo Assento
+Em caso de julgamento em forma virtual, a turma julgadora inicialmente formada prevalecerá até a conclusão, **ressalvado** o afastamento de integrante, que ainda não tenha votado, do órgão fracionário, bem como o disposto no [artigo 134](#ri-art-134), [§1º](#ri-art-134-p-1). (Incluído pelo Assento
 
 Regimental nº 587/2023)
 
 <a id="ri-art-42"></a>
 
-### Art. 42
+### Artigo 42
 
 Nos casos dos artigos [39](#ri-art-39), [40](#ri-art-40) e [41](#ri-art-41), quando necessário à composição da turma julgadora ou ao desempate, será convocado o desembargador mais antigo que ainda não tenha votado, dentro do
 
@@ -1216,7 +1216,7 @@ Nos casos dos artigos [39](#ri-art-39), [40](#ri-art-40) e [41](#ri-art-41), qua
 
 <a id="ri-art-43"></a>
 
-### Art. 43
+### Artigo 43
 
 As sessões do Órgão Especial, das Turmas Especiais, dos Grupos e das Câmaras serão instaladas **somente** quando presente a maioria absoluta de seus integrantes.
 
@@ -1226,7 +1226,7 @@ Parágrafo único. O Conselho Superior da Magistratura só se reunirá quando pr
 
 <a id="ri-art-44"></a>
 
-### Art. 44
+### Artigo 44
 
 Nos casos em que se exigir quórum qualificado e não for alcançado o mínimo, o julgamento será adiado, convocando-se os desembargadores em exercício que não estiveram presentes.
 
@@ -1234,7 +1234,7 @@ Nos casos em que se exigir quórum qualificado e não for alcançado o mínimo, 
 
 <a id="ri-art-45"></a>
 
-### Art. 45
+### Artigo 45
 
 Compete aos Presidentes das Seções:
 
@@ -1274,7 +1274,7 @@ Compete aos Presidentes das Seções:
 
 <a id="ri-art-46"></a>
 
-### Art. 46
+### Artigo 46
 
 O Tribunal contará com as seguintes comissões permanentes:
 
@@ -1344,7 +1344,7 @@ O Tribunal contará com as seguintes comissões permanentes:
 
 <a id="ri-art-47"></a>
 
-### Art. 47
+### Artigo 47
 
 Compõem a Comissão de Organização Judiciária os membros do Conselho Superior da Magistratura e outros quatro desembargadores, dois deles do Órgão Especial, além de dois suplentes.
 
@@ -1354,7 +1354,7 @@ Parágrafo único. Compete à Comissão examinar sugestões, promover estudos e 
 
 <a id="ri-art-48"></a>
 
-### Art. 48
+### Artigo 48
 
 A Comissão de Honraria e Mérito é constituída pelo Presidente do Tribunal e pelos quatro desembargadores mais antigos da Corte.
 
@@ -1364,7 +1364,7 @@ Parágrafo único: A Comissão opinará sobre propostas de outorga do Colar do M
 
 <a id="ri-art-49"></a>
 
-### Art. 49
+### Artigo 49
 
 A Comissão de Jurisprudência será constituída pelo Decano do Tribunal, que a presidirá, e por seis desembargadores, dois de cada Seção do Tribunal, um dos quais, escolhido pelo Presidente do Tribunal, será o Supervisor da Biblioteca.
 
@@ -1382,13 +1382,13 @@ b) velar pela manutenção e atualização do acervo bibliográfico.
 
 <a id="ri-art-50"></a>
 
-### Art. 50
+### Artigo 50
 
 Compete à Comissão de Regimento Interno zelar pela execução deste Regimento, representando, quando for o caso, ao Presidente do Tribunal, com vista ao fiel cumprimento de seus dispositivos; propor emendas que objetivem o aprimoramento de suas normas e oferecer parecer, em proposta da mesma natureza, proveniente de outros órgãos do Tribunal ou dos desembargadores.
 
 <a id="ri-art-51"></a>
 
-### Art. 51
+### Artigo 51
 
 Compete à Comissão de Redação rever os anteprojetos de lei, as resoluções e os assentos aprovados pelo Órgão Especial, os provimentos do Conselho Superior da Magistratura, da Presidência e da Corregedoria Geral da Justiça.
 
@@ -1398,7 +1398,7 @@ Parágrafo único. Nas reformas regimentais de vulto, a Comissão de Redação p
 
 <a id="ri-art-52"></a>
 
-### Art. 52
+### Artigo 52
 
 A Comissão de Assuntos Administrativos é constituída pelo Vice-Presidente, que a presidirá, por cinco desembargadores e três juízes de primeiro grau em efetivo exercício nas Varas de Entrância Final, estes mediante indicação do Conselho Superior da Magistratura e aprovação do Órgão Especial, competindo-lhe opinar sobre:
 
@@ -1408,7 +1408,7 @@ b) o plano plurianual de gestão, suas alterações e relatórios semestrais de 
 
 <a id="ri-art-53"></a>
 
-### Art. 53
+### Artigo 53
 
 Compete à Comissão de Orçamento, Planejamento e Finanças:
 
@@ -1418,7 +1418,7 @@ b) oferecer sugestões à direção do Tribunal e ao Órgão Especial.
 
 <a id="ri-art-54"></a>
 
-### Art. 54
+### Artigo 54
 
 À Comissão Gestora de Arquivo, Memória e Gestão Documental compete, especialmente:
 
@@ -1440,7 +1440,7 @@ d) gerir o Programa de Gestão Documental e de resgate e preservação da memór
 
 <a id="ri-art-55"></a>
 
-### Art. 55
+### Artigo 55
 
 A Comissão Salarial é composta de cinco desembargadores, dois escolhidos pelo Presidente do Tribunal e três aprovados pelo Órgão Especial, na forma do [artigo 46](#ri-art-46), [§ 4º](#ri-art-46-p-4).
 
@@ -1450,7 +1450,7 @@ Parágrafo único. Compete à Comissão emitir parecer em todos os expedientes a
 
 <a id="ri-art-56"></a>
 
-### Art. 56
+### Artigo 56
 
 A Comissão Estadual Judiciária de Adoção Internacional - CEJAI, autoridade central estadual, é composta pelo Corregedor Geral da Justiça, que a preside, e por cinco desembargadores, dois dos quais em atividade, atuando como secretário juiz de direito em exercício em Vara da Infância e Juventude.
 
@@ -1476,7 +1476,7 @@ d) habilitar e fiscalizar a atuação de organismos que operam como intermediár
 
 <a id="ri-art-57"></a>
 
-### Art. 57
+### Artigo 57
 
 Ao tomar posse, o desembargador prestará, perante o Presidente do Tribunal, o compromisso de cumprir fielmente a Constituição, as leis vigentes e os deveres do cargo.
 
@@ -1496,7 +1496,7 @@ completas, inclusive o colar do mérito; nas posses solenes, o mesmo será exigi
 
 <a id="ri-art-58"></a>
 
-### Art. 58
+### Artigo 58
 
 Na votação da lista tríplice do quinto constitucional, haverá três escrutínios, em votação secreta, até que se firme a lista, exigindo-se maioria absoluta em todos. Se qualquer dos candidatos não atingir o quórum, a lista **não será** aceita. (Redação dada pelo Assento Regimental nº 590/2024)
 
@@ -1506,7 +1506,7 @@ Parágrafo único. Em caso de empate, terá preferência o candidato de maior pr
 
 <a id="ri-art-59"></a>
 
-### Art. 59
+### Artigo 59
 
 Ao aposentar-se, o desembargador conservará o título e as honras do cargo, **ressalvadas** as hipóteses legais.
 
@@ -1516,7 +1516,7 @@ Parágrafo único. No exercício da advocacia ou de outra atividade incompatíve
 
 <a id="ri-art-60"></a>
 
-### Art. 60
+### Artigo 60
 
 É permitida a remoção ou a permuta de uma para outra Câmara, da mesma ou de outra Seção, mediante aprovação do Órgão Especial.
 
@@ -1534,7 +1534,7 @@ Parágrafo único. No exercício da advocacia ou de outra atividade incompatíve
 
 <a id="ri-art-61"></a>
 
-### Art. 61
+### Artigo 61
 
 Nos casos de remoção e permuta, o desembargador removido assumirá o acervo e as prevenções da nova cadeira, continuando vinculado aos feitos em que houver lançado visto na anterior.
 
@@ -1542,7 +1542,7 @@ Nos casos de remoção e permuta, o desembargador removido assumirá o acervo e 
 
 <a id="ri-art-62"></a>
 
-### Art. 62
+### Artigo 62
 
 Regula-se a antiguidade dos desembargadores:
 
@@ -1566,7 +1566,7 @@ Regula-se a antiguidade dos desembargadores:
 
 <a id="ri-art-63"></a>
 
-### Art. 63
+### Artigo 63
 
 **Não poderão** participar do mesmo Grupo ou Câmara cônjuges, conviventes e parentes, consanguíneos ou afins, na linha ascendente ou descendente e, na linha colateral, até o terceiro grau, inclusive.
 
@@ -1598,7 +1598,7 @@ b) se a causa for imputável a ambos, contra o mais moderno.
 
 <a id="ri-art-64"></a>
 
-### Art. 64
+### Artigo 64
 
 As licenças e os afastamentos de qualquer natureza serão concedidos pelo Órgão Especial, mediante pedido escrito, nos termos da lei.
 
@@ -1638,7 +1638,7 @@ c) sem vencimento ou remuneração do sétimo ao vigésimo mês. (Incluído pelo
 
 <a id="ri-art-65"></a>
 
-### Art. 65
+### Artigo 65
 
 Além dos casos previstos em lei, o afastamento dar-se-á por prazo não excedente a noventa dias, para missão de relevância de interesse do Tribunal, por deliberação do Órgão Especial.
 
@@ -1646,13 +1646,13 @@ Além dos casos previstos em lei, o afastamento dar-se-á por prazo não exceden
 
 <a id="ri-art-66"></a>
 
-### Art. 66
+### Artigo 66
 
 **Salvo** no caso de férias, todas as interrupções de exercício dos desembargadores serão comunicadas, por ofício, ao Presidente do Tribunal, para registro em seus prontuários.
 
 <a id="ri-art-67"></a>
 
-### Art. 67
+### Artigo 67
 
 O desembargador integrante do Órgão Especial afastado das funções judicantes, por motivo de serviço na Justiça Eleitoral, concurso de ingresso na Magistratura, comissão especial ou outro serviço público, poderá comparecer à sessão e votar matéria administrativa, desde que comunique ao Presidente do Tribunal com antecedência de setenta e **duas horas**.
 
@@ -1660,7 +1660,7 @@ O desembargador integrante do Órgão Especial afastado das funções judicantes
 
 <a id="ri-art-68"></a>
 
-### Art. 68
+### Artigo 68
 
 Nos casos de remoção ou permuta, o Desembargador assumirá o acervo da nova cadeira, continuando vinculado, nas Turmas Especiais, no Grupo ou na Câmara de origem, aos feitos em que houver lançado visto, com remessa à mesa para julgamento.
 
@@ -1670,13 +1670,13 @@ Parágrafo único. No Órgão Especial, cessada a investidura do Desembargador (
 
 <a id="ri-art-69"></a>
 
-### Art. 69
+### Artigo 69
 
 Haverá compensação de processos, nos casos de prevenção, impedimento, suspeição, distribuição a novo relator de processo, cujo julgamento foi convertido em diligência, afastamento do relator após julgamento, sem que tenha redigido o acórdão, e na hipótese de o desembargador não participar do julgamento em que tenha aposto visto ou pedido adiamento.
 
 <a id="ri-art-70"></a>
 
-### Art. 70
+### Artigo 70
 
 O desembargador afastado, licenciado ou em férias permanecerá vinculado ao acervo que lhe cabe no Órgão Especial, nas Turmas Especiais, no Grupo e na Câmara.
 
@@ -1694,13 +1694,13 @@ O desembargador afastado, licenciado ou em férias permanecerá vinculado ao ace
 
 <a id="ri-art-71"></a>
 
-### Art. 71
+### Artigo 71
 
 **Não haverá** distribuição de feitos nos **trinta dias** que antecederem a aposentadoria de desembargador.
 
 <a id="ri-art-72"></a>
 
-### Art. 72
+### Artigo 72
 
 Quando, em decorrência de afastamento definitivo do desembargador relator, remanescerem feitos remetidos à Mesa, serão eles redistribuídos ao revisor ou ao segundo juiz, conforme o caso, ou ao juiz com visto nos autos, compensando-se. (Redação dada pelo Assento Regimental nº 562/2017)
 
@@ -1712,13 +1712,13 @@ Parágrafo único. Os demais feitos serão julgados pelo desembargador que o suc
 
 <a id="ri-art-73"></a>
 
-### Art. 73
+### Artigo 73
 
 O ingresso na carreira observará as normas constitucionais, legais e resolução específica do Órgão Especial.
 
 <a id="ri-art-74"></a>
 
-### Art. 74
+### Artigo 74
 
 O processo de vitaliciamento terá início na data da posse do magistrado e será conduzido pela Corregedoria Geral da Justiça, com a colaboração da Escola Paulista da Magistratura e dos Magistrados Preceptores, observadas as disposições da Resolução CNJ nº 654/2025 e da regulamentação interna. (Redação dada pelo Assento Regimental nº
 
@@ -1772,13 +1772,13 @@ O processo de vitaliciamento terá início na data da posse do magistrado e ser�
 
 <a id="ri-art-75"></a>
 
-### Art. 75
+### Artigo 75
 
 Comunicada a posse do juiz, a Secretaria abrirá a matrícula e o prontuário, nos quais serão anotados as promoções, remoções, licenças, interrupções de exercício, penas disciplinares e outros atos pertinentes à vida funcional.
 
 <a id="ri-art-76"></a>
 
-### Art. 76
+### Artigo 76
 
 Anualmente, na primeira quinzena de janeiro, a Secretaria organizará o quadro geral de antiguidade dos juízes, com a indicação da
 
@@ -1824,7 +1824,7 @@ Parágrafo único. O quadro será publicado no órgão oficial e apresentado ao 
 
 <a id="ri-art-77"></a>
 
-### Art. 77
+### Artigo 77
 
 Os juízes que se considerarem prejudicados poderão reclamar, em **trinta dias**, contados da publicação do quadro.
 
@@ -1850,25 +1850,25 @@ interessados, marcando-lhes prazo razoável e remetendo-lhes cópias da reclama�
 
 <a id="ri-art-78"></a>
 
-### Art. 78
+### Artigo 78
 
 O juiz substituto exercerá suas funções na circunscrição a que pertencer, **salvo** fundada motivação.
 
 <a id="ri-art-79"></a>
 
-### Art. 79
+### Artigo 79
 
 A remoção do juiz substituto, de uma para outra circunscrição, será feita a pedido, por deliberação do Órgão Especial, ouvido previamente o Conselho Superior da Magistratura.
 
 <a id="ri-art-80"></a>
 
-### Art. 80
+### Artigo 80
 
-**Ressalvados** fundada motivação e o que dispuser o Estatuto da Magistratura (artigo 93, 2, “c”, da Constituição Federal), os juízes substitutos de um mesmo concurso serão indicados à promoção por merecimento, segundo a classificação nele obtida, aplicando-se, se houver candidatos remanescentes de lista anterior, o disposto no [art. 86](#ri-art-86). (Redação dada pelo Assento Regimental nº 571/2018)
+**Ressalvados** fundada motivação e o que dispuser o Estatuto da Magistratura (artigo 93, 2, “c”, da Constituição Federal), os juízes substitutos de um mesmo concurso serão indicados à promoção por merecimento, segundo a classificação nele obtida, aplicando-se, se houver candidatos remanescentes de lista anterior, o disposto no [artigo 86](#ri-art-86). (Redação dada pelo Assento Regimental nº 571/2018)
 
 <a id="ri-art-81"></a>
 
-### Art. 81
+### Artigo 81
 
 Vagando cargo de juiz de direito e não sendo reaproveitados os magistrados sem exercício ou em disponibilidade, o Presidente tornará pública a existência de vaga para remoção e promoção, por meio de edital com o prazo de **cinco dias**. (Redação dada pelo Assento Regimental nº 546/2015)
 
@@ -1894,7 +1894,7 @@ Vagando cargo de juiz de direito e não sendo reaproveitados os magistrados sem 
 
 <a id="ri-art-82"></a>
 
-### Art. 82
+### Artigo 82
 
 Ao concurso de promoção por merecimento ou antiguidade precederá o de remoção. (Redação dada pelo Assento Regimental nº 596/2026)
 
@@ -1908,7 +1908,7 @@ Ao concurso de promoção por merecimento ou antiguidade precederá o de remoç�
 
 <a id="ri-art-83"></a>
 
-### Art. 83
+### Artigo 83
 
 Publicado o edital dos inscritos, poderá o juiz reclamar em **três dias**.
 
@@ -1926,7 +1926,7 @@ Publicado o edital dos inscritos, poderá o juiz reclamar em **três dias**.
 
 <a id="ri-art-84"></a>
 
-### Art. 84
+### Artigo 84
 
 A iniciativa do procedimento de recusa de magistrado mais antigo à promoção caberá ao Conselho Superior da Magistratura ou a três membros do Órgão Especial, por manifestação fundamentada.
 
@@ -1936,13 +1936,13 @@ Parágrafo único. Nesse caso, ficará reservada uma das vagas para as quais se 
 
 <a id="ri-art-85"></a>
 
-### Art. 85
+### Artigo 85
 
 Na promoção por merecimento, serão indicados os três juízes que obtiverem a melhor classificação na avaliação ou, não havendo, preferencialmente os de maior antiguidade.
 
 <a id="ri-art-86"></a>
 
-### Art. 86
+### Artigo 86
 
 Para apurar-se a melhor classificação, será considerada, primeiramente, a posição do juiz na última lista de merecimento, observando-se o seguinte:
 
@@ -1970,13 +1970,13 @@ Para apurar-se a melhor classificação, será considerada, primeiramente, a pos
 
 <a id="ri-art-87"></a>
 
-### Art. 87
+### Artigo 87
 
 Quando promovido o juiz de comarca ou vara, cuja entrância tiver sido elevada, poderá ele requerer, no prazo de **cinco dias**, contado da publicação do ato, que sua promoção se efetive na comarca ou vara de que era titular, decidindo o Órgão Especial, conforme convier ao interesse público.
 
 <a id="ri-art-88"></a>
 
-### Art. 88
+### Artigo 88
 
 **Salvo** risco à incolumidade pessoal ou outro motivo de relevante interesse público, só poderão requerer permuta os juízes com mais de **um ano** de efetivo exercício na entrância e que não estiverem inscritos em concurso de promoção.
 
@@ -1996,7 +1996,7 @@ Quando promovido o juiz de comarca ou vara, cuja entrância tiver sido elevada, 
 
 <a id="ri-art-89"></a>
 
-### Art. 89
+### Artigo 89
 
 O reaproveitamento de magistrado em disponibilidade darse-á conforme a lei e será apreciado pelo Órgão Especial, depois do parecer do Conselho Superior da Magistratura.
 
@@ -2012,7 +2012,7 @@ O reaproveitamento de magistrado em disponibilidade darse-á conforme a lei e se
 
 <a id="ri-art-90"></a>
 
-### Art. 90
+### Artigo 90
 
 No procedimento de verificação da incapacidade de magistrado, o Presidente do Tribunal oficiará como preparador do processo até as razões finais, inclusive, fazendo-se, em seguida, a distribuição no Órgão Especial.
 
@@ -2046,13 +2046,13 @@ No procedimento de verificação da incapacidade de magistrado, o Presidente do 
 
 <a id="ri-art-91"></a>
 
-### Art. 91
+### Artigo 91
 
 Na aposentadoria compulsória por idade, o magistrado perderá a jurisdição a partir do dia imediato ao do seu alcance, **independentemente** de declaração.
 
 <a id="ri-art-92"></a>
 
-### Art. 92
+### Artigo 92
 
 A aposentadoria voluntária produzirá efeitos a partir da publicação do ato no órgão oficial.
 
@@ -2060,19 +2060,19 @@ A aposentadoria voluntária produzirá efeitos a partir da publicação do ato n
 
 <a id="ri-art-93"></a>
 
-### Art. 93
+### Artigo 93
 
 O juiz **somente** poderá ser preso nas hipóteses previstas no Estatuto da Magistratura ou Lei Orgânica (artigo 33, 2, da Lei Complementar 35, de 14.3.1979).
 
 <a id="ri-art-94"></a>
 
-### Art. 94
+### Artigo 94
 
 O recolhimento e a condução do magistrado detido serão definidos pelo Presidente do Tribunal.
 
 <a id="ri-art-95"></a>
 
-### Art. 95
+### Artigo 95
 
 O Presidente do Tribunal de Justiça ou, na impossibilidade, o Vice-Presidente, será comunicado, imediatamente, da prisão, conduzindo-se o detido, ato contínuo e **obrigatoriamente**, à sua presença ou de desembargador do Órgão Especial designado, especialmente, para a lavratura do flagrante.
 
@@ -2096,7 +2096,7 @@ remeterá os autos, de imediato, ao Tribunal de Justiça, para prosseguimento da
 
 <a id="ri-art-96"></a>
 
-### Art. 96
+### Artigo 96
 
 O magistrado **não será** levado a repartição policial, cabendo à Presidência do Tribunal de Justiça tornar disponível meio de contato imediato, comunicando às autoridades competentes, especialmente para o fim do artigo precedente.
 
@@ -2106,7 +2106,7 @@ Parágrafo único. No caso de prisão civil do magistrado, o mandado será encam
 
 <a id="ri-art-97"></a>
 
-### Art. 97
+### Artigo 97
 
 No caso de transgressão às disposições desta Seção, por parte da autoridade policial ou de seus agentes, o Presidente do Tribunal de Justiça tomará as providências devidas para a responsabilização disciplinar e criminal.
 
@@ -2114,25 +2114,25 @@ No caso de transgressão às disposições desta Seção, por parte da autoridad
 
 <a id="ri-art-98"></a>
 
-### Art. 98
+### Artigo 98
 
 O Conselho Superior da Magistratura manterá livro especial para a anotação sumária de todos os casos de representação contra juízes, com indicação do número do feito, vara, comarca, nome do magistrado, do autor da representação e a solução.
 
 <a id="ri-art-99"></a>
 
-### Art. 99
+### Artigo 99
 
 O Presidente do Tribunal ou o Corregedor Geral da Justiça poderá arquivar, de plano, representação manifestamente infundada ou que envolver, **exclusivamente**, matéria jurisdicional.
 
 <a id="ri-art-100"></a>
 
-### Art. 100
+### Artigo 100
 
 O magistrado terá ciência dos registros relativos à sua vida funcional, os quais serão preservados para assegurar a independência e dignidade do cargo.
 
 <a id="ri-art-101"></a>
 
-### Art. 101
+### Artigo 101
 
 Mediante a apresentação de prova nova, poderá o magistrado requerer ao Órgão Especial, a qualquer tempo, a revisão de penalidade que lhe tenha sido imposta. **Não será** admitida mera reiteração do pedido.
 
@@ -2146,7 +2146,7 @@ Mediante a apresentação de prova nova, poderá o magistrado requerer ao Órgã
 
 <a id="ri-art-102"></a>
 
-### Art. 102
+### Artigo 102
 
 Aplicam-se as disposições deste capítulo aos desembargadores, no que couber.
 
@@ -2154,13 +2154,13 @@ Aplicam-se as disposições deste capítulo aos desembargadores, no que couber.
 
 <a id="ri-art-103"></a>
 
-### Art. 103
+### Artigo 103
 
 A competência dos diversos órgãos do Tribunal firma-se pelos termos do pedido inicial, ainda que haja reconvenção ou ação contrária ou o réu tenha arguido fatos ou circunstâncias que possam modificá-la.
 
 <a id="ri-art-104"></a>
 
-### Art. 104
+### Artigo 104
 
 A competência em razão da matéria, do objeto ou do título jurídico é extensiva a qualquer espécie de processo ou tipo de procedimento.
 
@@ -2168,7 +2168,7 @@ A competência em razão da matéria, do objeto ou do título jurídico é exten
 
 <a id="ri-art-105"></a>
 
-### Art. 105
+### Artigo 105
 
 A Câmara ou Grupo que primeiro conhecer de uma causa, ainda que não apreciado o mérito, ou de qualquer incidente, terá a competência preventa para os feitos originários conexos e para todos os recursos, na causa principal, cautelar ou acessória, incidente, oriunda de outro, conexa ou continente, derivadas do mesmo ato, fato, contrato ou relação jurídica, e nos processos de execução dos respectivos julgados. * O Processo nº 168.912/2016 - Torna sem efeito o Assento Regimental nº 557/2016, retomando a eficácia da redação originária do [artigo 105](#ri-art-105) do Regimento Interno deste Tribunal de Justiça, com efeitos “ex tunc”, v.u. (Publicado no DJE, de 29/09/2016, p.35)
 
@@ -2186,13 +2186,13 @@ A Câmara ou Grupo que primeiro conhecer de uma causa, ainda que não apreciado 
 
 <a id="ri-art-106"></a>
 
-### Art. 106
+### Artigo 106
 
 O julgamento de agravo em execução penal só determina a prevenção para incidentes do processo em que foi interposto.
 
 <a id="ri-art-107"></a>
 
-### Art. 107
+### Artigo 107
 
 Na reiteração de mandados de segurança, de habeas corpus ou de revisões criminais, a Secretaria juntará aos autos, antes da distribuição, cópia dos acórdãos proferidos nos feitos anteriores.
 
@@ -2200,7 +2200,7 @@ Na reiteração de mandados de segurança, de habeas corpus ou de revisões crim
 
 <a id="ri-art-108"></a>
 
-### Art. 108
+### Artigo 108
 
 Será juiz certo:
 
@@ -2218,7 +2218,7 @@ Será juiz certo:
 
 <a id="ri-art-108-inc-4"></a>
 
-4 - o relator do acórdão para reexame das decisões na forma do art. 1.040, inciso [2](#ri-art-108-inc-2), do CPC; (Redação dada pelo Assento Regimental nº 552/2016)
+4 - o relator do acórdão para reexame das decisões na forma do artigo 1.040, inciso [2](#ri-art-108-inc-2), do CPC; (Redação dada pelo Assento Regimental nº 552/2016)
 
 <a id="ri-art-108-inc-5"></a>
 
@@ -2230,7 +2230,7 @@ Será juiz certo:
 
 <a id="ri-art-109"></a>
 
-### Art. 109
+### Artigo 109
 
 Deixará de ser juiz certo no processo o desembargador que vier a afastar-se, a qualquer título, por período superior a sessenta dias,
 
@@ -2246,7 +2246,7 @@ depois da aposição de visto nos autos ou do pedido de adiamento; ele, seu subs
 
 <a id="ri-art-110"></a>
 
-### Art. 110
+### Artigo 110
 
 Os julgamentos por câmara temporária ou extinta não firmam prevenção para outros feitos ou incidentes relativos à mesma causa, nem os juízes que deles participaram tornam-se certos para os julgamentos posteriores, **salvo** as hipóteses de embargos de declaração, embargos infringentes no processo criminal e de conversão do julgamento em diligência. (Redação dada pelo Assento Regimental nº 562/2017)
 
@@ -2254,7 +2254,7 @@ Os julgamentos por câmara temporária ou extinta não firmam prevenção para o
 
 <a id="ri-art-111"></a>
 
-### Art. 111
+### Artigo 111
 
 No incidente de impedimento ou suspeição de juiz, distribuído no órgão fracionário competente, o relator, se verificar falta de fundamento ou dos requisitos legais, proporá o arquivamento. (Redação dada pelo Assento Regimental nº 552/2016)
 
@@ -2270,7 +2270,7 @@ inescusável, condenado nas custas, remetendo-se os autos ao substituto legal. (
 
 <a id="ri-art-112"></a>
 
-### Art. 112
+### Artigo 112
 
 O desembargador declarar-se-á impedido ou afirmará suspeição nos casos previstos em lei.
 
@@ -2288,13 +2288,13 @@ O desembargador declarar-se-á impedido ou afirmará suspeição nos casos previ
 
 <a id="ri-art-113"></a>
 
-### Art. 113
+### Artigo 113
 
 O Presidente mandará arquivar a petição de suspeição, se manifesta sua inconsistência; da decisão caberá agravo interno para o Órgão Especial. (Redação dada pelo Assento Regimental nº 552/2016)
 
 <a id="ri-art-114"></a>
 
-### Art. 114
+### Artigo 114
 
 Processado o incidente, a petição será juntada aos autos, que serão conclusos ao desembargador; aceitando a arguição, remeterá o feito ao substituto legal ou à redistribuição; recusando, apresentará as razões de discordância e continuará nele oficiando. (Redação dada pelo Assento Regimental nº 552/2016)
 
@@ -2316,7 +2316,7 @@ Processado o incidente, a petição será juntada aos autos, que serão concluso
 
 <a id="ri-art-115"></a>
 
-### Art. 115
+### Artigo 115
 
 No que couber, aplicar-se-ão as disposições desta Seção para as arguições, no Tribunal, de suspeição e impedimento do Ministério Público, servidores e auxiliares da justiça.
 
@@ -2324,7 +2324,7 @@ No que couber, aplicar-se-ão as disposições desta Seção para as arguições
 
 <a id="ri-art-116"></a>
 
-### Art. 116
+### Artigo 116
 
 As sessões realizar-se-ão no período compreendido entre nove e dezessete horas dos dias úteis, podendo haver prorrogação sempre que o serviço o exigir.
 
@@ -2342,7 +2342,7 @@ As sessões realizar-se-ão no período compreendido entre nove e dezessete hora
 
 <a id="ri-art-116-p-4"></a>
 
-§ 4º A Presidência do Tribunal de Justiça adotará as providências para, no período de que trata a Resolução nº 8, de 29/11/2005, aumentar o número de Magistrados plantonistas previsto nas escalas normais de primeira instância, de modo a garantir a adequação do atendimento e o caráter ininterrupto da atividade jurisdicional, de acordo com o disposto no art. 93, inciso 12 da Constituição Federal, observando-se, de 06 a 20 de janeiro, o expediente regular em todas as unidades judiciais. (Redação dada pelo Assento Regimental nº 552/2016)
+§ 4º A Presidência do Tribunal de Justiça adotará as providências para, no período de que trata a Resolução nº 8, de 29/11/2005, aumentar o número de Magistrados plantonistas previsto nas escalas normais de primeira instância, de modo a garantir a adequação do atendimento e o caráter ininterrupto da atividade jurisdicional, de acordo com o disposto no artigo 93, inciso 12 da Constituição Federal, observando-se, de 06 a 20 de janeiro, o expediente regular em todas as unidades judiciais. (Redação dada pelo Assento Regimental nº 552/2016)
 
 <a id="ri-art-116-p-5"></a>
 
@@ -2350,19 +2350,19 @@ As sessões realizar-se-ão no período compreendido entre nove e dezessete hora
 
 <a id="ri-art-117"></a>
 
-### Art. 117
+### Artigo 117
 
 As audiências no Tribunal serão realizadas em lugar, dia e hora designados pelo desembargador a quem couber a presidência dos trabalhos, intimados, se for o caso, as partes, seus advogados, o representante do Ministério Público e as demais pessoas que devam participar do ato.
 
 <a id="ri-art-118"></a>
 
-### Art. 118
+### Artigo 118
 
 Se, até trinta minutos após a hora marcada, o magistrado responsável pela audiência não houver comparecido, poderão os presentes retirar-se, registrado o fato em livro próprio.
 
 <a id="ri-art-119"></a>
 
-### Art. 119
+### Artigo 119
 
 Do que ocorrer nas sessões, audiências ou reuniões, o secretário ou servidor designado lavrará ata circunstanciada de forma sucinta; o presidente, ao fim dos trabalhos, lançará sua rubrica e, em seguida, os procuradores e o secretário.
 
@@ -2374,13 +2374,13 @@ público à sessão, audiência ou reunião, observados a lei e os princípios c
 
 <a id="ri-art-120"></a>
 
-### Art. 120
+### Artigo 120
 
 As atas serão submetidas à aprovação do órgão colegiado na sessão subsequente.
 
 <a id="ri-art-121"></a>
 
-### Art. 121
+### Artigo 121
 
 A ata das sessões de julgamento mencionará:
 
@@ -2402,7 +2402,7 @@ A ata das sessões de julgamento mencionará:
 
 <a id="ri-art-122"></a>
 
-### Art. 122
+### Artigo 122
 
 O interessado, mediante petição dirigida ao presidente da sessão, poderá reclamar contra erro contido em ata, dentro de quarenta e **oito horas**, contadas da publicação ou, não havendo, de sua aprovação.
 
@@ -2414,7 +2414,7 @@ Parágrafo único. A reclamação não suspenderá o prazo para recurso; se acol
 
 <a id="ri-art-123"></a>
 
-### Art. 123
+### Artigo 123
 
 Os processos remetidos à Mesa de julgamento serão objeto de inscrição, por classes, **independentemente** de despacho.
 
@@ -2436,19 +2436,19 @@ Os processos remetidos à Mesa de julgamento serão objeto de inscrição, por c
 
 <a id="ri-art-124"></a>
 
-### Art. 124
+### Artigo 124
 
 **Salvo** deliberação em contrário, recaindo a data da sessão em feriado ou dia em que não haja expediente forense, os feitos incluídos em pauta serão julgados na sessão ordinária seguinte, **independentemente** de nova publicação.
 
 <a id="ri-art-125"></a>
 
-### Art. 125
+### Artigo 125
 
 Poderá ser designada sessão extraordinária, dispensada a publicação de nova pauta, quando se destinar **exclusivamente** ao julgamento de feitos remanescentes da anterior, devendo constar a circunstância da convocação.
 
 <a id="ri-art-126"></a>
 
-### Art. 126
+### Artigo 126
 
 **Ressalvados** os casos previstos na legislação, na elaboração da ordem do dia, as classes atenderão à natureza dos feitos e observarão a seguinte preferência:
 
@@ -2492,7 +2492,7 @@ a) dúvidas de competência;
 
 b) agravos internos e regimentais; (Redação dada pelo Assento Regimental nº 552/2016)
 
-c) incidente de assunção de competência (art. 947 do CPC); (Redação dada pelo Assento Regimental nº 552/2016)
+c) incidente de assunção de competência (artigo 947 do CPC); (Redação dada pelo Assento Regimental nº 552/2016)
 
 d) uniformização de jurisprudência, por pacificação; (Redação dada pelo Assento Regimental nº 552/2016)
 
@@ -2578,7 +2578,7 @@ n) (Renumerada como “m” pelo Assento Regimental nº 552/2016)
 
 <a id="ri-art-127"></a>
 
-### Art. 127
+### Artigo 127
 
 A pauta de julgamento será publicada, pelo menos, **cinco dias** antes da data da sessão correlata, sua cópia será afixada à porta da sala da sessão, com antecedência mínima de quinze minutos, e
 
@@ -2586,7 +2586,7 @@ entregue a cada desembargador. (Redação dada pelo Assento Regimental nº 552/2
 
 <a id="ri-art-128"></a>
 
-### Art. 128
+### Artigo 128
 
 Haverá preferência na inscrição e na ordem do dia: (Redação dada pelo Assento Regimental nº 552/2016)
 
@@ -2600,19 +2600,19 @@ Haverá preferência na inscrição e na ordem do dia: (Redação dada pelo Asse
 
 <a id="ri-art-129"></a>
 
-### Art. 129
+### Artigo 129
 
 O relator poderá indicar preferência para o julgamento ao remeter o processo à Mesa, se as circunstâncias o recomendarem.
 
 <a id="ri-art-130"></a>
 
-### Art. 130
+### Artigo 130
 
 A matéria administrativa e a disciplinar do Órgão Especial serão objeto de pauta autônoma, publicada por extrato, do qual **somente** constarão os números dos feitos e os nomes dos advogados.
 
 <a id="ri-art-131"></a>
 
-### Art. 131
+### Artigo 131
 
 Em todos os processos do Órgão Especial, das Turmas Especiais ou dos Grupos, a Secretaria remeterá aos desembargadores vogais traslados das peças discriminadas pelo relator ou, na ausência de determinação, do relatório e, conforme a natureza, da petição inicial, representação, denúncia ou queixa, informações da autoridade, parecer da Procuradoria-Geral de Justiça, acórdãos pertinentes, depoimentos, resposta do acusado e suas alegações finais, decisão recorrida, certidão de intimação e despacho de sustentação, sentença ou acórdão rescindendo ou revisando.
 
@@ -2620,13 +2620,13 @@ Em todos os processos do Órgão Especial, das Turmas Especiais ou dos Grupos, a
 
 <a id="ri-art-132"></a>
 
-### Art. 132
+### Artigo 132
 
 Declarada aberta a sessão pela presidência dos trabalhos, será observado o [artigo 120](#ri-art-120) e franqueada a palavra aos desembargadores, passando-se ao julgamento dos processos em pauta.
 
 <a id="ri-art-133"></a>
 
-### Art. 133
+### Artigo 133
 
 Ao anunciar o julgamento, o presidente declinará a natureza do feito, o número de registro, os nomes das partes, a turma julgadora e o número dos votos.
 
@@ -2636,7 +2636,7 @@ Parágrafo único. Havendo na pauta causas que envolvam a mesma matéria, ainda 
 
 <a id="ri-art-134"></a>
 
-### Art. 134 ⟨⭐⟩
+### Artigo 134 ⟨⭐⟩
 
 > ⭐ Caiu: [2025 · Q45](?s=tjsp2025#q-Q45)
 
@@ -2652,7 +2652,7 @@ Nenhum feito será julgado na ausência do relator, ainda que já tenha proferid
 
 <a id="ri-art-135"></a>
 
-### Art. 135
+### Artigo 135
 
 Feito o pregão e chamados os advogados inscritos para sustentação oral, o relator fará a exposição da causa, sem manifestar o voto.
 
@@ -2688,25 +2688,25 @@ anteriormente proferidos, a começar pelo do relator; se algum desembargador mod
 
 <a id="ri-art-136"></a>
 
-### Art. 136
+### Artigo 136
 
 O desembargador vencido em questão de ordem, preliminar, prejudicial ou antecedente de mérito, não se exime de proferir voto sobre as demais matérias.
 
 <a id="ri-art-137"></a>
 
-### Art. 137
+### Artigo 137
 
 Sempre que o objeto da decisão puder ser decomposto em questões distintas, cada uma será votada separadamente.
 
 <a id="ri-art-138"></a>
 
-### Art. 138
+### Artigo 138
 
 Quando, na votação de questão indecomponível ou de questões distintas, se formarem correntes divergentes, sem que se alcance a maioria exigida, prevalecerá a média dos votos ou o voto intermediário.
 
 <a id="ri-art-139"></a>
 
-### Art. 139
+### Artigo 139
 
 Se os votos de todos os julgadores forem divergentes quanto à conclusão, o presidente, cindindo o julgamento, submeterá a matéria por inteiro a nova votação.
 
@@ -2736,31 +2736,31 @@ Se os votos de todos os julgadores forem divergentes quanto à conclusão, o pre
 
 <a id="ri-art-140"></a>
 
-### Art. 140
+### Artigo 140
 
 Se necessário, o presidente colocará em votação a orientação de duas correntes de cada vez, para apurar a inclinação da maioria.
 
 <a id="ri-art-141"></a>
 
-### Art. 141
+### Artigo 141
 
 Os desembargadores poderão retificar ou modificar seus votos até a proclamação do resultado.
 
 <a id="ri-art-142"></a>
 
-### Art. 142
+### Artigo 142
 
 Proferido o julgamento e anunciado o resultado da votação, será este consignado em súmula, com todos os aspectos relevantes.
 
 <a id="ri-art-143"></a>
 
-### Art. 143
+### Artigo 143
 
 O desembargador que não tenha ouvido o relatório ou participado dos debates poderá votar, desde que se declare habilitado.
 
 <a id="ri-art-144"></a>
 
-### Art. 144
+### Artigo 144
 
 Além das prioridades legais, terão preferência os julgamentos:
 
@@ -2786,7 +2786,7 @@ Parágrafo único. A critério da turma julgadora, poderá ser concedida priorid
 
 <a id="ri-art-145"></a>
 
-### Art. 145
+### Artigo 145
 
 As causas conexas deverão ser julgadas em conjunto ou, se a hipótese comportar, simultaneamente, trasladando-se o acórdão, nesse caso, para os vários autos e juntando-se o original em um deles.
 
@@ -2794,7 +2794,7 @@ As causas conexas deverão ser julgadas em conjunto ou, se a hipótese comportar
 
 <a id="ri-art-146"></a>
 
-### Art. 146
+### Artigo 146
 
 O pedido de sustentação oral poderá ser formulado: (“Caput” com redação dada pelo Assento Regimental nº 581/2019)
 
@@ -2830,7 +2830,7 @@ b) ficará sem efeito a inscrição em caso de ausência do advogado para sua ra
 
 <a id="ri-art-146-p-4"></a>
 
-§ 4º **Ressalvada** disposição legal em sentido contrário, **não haverá** sustentação oral nos julgamentos de embargos declaratórios, incidente de suspeição, conflito de competência, arquivamento de inquérito ou representação criminal, e agravo, **exceto** no de instrumento referente às tutelas provisórias de urgência ou da evidência, e no interno referente à extinção de feito originário prevista no art. 937, 6, do CPC. (§ [2º](#ri-art-146-p-2) renumerado como § [4º](#ri-art-146-p-4) pelo Assento Regimental nº 581/2019)
+§ 4º **Ressalvada** disposição legal em sentido contrário, **não haverá** sustentação oral nos julgamentos de embargos declaratórios, incidente de suspeição, conflito de competência, arquivamento de inquérito ou representação criminal, e agravo, **exceto** no de instrumento referente às tutelas provisórias de urgência ou da evidência, e no interno referente à extinção de feito originário prevista no artigo 937, 6, do CPC. (§ [2º](#ri-art-146-p-2) renumerado como § [4º](#ri-art-146-p-4) pelo Assento Regimental nº 581/2019)
 
 <a id="ri-art-146-p-4-a"></a>
 
@@ -2838,11 +2838,11 @@ b) ficará sem efeito a inscrição em caso de ausência do advogado para sua ra
 
 <a id="ri-art-146-p-5"></a>
 
-§ 5º A sustentação oral por meio de videoconferência ou outro meio similar (art. 937, § [4º](#ri-art-146-p-4), do CPC) será feita conforme o recurso tecnológico regulamentado pelo Tribunal de Justiça, desde que o advogado a requeira até o dia anterior ao da sessão. (§ [3º](#ri-art-146-p-3) renumerado como § [5º](#ri-art-146-p-5) pelo Assento Regimental nº 581/2019)
+§ 5º A sustentação oral por meio de videoconferência ou outro meio similar (artigo 937, § [4º](#ri-art-146-p-4), do CPC) será feita conforme o recurso tecnológico regulamentado pelo Tribunal de Justiça, desde que o advogado a requeira até o dia anterior ao da sessão. (§ [3º](#ri-art-146-p-3) renumerado como § [5º](#ri-art-146-p-5) pelo Assento Regimental nº 581/2019)
 
 <a id="ri-art-147"></a>
 
-### Art. 147
+### Artigo 147
 
 Se houver mais de uma sustentação oral no mesmo processo, falará em primeiro lugar, nos feitos originários, o autor ou impetrante e, nos recursos, o recorrente e, por último, o Ministério Público, quando não for o autor, impetrante ou recorrente.
 
@@ -2860,25 +2860,25 @@ Se houver mais de uma sustentação oral no mesmo processo, falará em primeiro 
 
 <a id="ri-art-148"></a>
 
-### Art. 148
+### Artigo 148
 
 Encerrada a sustentação oral, é defeso ao advogado intervir no julgamento, **salvo** nas hipóteses legais.
 
 <a id="ri-art-149"></a>
 
-### Art. 149
+### Artigo 149
 
 Sendo a parte representada por mais de um advogado, o tempo se dividirá entre eles, **salvo** se ajustarem de forma diversa.
 
 <a id="ri-art-150"></a>
 
-### Art. 150
+### Artigo 150
 
-É permitida a renovação da sustentação oral sempre que o feito retorne à Mesa, após o cumprimento de diligência ou, quando oficie novo juiz, em julgamento adiado, ou que tenha prosseguimento em outra sessão, no caso do art. 942 do CPC. (Redação dada pelo Assento Regimental nº 552/2016)
+É permitida a renovação da sustentação oral sempre que o feito retorne à Mesa, após o cumprimento de diligência ou, quando oficie novo juiz, em julgamento adiado, ou que tenha prosseguimento em outra sessão, no caso do artigo 942 do CPC. (Redação dada pelo Assento Regimental nº 552/2016)
 
 <a id="ri-art-151"></a>
 
-### Art. 151
+### Artigo 151
 
 Para a sustentação oral, os advogados e membros do Ministério Público apresentar-se-ão com vestes talares.
 
@@ -2886,7 +2886,7 @@ Para a sustentação oral, os advogados e membros do Ministério Público aprese
 
 <a id="ri-art-152"></a>
 
-### Art. 152
+### Artigo 152
 
 Após os votos do relator e do revisor, se houver, serão tomados os votos dos demais julgadores em ordem de antiguidade. (Redação dada pelo Assento Regimental nº 562/2017)
 
@@ -2896,7 +2896,7 @@ Parágrafo único. Na uniformização de jurisprudência e em casos em que tenha
 
 <a id="ri-art-153"></a>
 
-### Art. 153
+### Artigo 153
 
 O Presidente do Tribunal não terá voto nas sessões a que presidir, **salvo**:
 
@@ -2914,7 +2914,7 @@ O Presidente do Tribunal não terá voto nas sessões a que presidir, **salvo**:
 
 <a id="ri-art-154"></a>
 
-### Art. 154
+### Artigo 154
 
 Não havendo disposição em contrário, as deliberações serão tomadas por maioria simples.
 
@@ -2922,7 +2922,7 @@ Não havendo disposição em contrário, as deliberações serão tomadas por ma
 
 <a id="ri-art-155"></a>
 
-### Art. 155
+### Artigo 155
 
 Vencido o relator no mérito ou na questão principal, ainda que em parte, caberá ao desembargador designado redigir o acórdão.
 
@@ -2932,11 +2932,11 @@ Vencido o relator no mérito ou na questão principal, ainda que em parte, caber
 
 <a id="ri-art-155-p-2"></a>
 
-§ 2º Publicado o acórdão, cessa a vinculação do relator designado para redigi-lo, **salvo** em relação aos embargos de declaração, infringentes no processo criminal e para reexame das decisões na forma do art. 1.040, inciso 2, do CPC. (Redação dada pelo Assento Regimental nº 591/2025)
+§ 2º Publicado o acórdão, cessa a vinculação do relator designado para redigi-lo, **salvo** em relação aos embargos de declaração, infringentes no processo criminal e para reexame das decisões na forma do artigo 1.040, inciso 2, do CPC. (Redação dada pelo Assento Regimental nº 591/2025)
 
 <a id="ri-art-156"></a>
 
-### Art. 156
+### Artigo 156
 
 Nos processos sujeitos ao regime geral do Código de Processo Civil, o desembargador que discordar dos votos vencedores fará declaração de voto, ainda que restrita aos fundamentos, constando da tira de julgamento uma ou outra circunstância. (Redação dada pelo Assento Regimental nº 562/2017)
 
@@ -2952,13 +2952,13 @@ Nos processos sujeitos ao regime geral do Código de Processo Civil, o desembarg
 
 <a id="ri-art-157"></a>
 
-### Art. 157
+### Artigo 157
 
 Em caráter excepcional e ainda que unânime o julgamento, a turma julgadora poderá deliberar seja o acórdão redigido e subscrito por outro juiz que não o relator sorteado.
 
 <a id="ri-art-158"></a>
 
-### Art. 158
+### Artigo 158
 
 Do acórdão constarão:
 
@@ -2996,19 +2996,19 @@ Do acórdão constarão:
 
 <a id="ri-art-159"></a>
 
-### Art. 159
+### Artigo 159
 
 Os acórdãos serão assinados pelo relator e, facultativamente, pelo presidente da sessão.
 
 <a id="ri-art-160"></a>
 
-### Art. 160
+### Artigo 160
 
 Se o desembargador incumbido de redigir o acórdão vier a falecer, aposentar-se ou afastar-se por prazo superior a sessenta dias, sem que o tenha assinado, caberá fazê-lo o desembargador que, com voto vencedor, o seguiu imediatamente na ordem de votação.
 
 <a id="ri-art-161"></a>
 
-### Art. 161
+### Artigo 161
 
 Antes da assinatura do acórdão, a Secretaria conferirá a minuta e a tira; havendo divergência, o presidente, ouvido o relator, a submeterá à turma julgadora, na primeira sessão que se seguir.
 
@@ -3026,19 +3026,19 @@ Antes da assinatura do acórdão, a Secretaria conferirá a minuta e a tira; hav
 
 <a id="ri-art-162"></a>
 
-### Art. 162
+### Artigo 162
 
 Depois de assinado, será o acórdão registrado em livro próprio ou por meio eletrônico.
 
 <a id="ri-art-163"></a>
 
-### Art. 163
+### Artigo 163
 
 As conclusões do acórdão serão publicadas no órgão oficial, para efeito de intimação, nos **cinco dias** seguintes ao registro.
 
 <a id="ri-art-164"></a>
 
-### Art. 164
+### Artigo 164
 
 A Secretaria comunicará ao serviço de identificação criminal as decisões de natureza penal, registrando os ofícios em livro especial ou por outro meio hábil.
 
@@ -3046,7 +3046,7 @@ A Secretaria comunicará ao serviço de identificação criminal as decisões de
 
 <a id="ri-art-165"></a>
 
-### Art. 165
+### Artigo 165
 
 A notícia dos trabalhos do Tribunal, no órgão oficial, será publicada no dia imediato ao evento, sempre que possível, referindo-se a:
 
@@ -3072,7 +3072,7 @@ Parágrafo único. A publicação, por extenso, de discursos ou outras manifesta
 
 <a id="ri-art-166"></a>
 
-### Art. 166
+### Artigo 166
 
 A Secretaria manterá no sítio eletrônico do Tribunal para a consulta aberta a qualquer interessado, informações relativas a: (Redação dada pelo Assento Regimental nº 580/2019)
 
@@ -3096,13 +3096,13 @@ A Secretaria manterá no sítio eletrônico do Tribunal para a consulta aberta a
 
 <a id="ri-art-167"></a>
 
-### Art. 167
+### Artigo 167
 
 Cada feito processado no Tribunal terá um relator, escolhido mediante sorteio, **salvo** previsão diversa deste Regimento.
 
 <a id="ri-art-168"></a>
 
-### Art. 168
+### Artigo 168
 
 O relator é o juiz preparador do feito e decidirá as questões urgentes, liminares, incidentes e aquelas que independem do colegiado, nos termos da legislação, oficiando, ainda, como instrutor, sendo **facultada** a delegação de diligências a juiz de primeiro grau.
 
@@ -3122,7 +3122,7 @@ O relator é o juiz preparador do feito e decidirá as questões urgentes, limin
 
 <a id="ri-art-169"></a>
 
-### Art. 169
+### Artigo 169
 
 Recebidos, os autos serão imediatamente conclusos ao relator, que depois de elaborar o voto, os remeterá, com relatório, ao revisor, se houver, caso contrário, à Mesa. (Redação dada pelo Assento Regimental nº 562/2017)
 
@@ -3132,7 +3132,7 @@ Parágrafo único. Incumbe ao revisor, quando houver, representar ao relator, su
 
 <a id="ri-art-170"></a>
 
-### Art. 170
+### Artigo 170
 
 O relator poderá remeter o feito à Mesa, **independentemente** de inclusão em pauta:
 
@@ -3150,19 +3150,19 @@ O relator poderá remeter o feito à Mesa, **independentemente** de inclusão em
 
 <a id="ri-art-171"></a>
 
-### Art. 171
+### Artigo 171
 
 As questões de ordem serão submetidas à turma julgadora.
 
 <a id="ri-art-172"></a>
 
-### Art. 172
+### Artigo 172
 
 O prazo para exame dos autos e elaboração de voto pelo relator e pelo revisor, quando houver, é de **trinta dias**, **salvo** se outro for estabelecido. (Redação dada pelo Assento Regimental nº 562/2017)
 
 <a id="ri-art-173"></a>
 
-### Art. 173
+### Artigo 173
 
 O desembargador que formular pedido de vista, em processos judiciais e administrativos, devolverá os autos em até **dez dias**, podendo solicitar ao presidente do órgão fracionário ou ao Presidente do Tribunal, se o fato ocorrer no Órgão Especial, prorrogação do prazo por no máximo mais **dez dias**. Devolvidos os autos, será o feito incluído automaticamente na pauta da sessão subsequente. (Redação dada pelo Assento Regimento nº 558/2016)
 
@@ -3176,7 +3176,7 @@ O desembargador que formular pedido de vista, em processos judiciais e administr
 
 <a id="ri-art-174"></a>
 
-### Art. 174
+### Artigo 174
 
 **Sob pena de** responsabilidade do servidor encarregado, os autos **somente** sairão da Secretaria por força de disposição legal, regulamentar ou ordem judicial, com registro de carga.
 
@@ -3184,7 +3184,7 @@ O desembargador que formular pedido de vista, em processos judiciais e administr
 
 <a id="ri-art-175"></a>
 
-### Art. 175
+### Artigo 175
 
 A remessa e a apresentação de feitos no Tribunal dar-seão no prazo de:
 
@@ -3206,7 +3206,7 @@ b) **cinco dias**, nos demais casos.
 
 <a id="ri-art-176"></a>
 
-### Art. 176
+### Artigo 176
 
 No registro do feito, anotar-se-ão, conforme o caso, a natureza do recurso ou do processo originário, seu número, a comarca
 
@@ -3222,7 +3222,7 @@ de origem, os nomes das partes, intervenientes e dos advogados com procuração 
 
 <a id="ri-art-177"></a>
 
-### Art. 177
+### Artigo 177
 
 Na autuação serão anotados:
 
@@ -3244,7 +3244,7 @@ d) agravo retido e número da folha de interposição.
 
 <a id="ri-art-178"></a>
 
-### Art. 178
+### Artigo 178
 
 A numeração dos feitos dar-se-á de acordo com a partilha de competência entre os órgãos julgadores do Tribunal, a natureza do processo e classes de distribuição.
 
@@ -3254,13 +3254,13 @@ Parágrafo único. A numeração por classes terá início quando refeita a tabe
 
 <a id="ri-art-179"></a>
 
-### Art. 179
+### Artigo 179
 
 Observada qualquer irregularidade, a Secretaria fará a conclusão do feito ao Presidente da Seção ou ao Vice- Presidente do Tribunal, conforme o caso.
 
 <a id="ri-art-180"></a>
 
-### Art. 180
+### Artigo 180
 
 Os feitos remetidos ao Tribunal, as petições de causas de sua competência originária e os demais requerimentos serão registrados no protocolo no dia da respectiva entrada, observada a legislação aplicável.
 
@@ -3268,7 +3268,7 @@ Os feitos remetidos ao Tribunal, as petições de causas de sua competência ori
 
 <a id="ri-art-181"></a>
 
-### Art. 181
+### Artigo 181
 
 Os feitos serão distribuídos aos desembargadores em audiência pública designada em dias certos da semana, segundo as cadeiras que ocupam nos órgãos julgadores, mediante sorteio, de forma ininterrupta e paritária, respeitadas prevenções e impedimentos, conforme a respectiva classe.
 
@@ -3286,13 +3286,13 @@ Os feitos serão distribuídos aos desembargadores em audiência pública design
 
 <a id="ri-art-181-a"></a>
 
-### Art. 181-A
+### Artigo 181-A
 
 No Órgão Especial, a distribuição ocorrerá na cadeira de seus integrantes, com exceção do Presidente, Vice-Presidente e Corregedor Geral da Justiça. (Incluído pelo Assento Regimental nº 547/2015)
 
 <a id="ri-art-182"></a>
 
-### Art. 182
+### Artigo 182
 
 As reclamações contra irregularidades na distribuição serão decididas, conforme o caso, pelo Vice-Presidente do Tribunal ou pelos Presidentes de Seções, mediante representação do relator sorteado, de ofício ou a requerimento do interessado.
 
@@ -3302,13 +3302,13 @@ Parágrafo único. A redistribuição acarretará o cancelamento da distribuiç�
 
 <a id="ri-art-183"></a>
 
-### Art. 183
+### Artigo 183
 
 Feita a distribuição, os autos serão imediatamente conclusos ao relator. (Redação dada pelo Assento Regimental nº 552/2016)
 
 <a id="ri-art-184"></a>
 
-### Art. 184
+### Artigo 184
 
 **Salvo** disposição legal ou regulamentar, os feitos serão distribuídos nas seguintes classes:
 
@@ -3332,7 +3332,7 @@ f) outros feitos. (Incluído pelo Assento Regimental nº 552/2016)
 
 2 - no Conselho Superior da Magistratura:
 
-a) representações por excesso de prazo imputado a juiz, de acordo com a lei processual civil ([art. 235](#ri-art-235) do CPC); (Redação dada pelo Assento Regimental nº 552/2016)
+a) representações por excesso de prazo imputado a juiz, de acordo com a lei processual civil ([artigo 235](#ri-art-235) do CPC); (Redação dada pelo Assento Regimental nº 552/2016)
 
 b) dúvidas de registro de serventuários dos Registros Públicos;
 
@@ -3342,7 +3342,7 @@ c) outros feitos, inclusive de natureza administrativa;
 
 3 - nas Turmas Especiais:
 
-a) dúvidas de competência, reclamações, uniformização de jurisprudência, por súmulas ou por incidentes de resolução de demandas repetitivas, e assunção de competência (art. 947 do CPC); (Redação dada pelo Assento Regimental nº 552/2016)
+a) dúvidas de competência, reclamações, uniformização de jurisprudência, por súmulas ou por incidentes de resolução de demandas repetitivas, e assunção de competência (artigo 947 do CPC); (Redação dada pelo Assento Regimental nº 552/2016)
 
 b) outros feitos;
 
@@ -3390,13 +3390,13 @@ Parágrafo único. O processo de restauração de autos será distribuído na cl
 
 <a id="ri-art-185"></a>
 
-### Art. 185
+### Artigo 185
 
 Distribuído o feito, a Secretaria anotará, quando necessário, os outros processos envolvendo as mesmas partes ou, em se tratando de mandado de segurança, habeas corpus e revisão criminal, os números dos feitos da mesma natureza, em curso ou já julgados, referentes ao mesmo paciente, impetrante ou peticionário.
 
 <a id="ri-art-186"></a>
 
-### Art. 186
+### Artigo 186
 
 Registrado e distribuído o feito ou recurso, abrir-se-á, se for o caso, vista à Procuradoria-Geral de Justiça, **independentemente** de despacho.
 
@@ -3408,7 +3408,7 @@ Parágrafo único. **Salvo** previsão legal, o Ministério Público oferecerá 
 
 <a id="ri-art-187"></a>
 
-### Art. 187
+### Artigo 187
 
 A remessa de autos aos desembargadores será acompanhada de relação, com especificação do número de volumes de cada processo, da comarca de origem, do número do feito e do motivo da conclusão.
 
@@ -3426,13 +3426,13 @@ A remessa de autos aos desembargadores será acompanhada de relação, com espec
 
 <a id="ri-art-188"></a>
 
-### Art. 188
+### Artigo 188
 
 A estatística mensal prevista na legislação será publicada até o dia quinze de cada mês ou no primeiro dia útil que se seguir.
 
 <a id="ri-art-189"></a>
 
-### Art. 189
+### Artigo 189
 
 Publicada a estatística mensal, o Presidente da Seção comunicará ao Presidente do Tribunal, no prazo de **três dias**, a ocorrência de atrasos atribuíveis aos desembargadores.
 
@@ -3456,7 +3456,7 @@ d) nojo, gala ou faltas compensadas.
 
 <a id="ri-art-190"></a>
 
-### Art. 190
+### Artigo 190
 
 A uniformização da jurisprudência será realizada por meio de súmulas, por enunciado de jurisprudência pacificada e por enunciado de tese jurídica fixada em incidentes de resolução de demandas repetitivas e em incidente de assunção dede competência. (Redação dada pelo Assento Regimental nº 597/2026)
 
@@ -3470,7 +3470,7 @@ A uniformização da jurisprudência será realizada por meio de súmulas, por e
 
 <a id="ri-art-190-p-3"></a>
 
-§ 3º O relator será, sempre que possível, o mesmo do acórdão que deu origem ao incidente, desde que também integre o órgão competente para a uniformização da jurisprudência. Não sendo possível, a relatoria será definida por livre distribuição: no Órgão Especial, entre seus membros; e, nas Turmas Especiais e nos Grupos de Câmaras especializadas e reservadas do [art. 32](#ri-art-32), [§ 1º](#ri-art-32-p-1), entre os membros das Câmaras com competência correlata à matéria em discussão. (Redação dada pelo Assento Regimental nº 597/2026)
+§ 3º O relator será, sempre que possível, o mesmo do acórdão que deu origem ao incidente, desde que também integre o órgão competente para a uniformização da jurisprudência. Não sendo possível, a relatoria será definida por livre distribuição: no Órgão Especial, entre seus membros; e, nas Turmas Especiais e nos Grupos de Câmaras especializadas e reservadas do [artigo 32](#ri-art-32), [§ 1º](#ri-art-32-p-1), entre os membros das Câmaras com competência correlata à matéria em discussão. (Redação dada pelo Assento Regimental nº 597/2026)
 
 <a id="ri-art-190-p-4"></a>
 
@@ -3490,7 +3490,7 @@ A uniformização da jurisprudência será realizada por meio de súmulas, por e
 
 <a id="ri-art-191"></a>
 
-### Art. 191
+### Artigo 191
 
 A aprovação de súmula, de enunciado de jurisprudência pacificada, de enunciado de tese jurídica fixada em incidente de resolução de demandas repetitivas e de assunção de competência será por maioria simples dos membros do respectivo órgão de julgamento. (Redação dada pelo Assento Regimental nº 562/2017)
 
@@ -3500,11 +3500,11 @@ A aprovação de súmula, de enunciado de jurisprudência pacificada, de enuncia
 
 <a id="ri-art-191-p-2"></a>
 
-§ 2º As Turmas Especiais das Seções de Direito Privado, Público e Criminal, compostas na forma do [art. 31](#ri-art-31) e parágrafos deste Regimento, observarão quórum de maioria simples para a admissibilidade e julgamento nos incidentes de resolução de demandas repetitivas e de assunção de competência. (Redação dada pelo Assento Regimental nº 597/2026)
+§ 2º As Turmas Especiais das Seções de Direito Privado, Público e Criminal, compostas na forma do [artigo 31](#ri-art-31) e parágrafos deste Regimento, observarão quórum de maioria simples para a admissibilidade e julgamento nos incidentes de resolução de demandas repetitivas e de assunção de competência. (Redação dada pelo Assento Regimental nº 597/2026)
 
 <a id="ri-art-191-p-3"></a>
 
-§ 3º Nos incidentes de resolução de demandas repetitivas e de assunção de competência processados e julgados nas Turmas Especiais e nos Grupos de Câmaras especializadas e reservadas referidos pelo [art. 32](#ri-art-32), [§ 1º](#ri-art-32-p-1), será relator desembargador que integre Câmara cuja competência seja correlata à matéria em discussão. (Redação dada pelo Assento Regimental nº 597/2026)
+§ 3º Nos incidentes de resolução de demandas repetitivas e de assunção de competência processados e julgados nas Turmas Especiais e nos Grupos de Câmaras especializadas e reservadas referidos pelo [artigo 32](#ri-art-32), [§ 1º](#ri-art-32-p-1), será relator desembargador que integre Câmara cuja competência seja correlata à matéria em discussão. (Redação dada pelo Assento Regimental nº 597/2026)
 
 <a id="ri-art-191-p-4"></a>
 
@@ -3516,23 +3516,23 @@ A aprovação de súmula, de enunciado de jurisprudência pacificada, de enuncia
 
 <a id="ri-art-192"></a>
 
-### Art. 192
+### Artigo 192
 
 O procedimento de cada tipo de uniformização de jurisprudência seguirá as prescrições legais e regimentais específicas, podendo cada órgão julgador, nos limites de sua competência, suprir as eventuais lacunas. (Redação dada pelo Assento Regimental nº 552/2016)
 
 <a id="ri-art-192-p-1"></a>
 
-§ 1º As proposições de súmulas poderão ser apresentadas ao Órgão Especial por seus desembargadores, pelas Turmas Especiais, pelos Grupos de Câmaras especializadas e reservadas referidos pelo [art. 32](#ri-art-32), [§ 1º](#ri-art-32-p-1), ou pela Comissão de Jurisprudência, indicando os precedentes e suas circunstâncias fáticas que podem motivar sua edição. (Redação dada pelo Assento Regimental nº 597/2026)
+§ 1º As proposições de súmulas poderão ser apresentadas ao Órgão Especial por seus desembargadores, pelas Turmas Especiais, pelos Grupos de Câmaras especializadas e reservadas referidos pelo [artigo 32](#ri-art-32), [§ 1º](#ri-art-32-p-1), ou pela Comissão de Jurisprudência, indicando os precedentes e suas circunstâncias fáticas que podem motivar sua edição. (Redação dada pelo Assento Regimental nº 597/2026)
 
 <a id="ri-art-192-p-2"></a>
 
-§ 2º As proposições de enunciados de jurisprudência pacificada poderão ser apresentadas ao Órgão Especial, à Turma Especial ou aos Grupos de Câmaras Especializadas e Reservadas referidos pelo [art. 32](#ri-art-32),
+§ 2º As proposições de enunciados de jurisprudência pacificada poderão ser apresentadas ao Órgão Especial, à Turma Especial ou aos Grupos de Câmaras Especializadas e Reservadas referidos pelo [artigo 32](#ri-art-32),
 
 § 1º, conforme a competência de cada um, por desembargador do respectivo órgão, ou pela Comissão de Jurisprudência, indicando as teses jurídicas divergentes, seus respectivos precedentes, o entendimento majoritário e a redação do enunciado proposto, com seus fundamentos determinantes e os dispositivos normativos relacionados. (Redação dada pelo Assento Regimental nº 597/2026)
 
 <a id="ri-art-192-p-3"></a>
 
-§ 3º Os incidentes de resolução de demandas repetitivas, instaurados, processados e julgados conforme as normas do CPC (arts. 976 e 987), no Órgão Especial, nas Turmas Especiais ou nos Grupos de Câmaras Especializadas e Reservadas referidos pelo [art. 32](#ri-art-32), [§ 1º](#ri-art-32-p-1), observarão as seguintes regras procedimentais: (Redação dada pelo Assento Regimental nº 597/2026)
+§ 3º Os incidentes de resolução de demandas repetitivas, instaurados, processados e julgados conforme as normas do CPC (artigos 976 e 987), no Órgão Especial, nas Turmas Especiais ou nos Grupos de Câmaras Especializadas e Reservadas referidos pelo [artigo 32](#ri-art-32), [§ 1º](#ri-art-32-p-1), observarão as seguintes regras procedimentais: (Redação dada pelo Assento Regimental nº 597/2026)
 
 <a id="ri-art-192-p-3-inc-1"></a>
 
@@ -3542,7 +3542,7 @@ O procedimento de cada tipo de uniformização de jurisprudência seguirá as pr
 
 2 - admitido, o incidente será considerado instaurado, para fins de registro em banco eletrônico de dados do Tribunal, divulgação,
 
-comunicação ao Conselho Nacional de Justiça e demais fins legais (art. 982 do CPC); (Redação dada pelo Assento Regimental nº 597/2026)
+comunicação ao Conselho Nacional de Justiça e demais fins legais (artigo 982 do CPC); (Redação dada pelo Assento Regimental nº 597/2026)
 
 <a id="ri-art-192-p-3-inc-3"></a>
 
@@ -3566,7 +3566,7 @@ comunicação ao Conselho Nacional de Justiça e demais fins legais (art. 982 do
 
 <a id="ri-art-193"></a>
 
-### Art. 193
+### Artigo 193
 
 O incidente de inconstitucionalidade de lei ou ato do Poder Público será suscitado pelo órgão julgador fracionário do Tribunal, de ofício ou a requerimento do interessado, para apreciação do Órgão Especial, nos termos da Constituição Federal e da lei processual civil.
 
@@ -3576,7 +3576,7 @@ Parágrafo único – (Suprimido pelo Assento Regimental nº 552/2016)
 
 <a id="ri-art-194"></a>
 
-### Art. 194
+### Artigo 194
 
 Proclamada a constitucionalidade do texto legal ou ato normativo, ou não alcançada a maioria prevista na Constituição Federal ([artigo 97](#ri-art-97)), a arguição será julgada improcedente.
 
@@ -3592,31 +3592,31 @@ Proclamada a constitucionalidade do texto legal ou ato normativo, ou não alcan�
 
 <a id="ri-art-195"></a>
 
-### Art. 195
+### Artigo 195
 
 A reclamação contra autoridade judiciária, para preservar a competência do Tribunal, garantir a autoridade de suas decisões ou a observância de suas súmulas, ou de seus enunciados de precedentes proferidos em julgamento de casos repetitivos, ou em incidentes de assunção de competência, será processada na forma da legislação vigente. (Redação dada pelo Assento Regimental nº 552/2016)
 
 <a id="ri-art-196"></a>
 
-### Art. 196
+### Artigo 196
 
 Será relator, preferencialmente, o mesmo do pronunciamento judicial apontado como violado.
 
 <a id="ri-art-197"></a>
 
-### Art. 197
+### Artigo 197
 
 O relator poderá negar seguimento a reclamação manifestamente improcedente ou prejudicada, cabendo agravo interno para o órgão julgador competente. (Redação dada pelo Assento Regimental nº 552/2016)
 
 <a id="ri-art-198"></a>
 
-### Art. 198
+### Artigo 198
 
 Poderá o relator, se o caso o exigir, suspender liminarmente o ato objeto da reclamação ou determinar outras medidas urgentes.
 
 <a id="ri-art-199"></a>
 
-### Art. 199
+### Artigo 199
 
 Se o caso apresentar interesse disciplinar, a turma julgadora determinará a remessa de peças ao Corregedor Geral da Justiça, para as providências cabíveis.
 
@@ -3624,31 +3624,31 @@ Se o caso apresentar interesse disciplinar, a turma julgadora determinará a rem
 
 <a id="ri-art-200"></a>
 
-### Art. 200
+### Artigo 200
 
-O conflito de competência será dirimido pelo Órgão Especial, se envolver órgãos vinculados a mais de uma Seção, ou pelas Turmas Especiais, nos termos do [art. 32](#ri-art-32), [4](#ri-art-32-inc-4), deste Regimento Interno, podendo ser suscitado pelos Presidentes de Seção, pelos órgãos fracionários do Tribunal, pelo Ministério Público, pela parte ou por terceiro prejudicado. (Redação dada pelo Assento Regimental nº 597/2026)
+O conflito de competência será dirimido pelo Órgão Especial, se envolver órgãos vinculados a mais de uma Seção, ou pelas Turmas Especiais, nos termos do [artigo 32](#ri-art-32), [4](#ri-art-32-inc-4), deste Regimento Interno, podendo ser suscitado pelos Presidentes de Seção, pelos órgãos fracionários do Tribunal, pelo Ministério Público, pela parte ou por terceiro prejudicado. (Redação dada pelo Assento Regimental nº 597/2026)
 
 <a id="ri-art-201"></a>
 
-### Art. 201
+### Artigo 201
 
 Suscitado o conflito de competência, o processo ficará suspenso pelo prazo máximo de noventa dias, cabendo ao relator decidir sobre as medidas urgentes, ou designar, dentre os integrantes dos órgãos em conflito, quem o fará.
 
 <a id="ri-art-202"></a>
 
-### Art. 202
+### Artigo 202
 
-O relator poderá requisitar informações, ouvir as partes, mediante intimação pela imprensa, e o Ministério Público, quando for o caso ([art. 178](#ri-art-178) do CPC). (Redação dada pelo Assento Regimental nº 552/2016)
+O relator poderá requisitar informações, ouvir as partes, mediante intimação pela imprensa, e o Ministério Público, quando for o caso ([artigo 178](#ri-art-178) do CPC). (Redação dada pelo Assento Regimental nº 552/2016)
 
 <a id="ri-art-203"></a>
 
-### Art. 203
+### Artigo 203
 
 As decisões supervenientes à suscitação, se prolatadas pelo órgão contra quem o conflito de competência foi dirimido, poderão ser ratificadas pelo competente.
 
 <a id="ri-art-204"></a>
 
-### Art. 204
+### Artigo 204
 
 O relator poderá, liminarmente, decidir o conflito de competência, quando sua decisão se fundar em: (Redação dada pelo Assento Regimental nº 552/2016)
 
@@ -3670,25 +3670,25 @@ Parágrafo único. Cabe agravo interno da decisão que, liminarmente, decidir o 
 
 <a id="ri-art-205"></a>
 
-### Art. 205
+### Artigo 205
 
 Distribuída a representação ou o requerimento a uma das Câmaras Criminais, o relator requisitará informações, com o prazo de **dez dias**, ao juiz da comarca, se dele não tiver sido a iniciativa do desaforamento.
 
 <a id="ri-art-206"></a>
 
-### Art. 206
+### Artigo 206
 
 Em se tratando de representação do juiz ou do Ministério Público, terá o réu **dez dias** para suas razões.
 
 <a id="ri-art-207"></a>
 
-### Art. 207
+### Artigo 207
 
 Não tendo sido promovida pelo Procurador-Geral de Justiça, ser-lhe-á dada vista para parecer, no prazo de **dez dias**.
 
 <a id="ri-art-208"></a>
 
-### Art. 208
+### Artigo 208
 
 Concluído o procedimento, o feito será remetido à Mesa, **independentemente** de pauta.
 
@@ -3696,13 +3696,13 @@ Concluído o procedimento, o feito será remetido à Mesa, **independentemente**
 
 <a id="ri-art-209"></a>
 
-### Art. 209
+### Artigo 209
 
 O pedido de fiança, nas ações penais originárias, nos recursos criminais e nos habeas corpus será apreciado pelo relator do feito.
 
 <a id="ri-art-210"></a>
 
-### Art. 210
+### Artigo 210
 
 Haverá na Secretaria um livro especial para termos de fiança.
 
@@ -3710,31 +3710,31 @@ Haverá na Secretaria um livro especial para termos de fiança.
 
 <a id="ri-art-211"></a>
 
-### Art. 211
+### Artigo 211
 
 Cabe correição parcial, no processo penal, para a emenda de erro ou abuso que importe inversão tumultuária dos atos e fórmulas processuais, quando não previsto recurso específico.
 
 <a id="ri-art-212"></a>
 
-### Art. 212
+### Artigo 212
 
 O procedimento da correição parcial será o do agravo de instrumento, como disciplinado na lei processual civil, ouvido o Procurador-Geral de Justiça.
 
 <a id="ri-art-213"></a>
 
-### Art. 213
+### Artigo 213
 
 O relator poderá suspender liminarmente a decisão que deu motivo ao pedido correcional, se relevante o fundamento e quando do ato impugnado puder resultar a ineficácia da medida.
 
 <a id="ri-art-214"></a>
 
-### Art. 214
+### Artigo 214
 
 Julgada a correição, será o juízo de origem imediatamente comunicado.
 
 <a id="ri-art-215"></a>
 
-### Art. 215
+### Artigo 215
 
 Se o caso comportar pena disciplinar, a turma julgadora determinará a remessa de peças dos autos ao Corregedor Geral da Justiça, para as providências cabíveis.
 
@@ -3742,37 +3742,37 @@ Se o caso comportar pena disciplinar, a turma julgadora determinará a remessa d
 
 <a id="ri-art-216"></a>
 
-### Art. 216
+### Artigo 216
 
 Oposta a exceção da verdade em primeira instância, nas queixas-crime por delito de calúnia, em que figure como excepta pessoa sujeita à jurisdição do Tribunal de Justiça, o juiz decidirá sobre sua admissibilidade.
 
 <a id="ri-art-217"></a>
 
-### Art. 217
+### Artigo 217
 
 Processadas a ação penal e a exceção da verdade, os autos serão remetidos ao Tribunal, **exclusivamente** para o julgamento da última.
 
 <a id="ri-art-218"></a>
 
-### Art. 218
+### Artigo 218
 
 Colhido, no prazo de **cinco dias**, o parecer da Procuradoria-Geral de Justiça, será sorteado relator no Órgão Especial e, feito o relatório nos autos, o processo será incluído em pauta, intimadas as partes e o Ministério Público.
 
 <a id="ri-art-219"></a>
 
-### Art. 219
+### Artigo 219
 
 Se o excepto não atender ao pregão, por intermédio de procurador, o presidente da sessão dar-lhe-á defensor.
 
 <a id="ri-art-220"></a>
 
-### Art. 220
+### Artigo 220
 
 Após a exposição da causa pelo relator, será dada a palavra, sucessivamente, ao excipiente, ao excepto e ao representante do Ministério Público, pelo prazo improrrogável de quinze minutos para cada um.
 
 <a id="ri-art-221"></a>
 
-### Art. 221
+### Artigo 221
 
 Encerrados os debates, o Tribunal proferirá decisão. Rejeitada a exceção, os autos serão restituídos ao juízo de origem para julgamento da queixa-crime; acolhida, será arquivada a queixa-crime, comunicando-se ao juiz.
 
@@ -3780,37 +3780,37 @@ Encerrados os debates, o Tribunal proferirá decisão. Rejeitada a exceção, os
 
 <a id="ri-art-222"></a>
 
-### Art. 222
+### Artigo 222
 
 Os conflitos de jurisdição e de competência, entre autoridades judiciárias da Justiça Comum do Estado, e os conflitos de atribuição, entre autoridades administrativas de diferentes Poderes do Estado ou dos Municípios, serão dirimidos pela Câmara Especial, **ressalvada** a competência do Órgão Especial.
 
 <a id="ri-art-223"></a>
 
-### Art. 223
+### Artigo 223
 
 O conflito de atribuição poderá ser suscitado pelo interessado ou por qualquer das autoridades em divergência, endereçando a petição ou representação ao Presidente do Tribunal ou da Câmara Especial, conforme o caso.
 
 <a id="ri-art-224"></a>
 
-### Art. 224
+### Artigo 224
 
 Em se tratando de conflito de jurisdição decorrente de ação penal, o réu só poderá suscitá-lo no ato do interrogatório ou no prazo da defesa prévia.
 
 <a id="ri-art-225"></a>
 
-### Art. 225
+### Artigo 225
 
 Será **facultada** manifestação dos interessados e das autoridades em conflito, no prazo de **dez dias**, ouvindo-se, em seguida, o Ministério Público.
 
 <a id="ri-art-226"></a>
 
-### Art. 226
+### Artigo 226
 
 O relator designará, dentre os juízes ou as autoridades em conflito, quem responderá pelas medidas urgentes, podendo requisitar os autos, desde que esteja suspenso o processo.
 
 <a id="ri-art-227"></a>
 
-### Art. 227
+### Artigo 227
 
 Assinado o acórdão, os autos requisitados serão encaminhados ao juiz declarado competente.
 
@@ -3820,7 +3820,7 @@ Parágrafo único. No caso de conflito positivo, a turma julgadora poderá deter
 
 <a id="ri-art-228"></a>
 
-### Art. 228
+### Artigo 228
 
 Da decisão do conflito de atribuição não cabe recurso.
 
@@ -3828,19 +3828,19 @@ Da decisão do conflito de atribuição não cabe recurso.
 
 <a id="ri-art-229"></a>
 
-### Art. 229
+### Artigo 229
 
 A ação direta de inconstitucionalidade será processada conforme a Constituição do Estado de São Paulo e a legislação (Lei 9.868, de 10.11.1999), no que couber.
 
 <a id="ri-art-230"></a>
 
-### Art. 230
+### Artigo 230
 
 Caberá ao relator a apreciação da medida cautelar, **ressalvada** a hipótese do [artigo 168](#ri-art-168), [§ 2º](#ri-art-168-p-2), deste Regimento.
 
 <a id="ri-art-231"></a>
 
-### Art. 231
+### Artigo 231
 
 Para o julgamento, exigir-se-á a presença de dois terços dos integrantes do Órgão Especial.
 
@@ -3852,23 +3852,23 @@ Parágrafo único. A decisão que declarar a inconstitucionalidade será tomada 
 
 <a id="ri-art-232"></a>
 
-### Art. 232
+### Artigo 232
 
 As medidas assecuratórias previstas no Código de Processo Penal e as tutelas de urgência, cautelar ou antecipada, disciplinadas no Código de Processo Civil, serão processadas pelo relator da ação originária ou do recurso pendente de julgamento no
 
-Tribunal, observado o disposto no [art. 45](#ri-art-45), 4. (Redação dada pelo Assento Regimental nº 552/2016)
+Tribunal, observado o disposto no [artigo 45](#ri-art-45), 4. (Redação dada pelo Assento Regimental nº 552/2016)
 
 ## Seção 3 Do Mandado de Segurança, do Mandado de Injunção e do Habeas Data
 
 <a id="ri-art-233"></a>
 
-### Art. 233
+### Artigo 233
 
 Compete às Câmaras julgar, originariamente, mandados de segurança contra atos de juízes de primeira instância, membros do Ministério Público e outras autoridades, **ressalvada** a competência do Órgão Especial.
 
 <a id="ri-art-234"></a>
 
-### Art. 234
+### Artigo 234
 
 A competência para o julgamento do mandado de injunção e do habeas data é a prevista para o mandado de segurança, processando-se, ambos, segundo a legislação (artigo 24, parágrafo único, da Lei 8.038, de 28.05.1990; artigo 74, 5, da Constituição do Estado de São Paulo; e Lei 9.507, de 12.11.1997).
 
@@ -3876,7 +3876,7 @@ A competência para o julgamento do mandado de injunção e do habeas data é a 
 
 <a id="ri-art-235"></a>
 
-### Art. 235
+### Artigo 235
 
 Ajuizada a ação rescisória, a Secretaria, entre outras providências:
 
@@ -3894,15 +3894,15 @@ Ajuizada a ação rescisória, a Secretaria, entre outras providências:
 
 <a id="ri-art-236"></a>
 
-### Art. 236
+### Artigo 236
 
 No Órgão Especial, não servirá como relator desembargador que tenha integrado, nessa qualidade, a turma julgadora do acórdão rescindendo. (Redação dada pelo Assento Regimental nº 552/2016)
 
 <a id="ri-art-237"></a>
 
-### Art. 237
+### Artigo 237
 
-Se o autor tiver cumulado pedido de rescisão com novo julgamento do processo (art. 968, 1, do CPC), este, se a hipótese comportar, será procedido pelo mesmo órgão julgador que rescindiu a decisão questionada; se não tiver competência legal para reapreciar a matéria, ao desconstituir o julgado, remeterá os autos ao órgão competente. (Redação dada pelo Assento Regimental nº 552/2016)
+Se o autor tiver cumulado pedido de rescisão com novo julgamento do processo (artigo 968, 1, do CPC), este, se a hipótese comportar, será procedido pelo mesmo órgão julgador que rescindiu a decisão questionada; se não tiver competência legal para reapreciar a matéria, ao desconstituir o julgado, remeterá os autos ao órgão competente. (Redação dada pelo Assento Regimental nº 552/2016)
 
 <a id="ri-art-237-p-u"></a>
 
@@ -3910,15 +3910,15 @@ Parágrafo único. Desconstituído o acórdão por **nulidade** anterior à sent
 
 <a id="ri-art-238"></a>
 
-### Art. 238
+### Artigo 238
 
-Acolhida a ação rescisória contra decisão de Primeiro Grau por maioria de votos, aplica-se a técnica de julgamento prevista no art. 942 do CPC, elevando-se a composição do órgão julgador, nas Câmaras, para cinco juízes. (Redação dada pelo Assento Regimental nº 574/2019)
+Acolhida a ação rescisória contra decisão de Primeiro Grau por maioria de votos, aplica-se a técnica de julgamento prevista no artigo 942 do CPC, elevando-se a composição do órgão julgador, nas Câmaras, para cinco juízes. (Redação dada pelo Assento Regimental nº 574/2019)
 
 ## Seção 5 Do Dissídio Coletivo por Greve
 
 <a id="ri-art-239"></a>
 
-### Art. 239
+### Artigo 239
 
 O pedido de instauração de dissídio coletivo por greve, envolvendo servidores de vínculos não regidos pela Consolidação das Leis do Trabalho, será devidamente fundamentado e atenderá ao disposto em seu artigo 858, observado o procedimento previsto nesta Seção. Se for o caso, será instruído, ainda, com certidão ou cópia autenticada do último aumento salarial concedido à categoria profissional.
 
@@ -3946,7 +3946,7 @@ se dentro do prazo de **dez dias**, intimando-se as partes, com observância do 
 
 <a id="ri-art-240"></a>
 
-### Art. 240
+### Artigo 240
 
 Na audiência, presentes as partes ou seus representantes e o membro do Ministério Público, o Vice-Presidente fará convite à conciliação. Havendo acordo e ouvido o Ministério Público, o homologará.
 
@@ -3956,7 +3956,7 @@ Parágrafo único. O acordo judicial homologado no processo de dissídio coletiv
 
 <a id="ri-art-241"></a>
 
-### Art. 241
+### Artigo 241
 
 Não havendo conciliação, far-se-á imediato sorteio do relator no Órgão Especial, que ouvirá o suscitado em **cinco dias** e poderá determinar diligências.
 
@@ -3970,25 +3970,25 @@ Não havendo conciliação, far-se-á imediato sorteio do relator no Órgão Esp
 
 <a id="ri-art-242"></a>
 
-### Art. 242
+### Artigo 242
 
 Na apreciação do dissídio, os desembargadores proferirão seus votos, cláusula a cláusula.
 
 <a id="ri-art-243"></a>
 
-### Art. 243
+### Artigo 243
 
 No caso de paralisação do serviço, o relator poderá expedir ato dispondo sobre o atendimento das necessidades imprescindíveis.
 
 <a id="ri-art-244"></a>
 
-### Art. 244
+### Artigo 244
 
 Até o trânsito em julgado do acórdão, as partes poderão transigir, cujo termo ou petição será apresentado em Mesa pelo relator, na sessão seguinte.
 
 <a id="ri-art-245"></a>
 
-### Art. 245
+### Artigo 245
 
 Concluído o julgamento e proclamada a decisão normativa, o relator terá o prazo de **dez dias** para a lavratura do acórdão, que deverá ser publicado imediatamente.
 
@@ -3998,7 +3998,7 @@ Parágrafo único. A decisão normativa conterá indicação da data de sua entr
 
 <a id="ri-art-246"></a>
 
-### Art. 246
+### Artigo 246
 
 Enquanto persistir a greve e não normalizados os serviços, os prazos serão reduzidos à **metade** e a audiência conciliatória será realizada logo que intimadas as partes.
 
@@ -4006,13 +4006,13 @@ Enquanto persistir a greve e não normalizados os serviços, os prazos serão re
 
 <a id="ri-art-247"></a>
 
-### Art. 247
+### Artigo 247
 
 Compete às Câmaras Civis e Criminais, conforme a natureza da matéria, processar e julgar os habeas corpus impetrados contra atos de juízes de primeira instância, membros do Ministério Público e outras autoridades, **ressalvada** a competência do Órgão Especial.
 
 <a id="ri-art-248"></a>
 
-### Art. 248
+### Artigo 248
 
 O relator poderá determinar a emenda da petição, remeter o feito ao juízo competente ou propor à Câmara o seu indeferimento; apreciará o pedido liminar e requisitará informações da autoridade
 
@@ -4020,7 +4020,7 @@ impetrada, se for o caso. Ouvido o Ministério Público, se não for o impetrant
 
 <a id="ri-art-249"></a>
 
-### Art. 249
+### Artigo 249
 
 Concedida a ordem, a autoridade impetrada será comunicada com urgência e receberá o inteiro teor do acórdão, logo que publicado.
 
@@ -4028,7 +4028,7 @@ Concedida a ordem, a autoridade impetrada será comunicada com urgência e receb
 
 <a id="ri-art-250"></a>
 
-### Art. 250
+### Artigo 250
 
 No agravo de instrumento, em caso de impedimento ocasional do relator, o pedido de atribuição de efeito suspensivo ou de antecipação de tutela da pretensão recursal será apreciado por um dos demais integrantes do órgão julgador, segundo a ordem de antiguidade. (Redação pelo Assento Regimental nº 552/2016)
 
@@ -4038,13 +4038,13 @@ Parágrafo único (Suprimido pelo Assento Regimental nº 552/2016)
 
 <a id="ri-art-251"></a>
 
-### Art. 251
+### Artigo 251
 
 O agravo em execução penal será processado na forma do recurso em sentido estrito e julgado por uma das Câmaras Criminais, **vedado** ao juiz negar-lhe seguimento. Publicado o julgamento, a decisão será comunicada ao juiz, no prazo de **cinco dias**, **independentemente** da intimação do acórdão.
 
 <a id="ri-art-252"></a>
 
-### Art. 252
+### Artigo 252
 
 Nos recursos em geral, o relator poderá limitar-se a ratificar os fundamentos da decisão recorrida, quando, suficientemente motivada, houver de mantê-la, apreciando, se houver, os demais argumentos recursais capazes de, em tese, infirmar a conclusão adotada no julgamento. (Redação dada pelo Assento Regimental nº 562/2017)
 
@@ -4052,7 +4052,7 @@ Nos recursos em geral, o relator poderá limitar-se a ratificar os fundamentos d
 
 <a id="ri-art-253"></a>
 
-### Art. 253
+### Artigo 253
 
 **Salvo** disposição em contrário, cabe agravo, sem efeito suspensivo, no prazo de **quinze dias**, das decisões monocráticas que possam causar prejuízo ao direito da parte. (Redação dada pelo Assento Regimental nº 552/2016)
 
@@ -4070,7 +4070,7 @@ Nos recursos em geral, o relator poderá limitar-se a ratificar os fundamentos d
 
 <a id="ri-art-254"></a>
 
-### Art. 254
+### Artigo 254
 
 Na falta de peça ou comprometida a admissibilidade do agravo, por algum vício, o relator concederá o prazo de **cinco dias** ao agravante para complementar a documentação ou sanar o vício. (Redação dada pelo Assento Regimental nº 552/2016)
 
@@ -4080,11 +4080,11 @@ Na falta de peça ou comprometida a admissibilidade do agravo, por algum vício,
 
 <a id="ri-art-254-p-2"></a>
 
-§ 2º Em se tratando de processo eletrônico, dispensam-se as peças **obrigatórias** e a declaração referida no art. 1.017, 2, do CPC, facultando-se ao agravante anexar os documentos que entender necessários. (Redação dada pelo Assento Regimental nº 552/2016)
+§ 2º Em se tratando de processo eletrônico, dispensam-se as peças **obrigatórias** e a declaração referida no artigo 1.017, 2, do CPC, facultando-se ao agravante anexar os documentos que entender necessários. (Redação dada pelo Assento Regimental nº 552/2016)
 
 <a id="ri-art-255"></a>
 
-### Art. 255
+### Artigo 255
 
 O prolator da decisão impugnada poderá reconsiderá-la; se a mantiver, colocará o feito em Mesa, **independentemente** de inclusão em pauta, proferindo voto.
 
@@ -4092,19 +4092,19 @@ O prolator da decisão impugnada poderá reconsiderá-la; se a mantiver, colocar
 
 <a id="ri-art-256"></a>
 
-### Art. 256
+### Artigo 256
 
 Cabe ao Presidente do Tribunal, se o acórdão for do Órgão Especial, ou ao Presidente da respectiva Seção, o processamento e o exame da admissibilidade dos recursos para o Supremo Tribunal Federal e Tribunais Superiores e dos incidentes processuais que surgirem nessa fase.
 
 <a id="ri-art-256-p-u"></a>
 
-Parágrafo único: Não cabe agravo regimental da decisão do Presidente do Tribunal, do Vice-Presidente ou dos Presidentes de Seções que, em conformidade com o art. 1.029, §5º, inciso 3, do Código de Processo Civil, concede ou nega efeito suspensivo a recurso especial ou extraordinário. (Incluído pelo Assento Regimental nº 565/2017)
+Parágrafo único: Não cabe agravo regimental da decisão do Presidente do Tribunal, do Vice-Presidente ou dos Presidentes de Seções que, em conformidade com o artigo 1.029, §5º, inciso 3, do Código de Processo Civil, concede ou nega efeito suspensivo a recurso especial ou extraordinário. (Incluído pelo Assento Regimental nº 565/2017)
 
 ## Seção 4 Dos Recursos Afetados por Comunicação dos Tribunais Superiores
 
 <a id="ri-art-257"></a>
 
-### Art. 257
+### Artigo 257
 
 Recebido o ofício dos Tribunais Superiores comunicando a admissão da existência de Repercussão Geral ou de Recurso Repetitivo, o Presidente do Tribunal ou da Seção, conforme o caso, determinará a suspensão dos recursos extraordinário e especial correspondentes, certificando-se nos autos, que serão encaminhados ao setor próprio, até o pronunciamento definitivo.
 
@@ -4154,15 +4154,15 @@ Recebido o ofício dos Tribunais Superiores comunicando a admissão da existênc
 
 <a id="ri-art-258"></a>
 
-### Art. 258
+### Artigo 258
 
-Julgado o recurso paradigma e juntada cópia do acórdão nos autos, o Presidente do Tribunal ou da Seção competente, após o juízo de admissibilidade dos recursos extraordinário ou especial, cumprirá o disposto nos arts. 1.040 e 1.041 do CPC. (Redação dada pelo Assento Regimental nº 552/2016)
+Julgado o recurso paradigma e juntada cópia do acórdão nos autos, o Presidente do Tribunal ou da Seção competente, após o juízo de admissibilidade dos recursos extraordinário ou especial, cumprirá o disposto nos artigos 1.040 e 1.041 do CPC. (Redação dada pelo Assento Regimental nº 552/2016)
 
 ## Capítulo 4 Das Intervenções Federal e Estadual e dos Precatórios · Seção 1 Da Intervenção Federal
 
 <a id="ri-art-259"></a>
 
-### Art. 259
+### Artigo 259
 
 No caso do artigo 34, inciso 4, da Constituição Federal, quando se tratar de coação contra o Poder Judiciário, o pedido de intervenção federal no Estado será feito ao Supremo Tribunal Federal, pelo Presidente do Tribunal de Justiça, após resolução do Órgão Especial.
 
@@ -4172,7 +4172,7 @@ Parágrafo único. Igual procedimento será adotado, quando se tratar de prover 
 
 <a id="ri-art-260"></a>
 
-### Art. 260
+### Artigo 260
 
 Ao tomar conhecimento de ato que legitime o pedido de intervenção, o Presidente do Tribunal, de ofício, em qualquer caso, ou a pedido de interessado, na hipótese do parágrafo único do artigo anterior, instaurará o procedimento, mediante portaria circunstanciada,
 
@@ -4188,7 +4188,7 @@ e mandará instruir o processo com documentos comprobatórios dos fatos.
 
 <a id="ri-art-261"></a>
 
-### Art. 261
+### Artigo 261
 
 Aprovada a portaria, o Presidente enviará o processo ao Supremo Tribunal Federal, no prazo de **cinco dias**.
 
@@ -4198,7 +4198,7 @@ Parágrafo único. Recusada a representação, o processo será arquivado.
 
 <a id="ri-art-262"></a>
 
-### Art. 262
+### Artigo 262
 
 O Presidente poderá indeferir, desde logo, pedido de intervenção manifestamente infundado; dessa decisão caberá agravo regimental, no prazo de **cinco dias**, para o Órgão Especial.
 
@@ -4206,13 +4206,13 @@ O Presidente poderá indeferir, desde logo, pedido de intervenção manifestamen
 
 <a id="ri-art-263"></a>
 
-### Art. 263
+### Artigo 263
 
 Ao receber a representação para intervenção do Estado em município, com fundamento no artigo 35, inciso 4, da Constituição Federal, e no artigo 149 da Constituição do Estado de São Paulo, o relator requisitará, com o prazo de **quinze dias**, informações da autoridade indicada como responsável ou determinará o arquivamento do pedido de plano, se infundado.
 
 <a id="ri-art-264"></a>
 
-### Art. 264
+### Artigo 264
 
 Ouvido o Ministério Público, cópias do relatório e das peças necessárias serão remetidas aos desembargadores, incluindo-se o processo em pauta.
 
@@ -4222,7 +4222,7 @@ Parágrafo único. Poderão usar da palavra, pelo prazo de quinze minutos, o req
 
 <a id="ri-art-265"></a>
 
-### Art. 265
+### Artigo 265
 
 Se o Tribunal concluir pelo deferimento da intervenção, o Presidente comunicará a decisão ao Governador do Estado, para os fins do artigo 149 da Constituição do Estado.
 
@@ -4230,7 +4230,7 @@ Se o Tribunal concluir pelo deferimento da intervenção, o Presidente comunicar
 
 <a id="ri-art-266"></a>
 
-### Art. 266
+### Artigo 266
 
 O ofício requisitório enviado ao Presidente do Tribunal pelo juízo da execução, em duas vias, deve conter os seguintes dados:
 
@@ -4298,7 +4298,7 @@ g) quando se tratar de ação com objeto de prestação de natureza salarial, o 
 
 <a id="ri-art-267"></a>
 
-### Art. 267
+### Artigo 267
 
 Os requisitórios serão recebidos no protocolo do Tribunal e processados do seguinte modo:
 
@@ -4336,7 +4336,7 @@ Os requisitórios serão recebidos no protocolo do Tribunal e processados do seg
 
 <a id="ri-art-268"></a>
 
-### Art. 268
+### Artigo 268
 
 Além do previsto na legislação, compete ao Presidente do Tribunal de Justiça:
 
@@ -4378,13 +4378,13 @@ Além do previsto na legislação, compete ao Presidente do Tribunal de Justiça
 
 <a id="ri-art-269"></a>
 
-### Art. 269
+### Artigo 269
 
 Das decisões do Presidente do Tribunal, nos pedidos de sequestro, não caberá agravo interno. (Redação dada pelo Assento Regimental nº 552/2016)
 
 <a id="ri-art-270"></a>
 
-### Art. 270
+### Artigo 270
 
 **Ressalvado** o sequestro de rendas, o Presidente do Tribunal poderá delegar sua competência referente ao trâmite e verificação de precatórios a desembargador, de preferência, integrante do Órgão Especial.
 
@@ -4392,7 +4392,7 @@ Das decisões do Presidente do Tribunal, nos pedidos de sequestro, não caberá 
 
 <a id="ri-art-271"></a>
 
-### Art. 271
+### Artigo 271
 
 Além dos atos judiciais, o Tribunal expedirá atos administrativos expressos:
 
@@ -4472,13 +4472,13 @@ Além dos atos judiciais, o Tribunal expedirá atos administrativos expressos:
 
 <a id="ri-art-272"></a>
 
-### Art. 272
+### Artigo 272
 
 As alterações deste Regimento Interno poderão ser propostas pelo Conselho Superior da Magistratura, pelos órgãos judicantes, pela Comissão de Regimento Interno e por qualquer dos desembargadores, sempre por escrito e com exposição de motivos.
 
 <a id="ri-art-273"></a>
 
-### Art. 273
+### Artigo 273
 
 Se não for de sua iniciativa, a Comissão de Regimento Interno manifestar-se-á sobre a proposta, em prazo não superior a **trinta dias**.
 
@@ -4488,7 +4488,7 @@ Parágrafo único. O relator será o mesmo da Comissão de Regimento Interno e n
 
 <a id="ri-art-274"></a>
 
-### Art. 274
+### Artigo 274
 
 Inscrita a matéria na ordem do dia da sessão administrativa, serão remetidas cópias da proposta e do parecer aos desembargadores do Órgão Especial.
 
@@ -4498,31 +4498,31 @@ Parágrafo único. É **facultada** a apresentação de emendas até a instalaç
 
 <a id="ri-art-275"></a>
 
-### Art. 275
+### Artigo 275
 
 Os assentos de alteração regimental obedecerão à designação ordinal e, se determinarem o acréscimo de artigo, letras serão introduzidas para distingui-los.
 
 <a id="ri-art-276"></a>
 
-### Art. 276
+### Artigo 276
 
 Quando a mudança de legislação implicar alteração regimental, a Comissão de Regimento Interno iniciará, de ofício ou por provocação, o procedimento respectivo.
 
 <a id="ri-art-277"></a>
 
-### Art. 277
+### Artigo 277
 
 A alteração regimental dependerá do voto de dois terços dos integrantes do Órgão Especial.
 
 <a id="ri-art-278"></a>
 
-### Art. 278
+### Artigo 278
 
 Havendo urgência, o Órgão Especial, observado o quórum do artigo anterior, poderá dispensar o procedimento previsto nesta Seção.
 
 <a id="ri-art-279"></a>
 
-### Art. 279
+### Artigo 279
 
 O Regimento Interno ficará à disposição no sítio eletrônico do Tribunal de Justiça e será publicado a cada **dois anos** no órgão oficial.
 
@@ -4530,7 +4530,7 @@ O Regimento Interno ficará à disposição no sítio eletrônico do Tribunal de
 
 <a id="ri-art-280"></a>
 
-### Art. 280
+### Artigo 280
 
 A estrutura e a nomenclatura das Secretarias do Tribunal serão definidas por ato do Presidente.
 
@@ -4548,11 +4548,11 @@ A estrutura e a nomenclatura das Secretarias do Tribunal serão definidas por at
 
 <a id="ri-art-280-p-4"></a>
 
-§ 4º Para as novas atribuições de feição administrativa ou de adaptação técnica das existentes, por decorrência da Lei nº 13.015/2015 (CPC), referentes à criação e gestão de cadastros e de controle de credenciamento (arts. [156](#ri-art-156), §[2º](#ri-art-280-p-2), 167, 169, §[2º](#ri-art-280-p-2), 880 e 1.050, do CPC) ou ao sistema de automação, disponibilização de equipamentos, divulgação e gestão do processo eletrônico (arts. [193](#ri-art-193) a [199](#ri-art-199) do CPC), o Presidente, contando com o apoio de Comissões, Coordenadorias e Núcleos, se preciso, além do apoio técnico das Secretarias do Tribunal de Justiça, conforme cada caso, promoverá as medidas necessárias à implantação, adaptação e gestão eficiente. (Redação dada pelo Assento Regimental nº 552/2016)
+§ 4º Para as novas atribuições de feição administrativa ou de adaptação técnica das existentes, por decorrência da Lei nº 13.015/2015 (CPC), referentes à criação e gestão de cadastros e de controle de credenciamento (artigos [156](#ri-art-156), §[2º](#ri-art-280-p-2), 167, 169, §[2º](#ri-art-280-p-2), 880 e 1.050, do CPC) ou ao sistema de automação, disponibilização de equipamentos, divulgação e gestão do processo eletrônico (artigos [193](#ri-art-193) a [199](#ri-art-199) do CPC), o Presidente, contando com o apoio de Comissões, Coordenadorias e Núcleos, se preciso, além do apoio técnico das Secretarias do Tribunal de Justiça, conforme cada caso, promoverá as medidas necessárias à implantação, adaptação e gestão eficiente. (Redação dada pelo Assento Regimental nº 552/2016)
 
 <a id="ri-art-281"></a>
 
-### Art. 281
+### Artigo 281
 
 Os magistrados removidos ao cargo de Juiz Substituto em 2º Grau, a partir da vigência deste Regimento, não terão mais cadeira definida nas Câmaras e passarão a substituir ou auxiliar os desembargadores nos órgãos julgadores, por designação dos
 
@@ -4568,13 +4568,13 @@ Presidentes das Seções, depois de colocados à disposição pelo Presidente do
 
 <a id="ri-art-282"></a>
 
-### Art. 282
+### Artigo 282
 
 **É vedada** a designação de juiz que não seja titular da entrância final para auxiliar ou substituir no Tribunal.
 
 <a id="ri-art-283"></a>
 
-### Art. 283
+### Artigo 283
 
 Poderá o Órgão Especial, à falta de desembargadores disponíveis, remanejar a competência ou extinguir as câmaras mais modernas compostas por menos de quatro desembargadores, à data em que passar a viger este Regimento.
 
@@ -4584,43 +4584,43 @@ Parágrafo único. Os desembargadores da Câmara extinta terão preferência na 
 
 <a id="ri-art-284"></a>
 
-### Art. 284
+### Artigo 284
 
 Ficam mantidas, com seu caráter temporário, as atuais Câmaras Especial de Falência e Recuperação e Especial de Meio Ambiente, doravante denominadas, respectivamente, “Câmara Reservada à Falência e Recuperação” e “Câmara Reservada ao Meio Ambiente”, as quais continuarão a ser preenchidas na forma do disposto nos §§ [1º](#ri-art-34-p-1) e [2º](#ri-art-34-p-2) do [artigo 34](#ri-art-34).
 
 <a id="ri-art-285"></a>
 
-### Art. 285
+### Artigo 285
 
 (Revogado pelo Assento Regimental nº 597/2026)
 
 <a id="ri-art-286"></a>
 
-### Art. 286
+### Artigo 286
 
 Quando necessário, o Órgão Especial procederá à adequação da numeração dos processos de 1º e 2º Graus às normas superiores.
 
 <a id="ri-art-287"></a>
 
-### Art. 287
+### Artigo 287
 
 Os casos omissos serão resolvidos pelo Órgão Especial, ouvida a Comissão de Regimento Interno.
 
 <a id="ri-art-288"></a>
 
-### Art. 288
+### Artigo 288
 
 Os assentos, resoluções, provimentos e portarias em vigor e que não colidam com este Regimento são por ele recepcionados.
 
 <a id="ri-art-289"></a>
 
-### Art. 289
+### Artigo 289
 
 Até que sobrevenha nova regulamentação, continuam em vigor os atos que disciplinam a competência das Seções.
 
 <a id="ri-art-290"></a>
 
-### Art. 290
+### Artigo 290
 
 Este Regimento entrará em vigor **trinta dias** após a data de sua publicação, revogadas as disposições em contrário.
 

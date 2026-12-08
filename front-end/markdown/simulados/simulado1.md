@@ -52,7 +52,7 @@ O gabarito comentado está no fim do arquivo.
 - [ ] D) apenas quem exerce função pública por prazo superior a seis meses.
 - [ ] E) qualquer empregado de empresa privada, ainda que não preste serviço à Administração.
 
-**P5.** Fazer uso de qualquer dos papéis falsificados ou alterados a que se referem os arts. 297 a 302 do Código Penal sujeita o agente:
+**P5.** Fazer uso de qualquer dos papéis falsificados ou alterados a que se referem os artigos 297 a 302 do Código Penal sujeita o agente:
 
 - [ ] A) à pena de detenção de 1 a 6 meses, ou multa.
 - [ ] B) à pena cominada à falsificação ou à alteração.
@@ -64,7 +64,7 @@ O gabarito comentado está no fim do arquivo.
 
 ## 🏛️ Direito Constitucional
 
-**C1.** Segundo o art. 5º, XI, da Constituição Federal, a casa é asilo inviolável do indivíduo, ninguém nela podendo penetrar sem consentimento do morador, salvo:
+**C1.** Segundo o artigo 5º, XI, da Constituição Federal, a casa é asilo inviolável do indivíduo, ninguém nela podendo penetrar sem consentimento do morador, salvo:
 
 - [ ] A) por determinação judicial, a qualquer hora do dia ou da noite.
 - [ ] B) em caso de flagrante delito ou desastre, ou para prestar socorro, ou, durante o dia, por determinação judicial.
@@ -88,7 +88,7 @@ O gabarito comentado está no fim do arquivo.
 - [ ] D) até quatro anos, prorrogável uma vez, por até dois anos.
 - [ ] E) até dois anos, prorrogável sucessivamente, a critério da Administração.
 
-**C4.** Sobre a estabilidade do servidor público, prevista no art. 41 da Constituição Federal, é correto afirmar:
+**C4.** Sobre a estabilidade do servidor público, prevista no artigo 41 da Constituição Federal, é correto afirmar:
 
 - [ ] A) São estáveis, após dois anos de efetivo exercício, os servidores nomeados para cargo em comissão.
 - [ ] B) O servidor estável só perde o cargo em virtude de sentença judicial transitada em julgado.
@@ -96,7 +96,7 @@ O gabarito comentado está no fim do arquivo.
 - [ ] D) A avaliação especial de desempenho é facultativa para a aquisição da estabilidade.
 - [ ] E) A estabilidade é adquirida no ato da posse, para os aprovados em concurso público.
 
-**C5.** Nos termos do art. 92 da Constituição Federal, **não** é órgão do Poder Judiciário:
+**C5.** Nos termos do artigo 92 da Constituição Federal, **não** é órgão do Poder Judiciário:
 
 - [ ] A) o Conselho Nacional de Justiça.
 - [ ] B) o Superior Tribunal de Justiça.
@@ -136,7 +136,7 @@ O gabarito comentado está no fim do arquivo.
 - [ ] D) um cargo de professor com qualquer outro cargo público.
 - [ ] E) dois cargos em comissão, de livre nomeação e exoneração.
 
-**C10.** Entre os direitos dos trabalhadores urbanos e rurais previstos no art. 7º da Constituição Federal, está:
+**C10.** Entre os direitos dos trabalhadores urbanos e rurais previstos no artigo 7º da Constituição Federal, está:
 
 - [ ] A) licença à gestante, sem prejuízo do emprego e do salário, com duração de 180 dias.
 - [ ] B) duração do trabalho normal não superior a oito horas diárias e quarenta horas semanais.
@@ -521,26 +521,26 @@ A partir delas, conclui-se **necessariamente** que:
 
 | Q | Resposta | Por quê |
 |---|---|---|
-| P1 | **C** | Art. 312, § 3º. Antes da sentença irrecorrível, a reparação **extingue** a punibilidade. Depois dela, **reduz de metade** a pena. Só vale para o peculato **culposo**. |
-| P2 | **C** | Art. 316. O verbo da concussão é **exigir**. Corrupção passiva (art. 317) é **solicitar ou receber**. Excesso de exação é exigir tributo indevido. |
-| P3 | **D** | Art. 312, § 1º. Mário **não tinha a posse** do bem, mas subtraiu valendo-se da **facilidade da condição de funcionário**. Se tivesse a posse, seria peculato-apropriação. |
-| P4 | **C** | Art. 327, *caput*. Não importa se o exercício é transitório ou sem remuneração. O § 1º equipara quem trabalha em entidade paraestatal e em empresa contratada para atividade típica da Administração. |
-| P5 | **B** | Art. 304. Quem usa o documento falso recebe **a mesma pena** de quem falsificou ou alterou. "Pena cominada" é a pena **prevista em lei**. |
+| P1 | **C** | Artigo 312, § 3º. Antes da sentença irrecorrível, a reparação **extingue** a punibilidade. Depois dela, **reduz de metade** a pena. Só vale para o peculato **culposo**. |
+| P2 | **C** | Artigo 316. O verbo da concussão é **exigir**. Corrupção passiva (artigo 317) é **solicitar ou receber**. Excesso de exação é exigir tributo indevido. |
+| P3 | **D** | Artigo 312, § 1º. Mário **não tinha a posse** do bem, mas subtraiu valendo-se da **facilidade da condição de funcionário**. Se tivesse a posse, seria peculato-apropriação. |
+| P4 | **C** | Artigo 327, *caput*. Não importa se o exercício é transitório ou sem remuneração. O § 1º equipara quem trabalha em entidade paraestatal e em empresa contratada para atividade típica da Administração. |
+| P5 | **B** | Artigo 304. Quem usa o documento falso recebe **a mesma pena** de quem falsificou ou alterou. "Pena cominada" é a pena **prevista em lei**. |
 
 ## Direito Constitucional
 
 | Q | Resposta | Por quê |
 |---|---|---|
-| C1 | **B** | Art. 5º, XI. Flagrante, desastre e socorro autorizam a entrada **a qualquer hora**. A ordem judicial só vale **durante o dia**. Autoridade policial ou administrativa não autoriza entrar sem consentimento. |
-| C2 | **D** | Art. 12, § 3º. São privativos de brasileiro nato: Presidente e Vice-Presidente da República, Presidente da Câmara, Presidente do Senado, **Ministro do STF**, carreira diplomática, oficial das Forças Armadas e Ministro de Estado da Defesa. |
-| C3 | **B** | Art. 37, III. **Até 2 anos**, prorrogável **uma vez**, por **igual período**. |
-| C4 | **C** | Art. 41. Estabilidade após **3 anos**, só para cargo **efetivo** provido por concurso, com **avaliação especial de desempenho obrigatória**. O estável perde o cargo por sentença transitada em julgado, processo administrativo com ampla defesa ou avaliação periódica de desempenho. |
-| C5 | **C** | Art. 92. O **TCU** auxilia o Poder Legislativo no controle externo e não faz parte do Judiciário. O CNJ, embora não julgue processos, é órgão do Judiciário. |
-| C6 | **C** | Art. 5º, LXXII. O **habeas data** serve para **conhecer** e **retificar** informações sobre a própria pessoa em bancos de dados governamentais ou de caráter público. |
-| C7 | **B** | Art. 5º, LXXI. O mandado de injunção é para quando **falta a lei** que regulamenta um direito. A descreve o habeas corpus, C a ação popular, D o mandado de segurança e E o habeas data. |
-| C8 | **C** | Art. 5º, LXXIII. Só o **cidadão** (eleitor) pode propor a ação popular, e ele fica isento de custas, **salvo má-fé**. |
-| C9 | **B** | Art. 37, XVI. Acumulações permitidas: **dois de professor**, **um de professor com um técnico ou científico** e **dois de profissional de saúde** com profissão regulamentada. Sempre com compatibilidade de horários. |
-| C10 | **D** | Art. 7º, XVII. A licença-gestante é de **120 dias**, a jornada é de **8h diárias e 44h semanais**, o repouso é **preferencialmente** aos domingos e a hora extra vale pelo menos **50% a mais**. |
+| C1 | **B** | Artigo 5º, XI. Flagrante, desastre e socorro autorizam a entrada **a qualquer hora**. A ordem judicial só vale **durante o dia**. Autoridade policial ou administrativa não autoriza entrar sem consentimento. |
+| C2 | **D** | Artigo 12, § 3º. São privativos de brasileiro nato: Presidente e Vice-Presidente da República, Presidente da Câmara, Presidente do Senado, **Ministro do STF**, carreira diplomática, oficial das Forças Armadas e Ministro de Estado da Defesa. |
+| C3 | **B** | Artigo 37, III. **Até 2 anos**, prorrogável **uma vez**, por **igual período**. |
+| C4 | **C** | Artigo 41. Estabilidade após **3 anos**, só para cargo **efetivo** provido por concurso, com **avaliação especial de desempenho obrigatória**. O estável perde o cargo por sentença transitada em julgado, processo administrativo com ampla defesa ou avaliação periódica de desempenho. |
+| C5 | **C** | Artigo 92. O **TCU** auxilia o Poder Legislativo no controle externo e não faz parte do Judiciário. O CNJ, embora não julgue processos, é órgão do Judiciário. |
+| C6 | **C** | Artigo 5º, LXXII. O **habeas data** serve para **conhecer** e **retificar** informações sobre a própria pessoa em bancos de dados governamentais ou de caráter público. |
+| C7 | **B** | Artigo 5º, LXXI. O mandado de injunção é para quando **falta a lei** que regulamenta um direito. A descreve o habeas corpus, C a ação popular, D o mandado de segurança e E o habeas data. |
+| C8 | **C** | Artigo 5º, LXXIII. Só o **cidadão** (eleitor) pode propor a ação popular, e ele fica isento de custas, **salvo má-fé**. |
+| C9 | **B** | Artigo 37, XVI. Acumulações permitidas: **dois de professor**, **um de professor com um técnico ou científico** e **dois de profissional de saúde** com profissão regulamentada. Sempre com compatibilidade de horários. |
+| C10 | **D** | Artigo 7º, XVII. A licença-gestante é de **120 dias**, a jornada é de **8h diárias e 44h semanais**, o repouso é **preferencialmente** aos domingos e a hora extra vale pelo menos **50% a mais**. |
 
 ## Raciocínio Lógico
 
@@ -592,8 +592,8 @@ A partir delas, conclui-se **necessariamente** que:
 |---|---|---|
 | A1 | **C** | A Espanha venceu a Argentina por **1 × 0 na prorrogação**, em 19/07/2026, no MetLife Stadium (Nova Jersey). Foi o **bicampeonato** espanhol (o primeiro foi em 2010). |
 | A2 | **C** | O **IBS** substitui o **ICMS** e o **ISS**. A **CBS** substitui o **PIS** e a **Cofins**. Em 2026, o teste é de **0,9% de CBS e 0,1% de IBS**. |
-| A3 | **B** | Letra do **art. 2º** da LBI. Termos-chave: "**longo prazo**" e "**em interação com barreiras**". |
-| A4 | **D** | Art. 3º, IV. Barreiras **atitudinais** são **comportamentos**, como preconceito e discriminação. |
+| A3 | **B** | Letra do **artigo 2º** da LBI. Termos-chave: "**longo prazo**" e "**em interação com barreiras**". |
+| A4 | **D** | Artigo 3º, IV. Barreiras **atitudinais** são **comportamentos**, como preconceito e discriminação. |
 
 ## Extra: negação com quantificadores
 

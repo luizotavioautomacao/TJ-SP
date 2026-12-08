@@ -4,8 +4,8 @@ Quadro para revisar a **[História XI](?s=estudar/historia-xi)** depois de respo
 
 ## 🧠 Fixe
 
-> - **Art. 9º:** o agente **enriquece** (usa servidores em obra própria; patrimônio desproporcional).
-> - **Art. 10:** o erário **perde** (compra acima do mercado). Todos os tipos exigem **dolo**.
+> - **Artigo 9º:** o agente **enriquece** (usa servidores em obra própria; patrimônio desproporcional).
+> - **Artigo 10:** o erário **perde** (compra acima do mercado). Todos os tipos exigem **dolo**.
 > - **CPC, 192:** português; documento estrangeiro com tradução juramentada ou via diplomática.
 > - **Excel:** MÉDIA conta o zero e ignora a vazia; HOJE() = data; AGORA() = data e hora; ARRED(n; casas); CONCAT ou &.
 > - **Concordância:** "descobriram-**se** fraudes" × "precisa-se **de** controles".

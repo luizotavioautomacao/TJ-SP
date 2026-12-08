@@ -20,7 +20,7 @@ Segundo a Constituição Federal, o mandado de segurança coletivo pode ser impe
 - C) 1 ano.
 - D) 3 anos.
 - E) 5 anos.
-> ✅ **C** — CF, art. 5º, LXX: sindicato, entidade de classe ou associação em funcionamento há pelo menos 1 ano. 1 ano também é a residência exigida do originário de país de língua portuguesa para se naturalizar.
+> ✅ **C** — CF, artigo 5º, LXX: sindicato, entidade de classe ou associação em funcionamento há pelo menos 1 ano. 1 ano também é a residência exigida do originário de país de língua portuguesa para se naturalizar.
 
 ### 2 anos
 O prazo de validade do concurso público, segundo a Constituição Federal, é de
@@ -29,7 +29,7 @@ O prazo de validade do concurso público, segundo a Constituição Federal, é d
 - C) até 4 anos, prorrogável uma vez.
 - D) até 2 anos, prorrogável quantas vezes a Administração quiser.
 - E) 1 ano, prorrogável por mais 1.
-> ✅ **A** — CF, art. 37, III. "Até": o edital pode fixar menos; a prorrogação é pelo mesmo prazo fixado. 2 anos também é o limite da prescrição trabalhista após o fim do contrato.
+> ✅ **A** — CF, artigo 37, III. "Até": o edital pode fixar menos; a prorrogação é pelo mesmo prazo fixado. 2 anos também é o limite da prescrição trabalhista após o fim do contrato.
 
 ### 3 anos
 O servidor nomeado para cargo de provimento efetivo em virtude de concurso público adquire estabilidade após
@@ -38,7 +38,7 @@ O servidor nomeado para cargo de provimento efetivo em virtude de concurso públ
 - C) 5 anos de efetivo exercício.
 - D) a posse, independentemente de avaliação.
 - E) 3 anos de efetivo exercício.
-> ✅ **E** — CF, art. 41: 3 anos de efetivo exercício, com avaliação especial de desempenho por comissão (§4º).
+> ✅ **E** — CF, artigo 41: 3 anos de efetivo exercício, com avaliação especial de desempenho por comissão (§4º).
 
 ### 3/5, 2 turnos
 Os tratados e convenções internacionais sobre direitos humanos equivalem às emendas constitucionais se aprovados, em cada Casa do Congresso Nacional,
@@ -47,7 +47,7 @@ Os tratados e convenções internacionais sobre direitos humanos equivalem às e
 - C) por 2/3 dos votos, em 2 turnos.
 - D) por maioria simples, em 2 turnos.
 - E) em 2 turnos, por maioria absoluta.
-> ✅ **B** — CF, art. 5º, §3º: cada Casa, 2 turnos, 3/5 dos votos. É o mesmo quórum das emendas constitucionais.
+> ✅ **B** — CF, artigo 5º, §3º: cada Casa, 2 turnos, 3/5 dos votos. É o mesmo quórum das emendas constitucionais.
 
 ### 5 anos
 Quanto aos créditos resultantes das relações de trabalho, a ação tem prazo prescricional de
@@ -56,7 +56,7 @@ Quanto aos créditos resultantes das relações de trabalho, a ação tem prazo 
 - C) 10 anos, sem limite após o fim do contrato.
 - D) 5 anos, até o limite de 2 anos após a extinção do contrato.
 - E) 5 anos, contados sempre do fim do contrato.
-> ✅ **D** — CF, art. 7º, XXIX. Também são 5 anos: a idade da creche e pré-escola gratuitas (art. 7º, XXV) e a redução da idade mínima de aposentadoria do professor.
+> ✅ **D** — CF, artigo 7º, XXIX. Também são 5 anos: a idade da creche e pré-escola gratuitas (artigo 7º, XXV) e a redução da idade mínima de aposentadoria do professor.
 
 ### 6 horas
 A jornada de trabalho realizada em turnos ininterruptos de revezamento é, segundo a Constituição Federal, de
@@ -65,7 +65,7 @@ A jornada de trabalho realizada em turnos ininterruptos de revezamento é, segun
 - C) 4 horas, salvo acordo individual.
 - D) 12 horas, com 36 de descanso.
 - E) 7 horas, salvo convenção coletiva.
-> ✅ **A** — CF, art. 7º, XIV: 6 horas para o turno ininterrupto de revezamento, salvo negociação coletiva.
+> ✅ **A** — CF, artigo 7º, XIV: 6 horas para o turno ininterrupto de revezamento, salvo negociação coletiva.
 
 ### 14 / 16 / 18 anos
 Sobre o trabalho do menor, a Constituição Federal estabelece que é proibido
@@ -74,7 +74,7 @@ Sobre o trabalho do menor, a Constituição Federal estabelece que é proibido
 - C) qualquer trabalho a menores de 14 anos, salvo como aprendiz a partir de 12.
 - D) o trabalho insalubre a menores de 21 anos.
 - E) o trabalho noturno, perigoso ou insalubre a menores de 18 e qualquer trabalho a menores de 16, salvo como aprendiz a partir de 14.
-> ✅ **E** — CF, art. 7º, XXXIII. Macete: 14 aprendiz · 16 trabalho · 18 noturno, perigoso e insalubre.
+> ✅ **E** — CF, artigo 7º, XXXIII. Macete: 14 aprendiz · 16 trabalho · 18 noturno, perigoso e insalubre.
 
 ### 15 anos
 A naturalização extraordinária pode ser requerida pelo estrangeiro residente no Brasil há mais de
@@ -83,7 +83,7 @@ A naturalização extraordinária pode ser requerida pelo estrangeiro residente 
 - C) 10 anos, ainda que com condenação penal.
 - D) 1 ano ininterrupto, se originário de país de língua portuguesa.
 - E) 20 anos, a critério do Presidente da República.
-> ✅ **B** — CF, art. 12, II, "b": mais de 15 anos ininterruptos, sem condenação penal, desde que requeira. A alternativa D é a naturalização ordinária do lusófono (alínea "a").
+> ✅ **B** — CF, artigo 12, II, "b": mais de 15 anos ininterruptos, sem condenação penal, desde que requeira. A alternativa D é a naturalização ordinária do lusófono (alínea "a").
 
 ### 30 dias
 O aviso prévio, segundo a Constituição Federal, é
@@ -92,7 +92,7 @@ O aviso prévio, segundo a Constituição Federal, é
 - C) facultativo, a critério do empregador.
 - D) proporcional ao tempo de serviço, sendo no mínimo de 30 dias.
 - E) de 30 dias, sem proporcionalidade.
-> ✅ **D** — CF, art. 7º, XXI: proporcional ao tempo de serviço, no mínimo 30 dias.
+> ✅ **D** — CF, artigo 7º, XXI: proporcional ao tempo de serviço, no mínimo 30 dias.
 
 ### 50%
 A remuneração do serviço extraordinário deve ser superior à do normal em, no mínimo,
@@ -101,7 +101,7 @@ A remuneração do serviço extraordinário deve ser superior à do normal em, n
 - C) 20%.
 - D) 100%.
 - E) 25%.
-> ✅ **A** — CF, art. 7º, XVI: hora extra no mínimo 50% superior à normal. Não confunda com o 1/3 de férias.
+> ✅ **A** — CF, artigo 7º, XVI: hora extra no mínimo 50% superior à normal. Não confunda com o 1/3 de férias.
 
 ### 1/3
 O gozo de férias anuais é remunerado com, pelo menos,
@@ -110,7 +110,7 @@ O gozo de férias anuais é remunerado com, pelo menos,
 - C) um terço a mais do que o salário normal.
 - D) 50% a mais do que o salário normal.
 - E) um quarto a mais do que o salário normal.
-> ✅ **C** — CF, art. 7º, XVII: férias com pelo menos 1/3 a mais. 50% é a hora extra.
+> ✅ **C** — CF, artigo 7º, XVII: férias com pelo menos 1/3 a mais. 50% é a hora extra.
 
 ### 62 / 65 anos
 Na União, a aposentadoria voluntária do servidor exige a idade mínima de
@@ -119,7 +119,7 @@ Na União, a aposentadoria voluntária do servidor exige a idade mínima de
 - C) 55 anos (mulher) e 60 anos (homem).
 - D) 70 anos para ambos.
 - E) 62 anos (mulher) e 65 anos (homem).
-> ✅ **E** — CF, art. 40, §1º (EC 103/2019). Nos Estados e Municípios, a idade é fixada nas próprias Constituições e Leis Orgânicas.
+> ✅ **E** — CF, artigo 40, §1º (EC 103/2019). Nos Estados e Municípios, a idade é fixada nas próprias Constituições e Leis Orgânicas.
 
 ### 70 / 75 anos
 A aposentadoria compulsória do servidor ocorre aos
@@ -128,7 +128,7 @@ A aposentadoria compulsória do servidor ocorre aos
 - C) 80 anos, com proventos integrais.
 - D) 62 anos (mulher) e 65 anos (homem).
 - E) 75 anos, sem exceção, com proventos integrais.
-> ✅ **B** — CF, art. 40, §1º: compulsória aos 70 anos, ou aos 75 na forma de lei complementar, com proventos proporcionais ao tempo de contribuição.
+> ✅ **B** — CF, artigo 40, §1º: compulsória aos 70 anos, ou aos 75 na forma de lei complementar, com proventos proporcionais ao tempo de contribuição.
 
 ### 90,25%
 No Poder Judiciário estadual, o teto remuneratório é o subsídio dos Desembargadores do Tribunal de Justiça, limitado a
@@ -137,7 +137,7 @@ No Poder Judiciário estadual, o teto remuneratório é o subsídio dos Desembar
 - C) 90% do subsídio dos Deputados Estaduais.
 - D) 90,25% do subsídio dos Ministros do STF.
 - E) 80% do subsídio dos Ministros do STJ.
-> ✅ **D** — CF, art. 37, XI. O limite de 90,25% vale também para MP, Procuradores e Defensores.
+> ✅ **D** — CF, artigo 37, XI. O limite de 90,25% vale também para MP, Procuradores e Defensores.
 
 ### 120 dias
 A licença à gestante, sem prejuízo do emprego e do salário, tem duração de
@@ -146,7 +146,7 @@ A licença à gestante, sem prejuízo do emprego e do salário, tem duração de
 - C) 180 dias, em qualquer caso.
 - D) 60 dias.
 - E) 5 dias.
-> ✅ **A** — CF, art. 7º, XVIII: 120 dias. A licença-paternidade é "nos termos da lei" (o ADCT prevê 5 dias).
+> ✅ **A** — CF, artigo 7º, XVIII: 120 dias. A licença-paternidade é "nos termos da lei" (o ADCT prevê 5 dias).
 
 ### 200 empregados
 Nas empresas com mais de 200 empregados, a Constituição Federal assegura
@@ -155,7 +155,7 @@ Nas empresas com mais de 200 empregados, a Constituição Federal assegura
 - C) a eleição de um representante dos trabalhadores, para promover o entendimento direto com os empregadores.
 - D) a eleição de uma comissão de 5 representantes com estabilidade de 2 anos.
 - E) a negociação coletiva sem participação do sindicato.
-> ✅ **C** — CF, art. 11: empresas com mais de 200 empregados elegem 1 representante para entendimento direto com o empregador.
+> ✅ **C** — CF, artigo 11: empresas com mais de 200 empregados elegem 1 representante para entendimento direto com o empregador.
 ### 1 ano
 Para se naturalizar, o originário de país de língua portuguesa, além de idoneidade moral, precisa de residência ininterrupta por
 - A) 1 ano.
@@ -163,7 +163,7 @@ Para se naturalizar, o originário de país de língua portuguesa, além de idon
 - C) 4 anos.
 - D) 2 anos.
 - E) 10 anos.
-> ✅ **A** — CF, art. 12, 2, a.
+> ✅ **A** — CF, artigo 12, 2, a.
 
 ### 1 ano
 O dirigente sindical eleito, ainda que suplente, não pode ser dispensado, salvo falta grave, desde o registro da candidatura até quanto tempo após o mandato?
@@ -172,7 +172,7 @@ O dirigente sindical eleito, ainda que suplente, não pode ser dispensado, salvo
 - C) 3 anos.
 - D) 5 anos.
 - E) 6 meses.
-> ✅ **B** — CF, art. 8º, 8.
+> ✅ **B** — CF, artigo 8º, 8.
 
 ### 2 anos
 A ação sobre créditos trabalhistas pode ser proposta, depois de extinto o contrato, até o limite de
@@ -181,7 +181,7 @@ A ação sobre créditos trabalhistas pode ser proposta, depois de extinto o con
 - C) 2 anos.
 - D) 6 meses.
 - E) 5 anos.
-> ✅ **C** — CF, art. 7º, 29.
+> ✅ **C** — CF, artigo 7º, 29.
 
 ### 5 anos
 A assistência gratuita em creches e pré-escolas aos filhos e dependentes do trabalhador vai do nascimento até
@@ -190,7 +190,7 @@ A assistência gratuita em creches e pré-escolas aos filhos e dependentes do tr
 - C) 3 anos.
 - D) 5 anos.
 - E) 4 anos.
-> ✅ **D** — CF, art. 7º, 25.
+> ✅ **D** — CF, artigo 7º, 25.
 
 ### 5 anos
 A idade mínima de aposentadoria do professor com tempo exclusivo de magistério na educação infantil, fundamental e média é reduzida em
@@ -199,10 +199,10 @@ A idade mínima de aposentadoria do professor com tempo exclusivo de magistério
 - C) 3 anos.
 - D) 10 anos.
 - E) 5 anos.
-> ✅ **E** — CF, art. 40, § 5º.
+> ✅ **E** — CF, artigo 40, § 5º.
 
 ### 8 / 40 horas
-A duração do trabalho normal, na redação do art. 7º, 13, dada pela EC 141/2026, não pode ser superior a
+A duração do trabalho normal, na redação do artigo 7º, 13, dada pela EC 141/2026, não pode ser superior a
 - A) 8 horas diárias e 40 semanais.
 - B) 10 horas diárias e 40 semanais.
 - C) 8 horas diárias e 36 semanais.

@@ -262,7 +262,7 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 
 - [ ] A) peculato culposo.
 - [ ] B) extravio, sonegação ou inutilização de livro ou documento.
-- [ ] C) subtração de documento do art. 337.
+- [ ] C) subtração de documento do artigo 337.
 - [ ] D) fraude processual.
 - [ ] E) prevaricação.
 
@@ -328,7 +328,7 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 - [ ] B) favorecimento pessoal.
 - [ ] C) apenas falta disciplinar.
 - [ ] D) condescendência criminosa.
-- [ ] E) o crime do art. 319-A.
+- [ ] E) o crime do artigo 319-A.
 
 **DP-41.** Servidor usa seu cargo para defender, junto a outra repartição, interesse privado legítimo de um parente. Há
 
@@ -609,7 +609,7 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 **DP-75.** Prometer vantagem a um perito para que negue a verdade é
 
 - [ ] A) exploração de prestígio.
-- [ ] B) corrupção ativa do art. 333.
+- [ ] B) corrupção ativa do artigo 333.
 - [ ] C) coação no curso do processo.
 - [ ] D) corrupção de testemunha ou perito.
 - [ ] E) falsa perícia em autoria própria.
@@ -644,7 +644,7 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 - [ ] B) responde por dano qualificado.
 - [ ] C) responde por peculato.
 - [ ] D) não comete crime, pois a coisa é sua.
-- [ ] E) comete o crime do art. 346.
+- [ ] E) comete o crime do artigo 346.
 
 **DP-80.** Modificar o local de um fato, na pendência de processo civil, para enganar o perito é
 
@@ -700,88 +700,88 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 
 | Questão | Resposta | Comentário |
 |---|---|---|
-| DP-1 | **E** | CP, art. 297: falsidade material. |
-| DP-2 | **A** | Art. 299: o falso está no conteúdo. |
-| DP-3 | **A** | Art. 298, parágrafo único. |
-| DP-4 | **B** | Art. 297, §2º. |
-| DP-5 | **C** | Art. 304. |
-| DP-6 | **C** | O uso é pós-fato impunível (arts. 297 e 304). |
-| DP-7 | **C** | Art. 297, §1º. |
-| DP-8 | **E** | Art. 300. |
-| DP-9 | **B** | Art. 302, parágrafo único. |
-| DP-10 | **A** | Art. 301, caput. |
-| DP-11 | **C** | Art. 305. |
-| DP-12 | **D** | Art. 307 e Súmula 522 do STJ. |
-| DP-13 | **E** | Art. 308: o documento é verdadeiro. |
-| DP-14 | **D** | Art. 294. |
-| DP-15 | **B** | Art. 311-A. |
-| DP-16 | **A** | Art. 296, I. |
-| DP-17 | **B** | Arts. 302 e 304: o 302 é próprio do médico. |
-| DP-18 | **D** | Art. 301, §1º. |
+| DP-1 | **E** | CP, artigo 297: falsidade material. |
+| DP-2 | **A** | Artigo 299: o falso está no conteúdo. |
+| DP-3 | **A** | Artigo 298, parágrafo único. |
+| DP-4 | **B** | Artigo 297, §2º. |
+| DP-5 | **C** | Artigo 304. |
+| DP-6 | **C** | O uso é pós-fato impunível (artigos 297 e 304). |
+| DP-7 | **C** | Artigo 297, §1º. |
+| DP-8 | **E** | Artigo 300. |
+| DP-9 | **B** | Artigo 302, parágrafo único. |
+| DP-10 | **A** | Artigo 301, caput. |
+| DP-11 | **C** | Artigo 305. |
+| DP-12 | **D** | Artigo 307 e Súmula 522 do STJ. |
+| DP-13 | **E** | Artigo 308: o documento é verdadeiro. |
+| DP-14 | **D** | Artigo 294. |
+| DP-15 | **B** | Artigo 311-A. |
+| DP-16 | **A** | Artigo 296, I. |
+| DP-17 | **B** | Artigos 302 e 304: o 302 é próprio do médico. |
+| DP-18 | **D** | Artigo 301, §1º. |
 | DP-19 | **C** | Súmula 546 do STJ. |
-| DP-20 | **E** | Art. 303. |
-| DP-21 | **E** | CP, art. 312, §1º. |
-| DP-22 | **D** | Art. 312, §3º. Depois da sentença, reduz pela metade. |
-| DP-23 | **D** | Art. 316: o verbo é exigir. |
-| DP-24 | **E** | Art. 319. Na privilegiada (317, §2º), cede-se a pedido de outrem. |
-| DP-25 | **E** | Art. 320. |
-| DP-26 | **B** | Art. 312, caput. |
-| DP-27 | **A** | Art. 312, §2º. |
-| DP-28 | **C** | Art. 312, §3º. |
-| DP-29 | **C** | Art. 313. |
-| DP-30 | **C** | Art. 313-A. |
-| DP-31 | **B** | Art. 313-B, parágrafo único. |
-| DP-32 | **B** | Art. 314. |
-| DP-33 | **C** | Art. 315. |
-| DP-34 | **D** | Art. 316, §1º. |
-| DP-35 | **B** | Crime formal (art. 316). |
-| DP-36 | **B** | Art. 316: "antes de assumi-la, mas em razão dela". |
-| DP-37 | **D** | Art. 317. |
-| DP-38 | **C** | Art. 317, §1º. |
-| DP-39 | **B** | Art. 317, §2º. |
-| DP-40 | **E** | Art. 319-A. |
-| DP-41 | **C** | Art. 321: a legitimidade não afasta o crime. |
-| DP-42 | **B** | Art. 323, §2º. |
-| DP-43 | **A** | Art. 324. |
-| DP-44 | **B** | Art. 325. |
-| DP-45 | **C** | Art. 325, §1º, I. |
-| DP-46 | **B** | Art. 327. |
-| DP-47 | **B** | Art. 327, §1º. |
-| DP-48 | **A** | Art. 327, §2º. |
-| DP-49 | **C** | Art. 322. |
-| DP-50 | **A** | Peculato de uso (art. 312; DL 201 só alcança prefeito). |
-| DP-51 | **C** | Art. 316, §2º. |
-| DP-52 | **C** | Art. 329. Sem violência ou ameaça, pode ser desobediência. |
-| DP-53 | **C** | Art. 333: oferecer ou prometer. |
-| DP-54 | **B** | Art. 328, parágrafo único. |
-| DP-55 | **D** | Art. 329, §1º. |
-| DP-56 | **D** | Art. 330. |
-| DP-57 | **A** | Art. 331. |
-| DP-58 | **B** | Art. 332. |
-| DP-59 | **E** | Art. 332, parágrafo único. |
-| DP-60 | **D** | Art. 333: consuma-se com a oferta. |
-| DP-61 | **A** | Art. 333, parágrafo único. |
-| DP-62 | **A** | Art. 336. |
-| DP-63 | **E** | Art. 337. |
-| DP-64 | **C** | Art. 329, §2º. |
-| DP-65 | **A** | Art. 329: o ato resistido precisa ser legal. |
-| DP-66 | **E** | Art. 340. A denunciação caluniosa aponta pessoa que se sabe inocente. |
-| DP-67 | **E** | Art. 342, §2º. |
-| DP-68 | **A** | Art. 357. No 332 o pretexto é influir em funcionário em geral. |
-| DP-69 | **A** | Art. 339. |
-| DP-70 | **A** | Art. 339, §1º. |
-| DP-71 | **D** | Art. 339, §2º. |
-| DP-72 | **A** | Art. 341. |
-| DP-73 | **D** | Art. 342, §1º. |
-| DP-74 | **D** | Art. 342: testemunha, perito, contador, tradutor ou intérprete. |
-| DP-75 | **D** | Art. 343. |
-| DP-76 | **E** | Art. 344. |
-| DP-77 | **E** | Art. 345. |
-| DP-78 | **E** | Art. 345, parágrafo único. |
-| DP-79 | **E** | Art. 346. |
-| DP-80 | **D** | Art. 347. |
-| DP-81 | **E** | Art. 347, parágrafo único. |
-| DP-82 | **B** | Art. 359. |
-| DP-83 | **D** | Art. 357, parágrafo único. |
-| DP-84 | **D** | Art. 340. |
-| DP-85 | **A** | Art. 341. |
+| DP-20 | **E** | Artigo 303. |
+| DP-21 | **E** | CP, artigo 312, §1º. |
+| DP-22 | **D** | Artigo 312, §3º. Depois da sentença, reduz pela metade. |
+| DP-23 | **D** | Artigo 316: o verbo é exigir. |
+| DP-24 | **E** | Artigo 319. Na privilegiada (317, §2º), cede-se a pedido de outrem. |
+| DP-25 | **E** | Artigo 320. |
+| DP-26 | **B** | Artigo 312, caput. |
+| DP-27 | **A** | Artigo 312, §2º. |
+| DP-28 | **C** | Artigo 312, §3º. |
+| DP-29 | **C** | Artigo 313. |
+| DP-30 | **C** | Artigo 313-A. |
+| DP-31 | **B** | Artigo 313-B, parágrafo único. |
+| DP-32 | **B** | Artigo 314. |
+| DP-33 | **C** | Artigo 315. |
+| DP-34 | **D** | Artigo 316, §1º. |
+| DP-35 | **B** | Crime formal (artigo 316). |
+| DP-36 | **B** | Artigo 316: "antes de assumi-la, mas em razão dela". |
+| DP-37 | **D** | Artigo 317. |
+| DP-38 | **C** | Artigo 317, §1º. |
+| DP-39 | **B** | Artigo 317, §2º. |
+| DP-40 | **E** | Artigo 319-A. |
+| DP-41 | **C** | Artigo 321: a legitimidade não afasta o crime. |
+| DP-42 | **B** | Artigo 323, §2º. |
+| DP-43 | **A** | Artigo 324. |
+| DP-44 | **B** | Artigo 325. |
+| DP-45 | **C** | Artigo 325, §1º, I. |
+| DP-46 | **B** | Artigo 327. |
+| DP-47 | **B** | Artigo 327, §1º. |
+| DP-48 | **A** | Artigo 327, §2º. |
+| DP-49 | **C** | Artigo 322. |
+| DP-50 | **A** | Peculato de uso (artigo 312; DL 201 só alcança prefeito). |
+| DP-51 | **C** | Artigo 316, §2º. |
+| DP-52 | **C** | Artigo 329. Sem violência ou ameaça, pode ser desobediência. |
+| DP-53 | **C** | Artigo 333: oferecer ou prometer. |
+| DP-54 | **B** | Artigo 328, parágrafo único. |
+| DP-55 | **D** | Artigo 329, §1º. |
+| DP-56 | **D** | Artigo 330. |
+| DP-57 | **A** | Artigo 331. |
+| DP-58 | **B** | Artigo 332. |
+| DP-59 | **E** | Artigo 332, parágrafo único. |
+| DP-60 | **D** | Artigo 333: consuma-se com a oferta. |
+| DP-61 | **A** | Artigo 333, parágrafo único. |
+| DP-62 | **A** | Artigo 336. |
+| DP-63 | **E** | Artigo 337. |
+| DP-64 | **C** | Artigo 329, §2º. |
+| DP-65 | **A** | Artigo 329: o ato resistido precisa ser legal. |
+| DP-66 | **E** | Artigo 340. A denunciação caluniosa aponta pessoa que se sabe inocente. |
+| DP-67 | **E** | Artigo 342, §2º. |
+| DP-68 | **A** | Artigo 357. No 332 o pretexto é influir em funcionário em geral. |
+| DP-69 | **A** | Artigo 339. |
+| DP-70 | **A** | Artigo 339, §1º. |
+| DP-71 | **D** | Artigo 339, §2º. |
+| DP-72 | **A** | Artigo 341. |
+| DP-73 | **D** | Artigo 342, §1º. |
+| DP-74 | **D** | Artigo 342: testemunha, perito, contador, tradutor ou intérprete. |
+| DP-75 | **D** | Artigo 343. |
+| DP-76 | **E** | Artigo 344. |
+| DP-77 | **E** | Artigo 345. |
+| DP-78 | **E** | Artigo 345, parágrafo único. |
+| DP-79 | **E** | Artigo 346. |
+| DP-80 | **D** | Artigo 347. |
+| DP-81 | **E** | Artigo 347, parágrafo único. |
+| DP-82 | **B** | Artigo 359. |
+| DP-83 | **D** | Artigo 357, parágrafo único. |
+| DP-84 | **D** | Artigo 340. |
+| DP-85 | **A** | Artigo 341. |
