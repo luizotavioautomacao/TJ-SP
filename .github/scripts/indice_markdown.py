@@ -52,7 +52,9 @@ def compor(texto, base):
         return texto
     hs = {}
     for r in rs:
-        p = os.path.join(base, 'estudar', f'historia-{r.lower()}.md')
+        pasta = os.path.join(base, 'estudar')
+        nome = next((n for n in os.listdir(pasta) if re.fullmatch(rf'(\d+-)?historia-{r.lower()}\.md', n)), f'historia-{r.lower()}.md')
+        p = os.path.join(pasta, nome)
         if os.path.isfile(p):
             with open(p, encoding='utf-8') as f:
                 hs[r] = partes_historia(f.read())
@@ -100,7 +102,7 @@ def main():
             })
     # em quais arquivos cada história está incluída (o site mostra "no Simulado 3" no Comece aqui)
     for it in itens:
-        m = re.match(r'estudar/historia-([ivxlcdm]+)\.md$', it['arquivo'])
+        m = re.match(r'estudar/(?:\d+-)?historia-([ivxlcdm]+)\.md$', it['arquivo'])
         if m:
             usos = [o['titulo'].split(' — ')[0] for o in itens if m.group(1).upper() in o.get('inclui', [])]
             if usos:

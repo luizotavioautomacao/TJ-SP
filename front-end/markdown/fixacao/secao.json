@@ -126,6 +126,31 @@
     "História IX"
    ],
    "ordem": 9
+  },
+  "historia-x.md": {
+   "titulo": "Fixação — História X",
+   "desc": "8 itens · O gabinete do juiz Álvaro",
+   "tags": [
+    "Impedimento e suspeição",
+    "Servidores públicos",
+    "Art. 92",
+    "CPC",
+    "CF/1988",
+    "História X"
+   ],
+   "ordem": 10
+  },
+  "historia-xi.md": {
+   "titulo": "Fixação — História XI",
+   "desc": "6 itens · A planilha de Otávia",
+   "tags": [
+    "Improbidade: arts. 9º e 10",
+    "Excel",
+    "Concordância",
+    "Razão e proporção",
+    "História XI"
+   ],
+   "ordem": 11
   }
  }
 }

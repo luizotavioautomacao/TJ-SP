@@ -346,13 +346,13 @@ function montar(indice) {
   const romano = r => /^[IVXLCDM]+$/.test(r) ? [...r].reduce((t, c, i, v) => { const n = { I: 1, V: 5, X: 10, L: 50, C: 100, D: 500, M: 1000 }; return n[c] < (n[v[i + 1]] || 0) ? t - n[c] : t + n[c]; }, 0) : undefined;
   const itens = arquivos.map(e => {
     const x = EXTRA[e.arquivo] || cfgPasta[e.pasta]?.arquivos?.[e.arquivo.slice(e.pasta.length + 1)] || {};
-    return { ...e, file: 'markdown/' + e.arquivo, id: x.id || e.arquivo.replace(/\.md$/i, ''),
+    return { ...e, file: 'markdown/' + e.arquivo, id: x.id || e.arquivo.replace(/\.md$/i, '').replace(/^estudar\/\d+-/, 'estudar/'), // o nº do nome só ordena a pasta
              titulo: x.titulo || e.titulo, desc: x.desc ?? (e.questoes ? `${e.questoes} questões` : ''), ordem: x.ordem, tipoArq: x.tipo, tags: x.tags || e.tags };
   });
   // Comece aqui: cada estudar/historia-<r>.md é um conjunto, na ordem do romano, com onde ele é usado.
   // Quem inclui histórias (<!-- historia: R -->) ganha "partes", para importar as respostas dadas nos conjuntos.
   for (const it of itens) {
-    const r = (it.arquivo.match(/^estudar\/historia-([ivxlcdm]+)\.md$/i) || [])[1];
+    const r = (it.arquivo.match(/^estudar\/(?:\d+-)?historia-([ivxlcdm]+)\.md$/i) || [])[1];
     if (r) { it.ordem ??= romano(r.toUpperCase()); if (it.usada_em) it.desc = `${it.questoes} questões · no ${it.usada_em.join(', no ')}`; }
     if (it.inclui) it.partes = it.inclui.map(h => ({ id: `estudar/historia-${h.toLowerCase()}`, titulo: `História ${h}` }));
   }
@@ -412,12 +412,14 @@ async function comporFixacao(texto) {
   }));
   return texto.replace(FIX_RE, (_, id) => mapa[id]);
 }
+// estudar/<nº>-historia-<romano>.md
+const numeroRomano = r => [...r].reduce((t, c, i, v) => { const V = { I: 1, V: 5, X: 10, L: 50, C: 100, D: 500, M: 1000 }; return V[c] < (V[v[i + 1]] || 0) ? t - V[c] : t + V[c]; }, 0);
 async function comporHistorias(texto) {
   const rs = [...new Set([...texto.matchAll(INC_RE)].map(m => m[1]))];
   if (!rs.length) return texto;
   const hs = {};
   await Promise.all(rs.map(async r => {
-    try { const x = await fetch(`markdown/estudar/historia-${r.toLowerCase()}.md`, { cache: 'no-cache' }); if (!x.ok) throw 0; hs[r] = partesHistoria(await x.text()); }
+    try { const x = await fetch(`markdown/estudar/${numeroRomano(r)}-historia-${r.toLowerCase()}.md`, { cache: 'no-cache' }); if (!x.ok) throw 0; hs[r] = partesHistoria(await x.text()); }
     catch { hs[r] = { corpo: `> ⚠️ História ${r} não encontrada.`, titulo: `História ${r}`, gab: '' }; }
   }));
   texto = texto.replace(INC_RE, (_, r) => hs[r].corpo);

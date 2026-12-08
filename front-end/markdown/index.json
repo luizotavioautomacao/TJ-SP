@@ -67,7 +67,7 @@
    "questoes": 0
   },
   {
-   "arquivo": "estudar/historia-i.md",
+   "arquivo": "estudar/1-historia-i.md",
    "pasta": "estudar",
    "titulo": "História I — O atalho de Rui",
    "questoes": 19,
@@ -84,7 +84,41 @@
    ]
   },
   {
-   "arquivo": "estudar/historia-ii.md",
+   "arquivo": "estudar/10-historia-x.md",
+   "pasta": "estudar",
+   "titulo": "História X — O gabinete do juiz Álvaro",
+   "questoes": 13,
+   "tags": [
+    "Servidores públicos",
+    "Órgãos do Judiciário",
+    "Impedimento e suspeição",
+    "Auxiliares da justiça",
+    "CF/1988",
+    "CPC"
+   ],
+   "usada_em": [
+    "Simulado 4"
+   ]
+  },
+  {
+   "arquivo": "estudar/11-historia-xi.md",
+   "pasta": "estudar",
+   "titulo": "História XI — A planilha de Otávia",
+   "questoes": 13,
+   "tags": [
+    "Enriquecimento ilícito",
+    "Lesão ao erário",
+    "Forma dos atos processuais",
+    "Excel",
+    "Lei 8.429/1992",
+    "CPC"
+   ],
+   "usada_em": [
+    "Simulado 4"
+   ]
+  },
+  {
+   "arquivo": "estudar/2-historia-ii.md",
    "pasta": "estudar",
    "titulo": "História II — O caminhão de Vila Serena",
    "questoes": 17,
@@ -100,7 +134,7 @@
    ]
   },
   {
-   "arquivo": "estudar/historia-iii.md",
+   "arquivo": "estudar/3-historia-iii.md",
    "pasta": "estudar",
    "titulo": "História III — A senha de Dona Lurdes",
    "questoes": 14,
@@ -116,7 +150,7 @@
    ]
   },
   {
-   "arquivo": "estudar/historia-iv.md",
+   "arquivo": "estudar/4-historia-iv.md",
    "pasta": "estudar",
    "titulo": "História IV — O quadro NO-TRA-RAR",
    "questoes": 21,
@@ -129,23 +163,7 @@
    ]
   },
   {
-   "arquivo": "estudar/historia-ix.md",
-   "pasta": "estudar",
-   "titulo": "História IX — A posse de Bruno",
-   "questoes": 24,
-   "tags": [
-    "Posse e exercício",
-    "Tempo de serviço",
-    "Acumulação de cargos",
-    "Direito de petição",
-    "Crimes contra a Administração",
-    "Lei 10.261/1968",
-    "CF/1988",
-    "Código Penal"
-   ]
-  },
-  {
-   "arquivo": "estudar/historia-v.md",
+   "arquivo": "estudar/5-historia-v.md",
    "pasta": "estudar",
    "titulo": "História V — O plantão da Juíza Helena",
    "questoes": 21,
@@ -160,7 +178,7 @@
    ]
   },
   {
-   "arquivo": "estudar/historia-vi.md",
+   "arquivo": "estudar/6-historia-vi.md",
    "pasta": "estudar",
    "titulo": "História VI — O processo de Renato",
    "questoes": 20,
@@ -174,7 +192,7 @@
    ]
   },
   {
-   "arquivo": "estudar/historia-vii.md",
+   "arquivo": "estudar/7-historia-vii.md",
    "pasta": "estudar",
    "titulo": "História VII — O recurso de Renato e a investigação do MP",
    "questoes": 20,
@@ -187,7 +205,7 @@
    ]
   },
   {
-   "arquivo": "estudar/historia-viii.md",
+   "arquivo": "estudar/8-historia-viii.md",
    "pasta": "estudar",
    "titulo": "História VIII — Três ações de improbidade",
    "questoes": 20,
@@ -198,6 +216,25 @@
     "ANPC",
     "Prescrição da improbidade",
     "Lei 8.429/1992"
+   ]
+  },
+  {
+   "arquivo": "estudar/9-historia-ix.md",
+   "pasta": "estudar",
+   "titulo": "História IX — A posse de Bruno",
+   "questoes": 24,
+   "tags": [
+    "Posse e exercício",
+    "Tempo de serviço",
+    "Acumulação de cargos",
+    "Direito de petição",
+    "Crimes contra a Administração",
+    "Lei 10.261/1968",
+    "CF/1988",
+    "Código Penal"
+   ],
+   "usada_em": [
+    "Simulado 4"
    ]
   },
   {
@@ -252,6 +289,18 @@
    "arquivo": "fixacao/historia-viii.md",
    "pasta": "fixacao",
    "titulo": "Fixação — História VIII — Três ações de improbidade",
+   "questoes": 0
+  },
+  {
+   "arquivo": "fixacao/historia-x.md",
+   "pasta": "fixacao",
+   "titulo": "Fixação — História X — O gabinete do juiz Álvaro",
+   "questoes": 0
+  },
+  {
+   "arquivo": "fixacao/historia-xi.md",
+   "pasta": "fixacao",
+   "titulo": "Fixação — História XI — A planilha de Otávia",
    "questoes": 0
   },
   {
@@ -330,6 +379,12 @@
    "arquivo": "historias/direito.md",
    "pasta": "historias",
    "titulo": "Histórias de fixação — Direito integrado (um caso, todas as matérias)",
+   "questoes": 0
+  },
+  {
+   "arquivo": "historias/informatica-matematica-logica.md",
+   "pasta": "historias",
+   "titulo": "Histórias de fixação — Informática, Matemática e Raciocínio Lógico",
    "questoes": 0
   },
   {
@@ -413,6 +468,17 @@
     "I",
     "II",
     "III"
+   ]
+  },
+  {
+   "arquivo": "simulados/simulado4.md",
+   "pasta": "simulados",
+   "titulo": "Simulado 4 — TJ-SP Escrevente · Revisão das aulas de 04 a 07/12",
+   "questoes": 50,
+   "inclui": [
+    "IX",
+    "X",
+    "XI"
    ]
   }
  ],
@@ -688,6 +754,31 @@
       "História IX"
      ],
      "ordem": 9
+    },
+    "historia-x.md": {
+     "titulo": "Fixação — História X",
+     "desc": "8 itens · O gabinete do juiz Álvaro",
+     "tags": [
+      "Impedimento e suspeição",
+      "Servidores públicos",
+      "Art. 92",
+      "CPC",
+      "CF/1988",
+      "História X"
+     ],
+     "ordem": 10
+    },
+    "historia-xi.md": {
+     "titulo": "Fixação — História XI",
+     "desc": "6 itens · A planilha de Otávia",
+     "tags": [
+      "Improbidade: arts. 9º e 10",
+      "Excel",
+      "Concordância",
+      "Razão e proporção",
+      "História XI"
+     ],
+     "ordem": 11
     }
    }
   },
@@ -697,31 +788,35 @@
    "arquivos": {
     "direito-penal.md": {
      "titulo": "Direito Penal",
-     "desc": "5 histórias · peculato, concussão e corrupção, prevaricação, falsidades, denunciação caluniosa"
+     "desc": "6 histórias · peculato, concussão e corrupção, prevaricação, falsidades, denunciação caluniosa, crimes do particular"
     },
     "direito-processual-penal.md": {
      "titulo": "Direito Processual Penal",
-     "desc": "4 histórias · impedimento e suspeição, citação por edital, recursos no Júri, JECrim"
+     "desc": "5 histórias · impedimento e suspeição, citação por edital, recursos no Júri, JECrim, procedimento comum"
     },
     "direito-constitucional.md": {
      "titulo": "Direito Constitucional",
-     "desc": "4 histórias · remédios, nacionalidade e direitos sociais, arts. 37 a 41, art. 92"
+     "desc": "6 histórias · remédios, nacionalidade e direitos sociais, arts. 37 a 41, art. 92, prisão e penas"
     },
     "direito-administrativo.md": {
      "titulo": "Direito Administrativo",
-     "desc": "4 histórias · provimento, deveres e proibições, processo disciplinar, improbidade"
+     "desc": "6 histórias · provimento, deveres e proibições, processo disciplinar, improbidade e seu processo, tempo de serviço e petição"
     },
     "direito-processual-civil.md": {
      "titulo": "Direito Processual Civil",
-     "desc": "4 histórias · prazos, atos do escrivão, citação e intimação, JEC"
+     "desc": "6 histórias · prazos, atos do escrivão, citação e intimação, JEC, impedimento e suspeição, recursos"
     },
     "legislacao-interna.md": {
      "titulo": "Legislação Interna do TJ-SP",
-     "desc": "4 histórias · teletrabalho, eproc, Normas da Corregedoria, Plano de Cargos"
+     "desc": "5 histórias · teletrabalho, eproc, Normas da Corregedoria, Plano de Cargos, autuação e carga"
+    },
+    "informatica-matematica-logica.md": {
+     "titulo": "Informática, Matemática e Lógica",
+     "desc": "3 histórias · Excel, razão e proporção, negação, e-mail e porcentagem"
     },
     "direito.md": {
      "titulo": "Direito integrado (todas as matérias)",
-     "desc": "5 casos · desacato e JECrim, senha do eproc e improbidade, intérprete e falso testemunho, Juizado da Fazenda, tráfico de influência e concurso PcD"
+     "desc": "6 casos · desacato e JECrim, senha do eproc e improbidade, intérprete e falso testemunho, Juizado da Fazenda, tráfico de influência e concurso PcD, restauração de autos"
     }
    }
   },
