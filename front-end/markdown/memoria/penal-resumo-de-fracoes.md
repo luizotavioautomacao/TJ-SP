@@ -14,7 +14,7 @@ No crime de petrechos e falsificação de papéis públicos (artigos 293 e 294),
 - C) metade.
 - D) dois terços.
 - E) um quarto.
-> ✅ **A** — CP, artigo 295.
+> ✅ **A** — **Código Penal**, artigo 295.
 
 ### +1/6
 Na falsificação do selo ou sinal público, o funcionário que se prevalece do cargo tem a pena aumentada de
@@ -23,7 +23,7 @@ Na falsificação do selo ou sinal público, o funcionário que se prevalece do 
 - C) um terço.
 - D) um quarto.
 - E) dois terços.
-> ✅ **B** — CP, artigo 296, § 2º.
+> ✅ **B** — **Código Penal**, artigo 296, **parágrafo** 2º.
 
 ### +1/6
 Na falsificação de documento público, o funcionário que se prevalece do cargo tem a pena aumentada de
@@ -32,7 +32,7 @@ Na falsificação de documento público, o funcionário que se prevalece do carg
 - C) um sexto.
 - D) um quinto.
 - E) metade.
-> ✅ **C** — CP, artigo 297, § 1º.
+> ✅ **C** — **Código Penal**, artigo 297, **parágrafo** 1º.
 
 ### +1/6
 Na falsidade ideológica cometida por funcionário público prevalecendo-se do cargo, o aumento é de
@@ -41,7 +41,7 @@ Na falsidade ideológica cometida por funcionário público prevalecendo-se do c
 - C) um terço.
 - D) um sexto.
 - E) metade.
-> ✅ **D** — CP, artigo 299, parágrafo único.
+> ✅ **D** — **Código Penal**, artigo 299, parágrafo único.
 
 ### +1/6
 Na falsidade ideológica de assentamento de registro civil, a pena é aumentada de
@@ -50,7 +50,7 @@ Na falsidade ideológica de assentamento de registro civil, a pena é aumentada 
 - C) um terço.
 - D) um sexto a um terço.
 - E) um sexto.
-> ✅ **E** — CP, artigo 299, parágrafo único.
+> ✅ **E** — **Código Penal**, artigo 299, parágrafo único.
 
 ### +1/6
 Na denunciação caluniosa, se o agente se serve de anonimato ou de nome suposto, a pena é aumentada de
@@ -59,7 +59,7 @@ Na denunciação caluniosa, se o agente se serve de anonimato ou de nome suposto
 - C) metade.
 - D) um sexto a um terço.
 - E) um terço.
-> ✅ **A** — CP, artigo 339, § 1º.
+> ✅ **A** — **Código Penal**, artigo 339, **parágrafo** 1º.
 
 ### +1/6 a 1/3
 No falso testemunho praticado mediante suborno, a pena é aumentada de
@@ -68,7 +68,7 @@ No falso testemunho praticado mediante suborno, a pena é aumentada de
 - C) um terço até a metade.
 - D) metade.
 - E) um terço a dois terços.
-> ✅ **B** — CP, artigo 342, § 1º.
+> ✅ **B** — **Código Penal**, artigo 342, **parágrafo** 1º.
 
 ### +1/6 a 1/3
 Na corrupção de testemunha com o fim de obter prova destinada a produzir efeito em processo penal, o aumento é de
@@ -77,7 +77,7 @@ Na corrupção de testemunha com o fim de obter prova destinada a produzir efeit
 - C) um sexto a um terço.
 - D) metade.
 - E) um terço até a metade.
-> ✅ **C** — CP, artigo 343, parágrafo único.
+> ✅ **C** — **Código Penal**, artigo 343, parágrafo único.
 
 ### +1/3
 Na fraude em certame de interesse público cometida por funcionário público, a pena é aumentada de
@@ -86,7 +86,7 @@ Na fraude em certame de interesse público cometida por funcionário público, a
 - C) o dobro.
 - D) um terço.
 - E) um sexto.
-> ✅ **D** — CP, artigo 311-A, § 3º.
+> ✅ **D** — **Código Penal**, artigo 311-A, **parágrafo** 3º.
 
 ### +1/3
 Na corrupção passiva, se em consequência da vantagem o funcionário retarda, omite ou pratica ato infringindo dever funcional, a pena é aumentada de
@@ -95,7 +95,7 @@ Na corrupção passiva, se em consequência da vantagem o funcionário retarda, 
 - C) um sexto a um terço.
 - D) metade.
 - E) um terço.
-> ✅ **E** — CP, artigo 317, § 1º.
+> ✅ **E** — **Código Penal**, artigo 317, **parágrafo** 1º.
 
 ### +1/3
 Quando o autor de crime funcional ocupa cargo em comissão ou função de direção ou assessoramento, a pena é aumentada da
@@ -104,7 +104,7 @@ Quando o autor de crime funcional ocupa cargo em comissão ou função de direç
 - C) quarta parte.
 - D) metade.
 - E) quinta parte.
-> ✅ **A** — CP, artigo 327, § 2º.
+> ✅ **A** — **Código Penal**, artigo 327, **parágrafo** 2º.
 
 ### +1/3
 Na corrupção ativa, se o funcionário, em razão da vantagem, omite ato de ofício ou o pratica infringindo dever funcional, o aumento é de
@@ -113,7 +113,7 @@ Na corrupção ativa, se o funcionário, em razão da vantagem, omite ato de of�
 - C) um sexto.
 - D) um sexto a um terço.
 - E) metade.
-> ✅ **B** — CP, artigo 333, parágrafo único.
+> ✅ **B** — **Código Penal**, artigo 333, parágrafo único.
 
 ### +1/3
 Na exploração de prestígio, se o agente insinua que o dinheiro também se destina ao juiz ou às demais pessoas citadas, a pena é aumentada de
@@ -122,7 +122,7 @@ Na exploração de prestígio, se o agente insinua que o dinheiro também se des
 - C) um terço.
 - D) metade.
 - E) um terço até a metade.
-> ✅ **C** — CP, artigo 357, parágrafo único.
+> ✅ **C** — **Código Penal**, artigo 357, parágrafo único.
 
 ### +1/3 até a metade
 Na modificação não autorizada de sistema de informações, se resulta dano para a Administração ou para o administrado, a pena é aumentada de
@@ -131,7 +131,7 @@ Na modificação não autorizada de sistema de informações, se resulta dano pa
 - C) um sexto.
 - D) um terço até a metade.
 - E) um sexto a um terço.
-> ✅ **D** — CP, artigo 313-B, parágrafo único.
+> ✅ **D** — **Código Penal**, artigo 313-B, parágrafo único.
 
 ### +1/3 até a metade
 Na coação no curso do processo que envolva crime contra a dignidade sexual, a pena é aumentada de
@@ -140,7 +140,7 @@ Na coação no curso do processo que envolva crime contra a dignidade sexual, a 
 - C) o dobro.
 - D) dois terços.
 - E) um terço até a metade.
-> ✅ **E** — CP, artigo 344, parágrafo único.
+> ✅ **E** — **Código Penal**, artigo 344, parágrafo único.
 
 ### +metade
 No tráfico de influência, se o agente alega ou insinua que a vantagem é também destinada ao funcionário, a pena é aumentada de
@@ -149,7 +149,7 @@ No tráfico de influência, se o agente alega ou insinua que a vantagem é tamb�
 - C) um terço.
 - D) um sexto.
 - E) dois terços.
-> ✅ **A** — CP, artigo 332, parágrafo único.
+> ✅ **A** — **Código Penal**, artigo 332, parágrafo único.
 
 ### Em dobro
 Na fraude processual destinada a produzir efeito em processo penal, ainda não iniciado, as penas
@@ -158,7 +158,7 @@ Na fraude processual destinada a produzir efeito em processo penal, ainda não i
 - C) aumentam-se de um sexto a um terço.
 - D) aumentam-se de um terço.
 - E) aumentam-se de um sexto.
-> ✅ **B** — CP, artigo 347, parágrafo único.
+> ✅ **B** — **Código Penal**, artigo 347, parágrafo único.
 
 ### Diminuída de metade
 Na denunciação caluniosa em que a imputação é de prática de contravenção, a pena é
@@ -167,7 +167,7 @@ Na denunciação caluniosa em que a imputação é de prática de contravenção
 - C) diminuída de metade.
 - D) diminuída de um sexto.
 - E) diminuída de um terço.
-> ✅ **C** — CP, artigo 339, § 2º.
+> ✅ **C** — **Código Penal**, artigo 339, **parágrafo** 2º.
 
 ### Diminuída de metade
 No peculato culposo, a reparação do dano posterior à sentença irrecorrível faz a pena imposta ser
@@ -176,6 +176,6 @@ No peculato culposo, a reparação do dano posterior à sentença irrecorrível 
 - C) reduzida de um terço.
 - D) reduzida de metade.
 - E) reduzida de um sexto.
-> ✅ **D** — CP, artigo 312, § 3º.
+> ✅ **D** — **Código Penal**, artigo 312, **parágrafo** 3º.
 
 <!-- /memoria-questoes -->

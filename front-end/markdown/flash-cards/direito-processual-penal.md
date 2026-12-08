@@ -242,19 +242,19 @@ Edital: **CPP, artigos 251 a 258; 261 a 267; 274; 351 a 372; 394 a 497; 531 a 53
 | Prazo | Onde |
 |---|---|
 | **48 horas** | Carta testemunhável |
-| **2 dias** | Embargos de declaração no CPP; razões do RESE; retratação do juiz no RESE |
+| **2 dias** | Embargos de declaração no **Código de Processo Penal**; razões do **recurso em sentido estrito**; retratação do juiz no **recurso em sentido estrito** |
 | **3 dias** | Razões na apelação de contravenção; razões do assistente |
 | **3 dias úteis** | Antecedência para juntar documento a ser lido no Júri |
-| **5 dias** | RESE; apelação (CPP); rol de testemunhas de plenário; memoriais; embargos de declaração no JECrim |
+| **5 dias** | **Recurso em sentido estrito**; apelação (**Código de Processo Penal**); rol de testemunhas de plenário; memoriais; embargos de declaração no **Juizado Especial Criminal** |
 | **8 dias** | Razões da apelação |
-| **10 dias** | Resposta à acusação; embargos infringentes; apelação no JECrim; sentença após memoriais |
-| **15 dias** | Edital de citação; apelação do ofendido não habilitado (após o prazo do MP) |
-| **20 dias** | RESE contra inclusão ou exclusão de jurado |
-| **30 dias** | AIJ no rito sumário |
-| **60 dias** | AIJ no rito ordinário |
+| **10 dias** | Resposta à acusação; embargos infringentes; apelação no **Juizado Especial Criminal**; sentença após memoriais |
+| **15 dias** | Edital de citação; apelação do ofendido não habilitado (após o prazo do **Ministério Público**) |
+| **20 dias** | **Recurso em sentido estrito** contra inclusão ou exclusão de jurado |
+| **30 dias** | **Audiência de instrução e julgamento** no rito sumário |
+| **60 dias** | **Audiência de instrução e julgamento** no rito ordinário |
 | **90 dias** | Conclusão da 1ª fase do Júri |
 | **20 + 10 minutos** | Alegações orais (ordinário e sumário) |
-| **1h30 / 1h** | Debates / réplica e tréplica no Júri |
+| **1 hora e 30 minutos / 1 hora** | Debates / réplica e tréplica no Júri |
 
 ## Números do Júri
 

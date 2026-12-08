@@ -14,7 +14,7 @@ Recebida a petição inicial ou a denúncia, o ofício de justiça providencia a
 - C) 5 dias.
 - D) 10 dias.
 - E) 1 hora.
-> ✅ **A** — NSCGJ, artigo 87.
+> ✅ **A** — **Normas da Corregedoria**, artigo 87.
 
 ### 24 horas
 A senha de acesso ao processo digital emitida a terceiro pode ser utilizada pelo período de
@@ -23,7 +23,7 @@ A senha de acesso ao processo digital emitida a terceiro pode ser utilizada pelo
 - C) 1 hora.
 - D) 5 dias.
 - E) 12 horas.
-> ✅ **B** — NSCGJ, artigo 1.226-A.
+> ✅ **B** — **Normas da Corregedoria**, artigo 1.226-A.
 
 ### 24 horas
 Encerrado o vínculo do usuário com a unidade, o acesso ao eproc deve ser interrompido em até
@@ -32,7 +32,7 @@ Encerrado o vínculo do usuário com a unidade, o acesso ao eproc deve ser inter
 - C) 24 horas.
 - D) 48 horas.
 - E) 1 hora.
-> ✅ **C** — Res. 963, artigo 16.
+> ✅ **C** — **Resolução** 963, artigo 16.
 
 ### 1 hora
 O advogado sem procuração pode retirar os autos para cópia pelo período de
@@ -41,7 +41,7 @@ O advogado sem procuração pode retirar os autos para cópia pelo período de
 - C) 24 horas.
 - D) 1 hora.
 - E) 30 minutos.
-> ✅ **D** — NSCGJ, artigo 158.
+> ✅ **D** — **Normas da Corregedoria**, artigo 158.
 
 ### 1 hora
 A carga rápida de autos é concedida pelo período de
@@ -50,7 +50,7 @@ A carga rápida de autos é concedida pelo período de
 - C) 2 horas.
 - D) 30 minutos.
 - E) 1 hora.
-> ✅ **E** — NSCGJ, artigo 165.
+> ✅ **E** — **Normas da Corregedoria**, artigo 165.
 
 ### 1 dia
 A conclusão dos autos deve ser feita no prazo de
@@ -59,7 +59,7 @@ A conclusão dos autos deve ser feita no prazo de
 - C) 2 dias.
 - D) 10 dias.
 - E) 24 horas contadas minuto a minuto.
-> ✅ **A** — NSCGJ, artigo 97.
+> ✅ **A** — **Normas da Corregedoria**, artigo 97.
 
 ### 2 dias úteis
 Identificada irregularidade, o servidor em teletrabalho presta esclarecimentos ao gestor em
@@ -68,7 +68,7 @@ Identificada irregularidade, o servidor em teletrabalho presta esclarecimentos a
 - C) 48 dias úteis.
 - D) 10 dias úteis.
 - E) 5 dias úteis.
-> ✅ **B** — Res. 850, artigo 13.
+> ✅ **B** — **Resolução** 850, artigo 13.
 
 ### 3 dias
 Intimado, o advogado que não devolve os autos em quantos dias perde a vista fora do cartório e sofre multa de meio salário mínimo?
@@ -77,7 +77,7 @@ Intimado, o advogado que não devolve os autos em quantos dias perde a vista for
 - C) 3 dias.
 - D) 10 dias.
 - E) 5 dias.
-> ✅ **C** — NSCGJ, artigo 167.
+> ✅ **C** — **Normas da Corregedoria**, artigo 167.
 
 ### 5 dias
 Os atos processuais devem ser executados pelo ofício de justiça no prazo de
@@ -86,7 +86,7 @@ Os atos processuais devem ser executados pelo ofício de justiça no prazo de
 - C) 1 dia.
 - D) 5 dias.
 - E) 15 dias.
-> ✅ **D** — NSCGJ, artigo 97.
+> ✅ **D** — **Normas da Corregedoria**, artigo 97.
 
 ### 5 dias
 Desligado do teletrabalho, o servidor tem para retornar ao trabalho presencial até
@@ -95,7 +95,7 @@ Desligado do teletrabalho, o servidor tem para retornar ao trabalho presencial a
 - C) 10 dias úteis.
 - D) 30 dias úteis.
 - E) 5 dias úteis.
-> ✅ **E** — Res. 850, artigo 19.
+> ✅ **E** — **Resolução** 850, artigo 19.
 
 ### 10 dias
 A carga de autos de processo findo a advogado sem procuração é feita pelo prazo de
@@ -104,7 +104,7 @@ A carga de autos de processo findo a advogado sem procuração é feita pelo pra
 - C) 1 dia.
 - D) 3 dias.
 - E) 30 dias.
-> ✅ **A** — NSCGJ, artigo 161.
+> ✅ **A** — **Normas da Corregedoria**, artigo 161.
 
 ### 10 dias
 O início do teletrabalho deve ser comunicado à Secretaria de Gestão de Pessoas em
@@ -113,7 +113,7 @@ O início do teletrabalho deve ser comunicado à Secretaria de Gestão de Pessoa
 - C) 30 dias úteis.
 - D) 2 dias úteis.
 - E) 5 dias úteis.
-> ✅ **B** — Res. 850.
+> ✅ **B** — **Resolução** 850.
 
 ### 30 dias
 Assumida a corregedoria permanente em caráter definitivo, o juiz faz visita correcional em até
@@ -122,7 +122,7 @@ Assumida a corregedoria permanente em caráter definitivo, o juiz faz visita cor
 - C) 30 dias.
 - D) 15 dias.
 - E) 60 dias.
-> ✅ **C** — NSCGJ, artigo 9º.
+> ✅ **C** — **Normas da Corregedoria**, artigo 9º.
 
 ### 30 dias
 O processo parado aguardando diligência deve ter o fato certificado e a diligência reiterada após mais de
@@ -131,7 +131,7 @@ O processo parado aguardando diligência deve ter o fato certificado e a diligê
 - C) 90 dias.
 - D) 30 dias.
 - E) 10 dias.
-> ✅ **D** — NSCGJ, artigo 99.
+> ✅ **D** — **Normas da Corregedoria**, artigo 99.
 
 ### 30 dias
 Intimado o interessado, os objetos não retirados do cartório podem ser destruídos após
@@ -140,7 +140,7 @@ Intimado o interessado, os objetos não retirados do cartório podem ser destru�
 - C) 60 dias.
 - D) 15 dias.
 - E) 30 dias.
-> ✅ **E** — NSCGJ, artigo 174.
+> ✅ **E** — **Normas da Corregedoria**, artigo 174.
 
 ### 30 dias
 A estação de trabalho presencial do servidor em teletrabalho pode ser desativada depois de decorridos quantos dias do início?
@@ -149,7 +149,7 @@ A estação de trabalho presencial do servidor em teletrabalho pode ser desativa
 - C) 10 dias.
 - D) 90 dias.
 - E) 60 dias.
-> ✅ **A** — Res. 850, artigo 10, § 5º.
+> ✅ **A** — **Resolução** 850, artigo 10, **parágrafo** 5º.
 
 ### 30 dias
 O recurso ao Comitê de Recursos Humanos contra o resultado da progressão ou promoção é interposto em até
@@ -158,16 +158,16 @@ O recurso ao Comitê de Recursos Humanos contra o resultado da progressão ou pr
 - C) 10 dias corridos.
 - D) 60 dias corridos.
 - E) 15 dias corridos.
-> ✅ **B** — LC 1.111, artigos 18 e 26.
+> ✅ **B** — **Lei Complementar** 1.111, artigos 18 e 26.
 
 ### 60 minutos
-A indisponibilidade do eproc entre 12h e 23h prorroga o prazo quando for superior a
+A indisponibilidade do eproc **entre 12 e 23 horas** prorroga o prazo quando for superior a
 - A) 45 minutos.
 - B) 15 minutos.
 - C) 60 minutos.
 - D) 120 minutos.
 - E) 30 minutos.
-> ✅ **C** — Res. 963, artigo 21.
+> ✅ **C** — **Resolução** 963, artigo 21.
 
 ### 200 folhas
 Salvo determinação judicial ou para não seccionar peça, cada volume dos autos não excede
@@ -176,7 +176,7 @@ Salvo determinação judicial ou para não seccionar peça, cada volume dos auto
 - C) 300 folhas.
 - D) 200 folhas.
 - E) 250 folhas.
-> ✅ **D** — NSCGJ, artigo 89.
+> ✅ **D** — **Normas da Corregedoria**, artigo 89.
 
 ### 1 vez por ano
 A correição ordinária nas serventias é feita pelo Juiz Corregedor Permanente
@@ -185,7 +185,7 @@ A correição ordinária nas serventias é feita pelo Juiz Corregedor Permanente
 - C) uma vez por mês.
 - D) duas vezes por ano, em junho e dezembro.
 - E) uma vez por ano, de preferência em dezembro.
-> ✅ **E** — NSCGJ, artigo 8º.
+> ✅ **E** — **Normas da Corregedoria**, artigo 8º.
 
 ### 1 vez por mês
 A inspeção do Juiz Corregedor Permanente em estabelecimentos prisionais tem periodicidade
@@ -194,7 +194,7 @@ A inspeção do Juiz Corregedor Permanente em estabelecimentos prisionais tem pe
 - C) anual.
 - D) semanal.
 - E) trimestral.
-> ✅ **A** — NSCGJ, artigo 13.
+> ✅ **A** — **Normas da Corregedoria**, artigo 13.
 
 ### 1 vez por mês
 As reuniões entre gestor e equipe em teletrabalho têm periodicidade mínima
@@ -203,7 +203,7 @@ As reuniões entre gestor e equipe em teletrabalho têm periodicidade mínima
 - C) semanal.
 - D) semestral.
 - E) trimestral.
-> ✅ **B** — Res. 850, artigo 9º.
+> ✅ **B** — **Resolução** 850, artigo 9º.
 
 ### 70% / 50%
 O teto de teletrabalho por unidade, na cúpula e no 1º grau, é, respectivamente, de
@@ -212,7 +212,7 @@ O teto de teletrabalho por unidade, na cúpula e no 1º grau, é, respectivament
 - C) 70% e 50%.
 - D) 60% e 40%.
 - E) 50% e 70%.
-> ✅ **C** — Res. 850, artigo 9º.
+> ✅ **C** — **Resolução** 850, artigo 9º.
 
 ### 3 ou 4 dias
 O magistrado em teletrabalho deve comparecer ao fórum, conforme o caso, pelo menos
@@ -221,7 +221,7 @@ O magistrado em teletrabalho deve comparecer ao fórum, conforme o caso, pelo me
 - C) 1 ou 2 dias úteis por semana.
 - D) 3 ou 4 dias úteis por semana.
 - E) 5 dias úteis por quinzena.
-> ✅ **D** — Res. 850, artigo 24.
+> ✅ **D** — **Resolução** 850, artigo 24.
 
 ### 25 / 13
 O Órgão Especial é constituído por quantos desembargadores, e qual o quórum de instalação?
@@ -233,13 +233,13 @@ O Órgão Especial é constituído por quantos desembargadores, e qual o quórum
 > ✅ **E** — Regimento Interno, artigo 8º e seguintes.
 
 ### 36 meses
-O estágio probatório previsto na LC 1.111 dura
+O estágio probatório previsto na **Lei Complementar** 1.111 dura
 - A) 36 meses.
 - B) 18 meses.
 - C) 48 meses.
 - D) 12 meses.
 - E) 24 meses.
-> ✅ **A** — LC 1.111, artigo 11.
+> ✅ **A** — **Lei Complementar** 1.111, artigo 11.
 
 ### 20 / 15 / 10 / 7,5%
 O Adicional de Qualificação para doutor, mestre, especialista e graduado é, respectivamente, de
@@ -248,6 +248,6 @@ O Adicional de Qualificação para doutor, mestre, especialista e graduado é, r
 - C) 20%, 10%, 7,5% e 5%.
 - D) 30%, 20%, 10% e 5%.
 - E) 25%, 20%, 15% e 10%.
-> ✅ **B** — LC 1.111, artigo 37-B.
+> ✅ **B** — **Lei Complementar** 1.111, artigo 37-B.
 
 <!-- /memoria-questoes -->

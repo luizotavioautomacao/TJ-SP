@@ -246,9 +246,9 @@ Edital: **Lei 10.261/1968** (Estatuto dos Funcionários Públicos Civis de SP), 
 | **90 dias** | Suspensão máxima; processo administrativo; afastamento na improbidade (+90) |
 | **180 dias** | Afastamento preventivo na 10.261 (+180); suspensão da prescrição na improbidade |
 | **1/10** | Desconto máximo no vencimento para indenizar a Fazenda |
-| **2 anos** | Prescrição de repreensão, suspensão e multa; prazo máximo do TAC e da suspensão da sindicância |
-| **3 anos** | Interstício para o acesso; intervalo mínimo entre dois TACs |
-| **5 anos** | Prescrição de demissão e cassação; reabilitação (artigo 307); exercício e ficha limpa exigidos para TAC e suspensão da sindicância; nova investidura após demissão; novo ANPC após descumprimento |
+| **2 anos** | Prescrição de repreensão, suspensão e multa; prazo máximo do **Termo de Ajustamento de Conduta** e da suspensão da sindicância |
+| **3 anos** | Interstício para o acesso; intervalo mínimo entre dois **Termos de Ajustamento de Conduta** |
+| **5 anos** | Prescrição de demissão e cassação; reabilitação (artigo 307); exercício e ficha limpa exigidos para **Termo de Ajustamento de Conduta** e suspensão da sindicância; nova investidura após demissão; novo **acordo de não persecução civil** após descumprimento |
 | **10 anos** | Nova investidura após demissão a bem do serviço público |
 | **20 anos** | Teto da soma de suspensão de direitos e proibição de contratar na unificação (artigo 18-A) |
 | **8 anos** | Prescrição da improbidade |

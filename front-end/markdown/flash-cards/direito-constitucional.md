@@ -279,13 +279,13 @@ Edital: **Constituição Federal — Título II, Capítulos I, II e III** (direi
 
 | Número | Onde |
 |---|---|
-| **1 ano** | Funcionamento mínimo da associação para o MS coletivo; residência do originário de país lusófono para naturalização; estabilidade do dirigente sindical após o mandato |
+| **1 ano** | Funcionamento mínimo da associação para o **mandado de segurança** coletivo; residência do originário de país lusófono para naturalização; estabilidade do dirigente sindical após o mandato |
 | **2 anos** | Validade máxima do concurso (+ 1 prorrogação igual); limite da prescrição trabalhista após o fim do contrato |
 | **3 anos** | Estabilidade do servidor |
 | **3/5, 2 turnos** | Tratado de direitos humanos com força de emenda |
 | **5 anos** | Prescrição trabalhista; creche até 5 anos; redução da idade mínima do professor |
 | **6 horas** | Turno ininterrupto de revezamento |
-| **8 / 40 horas** | Jornada diária / semanal (EC 141/2026, com transição) |
+| **8 / 40 horas** | Jornada diária / semanal (**Emenda Constitucional** 141/2026, com transição) |
 | **14 / 16 / 18 anos** | Aprendiz / qualquer trabalho / noturno, perigoso ou insalubre |
 | **15 anos** | Residência para a naturalização extraordinária |
 | **30 dias** | Aviso prévio mínimo |
@@ -293,7 +293,7 @@ Edital: **Constituição Federal — Título II, Capítulos I, II e III** (direi
 | **1/3** | Adicional de férias |
 | **62 / 65 anos** | Aposentadoria voluntária na União (mulher / homem) |
 | **70 / 75 anos** | Aposentadoria compulsória |
-| **90,25%** | Teto dos desembargadores em relação aos Ministros do STF |
+| **90,25%** | Teto dos desembargadores em relação aos Ministros do **Supremo Tribunal Federal** |
 | **120 dias** | Licença-gestante |
 | **200 empregados** | Empresa que elege representante dos trabalhadores |
 

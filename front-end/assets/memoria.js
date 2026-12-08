@@ -63,6 +63,7 @@
   const guarda = { get: k => { try { return JSON.parse(localStorage.getItem(k)); } catch { return null; } },
                    set: (k, v) => { try { localStorage.setItem(k, JSON.stringify(v)); } catch {} } };
 
+  const negrito = t => esc(t).replace(/\u0001(.+?)\u0001/g, '<b>$1</b>');
   function paresDaTabela(md, titulo) {
     const linhas = md.split(/\r?\n/);
     const norm = s => s.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '');
@@ -75,7 +76,7 @@
       if (!l.startsWith('|')) { if (pares.length) break; continue; }
       const cel = l.replace(/^\||\|$/g, '').split('|').map(c => c.trim());
       if (cel.length < 2 || cel.every(c => /^:?-{2,}:?$/.test(c))) continue;
-      pares.push({ a: limpa(cel[0]), b: limpa(cel[1]) });
+      pares.push({ a: limpa(cel[0]), b: limpa(cel[1]), bn: limpa(cel[1].replace(/\*\*/g, '\u0001')) }); // bn: carta B com o negrito marcado
     }
     return pares.slice(1); // a primeira linha é o cabeçalho
   }
@@ -113,7 +114,7 @@
     el.innerHTML = `
       <div class="mem-questoes" aria-live="polite"></div>
       <div class="mem-topo">
-        <details class="mem-lista"><summary>Ver todos os pares (${todos.length})</summary><ul>${todos.map(p => `<li><b>${esc(p.a)}</b> — ${esc(p.b)}</li>`).join('')}</ul></details>
+        <details class="mem-lista"><summary>Ver todos os pares (${todos.length})</summary><ul>${todos.map(p => `<li><b>${esc(p.a)}</b> — ${p.bn ? negrito(p.bn) : esc(p.b)}</li>`).join('')}</ul></details>
         ${temQ ? '<div class="mem-gauge"><meter min="0"></meter><span></span></div>' : ''}
       </div>
       <div class="mem-barra">
@@ -159,11 +160,11 @@
     function sorteia() {
       travado = false;
       const escolhidos = embaralha(todos).slice(0, n);
-      cartas = embaralha(escolhidos.flatMap((p, k) => [{ par: k, lado: 0, txt: p.a }, { par: k, lado: 1, txt: p.b }]));
+      cartas = embaralha(escolhidos.flatMap((p, k) => [{ par: k, lado: 0, txt: p.a }, { par: k, lado: 1, txt: p.b, rico: p.bn }]));
       grade.innerHTML = cartas.map((c, i) => `
         <button type="button" class="mem-carta" data-i="${i}" aria-label="Carta ${i + 1}, virada para baixo">
           <span class="mem-face mem-verso" aria-hidden="true">?</span>
-          <span class="mem-face mem-frente${c.lado === 0 ? ' num' : ''}"><small>${esc(titulos[c.lado])}</small>${esc(c.txt)}</span>
+          <span class="mem-face mem-frente${c.lado === 0 ? ' num' : ''}"><small>${esc(titulos[c.lado])}</small><span>${c.rico ? negrito(c.rico) : esc(c.txt)}</span></span>
         </button>`).join('');
       pinta();
     }
@@ -194,9 +195,9 @@
         fila.push(...qs.map(q => ({ q, chave })));
         if (achados === n) termina();
       } else {
-        // par errado: fica aberto até o próximo clique no tabuleiro ou por 10 s
+        // par errado: fica aberto até o próximo clique no tabuleiro ou por 60 s
         abertas.forEach(b => b.classList.add('erro'));
-        volta = setTimeout(fechaErradas, 10000);
+        volta = setTimeout(fechaErradas, 60000);
       }
       pinta();
     }

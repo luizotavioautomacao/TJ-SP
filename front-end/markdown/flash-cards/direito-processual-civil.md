@@ -319,8 +319,8 @@ Edital: **CPC, artigos 144 a 155; 188 a 275; 294 a 311; 318 a 538; 994 a 1.026**
 
 | Prazo | Onde |
 |---|---|
-| **24 horas** | Último dia para ato eletrônico (até as 24h) |
-| **48 horas** | Comparecimento sem prazo fixado (218, §2º) |
+| **24 horas** | Último dia para ato eletrônico (até as **24 horas**) |
+| **48 horas** | Comparecimento sem prazo fixado (218, **parágrafo** 2º) |
 | **1 dia** | Conclusão pelo serventuário (228) |
 | **2 dias úteis** | Envio da citação eletrônica (246) |
 | **3 dias** | Noivos não citados; devolução dos autos após intimação (234); intimação da testemunha (455); alimentos (528); informar o 1º grau do agravo (autos físicos) |
@@ -328,16 +328,16 @@ Edital: **CPC, artigos 144 a 155; 188 a 275; 294 a 311; 318 a 538; 994 a 1.026**
 | **5 dias** | Despachos; atos do serventuário; prazo supletivo da parte; **embargos de declaração**; retratação em apelação; complementar preparo; ajustes do saneamento; contestar cautelar antecedente; baixa dos autos; relator do agravo |
 | **7 dias** | Luto: não citar parentes do morto (dia + 7) |
 | **10 dias** | Decisões interlocutórias; carta de ciência da hora certa; devolução da carta cumprida; providências do autor para citar; recusa da conciliação pelo réu |
-| **15 dias** | Arguir impedimento ou suspeição; emenda; contestação; réplica; **todos os recursos**; aditar a antecipada; impugnação ao cumprimento; pagamento voluntário; conciliação no JEC |
+| **15 dias** | Arguir impedimento ou suspeição; emenda; contestação; réplica; **todos os recursos**; aditar a antecipada; impugnação ao cumprimento; pagamento voluntário; conciliação no **Juizado Especial Cível** |
 | **20 dias** | Antecedência mínima da citação para a conciliação |
 | **20 a 60 dias** | Prazo do edital de citação |
-| **30 dias** | Sentenças; antecedência da audiência de conciliação; pedido principal da cautelar; impugnação da Fazenda; sentença após a AIJ |
+| **30 dias** | Sentenças; antecedência da audiência de conciliação; pedido principal da cautelar; impugnação da Fazenda; sentença após a **audiência de instrução e julgamento** |
 | **45 dias** | Prazo para efetivar a citação |
-| **60 dias** | RPV no Juizado da Fazenda |
+| **60 dias** | **Requisição de pequeno valor** no Juizado da Fazenda |
 | **2 meses** | Prorrogação por transporte difícil; sessões de conciliação |
 | **1 ano** | Processo parado por negligência das partes (485, II); cumprimento requerido após 1 ano (intimação pessoal) |
 | **2 anos** | Ação para rever a tutela estabilizada |
-| **20 / 40 / 60 SM** | Advogado facultativo no JEC / teto do JEC / teto do Juizado da Fazenda |
+| **20 / 40 / 60 salários mínimos** | Advogado facultativo no **Juizado Especial Cível** / teto do **Juizado Especial Cível** / teto do Juizado da Fazenda |
 
 ## Pares que a Vunesp adora confundir
 

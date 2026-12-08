@@ -86,7 +86,7 @@ Na Lei 8.429, a indisponibilidade de bens é, em regra, decidida após a oitiva 
 - C) 15 dias.
 - D) 5 dias.
 - E) 3 dias.
-> ✅ **D** — Artigo 16, § 3º.
+> ✅ **D** — Artigo 16, **parágrafo** 3º.
 
 ### 7 dias
 Encerrada a fase probatória do processo administrativo, a defesa pode apresentar alegações finais em
@@ -185,7 +185,7 @@ O prazo para recorrer da decisão que aplica pena disciplinar é de
 - C) 15 dias.
 - D) 8 dias.
 - E) 30 dias.
-> ✅ **E** — Artigo 312, § 1º.
+> ✅ **E** — Artigo 312, **parágrafo** 1º.
 
 ### 30 dias
 O pedido de reconsideração de decisão do Governador em única instância deve ser apresentado em
@@ -221,7 +221,7 @@ Encerrado o prazo do inquérito civil, a ação de improbidade, se não for caso
 - C) 60 dias.
 - D) 30 dias.
 - E) 90 dias.
-> ✅ **D** — Lei 8.429, artigo 23, § 3º.
+> ✅ **D** — Lei 8.429, artigo 23, **parágrafo** 3º.
 
 ### 60 dias
 A sindicância deve estar concluída no prazo de
@@ -266,7 +266,7 @@ Na Lei 8.429, o afastamento cautelar do agente público é de até
 - C) 60 dias, improrrogáveis.
 - D) 90 dias, prorrogáveis uma vez.
 - E) 30 dias, prorrogáveis duas vezes.
-> ✅ **D** — Artigo 20, § 2º.
+> ✅ **D** — Artigo 20, **parágrafo** 2º.
 
 ### 180 dias
 O afastamento preventivo previsto na Lei 10.261 é de até
@@ -284,7 +284,7 @@ A instauração de inquérito civil ou processo administrativo para apurar impro
 - C) 90 dias.
 - D) 60 dias.
 - E) 365 dias.
-> ✅ **A** — Lei 8.429, artigo 23, § 1º.
+> ✅ **A** — Lei 8.429, artigo 23, **parágrafo** 1º.
 
 ### 1/10
 O desconto no vencimento para indenizar a Fazenda não pode exceder, do seu valor,
@@ -374,7 +374,7 @@ Descumprido o acordo de não persecução civil, o investigado fica impedido de 
 - C) 3 anos.
 - D) 10 anos.
 - E) 8 anos.
-> ✅ **A** — Lei 8.429, artigo 17-B, § 7º.
+> ✅ **A** — Lei 8.429, artigo 17-B, **parágrafo** 7º.
 
 ### 10 anos
 O demitido a bem do serviço público não pode ser investido em novo cargo pelo prazo de

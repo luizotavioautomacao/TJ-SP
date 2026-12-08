@@ -250,22 +250,22 @@ Edital: **Resolução TJSP 850/2021** (teletrabalho) · **Resolução TJSP 963/2
 
 | Número | Onde |
 |---|---|
-| **24 horas** | Autuação (NSCGJ 87); senha de terceiro (1.226-A); corte de acesso ao eproc após o fim do vínculo |
+| **24 horas** | Autuação (**Normas da Corregedoria**, artigo 87); senha de terceiro (1.226-A); corte de acesso ao eproc após o fim do vínculo |
 | **1 hora** | Retirada para cópia sem procuração (158); carga rápida (165) |
 | **1 dia** | Conclusão (97) |
 | **2 dias úteis** | Esclarecimentos do servidor em teletrabalho (850, artigo 13) |
 | **3 dias** | Devolução dos autos após intimação, sob multa de meio salário mínimo (167) |
 | **5 dias** | Execução dos atos (97); retorno ao presencial após desligamento (850, artigo 19) |
-| **10 dias** | Carga de processo findo sem procuração (161); comunicação do teletrabalho à SGP (dias úteis) |
-| **30 dias** | Visita correcional (9º); diligência parada (99); retirada de objetos (174); estação de trabalho desativada (850); recurso ao Comitê de RH (LC 1.111) |
-| **60 minutos** | Indisponibilidade do eproc entre 12h e 23h que prorroga o prazo |
+| **10 dias** | Carga de processo findo sem procuração (161); comunicação do teletrabalho à **Secretaria de Gestão de Pessoas** (dias úteis) |
+| **30 dias** | Visita correcional (9º); diligência parada (99); retirada de objetos (174); estação de trabalho desativada (850); recurso ao Comitê de **Recursos Humanos** (**Lei Complementar** 1.111) |
+| **60 minutos** | Indisponibilidade do eproc **entre 12 e 23 horas** que prorroga o prazo |
 | **200 folhas** | Limite por volume (89) |
 | **1 vez por ano** | Correição ordinária, de preferência em dezembro (8º) |
 | **1 vez por mês** | Visita a presídios (13); reunião mínima no teletrabalho |
 | **70% / 50%** | Teto de teletrabalho: unidades da cúpula / 1º grau |
 | **3 ou 4 dias** | Presença semanal mínima do juiz em teletrabalho |
 | **25 / 13** | Membros do Órgão Especial / quórum de instalação |
-| **36 meses** | Estágio probatório (LC 1.111) |
+| **36 meses** | Estágio probatório (**Lei Complementar** 1.111) |
 | **20 / 15 / 10 / 7,5%** | Adicional de Qualificação: doutor / mestre / especialista / graduado |
 
 ## Pares que a Vunesp adora confundir

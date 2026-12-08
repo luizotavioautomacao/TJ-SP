@@ -139,13 +139,13 @@ Artigos do edital: **293 a 305; 307; 308; 311-A; 312 a 317; 319 a 333; 336 e 337
 
 | Fração | Onde |
 |---|---|
-| **+1/6** | Funcionário que se prevalece do cargo na fé pública (295, 296 §2º, 297 §1º, 299 p.ú.); registro civil (299 p.ú.); anonimato na denunciação caluniosa (339 §1º) |
-| **+1/6 a 1/3** | Falso testemunho (342 §1º); corrupção de testemunha (343 p.ú.) |
-| **+1/3** | Funcionário em fraude de certame (311-A §3º); corrupção passiva com ato violado (317 §1º); cargo em comissão ou direção (327 §2º); corrupção ativa com ato violado (333 p.ú.); exploração de prestígio (357 p.ú.) |
-| **+1/3 até a metade** | Alteração de sistema com dano (313-B p.ú.); coação no curso do processo em crime contra a dignidade sexual (344 p.ú.) |
-| **+metade** | Tráfico de influência (332 p.ú.) |
-| **Em dobro** | Fraude processual em processo penal (347 p.ú.) |
-| **Diminuída de metade** | Denunciação caluniosa de contravenção (339 §2º); reparação no peculato culposo após sentença irrecorrível (312 §3º) |
+| **+1/6** | Funcionário que se prevalece do cargo na fé pública (295, 296 **parágrafo** 2º, 297 **parágrafo** 1º, 299 **parágrafo único**); registro civil (299 **parágrafo único**); anonimato na denunciação caluniosa (339 **parágrafo** 1º) |
+| **+1/6 a 1/3** | Falso testemunho (342 **parágrafo** 1º); corrupção de testemunha (343 **parágrafo único**) |
+| **+1/3** | Funcionário em fraude de certame (311-A **parágrafo** 3º); corrupção passiva com ato violado (317 **parágrafo** 1º); cargo em comissão ou direção (327 **parágrafo** 2º); corrupção ativa com ato violado (333 **parágrafo único**); exploração de prestígio (357 **parágrafo único**) |
+| **+1/3 até a metade** | Alteração de sistema com dano (313-B **parágrafo único**); coação no curso do processo em crime contra a dignidade sexual (344 **parágrafo único**) |
+| **+metade** | Tráfico de influência (332 **parágrafo único**) |
+| **Em dobro** | Fraude processual em processo penal (347 **parágrafo único**) |
+| **Diminuída de metade** | Denunciação caluniosa de contravenção (339 **parágrafo** 2º); reparação no peculato culposo após sentença irrecorrível (312 **parágrafo** 3º) |
 
 ## Crimes expressamente subsidiários ("se o fato não constitui crime mais grave")
 

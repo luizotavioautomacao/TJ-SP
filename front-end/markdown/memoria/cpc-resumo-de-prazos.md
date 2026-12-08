@@ -14,7 +14,7 @@ O ato processual eletrônico praticado no último dia do prazo é tempestivo at�
 - C) as 18 horas.
 - D) as 12 horas.
 - E) as 20 horas.
-> ✅ **A** — CPC, artigo 213.
+> ✅ **A** — **Código de Processo Civil**, artigo 213.
 
 ### 48 horas
 Quando a lei ou o juiz não fixa prazo, a intimação só obriga a comparecimento depois de decorridas
@@ -23,7 +23,7 @@ Quando a lei ou o juiz não fixa prazo, a intimação só obriga a compareciment
 - C) 24 horas.
 - D) 12 horas.
 - E) 72 horas.
-> ✅ **B** — CPC, artigo 218, § 2º.
+> ✅ **B** — **Código de Processo Civil**, artigo 218, **parágrafo** 2º.
 
 ### 1 dia
 O serventuário deve remeter os autos conclusos no prazo de
@@ -32,7 +32,7 @@ O serventuário deve remeter os autos conclusos no prazo de
 - C) 1 dia.
 - D) 10 dias.
 - E) 5 dias.
-> ✅ **C** — CPC, artigo 228.
+> ✅ **C** — **Código de Processo Civil**, artigo 228.
 
 ### 2 dias úteis
 A citação por meio eletrônico deve ser feita, contada da decisão que a determinar, em até
@@ -41,7 +41,7 @@ A citação por meio eletrônico deve ser feita, contada da decisão que a deter
 - C) 5 dias úteis.
 - D) 2 dias úteis.
 - E) 10 dias úteis.
-> ✅ **D** — CPC, artigo 246.
+> ✅ **D** — **Código de Processo Civil**, artigo 246.
 
 ### 3 dias
 Salvo para evitar o perecimento do direito, não se faz a citação de noivos, após o casamento, nos seguintes
@@ -50,7 +50,7 @@ Salvo para evitar o perecimento do direito, não se faz a citação de noivos, a
 - C) 7 dias.
 - D) 15 dias.
 - E) 3 dias.
-> ✅ **E** — CPC, artigo 244, III.
+> ✅ **E** — **Código de Processo Civil**, artigo 244, III.
 
 ### 3 dias
 O advogado intimado a devolver autos que retém além do prazo perde a vista e sofre multa se não os devolver em
@@ -59,7 +59,7 @@ O advogado intimado a devolver autos que retém além do prazo perde a vista e s
 - C) 5 dias.
 - D) 15 dias.
 - E) 1 dia.
-> ✅ **A** — CPC, artigo 234, § 2º.
+> ✅ **A** — **Código de Processo Civil**, artigo 234, **parágrafo** 2º.
 
 ### 3 dias
 O advogado deve juntar o comprovante da intimação da testemunha antes da audiência com antecedência de pelo menos
@@ -68,7 +68,7 @@ O advogado deve juntar o comprovante da intimação da testemunha antes da audi�
 - C) 15 dias.
 - D) 1 dia.
 - E) 10 dias.
-> ✅ **B** — CPC, artigo 455, § 1º.
+> ✅ **B** — **Código de Processo Civil**, artigo 455, **parágrafo** 1º.
 
 ### 3 dias
 No cumprimento de sentença de alimentos, o executado é intimado para pagar, provar que pagou ou justificar em
@@ -77,7 +77,7 @@ No cumprimento de sentença de alimentos, o executado é intimado para pagar, pr
 - C) 3 dias.
 - D) 10 dias.
 - E) 15 dias.
-> ✅ **C** — CPC, artigo 528.
+> ✅ **C** — **Código de Processo Civil**, artigo 528.
 
 ### 3 dias
 No agravo de instrumento com autos não eletrônicos, o agravante junta no 1º grau a cópia da petição em
@@ -86,7 +86,7 @@ No agravo de instrumento com autos não eletrônicos, o agravante junta no 1º g
 - C) 2 dias.
 - D) 3 dias.
 - E) 15 dias.
-> ✅ **D** — CPC, artigo 1.018, § 2º.
+> ✅ **D** — **Código de Processo Civil**, artigo 1.018, **parágrafo** 2º.
 
 ### 3 dias úteis
 O citando por meio eletrônico deve confirmar o recebimento em
@@ -95,7 +95,7 @@ O citando por meio eletrônico deve confirmar o recebimento em
 - C) 15 dias úteis.
 - D) 2 dias úteis.
 - E) 3 dias úteis.
-> ✅ **E** — CPC, artigo 246.
+> ✅ **E** — **Código de Processo Civil**, artigo 246.
 
 ### 5 dias
 O juiz deve proferir os despachos no prazo de
@@ -104,7 +104,7 @@ O juiz deve proferir os despachos no prazo de
 - C) 10 dias.
 - D) 30 dias.
 - E) 1 dia.
-> ✅ **A** — CPC, artigo 226, I.
+> ✅ **A** — **Código de Processo Civil**, artigo 226, I.
 
 ### 5 dias
 O serventuário deve executar os atos processuais no prazo de
@@ -113,7 +113,7 @@ O serventuário deve executar os atos processuais no prazo de
 - C) 2 dias.
 - D) 1 dia.
 - E) 15 dias.
-> ✅ **B** — CPC, artigo 228.
+> ✅ **B** — **Código de Processo Civil**, artigo 228.
 
 ### 5 dias
 Inexistindo preceito legal ou prazo fixado pelo juiz, o ato a cargo da parte deve ser praticado em
@@ -122,7 +122,7 @@ Inexistindo preceito legal ou prazo fixado pelo juiz, o ato a cargo da parte dev
 - C) 5 dias.
 - D) 30 dias.
 - E) 10 dias.
-> ✅ **C** — CPC, artigo 218, § 3º.
+> ✅ **C** — **Código de Processo Civil**, artigo 218, **parágrafo** 3º.
 
 ### 5 dias
 Os embargos de declaração são opostos no prazo de
@@ -131,7 +131,7 @@ Os embargos de declaração são opostos no prazo de
 - C) 15 dias.
 - D) 5 dias.
 - E) 8 dias.
-> ✅ **D** — CPC, artigo 1.023.
+> ✅ **D** — **Código de Processo Civil**, artigo 1.023.
 
 ### 5 dias
 Apelada a sentença que indefere a petição inicial, o juiz pode retratar-se no prazo de
@@ -140,7 +140,7 @@ Apelada a sentença que indefere a petição inicial, o juiz pode retratar-se no
 - C) 30 dias.
 - D) 10 dias.
 - E) 5 dias.
-> ✅ **E** — CPC, artigo 331.
+> ✅ **E** — **Código de Processo Civil**, artigo 331.
 
 ### 5 dias
 Sendo insuficiente o preparo, o recorrente é intimado para complementá-lo em
@@ -149,7 +149,7 @@ Sendo insuficiente o preparo, o recorrente é intimado para complementá-lo em
 - C) 10 dias.
 - D) 15 dias.
 - E) 3 dias.
-> ✅ **A** — CPC, artigo 1.007, § 2º.
+> ✅ **A** — **Código de Processo Civil**, artigo 1.007, **parágrafo** 2º.
 
 ### 5 dias
 Proferido o saneamento, as partes podem pedir esclarecimentos ou ajustes no prazo comum de
@@ -158,7 +158,7 @@ Proferido o saneamento, as partes podem pedir esclarecimentos ou ajustes no praz
 - C) 30 dias.
 - D) 15 dias.
 - E) 10 dias.
-> ✅ **B** — CPC, artigo 357, § 1º.
+> ✅ **B** — **Código de Processo Civil**, artigo 357, **parágrafo** 1º.
 
 ### 5 dias
 Na tutela cautelar requerida em caráter antecedente, o réu contesta em
@@ -167,7 +167,7 @@ Na tutela cautelar requerida em caráter antecedente, o réu contesta em
 - C) 5 dias.
 - D) 15 dias.
 - E) 3 dias.
-> ✅ **C** — CPC, artigo 306.
+> ✅ **C** — **Código de Processo Civil**, artigo 306.
 
 ### 5 dias
 Transitado em julgado o acórdão, os autos devem ser baixados ao juízo de origem em
@@ -176,7 +176,7 @@ Transitado em julgado o acórdão, os autos devem ser baixados ao juízo de orig
 - C) 3 dias.
 - D) 5 dias.
 - E) 10 dias.
-> ✅ **D** — CPC, artigo 1.006.
+> ✅ **D** — **Código de Processo Civil**, artigo 1.006.
 
 ### 5 dias
 Recebido o agravo de instrumento, o relator decide sobre efeito suspensivo ou tutela no prazo de
@@ -185,7 +185,7 @@ Recebido o agravo de instrumento, o relator decide sobre efeito suspensivo ou tu
 - C) 30 dias.
 - D) 3 dias.
 - E) 5 dias.
-> ✅ **E** — CPC, artigo 1.019.
+> ✅ **E** — **Código de Processo Civil**, artigo 1.019.
 
 ### 7 dias
 Não se faz a citação de parente do morto no dia do falecimento e nos seguintes
@@ -194,7 +194,7 @@ Não se faz a citação de parente do morto no dia do falecimento e nos seguinte
 - C) 8 dias.
 - D) 10 dias.
 - E) 3 dias.
-> ✅ **A** — CPC, artigo 244, II.
+> ✅ **A** — **Código de Processo Civil**, artigo 244, II.
 
 ### 10 dias
 O juiz deve proferir decisões interlocutórias no prazo de
@@ -203,7 +203,7 @@ O juiz deve proferir decisões interlocutórias no prazo de
 - C) 15 dias.
 - D) 5 dias.
 - E) 20 dias.
-> ✅ **B** — CPC, artigo 226, II.
+> ✅ **B** — **Código de Processo Civil**, artigo 226, II.
 
 ### 10 dias
 Na citação com hora certa, o escrivão envia carta de ciência ao réu, contada da juntada do mandado, em
@@ -212,7 +212,7 @@ Na citação com hora certa, o escrivão envia carta de ciência ao réu, contad
 - C) 10 dias.
 - D) 5 dias.
 - E) 3 dias.
-> ✅ **C** — CPC, artigo 254.
+> ✅ **C** — **Código de Processo Civil**, artigo 254.
 
 ### 10 dias
 Cumprida a carta, ela é devolvida ao juízo de origem no prazo de
@@ -221,7 +221,7 @@ Cumprida a carta, ela é devolvida ao juízo de origem no prazo de
 - C) 15 dias.
 - D) 10 dias.
 - E) 5 dias.
-> ✅ **D** — CPC, artigo 268.
+> ✅ **D** — **Código de Processo Civil**, artigo 268.
 
 ### 10 dias
 Para a interrupção da prescrição retroagir, o autor deve adotar as providências para a citação em
@@ -230,7 +230,7 @@ Para a interrupção da prescrição retroagir, o autor deve adotar as providên
 - C) 30 dias.
 - D) 5 dias.
 - E) 10 dias.
-> ✅ **E** — CPC, artigo 240, § 2º.
+> ✅ **E** — **Código de Processo Civil**, artigo 240, **parágrafo** 2º.
 
 ### 10 dias
 O réu que não deseja a audiência de conciliação deve peticionar com antecedência, em relação a ela, de
@@ -239,7 +239,7 @@ O réu que não deseja a audiência de conciliação deve peticionar com anteced
 - C) 5 dias.
 - D) 15 dias.
 - E) 20 dias.
-> ✅ **A** — CPC, artigo 334, § 5º.
+> ✅ **A** — **Código de Processo Civil**, artigo 334, **parágrafo** 5º.
 
 ### 15 dias
 A parte alega impedimento ou suspeição, a contar do conhecimento do fato, no prazo de
@@ -248,7 +248,7 @@ A parte alega impedimento ou suspeição, a contar do conhecimento do fato, no p
 - C) 10 dias.
 - D) 5 dias.
 - E) 2 dias.
-> ✅ **B** — CPC, artigo 146.
+> ✅ **B** — **Código de Processo Civil**, artigo 146.
 
 ### 15 dias
 O autor deve emendar ou completar a petição inicial no prazo de
@@ -257,7 +257,7 @@ O autor deve emendar ou completar a petição inicial no prazo de
 - C) 15 dias.
 - D) 10 dias.
 - E) 5 dias.
-> ✅ **C** — CPC, artigo 321.
+> ✅ **C** — **Código de Processo Civil**, artigo 321.
 
 ### 15 dias
 O prazo para contestar no procedimento comum é de
@@ -266,7 +266,7 @@ O prazo para contestar no procedimento comum é de
 - C) 10 dias.
 - D) 15 dias.
 - E) 20 dias.
-> ✅ **D** — CPC, artigo 335.
+> ✅ **D** — **Código de Processo Civil**, artigo 335.
 
 ### 15 dias
 Alegado pelo réu fato impeditivo, modificativo ou extintivo, o autor é ouvido (réplica) em
@@ -275,7 +275,7 @@ Alegado pelo réu fato impeditivo, modificativo ou extintivo, o autor é ouvido 
 - C) 3 dias.
 - D) 5 dias.
 - E) 15 dias.
-> ✅ **E** — CPC, artigo 350.
+> ✅ **E** — **Código de Processo Civil**, artigo 350.
 
 ### 15 dias
 Excetuados os embargos de declaração, o prazo para interpor e responder recursos é de
@@ -284,7 +284,7 @@ Excetuados os embargos de declaração, o prazo para interpor e responder recurs
 - C) 30 dias.
 - D) 10 dias.
 - E) 5 dias.
-> ✅ **A** — CPC, artigo 1.003, § 5º.
+> ✅ **A** — **Código de Processo Civil**, artigo 1.003, **parágrafo** 5º.
 
 ### 15 dias
 Concedida a tutela antecipada antecedente, o autor deve aditar a petição inicial, salvo prazo maior fixado, em
@@ -293,7 +293,7 @@ Concedida a tutela antecipada antecedente, o autor deve aditar a petição inici
 - C) 45 dias.
 - D) 10 dias.
 - E) 30 dias.
-> ✅ **B** — CPC, artigo 303, § 1º, I.
+> ✅ **B** — **Código de Processo Civil**, artigo 303, **parágrafo** 1º, I.
 
 ### 15 dias
 O prazo para o executado impugnar o cumprimento de sentença de quantia é de
@@ -302,7 +302,7 @@ O prazo para o executado impugnar o cumprimento de sentença de quantia é de
 - C) 15 dias.
 - D) 10 dias.
 - E) 3 dias.
-> ✅ **C** — CPC, artigo 525.
+> ✅ **C** — **Código de Processo Civil**, artigo 525.
 
 ### 15 dias
 O devedor é intimado para o pagamento voluntário da quantia no prazo de
@@ -311,7 +311,7 @@ O devedor é intimado para o pagamento voluntário da quantia no prazo de
 - C) 5 dias.
 - D) 15 dias.
 - E) 3 dias.
-> ✅ **D** — CPC, artigo 523.
+> ✅ **D** — **Código de Processo Civil**, artigo 523.
 
 ### 15 dias
 No Juizado Especial Cível, registrado o pedido, a sessão de conciliação é designada no prazo de
@@ -329,7 +329,7 @@ O réu deve ser citado para a audiência de conciliação com antecedência mín
 - C) 30 dias.
 - D) 15 dias.
 - E) 10 dias.
-> ✅ **A** — CPC, artigo 334.
+> ✅ **A** — **Código de Processo Civil**, artigo 334.
 
 ### 20 a 60 dias
 O prazo do edital de citação, fixado pelo juiz, varia entre
@@ -338,7 +338,7 @@ O prazo do edital de citação, fixado pelo juiz, varia entre
 - C) 10 e 30 dias.
 - D) 15 e 30 dias.
 - E) 30 e 90 dias.
-> ✅ **B** — CPC, artigo 257, III.
+> ✅ **B** — **Código de Processo Civil**, artigo 257, III.
 
 ### 30 dias
 O juiz deve proferir a sentença, como regra, no prazo de
@@ -347,7 +347,7 @@ O juiz deve proferir a sentença, como regra, no prazo de
 - C) 30 dias.
 - D) 10 dias.
 - E) 45 dias.
-> ✅ **C** — CPC, artigo 226, III.
+> ✅ **C** — **Código de Processo Civil**, artigo 226, III.
 
 ### 30 dias
 A audiência de conciliação ou mediação é designada com antecedência mínima de
@@ -356,7 +356,7 @@ A audiência de conciliação ou mediação é designada com antecedência míni
 - C) 45 dias.
 - D) 30 dias.
 - E) 15 dias.
-> ✅ **D** — CPC, artigo 334.
+> ✅ **D** — **Código de Processo Civil**, artigo 334.
 
 ### 30 dias
 Efetivada a tutela cautelar antecedente, o pedido principal deve ser formulado em
@@ -365,7 +365,7 @@ Efetivada a tutela cautelar antecedente, o pedido principal deve ser formulado e
 - C) 15 dias.
 - D) 60 dias.
 - E) 30 dias.
-> ✅ **E** — CPC, artigo 308.
+> ✅ **E** — **Código de Processo Civil**, artigo 308.
 
 ### 30 dias
 A Fazenda Pública é intimada para impugnar o cumprimento de sentença no prazo de
@@ -374,7 +374,7 @@ A Fazenda Pública é intimada para impugnar o cumprimento de sentença no prazo
 - C) 10 dias.
 - D) 45 dias.
 - E) 60 dias.
-> ✅ **A** — CPC, artigo 535.
+> ✅ **A** — **Código de Processo Civil**, artigo 535.
 
 ### 30 dias
 Encerrado o debate ou apresentadas as razões finais, o juiz profere a sentença em audiência ou no prazo de
@@ -383,7 +383,7 @@ Encerrado o debate ou apresentadas as razões finais, o juiz profere a sentença
 - C) 60 dias.
 - D) 5 dias.
 - E) 15 dias.
-> ✅ **B** — CPC, artigo 366.
+> ✅ **B** — **Código de Processo Civil**, artigo 366.
 
 ### 45 dias
 A citação deve ser efetivada, a partir da propositura da ação, em até
@@ -392,7 +392,7 @@ A citação deve ser efetivada, a partir da propositura da ação, em até
 - C) 45 dias.
 - D) 15 dias.
 - E) 30 dias.
-> ✅ **C** — CPC, artigo 238, parágrafo único.
+> ✅ **C** — **Código de Processo Civil**, artigo 238, parágrafo único.
 
 ### 60 dias
 No Juizado Especial da Fazenda Pública, a requisição de pequeno valor é paga no prazo máximo de
@@ -410,7 +410,7 @@ Em comarca de difícil transporte, o juiz pode prorrogar os prazos por até
 - C) 1 mês.
 - D) 3 meses.
 - E) 2 meses.
-> ✅ **E** — CPC, artigo 222.
+> ✅ **E** — **Código de Processo Civil**, artigo 222.
 
 ### 2 meses
 Havendo mais de uma sessão de conciliação, elas não podem exceder, da data da primeira,
@@ -419,7 +419,7 @@ Havendo mais de uma sessão de conciliação, elas não podem exceder, da data d
 - C) 1 mês.
 - D) 3 meses.
 - E) 45 dias.
-> ✅ **A** — CPC, artigo 334, § 2º.
+> ✅ **A** — **Código de Processo Civil**, artigo 334, **parágrafo** 2º.
 
 ### 1 ano
 O processo é extinto sem resolução do mérito quando fica parado por negligência das partes durante mais de
@@ -428,7 +428,7 @@ O processo é extinto sem resolução do mérito quando fica parado por negligê
 - C) 3 anos.
 - D) 6 meses.
 - E) 30 dias.
-> ✅ **B** — CPC, artigo 485, II.
+> ✅ **B** — **Código de Processo Civil**, artigo 485, II.
 
 ### 1 ano
 O devedor é intimado pessoalmente, por carta, se o cumprimento de sentença é requerido depois do trânsito em julgado após
@@ -437,7 +437,7 @@ O devedor é intimado pessoalmente, por carta, se o cumprimento de sentença é 
 - C) 1 ano.
 - D) 2 anos.
 - E) 6 meses.
-> ✅ **C** — CPC, artigo 513, § 4º.
+> ✅ **C** — **Código de Processo Civil**, artigo 513, **parágrafo** 4º.
 
 ### 2 anos
 O direito de rever, reformar ou invalidar a tutela antecipada estabilizada extingue-se após
@@ -446,10 +446,10 @@ O direito de rever, reformar ou invalidar a tutela antecipada estabilizada extin
 - C) 1 ano.
 - D) 2 anos.
 - E) 5 anos.
-> ✅ **D** — CPC, artigo 304, § 5º.
+> ✅ **D** — **Código de Processo Civil**, artigo 304, **parágrafo** 5º.
 
-### 20 / 40 / 60 SM
-O limite para dispensar advogado no JEC, o teto do JEC e o teto do Juizado da Fazenda Pública são, em salários mínimos, respectivamente,
+### 20 / 40 / 60 salários mínimos
+O limite para dispensar advogado no **Juizado Especial Cível**, o teto do **Juizado Especial Cível** e o teto do Juizado da Fazenda Pública são, em salários mínimos, respectivamente,
 - A) 10, 20 e 40.
 - B) 20, 60 e 40.
 - C) 40, 60 e 80.
