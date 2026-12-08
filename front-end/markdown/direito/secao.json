@@ -1,0 +1,41 @@
+{
+ "titulo": "⚖️ Direito (lei seca)",
+ "tipo": "doc",
+ "arquivos": {
+  "1-direito-constitucional.md": {
+   "titulo": "Direito Constitucional",
+   "desc": "17 artigos",
+   "ordem": 1
+  },
+  "2-direito-administrativo.md": {
+   "titulo": "Direito Administrativo",
+   "desc": "224 artigos",
+   "ordem": 2
+  },
+  "3-direito-penal.md": {
+   "titulo": "Direito Penal",
+   "desc": "53 artigos",
+   "ordem": 3
+  },
+  "4-direito-processual-penal.md": {
+   "titulo": "Direito Processual Penal",
+   "desc": "278 artigos",
+   "ordem": 4
+  },
+  "5-direito-processual-civil.md": {
+   "titulo": "Direito Processual Civil",
+   "desc": "418 artigos",
+   "ordem": 5
+  },
+  "7-direito-pessoas-com-deficiencia.md": {
+   "titulo": "Direito das Pessoas com Deficiência",
+   "desc": "19 artigos",
+   "ordem": 6
+  },
+  "6-legislacao-interna.md": {
+   "titulo": "Legislação Interna",
+   "desc": "Resumo das normas do TJSP",
+   "ordem": 6
+  }
+ }
+}

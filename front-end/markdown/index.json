@@ -55,6 +55,48 @@
    "questoes": 0
   },
   {
+   "arquivo": "direito/1-direito-constitucional.md",
+   "pasta": "direito",
+   "titulo": "Direito Constitucional",
+   "questoes": 0
+  },
+  {
+   "arquivo": "direito/2-direito-administrativo.md",
+   "pasta": "direito",
+   "titulo": "Direito Administrativo",
+   "questoes": 0
+  },
+  {
+   "arquivo": "direito/3-direito-penal.md",
+   "pasta": "direito",
+   "titulo": "Direito Penal",
+   "questoes": 0
+  },
+  {
+   "arquivo": "direito/4-direito-processual-penal.md",
+   "pasta": "direito",
+   "titulo": "Direito Processual Penal",
+   "questoes": 0
+  },
+  {
+   "arquivo": "direito/5-direito-processual-civil.md",
+   "pasta": "direito",
+   "titulo": "Direito Processual Civil",
+   "questoes": 0
+  },
+  {
+   "arquivo": "direito/6-legislacao-interna.md",
+   "pasta": "direito",
+   "titulo": "Legislação Interna",
+   "questoes": 0
+  },
+  {
+   "arquivo": "direito/7-direito-pessoas-com-deficiencia.md",
+   "pasta": "direito",
+   "titulo": "Direito das Pessoas com Deficiência",
+   "questoes": 0
+  },
+  {
    "arquivo": "edital/edital-2026.md",
    "pasta": "edital",
    "titulo": "Edital de Abertura n.º 02/2026 – Concurso Público",
@@ -620,6 +662,13 @@
    "pasta": "material",
    "titulo": "Direito das Pessoas com Deficiência — Exercícios",
    "questoes": 0
+  },
+  {
+   "arquivo": "mapas/1-direito-constitucional.md",
+   "file": "../recursos/markdown/mapas/1-direito-constitucional.md",
+   "pasta": "mapas",
+   "titulo": "Mapas — Direito Constitucional",
+   "questoes": 0
   }
  ],
  "secoes": {
@@ -763,6 +812,47 @@
       "Lei 8.429/1992",
       "História IX"
      ]
+    }
+   }
+  },
+  "direito": {
+   "titulo": "⚖️ Direito (lei seca)",
+   "tipo": "doc",
+   "arquivos": {
+    "1-direito-constitucional.md": {
+     "titulo": "Direito Constitucional",
+     "desc": "17 artigos",
+     "ordem": 1
+    },
+    "2-direito-administrativo.md": {
+     "titulo": "Direito Administrativo",
+     "desc": "224 artigos",
+     "ordem": 2
+    },
+    "3-direito-penal.md": {
+     "titulo": "Direito Penal",
+     "desc": "53 artigos",
+     "ordem": 3
+    },
+    "4-direito-processual-penal.md": {
+     "titulo": "Direito Processual Penal",
+     "desc": "278 artigos",
+     "ordem": 4
+    },
+    "5-direito-processual-civil.md": {
+     "titulo": "Direito Processual Civil",
+     "desc": "418 artigos",
+     "ordem": 5
+    },
+    "7-direito-pessoas-com-deficiencia.md": {
+     "titulo": "Direito das Pessoas com Deficiência",
+     "desc": "19 artigos",
+     "ordem": 6
+    },
+    "6-legislacao-interna.md": {
+     "titulo": "Legislação Interna",
+     "desc": "Resumo das normas do TJSP",
+     "ordem": 6
     }
    }
   },
@@ -964,7 +1054,7 @@
    }
   },
   "historias": {
-   "titulo": "Histórias de fixação (Direito + Português Vunesp)",
+   "titulo": "📖 Histórias de fixação (Direito + Português Vunesp)",
    "tipo": "doc",
    "arquivos": {
     "direito-penal.md": {
@@ -1111,6 +1201,17 @@
      "titulo": "Direito das Pessoas com Deficiência — Exercícios",
      "desc": "1 blocos de exercícios",
      "ordem": 14
+    }
+   }
+  },
+  "mapas": {
+   "titulo": "🗺️ Mapas Complementares",
+   "tipo": "doc",
+   "arquivos": {
+    "1-direito-constitucional.md": {
+     "titulo": "Direito Constitucional",
+     "desc": "16 figuras em tabelas e diagramas",
+     "ordem": 1
     }
    }
   }

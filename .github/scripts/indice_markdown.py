@@ -29,7 +29,8 @@ QUESTAO = re.compile(r'^\*\*[A-Z]+-?\d+\.\*\*', re.M)
 TITULO = re.compile(r'^#\s+(.+?)\s*$', re.M)
 IGNORAR = {'img'}  # pastas de figuras
 # Seções que moram no submódulo privado `recursos/`: só entram no índice quando ele está baixado (no deploy, não está)
-EXTERNAS = {'material': 'recursos/markdown/material/tjsp-esquematizada-especificas'}
+EXTERNAS = {'material': 'recursos/markdown/material/tjsp-esquematizada-especificas',
+            'mapas': 'recursos/markdown/mapas'}
 
 # Histórias reutilizáveis: uma linha "<!-- historia: R -->" em qualquer .md (prova, simulado, aula) inclui
 # estudar/historia-r.md (texto + linhas do gabarito). O leitor (front-end/index.html) faz a mesma composição.

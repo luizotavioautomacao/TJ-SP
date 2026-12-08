@@ -297,16 +297,16 @@ h2.section { scroll-margin-top: 16px; }
 // uma pasta nova vira seção sozinha, e os arquivos soltos na raiz de markdown/ caem em "Outros".
 // tipo: 'simulado' (questões com gabarito), 'doc' (leitura) ou 'auto' (decide pelas questões do arquivo).
 const SECOES = [
-  { pasta: 'edital', titulo: 'Edital', tipo: 'doc' },
-  { pasta: 'provas', titulo: 'Provas anteriores (oficiais)', tipo: 'simulado', ordem: 'desc' },
-  { pasta: 'simulados', titulo: 'Simulados autorais (estilo Vunesp, não são provas reais)', tipo: 'simulado' },
+  { pasta: 'edital', titulo: '📜 Edital', tipo: 'doc' },
+  { pasta: 'provas', titulo: '📝 Provas anteriores (oficiais)', tipo: 'simulado', ordem: 'desc' },
+  { pasta: 'simulados', titulo: '🎯 Simulados autorais (estilo Vunesp, não são provas reais)', tipo: 'simulado' },
   // Uma história por arquivo (estudar/historia-<romano>.md); provas, simulados e aulas a incluem com <!-- historia: R -->
   { pasta: 'estudar', titulo: '👉 Comece aqui: Questões para Estudar (por história)', tipo: 'simulado' },
-  { pasta: 'flash-cards', titulo: 'Flash cards', tipo: 'doc' },
+  { pasta: 'flash-cards', titulo: '🗂️ Flash cards', tipo: 'doc' },
 ];
-const OUTROS = { pasta: '', titulo: 'Outros', tipo: 'auto' };
+const OUTROS = { pasta: '', titulo: '📁 Outros', tipo: 'auto' };
 // Ordem das seções na página inicial (vale também para as de secao.json); as não listadas vêm depois, e "Outros" por último
-const ORDEM_SECOES = ['estudar', 'exercicios', 'fixacao', 'revisao', 'memoria', 'flash-cards', 'historias', 'simulados', 'provas', 'aprofundamento', 'edital'];
+const ORDEM_SECOES = ['estudar', 'direito', 'exercicios', 'fixacao', 'revisao', 'memoria', 'mapas', 'flash-cards', 'historias', 'simulados', 'provas', 'aprofundamento', 'edital'];
 
 // Opcional, por arquivo: id (mantém links ?s=... antigos e as respostas salvas), título e descrição.
 // Uma pasta também pode trazer essa configuração num secao.json próprio (ver .github/scripts/indice_markdown.py).
@@ -966,7 +966,7 @@ async function renderDoc(doc) {
 
   botaoTopo();
 
-  if (location.hash) document.getElementById(decodeURIComponent(location.hash.slice(1)))?.scrollIntoView();
+  if (location.hash) document.getElementById(decodeURIComponent(location.hash.slice(1)))?.scrollIntoView({ behavior: 'instant' });
 }
 
 (async () => {
