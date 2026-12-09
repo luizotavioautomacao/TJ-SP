@@ -2062,6 +2062,8 @@
 
 <script>
   document.getElementById('igniteButton').addEventListener('click', () => {
+    if (window.__chamaAcesa) return;
+    window.__chamaAcesa = true;
     const lamp = document.getElementById('lampadaImg');
     let count = 0;
     const interval = setInterval(() => {
@@ -2070,9 +2072,16 @@
       if (count >= 6) clearInterval(interval);
     }, 333);
 
+    /* 0,4 s depois de começar a piscar, o foguete sobe até o topo; ao chegar, vai para o app */
+    const SOBE_MS = 1200;
     setTimeout(() => {
-      window.location.href = 'front-end/';
-    }, 2032);
+      const foguete = document.getElementById('back-top');
+      const sobe = window.innerHeight - foguete.getBoundingClientRect().bottom;
+      foguete.style.transition = 'transform ' + SOBE_MS + 'ms cubic-bezier(.5,0,.9,.6)';
+      foguete.style.transform = 'translateY(' + (-sobe) + 'px)';
+      try { window.scrollTo({ top: 0, behavior: 'smooth' }); } catch (_) { window.scrollTo(0, 0); }
+      setTimeout(() => { window.location.href = 'front-end/'; }, SOBE_MS + 50);
+    }, 400);
   });
 </script>
 
