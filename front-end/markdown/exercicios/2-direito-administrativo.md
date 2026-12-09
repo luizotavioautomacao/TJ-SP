@@ -10,6 +10,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 
 **DA-1.** Servidor que, dolosamente, usa em obra particular máquinas do órgão pratica ato que
 
+> 🏷️ [Artigo 9º · Lei 8.429/1992](?doc=direito/2-direito-administrativo#lia-art-9)
+
 - [ ] A) não é improbidade.
 - [ ] B) importa enriquecimento ilícito.
 - [ ] C) é punível apenas se houver culpa grave.
@@ -17,6 +19,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 - [ ] E) causa apenas lesão ao erário.
 
 **DA-2.** A conduta apenas culposa que causa perda patrimonial
+
+> 🏷️ [Artigo 1º, §1º · Lei 8.429/1992](?doc=direito/2-direito-administrativo#lia-art-1-p-1)
 
 - [ ] A) configura o ato do artigo 11.
 - [ ] B) configura improbidade se o dano for elevado.
@@ -26,6 +30,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 
 **DA-3.** No ato que atenta contra os princípios (artigo 11), a lei prevê
 
+> 🏷️ [Artigo 12, III · Lei 8.429/1992](?doc=direito/2-direito-administrativo#lia-art-12-inc-3)
+
 - [ ] A) apenas advertência.
 - [ ] B) cassação dos direitos políticos.
 - [ ] C) suspensão dos direitos políticos por 12 anos.
@@ -33,6 +39,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 - [ ] E) multa civil e proibição de contratar, sem perda da função.
 
 **DA-4.** A indisponibilidade de bens na ação de improbidade
+
+> 🏷️ [Artigo 16 · Lei 8.429/1992](?doc=direito/2-direito-administrativo#lia-art-16)
 
 - [ ] A) é automática com o recebimento da inicial.
 - [ ] B) alcança qualquer quantia em poupança.
@@ -42,6 +50,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 
 **DA-5.** O agente pode ser afastado cautelarmente, sem prejuízo da remuneração, por
 
+> 🏷️ [Artigo 20 · Lei 8.429/1992](?doc=direito/2-direito-administrativo#lia-art-20)
+
 - [ ] A) até 30 dias, sem remuneração.
 - [ ] B) até o trânsito em julgado.
 - [ ] C) até 90 dias, prorrogáveis uma vez.
@@ -49,6 +59,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 - [ ] E) tempo indeterminado.
 
 **DA-6.** A ação para aplicar as sanções da Lei 8.429 prescreve em
+
+> 🏷️ [Artigo 23 · Lei 8.429/1992](?doc=direito/2-direito-administrativo#lia-art-23)
 
 - [ ] A) 8 anos do ajuizamento.
 - [ ] B) 4 anos da descoberta.
@@ -58,6 +70,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 
 **DA-7.** Representar por improbidade contra quem se sabe inocente é
 
+> 🏷️ [Artigo 19 · Lei 8.429/1992](?doc=direito/2-direito-administrativo#lia-art-19)
+
 - [ ] A) contravenção penal.
 - [ ] B) mero ilícito civil.
 - [ ] C) crime punido com detenção e multa.
@@ -65,6 +79,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 - [ ] E) ato do artigo 11, apenas.
 
 **DA-8.** Para a Lei de Improbidade, dolo é
+
+> 🏷️ [Artigo 1º · Lei 8.429/1992](?doc=direito/2-direito-administrativo#lia-art-1)
 
 - [ ] A) a vontade livre e consciente de alcançar o resultado ilícito.
 - [ ] B) a imprudência reiterada.
@@ -74,6 +90,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 
 **DA-9.** É agente público, para a lei,
 
+> 🏷️ [Artigo 2º · Lei 8.429/1992](?doc=direito/2-direito-administrativo#lia-art-2)
+
 - [ ] A) somente o agente político.
 - [ ] B) quem exerce função pública, ainda que transitoriamente ou sem remuneração.
 - [ ] C) somente o concursado.
@@ -81,6 +99,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 - [ ] E) apenas o servidor estável.
 
 **DA-10.** Um empresário que não é agente público induz dolosamente a prática do ato. Ele
+
+> 🏷️ [Artigo 3º · Lei 8.429/1992](?doc=direito/2-direito-administrativo#lia-art-3)
 
 - [ ] A) só responde penalmente.
 - [ ] B) responde pela Lei de Improbidade.
@@ -90,6 +110,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 
 **DA-11.** O sucessor de quem causou dano ao erário está sujeito
 
+> 🏷️ [Artigo 8º · Lei 8.429/1992](?doc=direito/2-direito-administrativo#lia-art-8)
+
 - [ ] A) à multa civil integral.
 - [ ] B) à suspensão de direitos políticos.
 - [ ] C) a todas as sanções.
@@ -97,6 +119,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 - [ ] E) a nada, em qualquer caso.
 
 **DA-12.** Na fusão de empresas, a responsabilidade da sucessora, salvo simulação ou fraude, restringe-se
+
+> 🏷️ [Artigo 8º-A, parágrafo único · Lei 8.429/1992](?doc=direito/2-direito-administrativo#lia-art-8-a-p-u)
 
 - [ ] A) a todas as sanções da lei.
 - [ ] B) à multa civil em dobro.
@@ -106,6 +130,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 
 **DA-13.** Receber dinheiro de empresa para facilitar contrato é ato que
 
+> 🏷️ [Artigo 9º · Lei 8.429/1992](?doc=direito/2-direito-administrativo#lia-art-9)
+
 - [ ] A) é mera infração disciplinar.
 - [ ] B) causa lesão ao erário sem enriquecimento.
 - [ ] C) apenas viola princípios.
@@ -113,6 +139,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 - [ ] E) importa enriquecimento ilícito.
 
 **DA-14.** Patrimônio desproporcional à renda do agente caracteriza ato do artigo 9º, cabendo
+
+> 🏷️ [Artigo 9º, VII · Lei 8.429/1992](?doc=direito/2-direito-administrativo#lia-art-9-inc-7)
 
 - [ ] A) à lei presumir o dano ao erário.
 - [ ] B) ao juiz presumir a licitude.
@@ -122,6 +150,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 
 **DA-15.** Para o ato de lesão ao erário, exige-se
 
+> 🏷️ [Artigo 10 · Lei 8.429/1992](?doc=direito/2-direito-administrativo#lia-art-10)
+
 - [ ] A) enriquecimento do agente.
 - [ ] B) dano presumido.
 - [ ] C) perda patrimonial efetiva e comprovada.
@@ -129,6 +159,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 - [ ] E) apenas violação formal.
 
 **DA-16.** Dispensar indevidamente licitação, causando perda patrimonial efetiva, é ato
+
+> 🏷️ [Artigo 10, VIII · Lei 8.429/1992](?doc=direito/2-direito-administrativo#lia-art-10-inc-8)
 
 - [ ] A) que só viola princípios.
 - [ ] B) atípico.
@@ -138,6 +170,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 
 **DA-17.** O rol de condutas do artigo 11, após a Lei 14.230/2021, é
 
+> 🏷️ [Artigo 11 · Lei 8.429/1992](?doc=direito/2-direito-administrativo#lia-art-11)
+
 - [ ] A) aberto à analogia.
 - [ ] B) taxativo.
 - [ ] C) definido por regulamento.
@@ -145,6 +179,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 - [ ] E) exemplificativo.
 
 **DA-18.** Nomear parente até o terceiro grau para cargo em comissão, em regra, é ato que
+
+> 🏷️ [Artigo 11, XI · Lei 8.429/1992](?doc=direito/2-direito-administrativo#lia-art-11-inc-11)
 
 - [ ] A) só é vedado para parente de 1º grau.
 - [ ] B) causa necessariamente lesão ao erário.
@@ -154,6 +190,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 
 **DA-19.** No ato do artigo 9º, a suspensão dos direitos políticos pode chegar a
 
+> 🏷️ [Artigo 12, I · Lei 8.429/1992](?doc=direito/2-direito-administrativo#lia-art-12-inc-1)
+
 - [ ] A) 4 anos.
 - [ ] B) 8 anos.
 - [ ] C) 14 anos.
@@ -161,6 +199,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 - [ ] E) 20 anos.
 
 **DA-20.** No ato do artigo 10, a proibição de contratar com o poder público é de até
+
+> 🏷️ [Artigo 12, II · Lei 8.429/1992](?doc=direito/2-direito-administrativo#lia-art-12-inc-2)
 
 - [ ] A) 10 anos.
 - [ ] B) 4 anos.
@@ -170,6 +210,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 
 **DA-21.** A multa civil no ato do artigo 11 pode chegar a
 
+> 🏷️ [Artigo 12, III · Lei 8.429/1992](?doc=direito/2-direito-administrativo#lia-art-12-inc-3)
+
 - [ ] A) o valor do acréscimo patrimonial.
 - [ ] B) 100 vezes a remuneração.
 - [ ] C) o dobro do dano.
@@ -177,6 +219,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 - [ ] E) 12 salários mínimos.
 
 **DA-22.** As sanções da Lei de Improbidade somente podem ser executadas
+
+> 🏷️ [Artigo 12, §9º · Lei 8.429/1992](?doc=direito/2-direito-administrativo#lia-art-12-p-9)
 
 - [ ] A) após a sentença de primeiro grau.
 - [ ] B) após o recebimento da inicial.
@@ -186,6 +230,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 
 **DA-23.** O agente que se recusa a prestar a declaração de bens está sujeito à
 
+> 🏷️ [Artigo 13, §3º · Lei 8.429/1992](?doc=direito/2-direito-administrativo#lia-art-13-p-3)
+
 - [ ] A) advertência.
 - [ ] B) repreensão.
 - [ ] C) demissão.
@@ -193,6 +239,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 - [ ] E) multa de um salário mínimo.
 
 **DA-24.** A representação para apurar improbidade pode ser feita por
+
+> 🏷️ [Artigo 14 · Lei 8.429/1992](?doc=direito/2-direito-administrativo#lia-art-14)
 
 - [ ] A) apenas servidor.
 - [ ] B) qualquer pessoa.
@@ -202,6 +250,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 
 **DA-25.** A indisponibilidade não pode recair sobre quantia em conta de até
 
+> 🏷️ [Artigo 16, §13 · Lei 8.429/1992](?doc=direito/2-direito-administrativo#lia-art-16-p-13)
+
 - [ ] A) 10 salários mínimos.
 - [ ] B) 100 salários mínimos.
 - [ ] C) 40 salários mínimos.
@@ -209,6 +259,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 - [ ] E) 20 salários mínimos.
 
 **DA-26.** A contestação na ação de improbidade deve ser apresentada em
+
+> 🏷️ [Artigo 17, §7º · Lei 8.429/1992](?doc=direito/2-direito-administrativo#lia-art-17-p-7)
 
 - [ ] A) 10 dias.
 - [ ] B) 15 dias.
@@ -218,6 +270,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 
 **DA-27.** Na ação de improbidade, a revelia
 
+> 🏷️ [Artigo 17, §19, I · Lei 8.429/1992](?doc=direito/2-direito-administrativo#lia-art-17-p-19-inc-1)
+
 - [ ] A) não gera presunção de veracidade dos fatos.
 - [ ] B) autoriza julgamento imediato de procedência.
 - [ ] C) extingue o processo.
@@ -225,6 +279,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 - [ ] E) inverte o ônus da prova.
 
 **DA-28.** O acordo de não persecução civil exige, no mínimo,
+
+> 🏷️ [Artigo 17-B · Lei 8.429/1992](?doc=direito/2-direito-administrativo#lia-art-17-b)
 
 - [ ] A) a confissão pública.
 - [ ] B) a prisão domiciliar.
@@ -234,6 +290,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 
 **DA-29.** Comprovada a incapacidade financeira, o débito pode ser parcelado em até
 
+> 🏷️ [Artigo 18, §4º · Lei 8.429/1992](?doc=direito/2-direito-administrativo#lia-art-18-p-4)
+
 - [ ] A) 24 parcelas.
 - [ ] B) 12 parcelas.
 - [ ] C) 36 parcelas.
@@ -241,6 +299,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 - [ ] E) 48 parcelas mensais.
 
 **DA-30.** A absolvição criminal que impede a ação de improbidade é a que conclui
+
+> 🏷️ [Artigo 21, §3º · Lei 8.429/1992](?doc=direito/2-direito-administrativo#lia-art-21-p-3)
 
 - [ ] A) pela inexistência da conduta ou negativa de autoria.
 - [ ] B) pela falta de provas.
@@ -250,6 +310,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 
 **DA-31.** A instauração de inquérito civil suspende a prescrição por, no máximo,
 
+> 🏷️ [Artigo 23, §1º · Lei 8.429/1992](?doc=direito/2-direito-administrativo#lia-art-23-p-1)
+
 - [ ] A) 365 dias.
 - [ ] B) 30 dias.
 - [ ] C) 180 dias.
@@ -257,6 +319,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 - [ ] E) 90 dias.
 
 **DA-32.** O inquérito civil por improbidade deve ser concluído em
+
+> 🏷️ [Artigo 23, §2º · Lei 8.429/1992](?doc=direito/2-direito-administrativo#lia-art-23-p-2)
 
 - [ ] A) 2 anos.
 - [ ] B) 365 dias, prorrogável uma vez.
@@ -266,6 +330,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 
 **DA-33.** Interrompida a prescrição na ação de improbidade, o prazo recomeça
 
+> 🏷️ [Artigo 23, §5º · Lei 8.429/1992](?doc=direito/2-direito-administrativo#lia-art-23-p-5)
+
 - [ ] A) pela metade.
 - [ ] B) suspenso até o trânsito.
 - [ ] C) por um terço.
@@ -273,6 +339,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 - [ ] E) por inteiro.
 
 **DA-34.** O ressarcimento ao erário, na Lei de Improbidade, diferencia o ato do artigo 10 por exigir
+
+> 🏷️ [Artigos 10 e 21, I · Lei 8.429/1992](?doc=direito/2-direito-administrativo#lia-art-21-inc-1)
 
 - [ ] A) condenação penal.
 - [ ] B) culpa grave.
@@ -282,6 +350,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 
 **DA-35.** A aprovação das contas pelo Tribunal de Contas
 
+> 🏷️ [Artigo 21, II · Lei 8.429/1992](?doc=direito/2-direito-administrativo#lia-art-21-inc-2)
+
 - [ ] A) não impede a aplicação das sanções de improbidade.
 - [ ] B) impede o ressarcimento.
 - [ ] C) equivale a absolvição.
@@ -290,6 +360,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 
 **DA-36.** Perda da função e suspensão dos direitos políticos efetivam-se
 
+> 🏷️ [Artigo 20 · Lei 8.429/1992](?doc=direito/2-direito-administrativo#lia-art-20)
+
 - [ ] A) por ato administrativo.
 - [ ] B) com o recebimento da inicial.
 - [ ] C) com a indisponibilidade.
@@ -297,6 +369,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 - [ ] E) somente com o trânsito em julgado da sentença condenatória.
 
 **DA-37.** Somadas por unificação, a suspensão dos direitos políticos e a proibição de contratar não podem ultrapassar
+
+> 🏷️ [Artigo 18-A, parágrafo único · Lei 8.429/1992](?doc=direito/2-direito-administrativo#lia-art-18-a-p-u)
 
 - [ ] A) 14 anos.
 - [ ] B) 12 anos.
@@ -308,6 +382,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 
 **DA-38.** Para o Estatuto, funcionário público é a pessoa
 
+> 🏷️ [Artigo 3º · Lei 10.261/1968](?doc=direito/2-direito-administrativo#est-art-3)
+
 - [ ] A) legalmente investida em cargo público.
 - [ ] B) aprovada em concurso, ainda sem posse.
 - [ ] C) ocupante de mandato.
@@ -315,6 +391,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 - [ ] E) que presta qualquer serviço ao Estado.
 
 **DA-39.** O conjunto de classes da mesma natureza, escalonadas, é a
+
+> 🏷️ [Artigos 7º a 9º · Lei 10.261/1968](?doc=direito/2-direito-administrativo#est-art-7)
 
 - [ ] A) carreira.
 - [ ] B) quadro.
@@ -324,6 +402,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 
 **DA-40.** É forma de provimento prevista no Estatuto
 
+> 🏷️ [Artigo 11 · Lei 10.261/1968](?doc=direito/2-direito-administrativo#est-art-11)
+
 - [ ] A) a reversão.
 - [ ] B) a remoção.
 - [ ] C) a substituição eventual.
@@ -331,6 +411,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 - [ ] E) a exoneração.
 
 **DA-41.** A nota máxima atribuída aos títulos em concurso é de
+
+> 🏷️ [Artigo 14 · Lei 10.261/1968](?doc=direito/2-direito-administrativo#est-art-14)
 
 - [ ] A) 60 pontos.
 - [ ] B) 30 pontos.
@@ -340,6 +422,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 
 **DA-42.** A reintegração decorre de
 
+> 🏷️ [Artigo 30 · Lei 10.261/1968](?doc=direito/2-direito-administrativo#est-art-30)
+
 - [ ] A) liminar em mandado de segurança.
 - [ ] B) pedido do ex-servidor, sem ressarcimento.
 - [ ] C) ato discricionário do chefe.
@@ -347,6 +431,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 - [ ] E) decisão judicial transitada em julgado, com ressarcimento.
 
 **DA-43.** O decreto de reintegração deve ser expedido em até
+
+> 🏷️ [Artigo 30 · Lei 10.261/1968](?doc=direito/2-direito-administrativo#est-art-30)
 
 - [ ] A) 90 dias.
 - [ ] B) 30 dias do trânsito em julgado.
@@ -356,6 +442,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 
 **DA-44.** O retorno do aposentado ao serviço público chama-se
 
+> 🏷️ [Artigo 35 · Lei 10.261/1968](?doc=direito/2-direito-administrativo#est-art-35)
+
 - [ ] A) reintegração.
 - [ ] B) reversão.
 - [ ] C) readmissão.
@@ -363,6 +451,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 - [ ] E) aproveitamento.
 
 **DA-45.** O reingresso do funcionário em disponibilidade é o
+
+> 🏷️ [Artigo 37 · Lei 10.261/1968](?doc=direito/2-direito-administrativo#est-art-37)
 
 - [ ] A) readmissão.
 - [ ] B) remoção.
@@ -372,6 +462,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 
 **DA-46.** O ex-funcionário exonerado que volta sem ressarcimento é
 
+> 🏷️ [Artigo 39 · Lei 10.261/1968](?doc=direito/2-direito-administrativo#est-art-39)
+
 - [ ] A) readmitido.
 - [ ] B) revertido.
 - [ ] C) reintegrado.
@@ -379,6 +471,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 - [ ] E) readaptado.
 
 **DA-47.** O interstício para o acesso é de
+
+> 🏷️ [Artigo 33 · Lei 10.261/1968](?doc=direito/2-direito-administrativo#est-art-33)
 
 - [ ] A) 4 anos.
 - [ ] B) 1 ano.
@@ -388,6 +482,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 
 **DA-48.** A readaptação depende de
 
+> 🏷️ [Artigo 41 · Lei 10.261/1968](?doc=direito/2-direito-administrativo#est-art-41)
+
 - [ ] A) lei específica para cada caso.
 - [ ] B) decisão judicial.
 - [ ] C) inspeção médica.
@@ -395,6 +491,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 - [ ] E) permuta.
 
 **DA-49.** A readaptação
+
+> 🏷️ [Artigo 42 · Lei 10.261/1968](?doc=direito/2-direito-administrativo#est-art-42)
 
 - [ ] A) suspende o vencimento.
 - [ ] B) reduz o vencimento proporcionalmente.
@@ -404,6 +502,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 
 **DA-50.** A mudança do funcionário de uma repartição para outra da mesma Secretaria é a
 
+> 🏷️ [Artigo 43 · Lei 10.261/1968](?doc=direito/2-direito-administrativo#est-art-43)
+
 - [ ] A) remoção.
 - [ ] B) substituição.
 - [ ] C) transferência.
@@ -411,6 +511,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 - [ ] E) readaptação.
 
 **DA-51.** A remoção de ofício para fora da localidade de residência é vedada no período de
+
+> 🏷️ [Artigo 45 · Lei 10.261/1968](?doc=direito/2-direito-administrativo#est-art-45)
 
 - [ ] A) 3 meses antes até 6 meses depois.
 - [ ] B) 6 meses antes até 3 meses depois das eleições.
@@ -420,6 +522,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 
 **DA-52.** O Estatuto aplica-se aos funcionários
 
+> 🏷️ [Artigo 1º · Lei 10.261/1968](?doc=direito/2-direito-administrativo#est-art-1)
+
 - [ ] A) dos três Poderes do Estado e do Tribunal de Contas, ressalvada legislação especial.
 - [ ] B) dos Municípios paulistas.
 - [ ] C) apenas do Poder Executivo.
@@ -427,6 +531,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 - [ ] E) das empresas estatais regidas pela CLT.
 
 **DA-53.** É vedado atribuir ao funcionário serviços diversos dos de seu cargo, **exceto**
+
+> 🏷️ [Artigo 10 · Lei 10.261/1968](?doc=direito/2-direito-administrativo#est-art-10)
 
 - [ ] A) qualquer tarefa pedida pelo superior.
 - [ ] B) tarefas de outro Poder.
@@ -436,6 +542,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 
 **DA-54.** A nomeação para cargo efetivo obedece
 
+> 🏷️ [Artigo 20 · Lei 10.261/1968](?doc=direito/2-direito-administrativo#est-art-20)
+
 - [ ] A) à ordem de classificação no concurso.
 - [ ] B) ao sorteio.
 - [ ] C) à idade dos candidatos.
@@ -443,6 +551,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 - [ ] E) à escolha livre da autoridade.
 
 **DA-55.** A substituição no impedimento temporário alcança o ocupante de cargo de
+
+> 🏷️ [Artigo 23 · Lei 10.261/1968](?doc=direito/2-direito-administrativo#est-art-23)
 
 - [ ] A) cargo vitalício apenas.
 - [ ] B) estágio.
@@ -454,6 +564,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 
 **DA-56.** Pela Lei 10.261/1968, o prazo para a posse é de
 
+> 🏷️ [Artigo 52 · Lei 10.261/1968](?doc=direito/2-direito-administrativo#est-art-52)
+
 - [ ] A) 30 dias da publicação do ato de provimento, prorrogável por mais 30 a requerimento.
 - [ ] B) 30 dias, improrrogável.
 - [ ] C) 15 dias, improrrogável.
@@ -461,6 +573,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 - [ ] E) 60 dias, prorrogável por mais 60.
 
 **DA-57.** O tempo prestado anteriormente a um Município conta, no serviço estadual paulista,
+
+> 🏷️ [Artigos 76 e 77 · Lei 10.261/1968](?doc=direito/2-direito-administrativo#est-art-77)
 
 - [ ] A) para nenhum efeito.
 - [ ] B) apenas para promoção.
@@ -470,6 +584,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 
 **DA-58.** Posse é o ato
 
+> 🏷️ [Artigo 46 · Lei 10.261/1968](?doc=direito/2-direito-administrativo#est-art-46)
+
 - [ ] A) que publica a nomeação.
 - [ ] B) que encerra o estágio probatório.
 - [ ] C) pelo qual o funcionário assume as atribuições.
@@ -477,6 +593,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 - [ ] E) que remove o servidor.
 
 **DA-59.** É requisito para a posse ter
+
+> 🏷️ [Artigo 47 · Lei 10.261/1968](?doc=direito/2-direito-administrativo#est-art-47)
 
 - [ ] A) curso superior em qualquer cargo.
 - [ ] B) 18 anos completos.
@@ -486,6 +604,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 
 **DA-60.** O prazo para entrar em exercício, contado da posse, é de
 
+> 🏷️ [Artigo 60 · Lei 10.261/1968](?doc=direito/2-direito-administrativo#est-art-60)
+
 - [ ] A) 15 dias, prorrogável por 15.
 - [ ] B) 30 dias, improrrogável.
 - [ ] C) 8 dias.
@@ -493,6 +613,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 - [ ] E) 60 dias.
 
 **DA-61.** Em mudança de sede, o período de trânsito é de até
+
+> 🏷️ [Artigo 61 · Lei 10.261/1968](?doc=direito/2-direito-administrativo#est-art-61)
 
 - [ ] A) 15 dias.
 - [ ] B) 2 dias.
@@ -502,6 +624,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 
 **DA-62.** O servidor preso preventivamente fica afastado
 
+> 🏷️ [Artigo 70 · Lei 10.261/1968](?doc=direito/2-direito-administrativo#est-art-70)
+
 - [ ] A) sem prejuízo da remuneração.
 - [ ] B) em disponibilidade remunerada.
 - [ ] C) apenas após a condenação.
@@ -509,6 +633,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 - [ ] E) por 90 dias com metade do salário.
 
 **DA-63.** O afastamento por casamento considerado de efetivo exercício é de até
+
+> 🏷️ [Artigo 78, II · Lei 10.261/1968](?doc=direito/2-direito-administrativo#est-art-78-inc-2)
 
 - [ ] A) 15 dias.
 - [ ] B) 5 dias.
@@ -518,6 +644,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 
 **DA-64.** Pelo falecimento de um sogro, o luto é de até
 
+> 🏷️ [Artigo 78, IV · Lei 10.261/1968](?doc=direito/2-direito-administrativo#est-art-78-inc-4)
+
 - [ ] A) 2 dias.
 - [ ] B) 10 dias.
 - [ ] C) 1 dia.
@@ -525,6 +653,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 - [ ] E) 8 dias.
 
 **DA-65.** Tempo de serviço gratuito
+
+> 🏷️ [Artigo 85 · Lei 10.261/1968](?doc=direito/2-direito-administrativo#est-art-85)
 
 - [ ] A) conta para aposentadoria.
 - [ ] B) conta para licença-prêmio.
@@ -534,6 +664,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 
 **DA-66.** É forma de vacância do cargo
 
+> 🏷️ [Artigo 86 · Lei 10.261/1968](?doc=direito/2-direito-administrativo#est-art-86)
+
 - [ ] A) o aproveitamento.
 - [ ] B) o falecimento.
 - [ ] C) a remoção.
@@ -541,6 +673,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 - [ ] E) a reintegração.
 
 **DA-67.** Quem toma posse e não entra em exercício no prazo é
+
+> 🏷️ [Artigo 86, §1º · Lei 10.261/1968](?doc=direito/2-direito-administrativo#est-art-86-p-1)
 
 - [ ] A) suspenso.
 - [ ] B) posto em disponibilidade.
@@ -550,6 +684,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 
 **DA-68.** A posse por procuração é admitida quando o funcionário estiver
 
+> 🏷️ [Artigo 50 · Lei 10.261/1968](?doc=direito/2-direito-administrativo#est-art-50)
+
 - [ ] A) ausente do Estado.
 - [ ] B) em qualquer situação.
 - [ ] C) em férias na própria cidade.
@@ -557,6 +693,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 - [ ] E) aguardando concurso.
 
 **DA-69.** Se a posse não ocorrer no prazo, o ato de provimento
+
+> 🏷️ [Artigo 52 · Lei 10.261/1968](?doc=direito/2-direito-administrativo#est-art-52)
 
 - [ ] A) gera multa.
 - [ ] B) converte-se em readmissão.
@@ -566,6 +704,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 
 **DA-70.** O prazo da posse pode ficar suspenso para perícia médica por até
 
+> 🏷️ [Artigo 53 · Lei 10.261/1968](?doc=direito/2-direito-administrativo#est-art-53)
+
 - [ ] A) 30 dias.
 - [ ] B) 180 dias.
 - [ ] C) 90 dias.
@@ -573,6 +713,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 - [ ] E) 60 dias.
 
 **DA-71.** Servidor estadual eleito deputado fica afastado
+
+> 🏷️ [Artigo 72 · Lei 10.261/1968](?doc=direito/2-direito-administrativo#est-art-72)
 
 - [ ] A) sem contagem de qualquer tempo.
 - [ ] B) com prejuízo do vencimento.
@@ -584,6 +726,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 
 **DA-72.** Um cidadão protocola petição contra abuso de poder. A repartição
 
+> 🏷️ [Artigo 239, §2º · Lei 10.261/1968](?doc=direito/2-direito-administrativo#est-art-239-p-2)
+
 - [ ] A) só a recebe se assinada por advogado.
 - [ ] B) só a recebe de servidor.
 - [ ] C) pode recusar a petição mal fundamentada.
@@ -592,6 +736,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 
 **DA-73.** O prazo geral para o servidor recorrer na via administrativa, salvo previsão específica, é de
 
+> 🏷️ [Artigo 240 · Lei 10.261/1968](?doc=direito/2-direito-administrativo#est-art-240)
+
 - [ ] A) 15 dias.
 - [ ] B) 8 dias.
 - [ ] C) 10 dias.
@@ -599,6 +745,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 - [ ] E) 120 dias.
 
 **DA-74.** O funcionário efetivo nomeado para cargo em comissão
+
+> 🏷️ [Artigo 172 · Lei 10.261/1968](?doc=direito/2-direito-administrativo#est-art-172)
 
 - [ ] A) fica em disponibilidade.
 - [ ] B) acumula os dois vencimentos.
@@ -610,6 +758,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 
 **DA-75.** Diante de ordem superior manifestamente ilegal, o funcionário deve
 
+> 🏷️ [Artigo 241, II · Lei 10.261/1968](?doc=direito/2-direito-administrativo#est-art-241-inc-2)
+
 - [ ] A) abandonar o serviço.
 - [ ] B) representar.
 - [ ] C) cumpri-la e silenciar.
@@ -617,6 +767,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 - [ ] E) denunciar à imprensa.
 
 **DA-76.** É dever do funcionário
+
+> 🏷️ [Artigo 241, IV · Lei 10.261/1968](?doc=direito/2-direito-administrativo#est-art-241-inc-4)
 
 - [ ] A) referir-se depreciativamente a autoridades.
 - [ ] B) empregar parentes.
@@ -626,6 +778,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 
 **DA-77.** É permitido ao funcionário
 
+> 🏷️ [Artigo 242 · Lei 10.261/1968](?doc=direito/2-direito-administrativo#est-art-242)
+
 - [ ] A) retirar documento sem prévia permissão.
 - [ ] B) criticar atos da Administração em trabalho assinado.
 - [ ] C) tratar de interesses particulares na repartição.
@@ -633,6 +787,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 - [ ] E) entreter-se com atividades estranhas ao serviço.
 
 **DA-78.** O funcionário pode
+
+> 🏷️ [Artigo 243, parágrafo único · Lei 10.261/1968](?doc=direito/2-direito-administrativo#est-art-243-p-u)
 
 - [ ] A) contratar com o Governo para obter lucro.
 - [ ] B) integrar cooperativa ou associação de classe.
@@ -642,6 +798,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 
 **DA-79.** Trabalhar sob as ordens imediatas de parente é vedado até o
 
+> 🏷️ [Artigo 244 · Lei 10.261/1968](?doc=direito/2-direito-administrativo#est-art-244)
+
 - [ ] A) terceiro grau, sem exceção.
 - [ ] B) quarto grau.
 - [ ] C) segundo grau, salvo função de confiança, no limite de dois auxiliares.
@@ -649,6 +807,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 - [ ] E) segundo grau, sem exceção alguma.
 
 **DA-80.** A responsabilidade do funcionário por prejuízo à Fazenda depende de
+
+> 🏷️ [Artigo 245 · Lei 10.261/1968](?doc=direito/2-direito-administrativo#est-art-245)
 
 - [ ] A) confissão.
 - [ ] B) dolo ou culpa devidamente apurados.
@@ -658,6 +818,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 
 **DA-81.** Nos casos de alcance ou desfalque, a reposição é feita
 
+> 🏷️ [Artigo 247 · Lei 10.261/1968](?doc=direito/2-direito-administrativo#est-art-247)
+
 - [ ] A) ao fim do vínculo.
 - [ ] B) de uma só vez.
 - [ ] C) com desconto de um décimo.
@@ -665,6 +827,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 - [ ] E) em 48 parcelas.
 
 **DA-82.** Fora dos casos de reposição imediata, o desconto em folha para indenizar a Fazenda não excede
+
+> 🏷️ [Artigo 248 · Lei 10.261/1968](?doc=direito/2-direito-administrativo#est-art-248)
 
 - [ ] A) a terça parte.
 - [ ] B) a quinta parte.
@@ -674,6 +838,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 
 **DA-83.** As responsabilidades civil, penal e administrativa são
 
+> 🏷️ [Artigo 250, §1º · Lei 10.261/1968](?doc=direito/2-direito-administrativo#est-art-250-p-1)
+
 - [ ] A) sucessivas, começando pela penal.
 - [ ] B) sempre julgadas juntas.
 - [ ] C) subsidiárias.
@@ -681,6 +847,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 - [ ] E) independentes.
 
 **DA-84.** Demitido, o servidor é absolvido no crime por negativa de autoria. Ele deve ser
+
+> 🏷️ [Artigo 250, §2º · Lei 10.261/1968](?doc=direito/2-direito-administrativo#est-art-250-p-2)
 
 - [ ] A) reintegrado.
 - [ ] B) aposentado.
@@ -690,6 +858,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 
 **DA-85.** Entregar a pessoa estranha à repartição um encargo próprio, salvo previsão legal,
 
+> 🏷️ [Artigo 249 · Lei 10.261/1968](?doc=direito/2-direito-administrativo#est-art-249)
+
 - [ ] A) gera apenas desconto de férias.
 - [ ] B) gera responsabilidade do funcionário.
 - [ ] C) é permitida em caso de urgência pessoal.
@@ -698,6 +868,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 
 **DA-86.** O processo administrativo disciplinar pode ficar sobrestado aguardando a decisão criminal
 
+> 🏷️ [Artigo 250, §3º · Lei 10.261/1968](?doc=direito/2-direito-administrativo#est-art-250-p-3)
+
 - [ ] A) somente para repreensão.
 - [ ] B) nunca, em nenhuma hipótese.
 - [ ] C) como exceção, pois as esferas são independentes.
@@ -705,6 +877,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 - [ ] E) obrigatoriamente em todo caso.
 
 **DA-87.** O erro de cálculo contra a Fazenda, sem má-fé, sujeita o funcionário a
+
+> 🏷️ [Artigo 248, parágrafo único · Lei 10.261/1968](?doc=direito/2-direito-administrativo#est-art-248-p-u)
 
 - [ ] A) cassação de aposentadoria.
 - [ ] B) repreensão e, na reincidência, suspensão.
@@ -716,6 +890,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 
 **DA-88.** **Não** é pena disciplinar do Estatuto a
 
+> 🏷️ [Artigo 251 · Lei 10.261/1968](?doc=direito/2-direito-administrativo#est-art-251)
+
 - [ ] A) advertência.
 - [ ] B) cassação de aposentadoria.
 - [ ] C) repreensão.
@@ -723,6 +899,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 - [ ] E) suspensão.
 
 **DA-89.** A repreensão é aplicada
+
+> 🏷️ [Artigo 253 · Lei 10.261/1968](?doc=direito/2-direito-administrativo#est-art-253)
 
 - [ ] A) apenas em reincidência.
 - [ ] B) verbalmente, em qualquer falta.
@@ -732,6 +910,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 
 **DA-90.** A suspensão não pode exceder
 
+> 🏷️ [Artigo 254 · Lei 10.261/1968](?doc=direito/2-direito-administrativo#est-art-254)
+
 - [ ] A) 90 dias.
 - [ ] B) 180 dias.
 - [ ] C) 120 dias.
@@ -739,6 +919,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 - [ ] E) 60 dias.
 
 **DA-91.** Convertida a suspensão em multa, o servidor
+
+> 🏷️ [Artigo 254, §2º · Lei 10.261/1968](?doc=direito/2-direito-administrativo#est-art-254-p-2)
 
 - [ ] A) continua em exercício e a multa é de 50% por dia de vencimento.
 - [ ] B) paga o triplo do vencimento diário.
@@ -748,6 +930,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 
 **DA-92.** A inassiduidade que leva à demissão pode decorrer de ausência por mais de
 
+> 🏷️ [Artigo 256, §1º · Lei 10.261/1968](?doc=direito/2-direito-administrativo#est-art-256-p-1)
+
 - [ ] A) 10 dias consecutivos.
 - [ ] B) 30 dias consecutivos.
 - [ ] C) 8 dias consecutivos.
@@ -755,6 +939,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 - [ ] E) 20 dias consecutivos.
 
 **DA-93.** Considera-se também inassiduidade a ausência por mais de
+
+> 🏷️ [Artigo 256, §1º · Lei 10.261/1968](?doc=direito/2-direito-administrativo#est-art-256-p-1)
 
 - [ ] A) 30 dias úteis em dois anos.
 - [ ] B) 20 dias úteis intercalados em um ano.
@@ -764,6 +950,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 
 **DA-94.** A ineficiência no serviço autoriza demissão
 
+> 🏷️ [Artigo 256, II · Lei 10.261/1968](?doc=direito/2-direito-administrativo#est-art-256-inc-2)
+
 - [ ] A) após repreensão verbal.
 - [ ] B) em nenhuma hipótese.
 - [ ] C) na primeira ocorrência.
@@ -771,6 +959,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 - [ ] E) somente com condenação criminal.
 
 **DA-95.** Revelar segredo dolosamente e com prejuízo ao Estado enseja
+
+> 🏷️ [Artigo 257 · Lei 10.261/1968](?doc=direito/2-direito-administrativo#est-art-257)
 
 - [ ] A) suspensão de 30 dias.
 - [ ] B) repreensão.
@@ -780,6 +970,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 
 **DA-96.** O ato de demissão deve mencionar
 
+> 🏷️ [Artigo 258 · Lei 10.261/1968](?doc=direito/2-direito-administrativo#est-art-258)
+
 - [ ] A) sempre a disposição legal em que se fundamenta.
 - [ ] B) nada, por ser discricionário.
 - [ ] C) o parecer do Tribunal de Contas.
@@ -787,6 +979,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 - [ ] E) a sentença penal.
 
 **DA-97.** Aposentado que praticou, em atividade, falta punível com demissão está sujeito a
+
+> 🏷️ [Artigo 259 · Lei 10.261/1968](?doc=direito/2-direito-administrativo#est-art-259)
 
 - [ ] A) suspensão de proventos por 90 dias.
 - [ ] B) nenhuma pena.
@@ -796,6 +990,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 
 **DA-98.** A suspensão prescreve em
 
+> 🏷️ [Artigo 261, I · Lei 10.261/1968](?doc=direito/2-direito-administrativo#est-art-261-inc-1)
+
 - [ ] A) 3 anos.
 - [ ] B) 1 ano.
 - [ ] C) 2 anos.
@@ -804,6 +1000,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 
 **DA-99.** A demissão prescreve em
 
+> 🏷️ [Artigo 261, II · Lei 10.261/1968](?doc=direito/2-direito-administrativo#est-art-261-inc-2)
+
 - [ ] A) 8 anos.
 - [ ] B) 5 anos.
 - [ ] C) 2 anos.
@@ -811,6 +1009,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 - [ ] E) 10 anos.
 
 **DA-100.** Servidor que, sem justa causa, não atende exigência com prazo certo terá
+
+> 🏷️ [Artigo 262 · Lei 10.261/1968](?doc=direito/2-direito-administrativo#est-art-262)
 
 - [ ] A) o pagamento suspenso até cumpri-la.
 - [ ] B) pena de demissão.
@@ -822,6 +1022,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 
 **DA-101.** Quando a infração não está suficientemente caracterizada ou a autoria é indefinida, instaura-se
 
+> 🏷️ [Artigo 265 · Lei 10.261/1968](?doc=direito/2-direito-administrativo#est-art-265)
+
 - [ ] A) revisão.
 - [ ] B) processo administrativo.
 - [ ] C) inquérito judicial.
@@ -829,6 +1031,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 - [ ] E) sindicância punitiva.
 
 **DA-102.** A apuração preliminar deve ser concluída em
+
+> 🏷️ [Artigo 265, §2º · Lei 10.261/1968](?doc=direito/2-direito-administrativo#est-art-265-p-2)
 
 - [ ] A) 180 dias.
 - [ ] B) 90 dias.
@@ -838,6 +1042,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 
 **DA-103.** O afastamento preventivo do servidor pode ser de até
 
+> 🏷️ [Artigo 266 · Lei 10.261/1968](?doc=direito/2-direito-administrativo#est-art-266)
+
 - [ ] A) 30 dias, prorrogáveis duas vezes.
 - [ ] B) 60 dias improrrogáveis.
 - [ ] C) 90 dias, sem vencimentos.
@@ -845,6 +1051,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 - [ ] E) 1 ano, com metade dos vencimentos.
 
 **DA-104.** A sindicância é cabível para falta punível com
+
+> 🏷️ [Artigo 269 · Lei 10.261/1968](?doc=direito/2-direito-administrativo#est-art-269)
 
 - [ ] A) demissão a bem do serviço público.
 - [ ] B) demissão.
@@ -854,6 +1062,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 
 **DA-105.** O processo administrativo é obrigatório quando a falta puder gerar
 
+> 🏷️ [Artigo 270 · Lei 10.261/1968](?doc=direito/2-direito-administrativo#est-art-270)
+
 - [ ] A) multa.
 - [ ] B) repreensão.
 - [ ] C) suspensão de 30 dias.
@@ -861,6 +1071,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 - [ ] E) demissão ou cassação de aposentadoria.
 
 **DA-106.** Na sindicância, cada parte pode arrolar até
+
+> 🏷️ [Artigo 273 · Lei 10.261/1968](?doc=direito/2-direito-administrativo#est-art-273)
 
 - [ ] A) 5 testemunhas.
 - [ ] B) 8 testemunhas.
@@ -870,6 +1082,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 
 **DA-107.** A portaria do processo administrativo deve ser expedida em
 
+> 🏷️ [Artigo 277 · Lei 10.261/1968](?doc=direito/2-direito-administrativo#est-art-277)
+
 - [ ] A) 5 dias.
 - [ ] B) 8 dias improrrogáveis.
 - [ ] C) 30 dias.
@@ -877,6 +1091,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 - [ ] E) 15 dias prorrogáveis.
 
 **DA-108.** O processo administrativo deve ser concluído em
+
+> 🏷️ [Artigo 277 · Lei 10.261/1968](?doc=direito/2-direito-administrativo#est-art-277)
 
 - [ ] A) 180 dias do fato.
 - [ ] B) 90 dias contados da citação.
@@ -886,6 +1102,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 
 **DA-109.** Não pode presidir a apuração quem for parente do acusado até o
 
+> 🏷️ [Artigo 275 · Lei 10.261/1968](?doc=direito/2-direito-administrativo#est-art-275)
+
 - [ ] A) sexto grau.
 - [ ] B) segundo grau.
 - [ ] C) quarto grau.
@@ -893,6 +1111,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 - [ ] E) primeiro grau.
 
 **DA-110.** A citação pessoal do acusado deve ocorrer, antes do interrogatório, com antecedência mínima de
+
+> 🏷️ [Artigo 278 · Lei 10.261/1968](?doc=direito/2-direito-administrativo#est-art-278)
 
 - [ ] A) 10 dias.
 - [ ] B) 24 horas.
@@ -902,6 +1122,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 
 **DA-111.** O acusado não encontrado é citado por edital publicado
 
+> 🏷️ [Artigo 278, §2º · Lei 10.261/1968](?doc=direito/2-direito-administrativo#est-art-278-p-2)
+
 - [ ] A) no mural da repartição por 5 dias.
 - [ ] B) uma vez no Diário Oficial, ao menos 10 dias antes do interrogatório.
 - [ ] C) apenas no portal, na véspera.
@@ -909,6 +1131,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 - [ ] E) duas vezes, 30 dias antes.
 
 **DA-112.** Ao acusado revel nomeia-se
+
+> 🏷️ [Artigo 280 · Lei 10.261/1968](?doc=direito/2-direito-administrativo#est-art-280)
 
 - [ ] A) advogado dativo.
 - [ ] B) ninguém.
@@ -918,6 +1142,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 
 **DA-113.** Após o interrogatório, o acusado tem para requerer provas
 
+> 🏷️ [Artigo 283 · Lei 10.261/1968](?doc=direito/2-direito-administrativo#est-art-283)
+
 - [ ] A) 7 dias.
 - [ ] B) 10 dias.
 - [ ] C) 3 dias.
@@ -925,6 +1151,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 - [ ] E) 5 dias.
 
 **DA-114.** No processo administrativo, cada acusado pode arrolar até
+
+> 🏷️ [Artigo 283, §1º · Lei 10.261/1968](?doc=direito/2-direito-administrativo#est-art-283-p-1)
 
 - [ ] A) 5 testemunhas.
 - [ ] B) 8 testemunhas.
@@ -934,6 +1162,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 
 **DA-115.** O prazo para alegações finais é de
 
+> 🏷️ [Artigo 292 · Lei 10.261/1968](?doc=direito/2-direito-administrativo#est-art-292)
+
 - [ ] A) 10 dias.
 - [ ] B) 3 dias.
 - [ ] C) 5 dias.
@@ -941,6 +1171,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 - [ ] E) 15 dias.
 
 **DA-116.** Encerrada a defesa, o relatório do presidente é apresentado em
+
+> 🏷️ [Artigo 293 · Lei 10.261/1968](?doc=direito/2-direito-administrativo#est-art-293)
 
 - [ ] A) 20 dias.
 - [ ] B) 5 dias.
@@ -950,6 +1182,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 
 **DA-117.** A autoridade julgadora decide o processo relatado em
 
+> 🏷️ [Artigo 295 · Lei 10.261/1968](?doc=direito/2-direito-administrativo#est-art-295)
+
 - [ ] A) 30 dias.
 - [ ] B) 20 dias.
 - [ ] C) 60 dias.
@@ -957,6 +1191,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 - [ ] E) 8 dias.
 
 **DA-118.** Não se declara nulidade de ato que
+
+> 🏷️ [Artigo 305 · Lei 10.261/1968](?doc=direito/2-direito-administrativo#est-art-305)
 
 - [ ] A) foi praticado pelo presidente.
 - [ ] B) ocorreu depois do interrogatório.
@@ -966,6 +1202,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 
 **DA-119.** O TAC disciplinar é cabível em caso de
 
+> 🏷️ [Artigos 267-E · Lei 10.261/1968](?doc=direito/2-direito-administrativo#est-art-267-e)
+
 - [ ] A) improbidade dolosa.
 - [ ] B) inassiduidade.
 - [ ] C) crime contra a Administração.
@@ -973,6 +1211,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 - [ ] E) extravio ou dano a bem público sem dolo, com ressarcimento integral.
 
 **DA-120.** A testemunha que é irmã do acusado
+
+> 🏷️ [Artigo 285 · Lei 10.261/1968](?doc=direito/2-direito-administrativo#est-art-285)
 
 - [ ] A) só depõe se o acusado exigir.
 - [ ] B) pode eximir-se de depor, salvo se não houver outro modo de obter a prova.
@@ -982,6 +1222,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 
 **DA-121.** Demitido a bem do serviço público, o ex-servidor fica impedido de nova investidura por
 
+> 🏷️ [Artigo 307, parágrafo único · Lei 10.261/1968](?doc=direito/2-direito-administrativo#est-art-307-p-u)
+
 - [ ] A) 20 anos.
 - [ ] B) 10 anos.
 - [ ] C) 8 anos.
@@ -989,6 +1231,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 - [ ] E) 5 anos.
 
 **DA-122.** Quem pede exoneração antes de instaurado o processo apenas por inassiduidade
+
+> 🏷️ [Artigo 309 · Lei 10.261/1968](?doc=direito/2-direito-administrativo#est-art-309)
 
 - [ ] A) fica proibido de pedir exoneração.
 - [ ] B) é reintegrado.
@@ -1000,6 +1244,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 
 **DA-123.** O recurso contra a decisão que aplica pena cabe
 
+> 🏷️ [Artigo 312 · Lei 10.261/1968](?doc=direito/2-direito-administrativo#est-art-312)
+
 - [ ] A) duas vezes, em 15 dias.
 - [ ] B) uma vez, em 8 dias.
 - [ ] C) a qualquer tempo.
@@ -1007,6 +1253,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 - [ ] E) três vezes, em 30 dias.
 
 **DA-124.** Contra decisão do Governador em instância única cabe
+
+> 🏷️ [Artigo 313 · Lei 10.261/1968](?doc=direito/2-direito-administrativo#est-art-313)
 
 - [ ] A) revisão obrigatória.
 - [ ] B) agravo.
@@ -1016,6 +1264,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 
 **DA-125.** Os recursos disciplinares, em regra,
 
+> 🏷️ [Artigo 314 · Lei 10.261/1968](?doc=direito/2-direito-administrativo#est-art-314)
+
 - [ ] A) não têm efeito suspensivo.
 - [ ] B) suspendem sempre a pena.
 - [ ] C) dependem de caução.
@@ -1023,6 +1273,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 - [ ] E) interrompem a remuneração.
 
 **DA-126.** A revisão da punição pode ser requerida
+
+> 🏷️ [Artigo 315 · Lei 10.261/1968](?doc=direito/2-direito-administrativo#est-art-315)
 
 - [ ] A) a qualquer tempo, com fatos novos ou vícios insanáveis.
 - [ ] B) apenas em 30 dias.
@@ -1032,6 +1284,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 
 **DA-127.** Na revisão, a pena
 
+> 🏷️ [Artigo 316 · Lei 10.261/1968](?doc=direito/2-direito-administrativo#est-art-316)
+
 - [ ] A) é suspensa automaticamente.
 - [ ] B) pode ser agravada com novas provas.
 - [ ] C) é convertida em multa.
@@ -1039,6 +1293,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 - [ ] E) não pode ser agravada.
 
 **DA-128.** No Estatuto, os prazos são contados em
+
+> 🏷️ [Artigo 323 · Lei 10.261/1968](?doc=direito/2-direito-administrativo#est-art-323)
 
 - [ ] A) meses fechados.
 - [ ] B) horas.
@@ -1048,6 +1304,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 
 **DA-129.** O ônus da prova na revisão cabe
 
+> 🏷️ [Artigo 315, §4º · Lei 10.261/1968](?doc=direito/2-direito-administrativo#est-art-315-p-4)
+
 - [ ] A) ao requerente.
 - [ ] B) ao antigo presidente.
 - [ ] C) ao denunciante.
@@ -1055,6 +1313,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 - [ ] E) à Administração.
 
 **DA-130.** Os efeitos da reabilitação, para não prejudicar o servidor, exigem
+
+> 🏷️ [Artigo 307 · Lei 10.261/1968](?doc=direito/2-direito-administrativo#est-art-307)
 
 - [ ] A) 3 anos de estágio.
 - [ ] B) 2 anos sem infração.
@@ -1064,6 +1324,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 
 **DA-131.** O recurso disciplinar é dirigido à autoridade que
 
+> 🏷️ [Artigo 312, §3º · Lei 10.261/1968](?doc=direito/2-direito-administrativo#est-art-312-p-3)
+
 - [ ] A) exerce o controle externo.
 - [ ] B) presidiu a sindicância, em 30 dias.
 - [ ] C) chefia o Poder Judiciário, em 5 dias.
@@ -1071,6 +1333,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 - [ ] E) aplicou a pena, que tem 10 dias para mantê-la ou reformá-la.
 
 **DA-132.** A revisão pode ser pedida, se o punido tiver falecido,
+
+> 🏷️ [Artigo 317 · Lei 10.261/1968](?doc=direito/2-direito-administrativo#est-art-317)
 
 - [ ] A) pelo cônjuge, companheiro, ascendente, descendente ou irmão, por advogado.
 - [ ] B) por ninguém.

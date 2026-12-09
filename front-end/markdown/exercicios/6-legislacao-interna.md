@@ -10,6 +10,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 
 **LI-1.** A correição ordinária do Juiz Corregedor Permanente é feita
 
+> 🏷️ [Artigo 8º · NSCGJ](?doc=direito/6-5-normas-corregedoria#ns-art-8)
+
 - [ ] A) uma vez por ano, de preferência em dezembro.
 - [ ] B) a cada dois anos, em janeiro.
 - [ ] C) apenas quando houver denúncia.
@@ -17,6 +19,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 - [ ] E) semestralmente, em julho.
 
 **LI-2.** Assumindo a corregedoria permanente em caráter definitivo, o juiz faz visita correcional em até
+
+> 🏷️ [Artigo 9º · NSCGJ](?doc=direito/6-5-normas-corregedoria#ns-art-9)
 
 - [ ] A) 30 dias.
 - [ ] B) 10 dias.
@@ -26,6 +30,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 
 **LI-3.** Os estabelecimentos prisionais sob a corregedoria devem ser visitados
 
+> 🏷️ [Artigo 13 · NSCGJ](?doc=direito/6-5-normas-corregedoria#ns-art-13)
+
 - [ ] A) quinzenalmente, apenas em dezembro.
 - [ ] B) somente após rebelião.
 - [ ] C) uma vez por mês.
@@ -33,6 +39,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 - [ ] E) uma vez por ano.
 
 **LI-4.** Durante a correição, os funcionários da unidade
+
+> 🏷️ [Artigo 11 · NSCGJ](?doc=direito/6-5-normas-corregedoria#ns-art-11)
 
 - [ ] A) ficam em teletrabalho.
 - [ ] B) só comparecem se intimados.
@@ -42,6 +50,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 
 **LI-5.** O escrivão ad hoc para auxiliar na correição é escolhido entre
 
+> 🏷️ [Artigo 10 · NSCGJ](?doc=direito/6-5-normas-corregedoria#ns-art-10)
+
 - [ ] A) os advogados da comarca.
 - [ ] B) os jurados.
 - [ ] C) os notários.
@@ -49,6 +59,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 - [ ] E) os servidores.
 
 **LI-6.** Os procedimentos disciplinares a cargo do Juiz Corregedor Permanente tramitam
+
+> 🏷️ [Artigo 15 · NSCGJ](?doc=direito/6-5-normas-corregedoria#ns-art-15)
 
 - [ ] A) no sistema da Receita Federal.
 - [ ] B) apenas no livro de visitas.
@@ -58,6 +70,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 
 **LI-7.** Tem atendimento prioritário nos ofícios de justiça
 
+> 🏷️ [Artigo 27 · NSCGJ](?doc=direito/6-5-normas-corregedoria#ns-art-27)
+
 - [ ] A) o representante comercial.
 - [ ] B) o perito particular, só por sê-lo.
 - [ ] C) a pessoa com criança de colo.
@@ -65,6 +79,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 - [ ] E) o estudante de Direito.
 
 **LI-8.** Os ofícios de justiça são identificados por
+
+> 🏷️ [Artigo 29 · NSCGJ](?doc=direito/6-5-normas-corregedoria#ns-art-29)
 
 - [ ] A) nome do escrivão.
 - [ ] B) número do CNPJ.
@@ -76,6 +92,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 
 **LI-9.** Os escrivães devem fazer auditoria no sistema informatizado
 
+> 🏷️ [Artigo 51 · NSCGJ](?doc=direito/6-5-normas-corregedoria#ns-art-51)
+
 - [ ] A) semanalmente.
 - [ ] B) a cada dois meses.
 - [ ] C) diariamente ao juiz.
@@ -83,6 +101,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 - [ ] E) mensalmente.
 
 **LI-10.** Implantado o controle exclusivo pelo sistema informatizado, é vedado
+
+> 🏷️ [Artigo 57 · NSCGJ](?doc=direito/6-5-normas-corregedoria#ns-art-57)
 
 - [ ] A) cadastrar partes.
 - [ ] B) emitir certidões.
@@ -92,6 +112,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 
 **LI-11.** No cadastro de carta precatória deve constar
 
+> 🏷️ [Artigo 58 · NSCGJ](?doc=direito/6-5-normas-corregedoria#ns-art-58)
+
 - [ ] A) o número da OAB do juiz.
 - [ ] B) apenas a comarca de origem.
 - [ ] C) a indicação completa do juízo deprecante.
@@ -99,6 +121,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 - [ ] E) somente o nome do réu.
 
 **LI-12.** A carga de autos entre usuários internos é feita
+
+> 🏷️ [Artigo 69 · NSCGJ](?doc=direito/6-5-normas-corregedoria#ns-art-69)
 
 - [ ] A) por recibo avulso.
 - [ ] B) em livro de papel.
@@ -108,6 +132,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 
 **LI-13.** A retificação de dados de parte pelo ofício de justiça **não** se aplica a processos
 
+> 🏷️ [Artigo 62 · NSCGJ](?doc=direito/6-5-normas-corregedoria#ns-art-62)
+
 - [ ] A) da própria unidade.
 - [ ] B) em fase de execução na vara.
 - [ ] C) digitais da serventia.
@@ -116,6 +142,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 
 **LI-14.** Iniciada a operação do SAJ/PG na unidade,
 
+> 🏷️ [Artigo 48 · NSCGJ](?doc=direito/6-5-normas-corregedoria#ns-art-48)
+
 - [ ] A) o uso é facultativo.
 - [ ] B) os sistemas antigos continuam em paralelo.
 - [ ] C) os demais programas são excluídos.
@@ -123,6 +151,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 - [ ] E) o registro passa a ser só em papel.
 
 **LI-15.** Cada processo distribuído recebe no sistema, sem prejuízo da numeração própria,
+
+> 🏷️ [Artigo 47 · NSCGJ](?doc=direito/6-5-normas-corregedoria#ns-art-47)
 
 - [ ] A) um apelido.
 - [ ] B) um código de barras do juiz.
@@ -134,6 +164,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 
 **LI-16.** A escrituração manual dos atos deve usar tinta
 
+> 🏷️ [Artigo 80 · NSCGJ](?doc=direito/6-5-normas-corregedoria#ns-art-80)
+
 - [ ] A) a lápis, até a conferência.
 - [ ] B) vermelha.
 - [ ] C) preta ou azul, indelével.
@@ -141,6 +173,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 - [ ] E) verde ou preta.
 
 **LI-17.** Na escrituração, é vedado
+
+> 🏷️ [Artigo 82 · NSCGJ](?doc=direito/6-5-normas-corregedoria#ns-art-82)
 
 - [ ] A) inutilizar espaços em branco.
 - [ ] B) identificar o signatário.
@@ -150,6 +184,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 
 **LI-18.** Anotações a lápis nos livros e autos
 
+> 🏷️ [Artigo 81 · NSCGJ](?doc=direito/6-5-normas-corregedoria#ns-art-81)
+
 - [ ] A) são obrigatórias nas minutas dos autos.
 - [ ] B) são recomendadas.
 - [ ] C) são livres antes da sentença.
@@ -157,6 +193,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 - [ ] E) devem ser evitadas, ainda que provisórias.
 
 **LI-19.** Os atos devem trazer, de forma legível,
+
+> 🏷️ [Artigo 84 · NSCGJ](?doc=direito/6-5-normas-corregedoria#ns-art-84)
 
 - [ ] A) nome completo e cargo da autoridade e dos servidores.
 - [ ] B) apenas a rubrica.
@@ -166,6 +204,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 
 **LI-20.** Mandados e ofícios assinados pelo escrivão devem declarar que ele o faz
 
+> 🏷️ [Artigo 85 · NSCGJ](?doc=direito/6-5-normas-corregedoria#ns-art-85)
+
 - [ ] A) por delegação do MP.
 - [ ] B) por ordem do juiz.
 - [ ] C) a pedido da parte.
@@ -173,6 +213,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 - [ ] E) por determinação do advogado.
 
 **LI-21.** É vedado ao servidor
+
+> 🏷️ [Artigo 82 · NSCGJ](?doc=direito/6-5-normas-corregedoria#ns-art-82)
 
 - [ ] A) usar o vernáculo.
 - [ ] B) ressalvar emendas.
@@ -184,6 +226,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 
 **LI-22.** Recebida a petição inicial, o ofício de justiça faz a autuação em
 
+> 🏷️ [Artigo 87 · NSCGJ](?doc=direito/6-5-normas-corregedoria#ns-art-87)
+
 - [ ] A) 10 dias.
 - [ ] B) 5 dias.
 - [ ] C) 48 horas.
@@ -191,6 +235,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 - [ ] E) 24 horas.
 
 **LI-23.** Cada volume de autos físicos terá, em regra, no máximo
+
+> 🏷️ [Artigo 89 · NSCGJ](?doc=direito/6-5-normas-corregedoria#ns-art-89)
 
 - [ ] A) 150 folhas.
 - [ ] B) 250 folhas.
@@ -200,6 +246,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 
 **LI-24.** Sobre anotações nos autos, é vedado
 
+> 🏷️ [Artigos 95 e 96 · NSCGJ](?doc=direito/6-5-normas-corregedoria#ns-art-96)
+
 - [ ] A) usar tarjas na autuação.
 - [ ] B) certificar os atos praticados.
 - [ ] C) lançar cotas marginais ou interlineares.
@@ -207,6 +255,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 - [ ] E) numerar as folhas.
 
 **LI-25.** Para assinalar situações especiais na capa dos autos usam-se
+
+> 🏷️ [Artigo 88 · NSCGJ](?doc=direito/6-5-normas-corregedoria#ns-art-88)
 
 - [ ] A) carimbos a lápis.
 - [ ] B) anotações marginais.
@@ -216,6 +266,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 
 **LI-26.** Pode ser juntada petição entregue diretamente no cartório, sem passar pelo protocolo, quando se tratar de
 
+> 🏷️ [Artigo 92 · NSCGJ](?doc=direito/6-5-normas-corregedoria#ns-art-92)
+
 - [ ] A) procuração ou substabelecimento.
 - [ ] B) embargos de declaração.
 - [ ] C) réplica.
@@ -223,6 +275,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 - [ ] E) contestação.
 
 **LI-27.** O prazo do ofício de justiça para fazer os autos conclusos é de
+
+> 🏷️ [Artigo 97 · NSCGJ](?doc=direito/6-5-normas-corregedoria#ns-art-97)
 
 - [ ] A) 2 dias.
 - [ ] B) 1 dia.
@@ -232,6 +286,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 
 **LI-28.** Os atos que competem ao cartório devem ser executados em
 
+> 🏷️ [Artigo 97 · NSCGJ](?doc=direito/6-5-normas-corregedoria#ns-art-97)
+
 - [ ] A) 3 dias.
 - [ ] B) 15 dias.
 - [ ] C) 1 dia.
@@ -239,6 +295,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 - [ ] E) 10 dias.
 
 **LI-29.** Nenhum processo pode ficar paralisado aguardando diligência por mais de
+
+> 🏷️ [Artigo 99 · NSCGJ](?doc=direito/6-5-normas-corregedoria#ns-art-99)
 
 - [ ] A) 15 dias.
 - [ ] B) 30 dias.
@@ -248,6 +306,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 
 **LI-30.** Reiterada a diligência sem resposta, o ofício de justiça
 
+> 🏷️ [Artigo 99 · NSCGJ](?doc=direito/6-5-normas-corregedoria#ns-art-99)
+
 - [ ] A) reitera indefinidamente.
 - [ ] B) extingue o feito.
 - [ ] C) arquiva o processo.
@@ -255,6 +315,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 - [ ] E) leva os autos à conclusão do juiz.
 
 **LI-31.** Os ofícios expedidos nos autos
+
+> 🏷️ [Artigo 111 · NSCGJ](?doc=direito/6-5-normas-corregedoria#ns-art-111)
 
 - [ ] A) não recebem numeração cronológica própria.
 - [ ] B) são assinados pela parte.
@@ -264,6 +326,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 
 **LI-32.** A certificação nos autos dos atos praticados pelo cartório é
 
+> 🏷️ [Artigo 94 · NSCGJ](?doc=direito/6-5-normas-corregedoria#ns-art-94)
+
 - [ ] A) facultativa.
 - [ ] B) obrigatória, além da anotação no sistema.
 - [ ] C) substituída por anotação a lápis.
@@ -272,6 +336,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 
 **LI-33.** É vedado nos autos
 
+> 🏷️ [Artigos 95 e 96 · NSCGJ](?doc=direito/6-5-normas-corregedoria#ns-art-96)
+
 - [ ] A) juntar procuração.
 - [ ] B) numerar folhas.
 - [ ] C) colocar tarjas na capa.
@@ -279,6 +345,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 - [ ] E) lavrar certidões.
 
 **LI-34.** Em cada volume, o limite de folhas pode ser ultrapassado para
+
+> 🏷️ [Artigo 89 · NSCGJ](?doc=direito/6-5-normas-corregedoria#ns-art-89)
 
 - [ ] A) manter unida a peça com seus anexos.
 - [ ] B) economizar capas por conveniência.
@@ -290,6 +358,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 
 **LI-35.** Advogado sem procuração pode fazer carga de processo findo, sem segredo, por
 
+> 🏷️ [Artigo 161 · NSCGJ](?doc=direito/6-5-normas-corregedoria#ns-art-161)
+
 - [ ] A) 30 dias.
 - [ ] B) 10 dias.
 - [ ] C) 15 dias.
@@ -297,6 +367,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 - [ ] E) 3 dias.
 
 **LI-36.** Autos sem segredo de justiça podem ser examinados no balcão
+
+> 🏷️ [Artigo 157 · NSCGJ](?doc=direito/6-5-normas-corregedoria#ns-art-157)
 
 - [ ] A) por advogados, estagiários e público em geral, mesmo sem procuração.
 - [ ] B) somente por advogado constituído.
@@ -306,6 +378,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 
 **LI-37.** O advogado sem procuração pode retirar autos não sigilosos para cópia por
 
+> 🏷️ [Artigo 158 · NSCGJ](?doc=direito/6-5-normas-corregedoria#ns-art-158)
+
 - [ ] A) 5 dias.
 - [ ] B) 10 dias.
 - [ ] C) 1 hora.
@@ -313,6 +387,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 - [ ] E) 24 horas.
 
 **LI-38.** Nos processos em segredo de justiça, o exame dos autos é restrito
+
+> 🏷️ [Artigo 160 · NSCGJ](?doc=direito/6-5-normas-corregedoria#ns-art-160)
 
 - [ ] A) às partes e aos procuradores constituídos.
 - [ ] B) a qualquer advogado.
@@ -322,6 +398,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 
 **LI-39.** A carga dos autos, como regra, é reservada a
 
+> 🏷️ [Artigo 161 · NSCGJ](?doc=direito/6-5-normas-corregedoria#ns-art-161)
+
 - [ ] A) qualquer bacharel.
 - [ ] B) peritos não nomeados.
 - [ ] C) familiares da parte.
@@ -329,6 +407,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 - [ ] E) qualquer interessado.
 
 **LI-40.** A carga rápida tem duração de
+
+> 🏷️ [Artigo 165 · NSCGJ](?doc=direito/6-5-normas-corregedoria#ns-art-165)
 
 - [ ] A) 2 horas.
 - [ ] B) 1 dia.
@@ -338,6 +418,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 
 **LI-41.** Para controlar a carga, é vedado
 
+> 🏷️ [Artigo 166 · NSCGJ](?doc=direito/6-5-normas-corregedoria#ns-art-166)
+
 - [ ] A) preencher formulário.
 - [ ] B) anotar o horário.
 - [ ] C) reter documento de identidade do advogado.
@@ -345,6 +427,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 - [ ] E) registrar no sistema.
 
 **LI-42.** Intimado, o advogado que não devolve os autos em 3 dias perde a vista fora do cartório e paga multa de
+
+> 🏷️ [Artigo 167 · NSCGJ](?doc=direito/6-5-normas-corregedoria#ns-art-167)
 
 - [ ] A) um décimo do salário mínimo.
 - [ ] B) 10% da causa.
@@ -354,6 +438,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 
 **LI-43.** Os objetos anexados aos autos, após o trânsito, devem ser retirados em até
 
+> 🏷️ [Artigo 174 · NSCGJ](?doc=direito/6-5-normas-corregedoria#ns-art-174)
+
 - [ ] A) 90 dias, sob pena de leilão.
 - [ ] B) 30 dias, sob pena de destruição.
 - [ ] C) 5 dias.
@@ -361,6 +447,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 - [ ] E) 1 ano.
 
 **LI-44.** Quanto aos processos guardados em arquivo terceirizado, as partes
+
+> 🏷️ [Artigos 180 e 181 · NSCGJ](?doc=direito/6-5-normas-corregedoria#ns-art-181)
 
 - [ ] A) dependem de mandado de segurança.
 - [ ] B) não podem consultá-los no depósito; pedem o desarquivamento no cartório.
@@ -372,6 +460,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 
 **LI-45.** O uso e o sigilo da chave privada do certificado digital são responsabilidade
 
+> 🏷️ [Artigo 1.193 · NSCGJ](?doc=direito/6-5-normas-corregedoria#ns-art-1193)
+
 - [ ] A) exclusiva do titular.
 - [ ] B) da autoridade certificadora apenas.
 - [ ] C) do escrivão.
@@ -379,6 +469,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 - [ ] E) do Tribunal.
 
 **LI-46.** No processo eletrônico, considera-se original a versão
+
+> 🏷️ [Artigo 1.195 · NSCGJ](?doc=direito/6-5-normas-corregedoria#ns-art-1195)
 
 - [ ] A) armazenada no servidor do Tribunal de Justiça.
 - [ ] B) salva pela parte.
@@ -388,6 +480,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 
 **LI-47.** Em caso de indisponibilidade do sistema, a petição intermediária
 
+> 🏷️ [Artigo 1.222 · NSCGJ](?doc=direito/6-5-normas-corregedoria#ns-art-1222)
+
 - [ ] A) é enviada por rede social.
 - [ ] B) pode ser recebida em papel.
 - [ ] C) dispensa assinatura.
@@ -395,6 +489,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 - [ ] E) é sempre recusada.
 
 **LI-48.** A senha de acesso a autos digitais não sigilosos dada a terceiro interessado vale por
+
+> 🏷️ [Artigo 1.226-A · NSCGJ](?doc=direito/6-5-normas-corregedoria#ns-art-1226-a)
 
 - [ ] A) 30 dias.
 - [ ] B) todo o processo.
@@ -404,6 +500,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 
 **LI-49.** A parte recebe a senha de acesso ao processo digital
 
+> 🏷️ [Artigo 1.226 · NSCGJ](?doc=direito/6-5-normas-corregedoria#ns-art-1226)
+
 - [ ] A) somente por oficial de justiça no fim.
 - [ ] B) apenas após a sentença.
 - [ ] C) somente se tiver certificado.
@@ -411,6 +509,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 - [ ] E) com a citação ou quando pedir.
 
 **LI-50.** É de consulta livre no portal
+
+> 🏷️ [Artigo 1.224 · NSCGJ](?doc=direito/6-5-normas-corregedoria#ns-art-1224)
 
 - [ ] A) a íntegra de processos em segredo.
 - [ ] B) a senha das partes.
@@ -420,6 +520,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 
 **LI-51.** Os servidores devem elaborar os atos, em regra, utilizando
 
+> 🏷️ [Artigo 1.237 · NSCGJ](?doc=direito/6-5-normas-corregedoria#ns-art-1237)
+
 - [ ] A) minutas da internet.
 - [ ] B) os modelos institucionais aprovados pela Corregedoria.
 - [ ] C) modelos pessoais livres.
@@ -428,6 +530,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 
 **LI-52.** Autos que não estejam com prazo correndo só saem em carga
 
+> 🏷️ [Artigo 164 · NSCGJ](?doc=direito/6-5-normas-corregedoria#ns-art-164)
+
 - [ ] A) em nenhuma hipótese.
 - [ ] B) mediante requerimento.
 - [ ] C) livremente.
@@ -435,6 +539,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 - [ ] E) após o pagamento de multa.
 
 **LI-53.** O desentranhamento de documentos pode ocorrer a pedido ou de ofício,
+
+> 🏷️ [Artigo 170 · NSCGJ](?doc=direito/6-5-normas-corregedoria#ns-art-170)
 
 - [ ] A) facultada a extração de cópia simples.
 - [ ] B) apenas com cópia autenticada paga pelo Estado.
@@ -446,6 +552,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 
 **LI-54.** Quanto aos benefícios, o servidor em teletrabalho
 
+> 🏷️ [Artigos 3º e 8º · Res. 850/2021](?doc=direito/6-1-resolucao-850#r850-art-8)
+
 - [ ] A) recebe ajuda de custo para internet.
 - [ ] B) recebe auxílio-alimentação, mas não auxílio-transporte.
 - [ ] C) não recebe nenhum dos dois.
@@ -453,6 +561,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 - [ ] E) recebe os dois auxílios.
 
 **LI-55.** Em unidade de 1º grau (exceto gabinetes), o limite de servidores em teletrabalho é de
+
+> 🏷️ [Artigo 9º, III · Res. 850/2021](?doc=direito/6-1-resolucao-850#r850-art-9-inc-3)
 
 - [ ] A) 50% do quadro, arredondando a fração para cima.
 - [ ] B) 70% do quadro.
@@ -462,6 +572,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 
 **LI-56.** Impede o teletrabalho ter sofrido penalidade disciplinar nos últimos
 
+> 🏷️ [Artigo 11 · Res. 850/2021](?doc=direito/6-1-resolucao-850#r850-art-11)
+
 - [ ] A) 3 anos.
 - [ ] B) 5 anos.
 - [ ] C) 2 anos.
@@ -469,6 +581,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 - [ ] E) 6 meses.
 
 **LI-57.** Os custos de mobiliário, computador e internet no teletrabalho correm por conta
+
+> 🏷️ [Artigos 4º e 5º · Res. 850/2021](?doc=direito/6-1-resolucao-850#r850-art-5)
 
 - [ ] A) do Tribunal.
 - [ ] B) do servidor.
@@ -478,6 +592,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 
 **LI-58.** Nas unidades ligadas à Presidência e à Corregedoria, o limite de teletrabalho é de até
 
+> 🏷️ [Artigo 9º, II · Res. 850/2021](?doc=direito/6-1-resolucao-850#r850-art-9-inc-2)
+
 - [ ] A) 50% do quadro.
 - [ ] B) 90% do quadro.
 - [ ] C) 70% do quadro.
@@ -485,6 +601,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 - [ ] E) 100% do quadro.
 
 **LI-59.** Superar a meta fixada no teletrabalho
+
+> 🏷️ [Artigo 9º, X · Res. 850/2021](?doc=direito/6-1-resolucao-850#r850-art-9-inc-10)
 
 - [ ] A) dá direito a gratificação.
 - [ ] B) gera hora extra.
@@ -494,6 +612,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 
 **LI-60.** O requerimento deferido de teletrabalho é comunicado à SGP em até
 
+> 🏷️ [Artigo 10 · Res. 850/2021](?doc=direito/6-1-resolucao-850#r850-art-10)
+
 - [ ] A) 24 horas.
 - [ ] B) 30 dias.
 - [ ] C) 10 dias úteis.
@@ -501,6 +621,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 - [ ] E) 2 dias úteis.
 
 **LI-61.** Descumpridos os deveres, o servidor presta esclarecimentos ao gestor em
+
+> 🏷️ [Artigo 13 · Res. 850/2021](?doc=direito/6-1-resolucao-850#r850-art-13)
 
 - [ ] A) 10 dias.
 - [ ] B) 30 dias.
@@ -510,6 +632,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 
 **LI-62.** O relatório do gestor à SGP sobre o teletrabalho é
 
+> 🏷️ [Artigo 15 · Res. 850/2021](?doc=direito/6-1-resolucao-850#r850-art-15)
+
 - [ ] A) anual.
 - [ ] B) trimestral.
 - [ ] C) bienal.
@@ -517,6 +641,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 - [ ] E) semestral.
 
 **LI-63.** É vedado ao servidor em teletrabalho
+
+> 🏷️ [Artigo 12 · Res. 850/2021](?doc=direito/6-1-resolucao-850#r850-art-12)
 
 - [ ] A) comparecer ao Tribunal.
 - [ ] B) manter telefone ativo.
@@ -526,6 +652,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 
 **LI-64.** O pedido de teletrabalho é
 
+> 🏷️ [Artigo 10 · Res. 850/2021](?doc=direito/6-1-resolucao-850#r850-art-10)
+
 - [ ] A) decidido pela OAB.
 - [ ] B) facultativo e atendido no interesse e a critério da Administração.
 - [ ] C) obrigatório para escreventes.
@@ -533,6 +661,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 - [ ] E) concedido por sorteio.
 
 **LI-65.** No teletrabalho, as reuniões virtuais da equipe ocorrem com periodicidade mínima
+
+> 🏷️ [Artigo 9º, VI · Res. 850/2021](?doc=direito/6-1-resolucao-850#r850-art-9-inc-6)
 
 - [ ] A) anual.
 - [ ] B) diária.
@@ -544,6 +674,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 
 **LI-66.** Os processos ajuizados antes da implantação do eproc na competência
 
+> 🏷️ [Artigo 11 · Res. 963/2025](?doc=direito/6-2-resolucao-963#r963-art-11)
+
 - [ ] A) migram automaticamente em 30 dias.
 - [ ] B) são extintos e reapresentados.
 - [ ] C) tramitam nos dois sistemas.
@@ -551,6 +683,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 - [ ] E) passam a tramitar em papel.
 
 **LI-67.** Entre 12h e 23h, a indisponibilidade prorroga o prazo que vence no dia quando for superior a
+
+> 🏷️ [Artigo 21 · Res. 963/2025](?doc=direito/6-2-resolucao-963#r963-art-21)
 
 - [ ] A) 60 minutos, seguidos ou não.
 - [ ] B) 60 minutos seguidos.
@@ -560,6 +694,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 
 **LI-68.** É tempestivo o ato transmitido pelo eproc
 
+> 🏷️ [Artigo 26 · Res. 963/2025](?doc=direito/6-2-resolucao-963#r963-art-26)
+
 - [ ] A) até o fim do expediente forense.
 - [ ] B) até as 24h do último dia, no horário de Brasília.
 - [ ] C) até as 23h, no horário local.
@@ -567,6 +703,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 - [ ] E) até as 19h do último dia.
 
 **LI-69.** Identificar o sistema correto para peticionar é responsabilidade
+
+> 🏷️ [Artigo 14 · Res. 963/2025](?doc=direito/6-2-resolucao-963#r963-art-14)
 
 - [ ] A) exclusiva do peticionante.
 - [ ] B) da Secretaria de TI.
@@ -576,6 +714,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 
 **LI-70.** O acesso de usuário interno ao eproc é cortado após o fim do vínculo em até
 
+> 🏷️ [Artigo 16 · Res. 963/2025](?doc=direito/6-2-resolucao-963#r963-art-16)
+
 - [ ] A) 24 horas.
 - [ ] B) 5 dias.
 - [ ] C) 30 dias.
@@ -583,6 +723,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 - [ ] E) 48 horas.
 
 **LI-71.** A certidão narratória do eproc tem a mesma validade
+
+> 🏷️ [Artigo 31 · Res. 963/2025](?doc=direito/6-2-resolucao-963#r963-art-31)
 
 - [ ] A) da certidão de antecedentes apenas.
 - [ ] B) do termo de audiência.
@@ -592,6 +734,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 
 **LI-72.** O agravo de instrumento, no eproc, é interposto
 
+> 🏷️ [Artigo 34 · Res. 963/2025](?doc=direito/6-2-resolucao-963#r963-art-34)
+
 - [ ] A) nos mesmos autos, sem nova numeração.
 - [ ] B) por e-mail ao relator.
 - [ ] C) apenas no SAJ.
@@ -600,6 +744,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 
 **LI-73.** A implantação do eproc no TJSP é feita
 
+> 🏷️ [Artigo 9º · Res. 963/2025](?doc=direito/6-2-resolucao-963#r963-art-9)
+
 - [ ] A) gradativamente, por competências.
 - [ ] B) apenas no segundo grau.
 - [ ] C) por escolha de cada juiz.
@@ -607,6 +753,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 - [ ] E) somente nas comarcas do interior.
 
 **LI-74.** No eproc, os eventos do sistema
+
+> 🏷️ [Artigo 28 · Res. 963/2025](?doc=direito/6-2-resolucao-963#r963-art-28)
 
 - [ ] A) exigem certificação manual em dobro.
 - [ ] B) dependem de assinatura da parte.
@@ -618,6 +766,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 
 **LI-75.** O estágio probatório do servidor do TJSP, na LC 1.111/2010, dura
 
+> 🏷️ [Artigo 11 · LC 1.111/2010](?doc=direito/6-3-lc-1111#lc-art-11)
+
 - [ ] A) 12 meses.
 - [ ] B) 36 meses.
 - [ ] C) 6 meses.
@@ -625,6 +775,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 - [ ] E) 48 meses.
 
 **LI-76.** O cargo de Escrevente Técnico Judiciário está na referência
+
+> 🏷️ [Artigo 2º · LC 1.111/2010](?doc=direito/6-3-lc-1111#lc-art-2)
 
 - [ ] A) 3.
 - [ ] B) 8.
@@ -634,6 +786,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 
 **LI-77.** A passagem do servidor de um grau para o imediatamente superior é a
 
+> 🏷️ [Artigos 13 e 14 · LC 1.111/2010](?doc=direito/6-3-lc-1111#lc-art-14)
+
 - [ ] A) reversão.
 - [ ] B) remoção.
 - [ ] C) promoção.
@@ -641,6 +795,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 - [ ] E) readaptação.
 
 **LI-78.** O Órgão Especial do Tribunal de Justiça de São Paulo é composto por
+
+> 🏷️ [Artigo 8º · Regimento Interno](?doc=direito/6-4-regimento-interno#ri-art-8)
 
 - [ ] A) 11 desembargadores.
 - [ ] B) 25 desembargadores.
@@ -650,6 +806,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 
 **LI-79.** As Seções do TJSP são as de Direito
 
+> 🏷️ [Artigo 30 · Regimento Interno](?doc=direito/6-4-regimento-interno#ri-art-30)
+
 - [ ] A) Penal e Civil, apenas.
 - [ ] B) Público, Eleitoral e Militar.
 - [ ] C) Civil, Penal e Trabalhista.
@@ -658,6 +816,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 
 **LI-80.** Cada Câmara do TJSP é composta por
 
+> 🏷️ [Artigo 34 · Regimento Interno](?doc=direito/6-4-regimento-interno#ri-art-34)
+
 - [ ] A) 11 desembargadores.
 - [ ] B) 9 desembargadores.
 - [ ] C) 7 desembargadores.
@@ -665,6 +825,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 - [ ] E) 3 desembargadores.
 
 **LI-81.** O interstício mínimo para a progressão, na LC 1.111/2010, é de
+
+> 🏷️ [Artigo 14 · LC 1.111/2010](?doc=direito/6-3-lc-1111#lc-art-14)
 
 - [ ] A) 2 anos.
 - [ ] B) 5 anos.

@@ -10,6 +10,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 
 **PC-1.** A parte deve alegar a suspeição do juiz, contados do conhecimento do fato, em
 
+> 🏷️ [Artigo 146 · CPC](?doc=direito/5-direito-processual-civil#cpc-art-146)
+
 - [ ] A) 5 dias.
 - [ ] B) 48 horas.
 - [ ] C) 15 dias.
@@ -17,6 +19,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 - [ ] E) 30 dias.
 
 **PC-2.** Há impedimento do juiz no processo em que ele
+
+> 🏷️ [Artigo 144, I · CPC](?doc=direito/5-direito-processual-civil#cpc-art-144-inc-1)
 
 - [ ] A) recebeu presente da parte.
 - [ ] B) funcionou como perito.
@@ -26,6 +30,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 
 **PC-3.** O impedimento por parentesco com o advogado só se configura se o advogado
 
+> 🏷️ [Artigo 144, §1º · CPC](?doc=direito/5-direito-processual-civil#cpc-art-144-p-1)
+
 - [ ] A) for contratado para afastá-lo.
 - [ ] B) for defensor público de outra comarca.
 - [ ] C) já integrava o processo antes do início da atividade do juiz.
@@ -33,6 +39,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 - [ ] E) renunciar ao mandato.
 
 **PC-4.** A alegação de suspeição é ilegítima quando
+
+> 🏷️ [Artigo 145, §2º · CPC](?doc=direito/5-direito-processual-civil#cpc-art-145-p-2)
 
 - [ ] A) envolver interesse do juiz na causa.
 - [ ] B) houver sido provocada por quem a alega.
@@ -42,6 +50,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 
 **PC-5.** Sendo dois juízes parentes, o primeiro que conhecer do processo
 
+> 🏷️ [Artigo 147 · CPC](?doc=direito/5-direito-processual-civil#cpc-art-147)
+
 - [ ] A) remete os autos ao tribunal.
 - [ ] B) julga somente com o MP.
 - [ ] C) impede que o outro nele atue.
@@ -49,6 +59,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 - [ ] E) deve afastar-se.
 
 **PC-6.** As causas de impedimento e suspeição aplicam-se também
+
+> 🏷️ [Artigo 148 · CPC](?doc=direito/5-direito-processual-civil#cpc-art-148)
 
 - [ ] A) aos advogados das partes.
 - [ ] B) apenas aos juízes.
@@ -60,6 +72,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 
 **PC-7.** Para publicar e cumprir os pronunciamentos judiciais, o escrivão atende à ordem cronológica
 
+> 🏷️ [Artigo 153 · CPC](?doc=direito/5-direito-processual-civil#cpc-art-153)
+
 - [ ] A) apenas nos processos físicos.
 - [ ] B) somente quando a parte requerer.
 - [ ] C) obrigatoriamente, sem exceções.
@@ -67,6 +81,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 - [ ] E) a critério do advogado.
 
 **PC-8.** **Não** figura como auxiliar da justiça no CPC o
+
+> 🏷️ [Artigo 149 · CPC](?doc=direito/5-direito-processual-civil#cpc-art-149)
 
 - [ ] A) perito.
 - [ ] B) depositário.
@@ -76,6 +92,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 
 **PC-9.** Os oficiais de justiça existirão em cada comarca em número
 
+> 🏷️ [Artigo 151 · CPC](?doc=direito/5-direito-processual-civil#cpc-art-151)
+
 - [ ] A) igual ao de advogados.
 - [ ] B) de um por cartório de notas.
 - [ ] C) de dois por comarca.
@@ -83,6 +101,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 - [ ] E) no mínimo igual ao de juízos.
 
 **PC-10.** Incumbe ao escrivão ou chefe de secretaria
+
+> 🏷️ [Artigo 152, II · CPC](?doc=direito/5-direito-processual-civil#cpc-art-152-inc-2)
 
 - [ ] A) representar as partes.
 - [ ] B) efetivar as ordens judiciais e realizar citações e intimações.
@@ -92,6 +112,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 
 **PC-11.** O oficial de justiça deve realizar as citações e penhoras
 
+> 🏷️ [Artigo 154, I · CPC](?doc=direito/5-direito-processual-civil#cpc-art-154-inc-1)
+
 - [ ] A) somente com autorização do advogado.
 - [ ] B) apenas por telefone.
 - [ ] C) pessoalmente, certificando o ocorrido.
@@ -99,6 +121,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 - [ ] E) por intermédio de terceiros.
 
 **PC-12.** O escrivão que, sem justo motivo, se recusa a cumprir no prazo os atos legais
+
+> 🏷️ [Artigo 155 · CPC](?doc=direito/5-direito-processual-civil#cpc-art-155)
 
 - [ ] A) perde o cargo por ato do advogado.
 - [ ] B) responde apenas objetivamente perante a parte.
@@ -110,6 +134,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 
 **PC-13.** Documento redigido em língua estrangeira pode ser juntado se acompanhado de
 
+> 🏷️ [Artigo 192, parágrafo único · CPC](?doc=direito/5-direito-processual-civil#cpc-art-192-p-u)
+
 - [ ] A) versão em português por via diplomática, autoridade central ou tradutor juramentado.
 - [ ] B) cópia autenticada, apenas.
 - [ ] C) declaração do advogado sobre o conteúdo.
@@ -117,6 +143,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 - [ ] E) tradução livre assinada pela parte.
 
 **PC-14.** Na contagem de prazo processual em dias, computam-se
+
+> 🏷️ [Artigo 219 · CPC](?doc=direito/5-direito-processual-civil#cpc-art-219)
 
 - [ ] A) somente os dias úteis.
 - [ ] B) os dias corridos.
@@ -126,6 +154,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 
 **PC-15.** O curso dos prazos processuais fica suspenso
 
+> 🏷️ [Artigo 220 · CPC](?doc=direito/5-direito-processual-civil#cpc-art-220)
+
 - [ ] A) durante todo o mês de julho.
 - [ ] B) de 24 de dezembro a 2 de janeiro.
 - [ ] C) de 20 de dezembro a 6 de janeiro.
@@ -133,6 +163,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 - [ ] E) de 1º a 31 de janeiro.
 
 **PC-16.** O juiz deve proferir sentença no prazo de
+
+> 🏷️ [Artigo 226 · CPC](?doc=direito/5-direito-processual-civil#cpc-art-226)
 
 - [ ] A) 60 dias.
 - [ ] B) 5 dias.
@@ -142,6 +174,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 
 **PC-17.** Os atos processuais não dependem de forma determinada,
 
+> 🏷️ [Artigo 188 · CPC](?doc=direito/5-direito-processual-civil#cpc-art-188)
+
 - [ ] A) apenas nos juizados.
 - [ ] B) em nenhuma hipótese.
 - [ ] C) exceto os atos do juiz.
@@ -149,6 +183,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 - [ ] E) salvo quando a lei expressamente a exigir.
 
 **PC-18.** Tramita em segredo de justiça o processo que versa sobre
+
+> 🏷️ [Artigo 189, II · CPC](?doc=direito/5-direito-processual-civil#cpc-art-189-inc-2)
 
 - [ ] A) cobrança de aluguel.
 - [ ] B) despejo.
@@ -158,6 +194,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 
 **PC-19.** O calendário processual fixado de comum acordo
 
+> 🏷️ [Artigo 191 · CPC](?doc=direito/5-direito-processual-civil#cpc-art-191)
+
 - [ ] A) depende de intimação para cada ato.
 - [ ] B) é proibido pelo CPC.
 - [ ] C) vale apenas se aprovado pelo tribunal.
@@ -165,6 +203,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 - [ ] E) vincula as partes e o juiz e dispensa intimação para os atos agendados.
 
 **PC-20.** A desistência da ação produz efeitos
+
+> 🏷️ [Artigo 200, parágrafo único · CPC](?doc=direito/5-direito-processual-civil#cpc-art-200-p-u)
 
 - [ ] A) no prazo de 15 dias.
 - [ ] B) somente após homologação judicial.
@@ -174,6 +214,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 
 **PC-21.** A parte que lançar cotas marginais nos autos está sujeita a multa de
 
+> 🏷️ [Artigo 202 · CPC](?doc=direito/5-direito-processual-civil#cpc-art-202)
+
 - [ ] A) dois salários mínimos.
 - [ ] B) metade do salário mínimo.
 - [ ] C) 10% do valor da causa.
@@ -181,6 +223,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 - [ ] E) um salário mínimo.
 
 **PC-22.** O pronunciamento que, sem encerrar a fase, resolve questão com conteúdo decisório é
+
+> 🏷️ [Artigo 203, §2º · CPC](?doc=direito/5-direito-processual-civil#cpc-art-203-p-2)
 
 - [ ] A) ato ordinatório.
 - [ ] B) decisão interlocutória.
@@ -190,6 +234,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 
 **PC-23.** A juntada e a vista obrigatória
 
+> 🏷️ [Artigo 203, §4º · CPC](?doc=direito/5-direito-processual-civil#cpc-art-203-p-4)
+
 - [ ] A) são atos exclusivos do oficial.
 - [ ] B) exigem despacho do juiz.
 - [ ] C) independem de despacho e são praticadas de ofício pelo servidor.
@@ -197,6 +243,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 - [ ] E) dependem de petição.
 
 **PC-24.** Os atos processuais realizam-se, em regra, em dias úteis, das
+
+> 🏷️ [Artigo 212 · CPC](?doc=direito/5-direito-processual-civil#cpc-art-212)
 
 - [ ] A) 7 às 19 horas.
 - [ ] B) 6 às 20 horas.
@@ -206,6 +254,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 
 **PC-25.** O ato eletrônico pode ser praticado até
 
+> 🏷️ [Artigo 213 · CPC](?doc=direito/5-direito-processual-civil#cpc-art-213)
+
 - [ ] A) as 18 horas.
 - [ ] B) o fim do expediente.
 - [ ] C) as 12 horas do dia seguinte.
@@ -213,6 +263,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 - [ ] E) as 20 horas.
 
 **PC-26.** Na contagem dos prazos,
+
+> 🏷️ [Artigo 224 · CPC](?doc=direito/5-direito-processual-civil#cpc-art-224)
 
 - [ ] A) exclui-se o dia do começo e inclui-se o do vencimento.
 - [ ] B) incluem-se ambos.
@@ -222,6 +274,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 
 **PC-27.** Sem prazo legal nem fixado pelo juiz, o prazo para ato da parte é de
 
+> 🏷️ [Artigo 218, §3º · CPC](?doc=direito/5-direito-processual-civil#cpc-art-218-p-3)
+
 - [ ] A) 15 dias.
 - [ ] B) 3 dias.
 - [ ] C) 48 horas.
@@ -229,6 +283,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 - [ ] E) 10 dias.
 
 **PC-28.** O ato praticado antes do termo inicial do prazo é
+
+> 🏷️ [Artigo 218, §4º · CPC](?doc=direito/5-direito-processual-civil#cpc-art-218-p-4)
 
 - [ ] A) nulo.
 - [ ] B) inexistente.
@@ -238,6 +294,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 
 **PC-29.** As decisões interlocutórias devem ser proferidas pelo juiz em
 
+> 🏷️ [Artigo 226, II · CPC](?doc=direito/5-direito-processual-civil#cpc-art-226-inc-2)
+
 - [ ] A) 10 dias.
 - [ ] B) 48 horas.
 - [ ] C) 30 dias.
@@ -245,6 +303,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 - [ ] E) 15 dias.
 
 **PC-30.** Incumbe ao serventuário remeter os autos conclusos no prazo de
+
+> 🏷️ [Artigo 228 · CPC](?doc=direito/5-direito-processual-civil#cpc-art-228)
 
 - [ ] A) 2 dias.
 - [ ] B) 1 dia.
@@ -254,6 +314,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 
 **PC-31.** Litisconsortes com procuradores de escritórios distintos, em autos físicos, têm prazo
 
+> 🏷️ [Artigo 229 · CPC](?doc=direito/5-direito-processual-civil#cpc-art-229)
+
 - [ ] A) acrescido de 5 dias.
 - [ ] B) simples.
 - [ ] C) em dobro.
@@ -261,6 +323,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 - [ ] E) fixado pelo escrivão.
 
 **PC-32.** Na citação pelo correio, o prazo começa a ser contado da
+
+> 🏷️ [Artigo 231, I · CPC](?doc=direito/5-direito-processual-civil#cpc-art-231-inc-1)
 
 - [ ] A) data de juntada aos autos do aviso de recebimento.
 - [ ] B) data de postagem.
@@ -272,6 +336,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 
 **PC-33.** A carta cumprida deve ser devolvida ao juízo de origem em
 
+> 🏷️ [Artigo 268 · CPC](?doc=direito/5-direito-processual-civil#cpc-art-268)
+
 - [ ] A) 10 dias.
 - [ ] B) 48 horas.
 - [ ] C) 30 dias.
@@ -279,6 +345,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 - [ ] E) 15 dias.
 
 **PC-34.** A citação válida, mesmo ordenada por juízo incompetente,
+
+> 🏷️ [Artigo 240 · CPC](?doc=direito/5-direito-processual-civil#cpc-art-240)
 
 - [ ] A) impede a contestação.
 - [ ] B) não produz efeito algum.
@@ -288,6 +356,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 
 **PC-35.** Salvo para evitar perecimento do direito, **não** se fará a citação de quem estiver
 
+> 🏷️ [Artigo 244, I · CPC](?doc=direito/5-direito-processual-civil#cpc-art-244-inc-1)
+
 - [ ] A) em viagem de férias.
 - [ ] B) participando de culto religioso.
 - [ ] C) trabalhando.
@@ -295,6 +365,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 - [ ] E) em casa à tarde.
 
 **PC-36.** A citação deve ser feita preferencialmente
+
+> 🏷️ [Artigo 246 · CPC](?doc=direito/5-direito-processual-civil#cpc-art-246)
 
 - [ ] A) por edital.
 - [ ] B) por carta rogatória.
@@ -304,6 +376,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 
 **PC-37.** **Não** se admite a citação pelo correio quando o citando for
 
+> 🏷️ [Artigo 247, III · CPC](?doc=direito/5-direito-processual-civil#cpc-art-247-inc-3)
+
 - [ ] A) sociedade limitada.
 - [ ] B) pessoa de direito público.
 - [ ] C) condomínio.
@@ -311,6 +385,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 - [ ] E) pessoa física capaz em ação de cobrança.
 
 **PC-38.** Há citação por hora certa quando o oficial, tendo procurado o citando por
+
+> 🏷️ [Artigo 252 · CPC](?doc=direito/5-direito-processual-civil#cpc-art-252)
 
 - [ ] A) 3 vezes, em qualquer caso.
 - [ ] B) 5 vezes.
@@ -320,6 +396,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 
 **PC-39.** Feita a citação com hora certa, o escrivão envia carta de ciência ao réu em
 
+> 🏷️ [Artigo 254 · CPC](?doc=direito/5-direito-processual-civil#cpc-art-254)
+
 - [ ] A) 10 dias da juntada do mandado.
 - [ ] B) 15 dias.
 - [ ] C) 48 horas.
@@ -327,6 +405,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 - [ ] E) 5 dias.
 
 **PC-40.** A parte que alega dolosamente os requisitos da citação por edital paga multa de
+
+> 🏷️ [Artigo 258 · CPC](?doc=direito/5-direito-processual-civil#cpc-art-258)
 
 - [ ] A) 20% do valor da causa.
 - [ ] B) 10 salários mínimos, ao Estado.
@@ -336,6 +416,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 
 **PC-41.** Na publicação de intimação, é indispensável constar
 
+> 🏷️ [Artigo 272, §2º · CPC](?doc=direito/5-direito-processual-civil#cpc-art-272-p-2)
+
 - [ ] A) o nome das partes e dos advogados.
 - [ ] B) a assinatura do réu.
 - [ ] C) o inteiro teor dos autos.
@@ -344,6 +426,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 
 **PC-42.** A carta precatória, se necessário, pode ser enviada a juízo diverso do indicado porque tem caráter
 
+> 🏷️ [Artigo 262 · CPC](?doc=direito/5-direito-processual-civil#cpc-art-262)
+
 - [ ] A) suspensivo.
 - [ ] B) personalíssimo.
 - [ ] C) vinculante.
@@ -351,6 +435,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 - [ ] E) itinerante.
 
 **PC-43.** Mudando de endereço sem comunicar ao juízo, a parte terá a intimação no endereço antigo
+
+> 🏷️ [Artigo 274, parágrafo único · CPC](?doc=direito/5-direito-processual-civil#cpc-art-274-p-u)
 
 - [ ] A) convertida em hora certa.
 - [ ] B) presumida válida.
@@ -362,6 +448,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 
 **PC-44.** A tutela de urgência exige
 
+> 🏷️ [Artigo 300 · CPC](?doc=direito/5-direito-processual-civil#cpc-art-300)
+
 - [ ] A) apenas perigo de dano.
 - [ ] B) concordância do réu.
 - [ ] C) sentença anterior.
@@ -369,6 +457,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 - [ ] E) prova absoluta do direito.
 
 **PC-45.** A tutela antecipada de urgência não será concedida quando houver
+
+> 🏷️ [Artigo 300, §3º · CPC](?doc=direito/5-direito-processual-civil#cpc-art-300-p-3)
 
 - [ ] A) gratuidade de justiça.
 - [ ] B) réu pessoa jurídica.
@@ -378,6 +468,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 
 **PC-46.** A tutela provisória pode ser revogada ou modificada
 
+> 🏷️ [Artigo 296 · CPC](?doc=direito/5-direito-processual-civil#cpc-art-296)
+
 - [ ] A) nunca.
 - [ ] B) apenas pelo tribunal.
 - [ ] C) somente na sentença.
@@ -385,6 +477,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 - [ ] E) em até 15 dias.
 
 **PC-47.** Concedida a tutela antecipada antecedente, ela se torna estável se
+
+> 🏷️ [Artigo 304 · CPC](?doc=direito/5-direito-processual-civil#cpc-art-304)
 
 - [ ] A) o MP concordar.
 - [ ] B) o juiz não revogar em 5 dias.
@@ -394,6 +488,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 
 **PC-48.** Efetivada a tutela cautelar antecedente, o pedido principal deve ser formulado em
 
+> 🏷️ [Artigo 308 · CPC](?doc=direito/5-direito-processual-civil#cpc-art-308)
+
 - [ ] A) 90 dias.
 - [ ] B) 5 dias.
 - [ ] C) 15 dias, em autos apartados.
@@ -402,6 +498,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 
 **PC-49.** Na cautelar antecedente, o réu é citado para contestar em
 
+> 🏷️ [Artigo 306 · CPC](?doc=direito/5-direito-processual-civil#cpc-art-306)
+
 - [ ] A) 5 dias.
 - [ ] B) 30 dias.
 - [ ] C) 15 dias.
@@ -409,6 +507,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 - [ ] E) 10 dias.
 
 **PC-50.** A concessão de tutela de evidência
+
+> 🏷️ [Artigo 311 · CPC](?doc=direito/5-direito-processual-civil#cpc-art-311)
 
 - [ ] A) é vedada em ações de depósito.
 - [ ] B) só cabe antes da citação em todos os casos.
@@ -420,6 +520,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 
 **PC-51.** Constatado defeito na petição inicial, o juiz determina a emenda em
 
+> 🏷️ [Artigo 321 · CPC](?doc=direito/5-direito-processual-civil#cpc-art-321)
+
 - [ ] A) 15 dias.
 - [ ] B) 48 horas.
 - [ ] C) 10 dias.
@@ -427,6 +529,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 - [ ] E) 5 dias.
 
 **PC-52.** A audiência de conciliação não será realizada se
+
+> 🏷️ [Artigo 334, §4º · CPC](?doc=direito/5-direito-processual-civil#cpc-art-334-p-4)
 
 - [ ] A) ambas as partes manifestarem desinteresse.
 - [ ] B) apenas o autor não quiser.
@@ -436,6 +540,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 
 **PC-53.** O réu deve ser citado para a audiência de conciliação com antecedência mínima de
 
+> 🏷️ [Artigo 334 · CPC](?doc=direito/5-direito-processual-civil#cpc-art-334)
+
 - [ ] A) 5 dias.
 - [ ] B) 20 dias.
 - [ ] C) 15 dias.
@@ -443,6 +549,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 - [ ] E) 30 dias.
 
 **PC-54.** O prazo para contestar no procedimento comum é de
+
+> 🏷️ [Artigo 335 · CPC](?doc=direito/5-direito-processual-civil#cpc-art-335)
 
 - [ ] A) 5 dias.
 - [ ] B) 15 dias.
@@ -452,6 +560,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 
 **PC-55.** A reconvenção é proposta
 
+> 🏷️ [Artigo 343 · CPC](?doc=direito/5-direito-processual-civil#cpc-art-343)
+
 - [ ] A) em apelação.
 - [ ] B) após a sentença.
 - [ ] C) na própria contestação.
@@ -459,6 +569,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 - [ ] E) na réplica.
 
 **PC-56.** Não se produz o efeito material da revelia quando
+
+> 🏷️ [Artigo 345, II · CPC](?doc=direito/5-direito-processual-civil#cpc-art-345-inc-2)
 
 - [ ] A) o autor pedir provas.
 - [ ] B) o litígio versar sobre direitos indisponíveis.
@@ -468,6 +580,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 
 **PC-57.** Na audiência de instrução, ouvem-se em primeiro lugar
 
+> 🏷️ [Artigo 361 · CPC](?doc=direito/5-direito-processual-civil#cpc-art-361)
+
 - [ ] A) as testemunhas do autor.
 - [ ] B) o perito e os assistentes técnicos.
 - [ ] C) o autor em depoimento pessoal.
@@ -475,6 +589,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 - [ ] E) as testemunhas do réu.
 
 **PC-58.** Cabe ao autor o ônus da prova quanto ao fato
+
+> 🏷️ [Artigo 373, I · CPC](?doc=direito/5-direito-processual-civil#cpc-art-373-inc-1)
 
 - [ ] A) notório.
 - [ ] B) modificativo do direito.
@@ -484,6 +600,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 
 **PC-59.** É sentença sem resolução do mérito a que
 
+> 🏷️ [Artigo 485, VIII · CPC](?doc=direito/5-direito-processual-civil#cpc-art-485-inc-8)
+
 - [ ] A) rejeita o pedido.
 - [ ] B) homologa a transação.
 - [ ] C) acolhe o pedido.
@@ -491,6 +609,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 - [ ] E) homologa a desistência da ação.
 
 **PC-60.** Há perempção quando o autor der causa à extinção por abandono
+
+> 🏷️ [Artigo 486, §3º · CPC](?doc=direito/5-direito-processual-civil#cpc-art-486-p-3)
 
 - [ ] A) 1 vez.
 - [ ] B) 2 vezes.
@@ -500,6 +620,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 
 **PC-61.** No cumprimento de sentença de quantia, o devedor é intimado para pagar em
 
+> 🏷️ [Artigo 523 · CPC](?doc=direito/5-direito-processual-civil#cpc-art-523)
+
 - [ ] A) 15 dias.
 - [ ] B) 5 dias.
 - [ ] C) 10 dias.
@@ -507,6 +629,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 - [ ] E) 30 dias.
 
 **PC-62.** Não pago o débito no prazo, ele é acrescido de
+
+> 🏷️ [Artigo 523, §1º · CPC](?doc=direito/5-direito-processual-civil#cpc-art-523-p-1)
 
 - [ ] A) multa de 5% e honorários de 5%.
 - [ ] B) multa de 20%.
@@ -516,6 +640,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 
 **PC-63.** Na execução de alimentos, o devedor é intimado pessoalmente para pagar, provar ou justificar em
 
+> 🏷️ [Artigo 528 · CPC](?doc=direito/5-direito-processual-civil#cpc-art-528)
+
 - [ ] A) 3 dias.
 - [ ] B) 15 dias.
 - [ ] C) 24 horas.
@@ -523,6 +649,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 - [ ] E) 5 dias.
 
 **PC-64.** A Fazenda Pública é intimada para impugnar o cumprimento de sentença em
+
+> 🏷️ [Artigo 535 · CPC](?doc=direito/5-direito-processual-civil#cpc-art-535)
 
 - [ ] A) 10 dias.
 - [ ] B) 60 dias.
@@ -532,6 +660,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 
 **PC-65.** O juiz, ao publicar a sentença, só pode alterá-la para corrigir erro material ou de cálculo ou
 
+> 🏷️ [Artigo 494 · CPC](?doc=direito/5-direito-processual-civil#cpc-art-494)
+
 - [ ] A) a pedido verbal da parte.
 - [ ] B) de ofício, para rever o mérito.
 - [ ] C) por meio de embargos de declaração.
@@ -539,6 +669,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 - [ ] E) por agravo interno.
 
 **PC-66.** A coisa julgada material torna a decisão de mérito
+
+> 🏷️ [Artigo 502 · CPC](?doc=direito/5-direito-processual-civil#cpc-art-502)
 
 - [ ] A) imutável e indiscutível.
 - [ ] B) dependente de registro.
@@ -548,6 +680,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 
 **PC-67.** Não dependem de prova os fatos
 
+> 🏷️ [Artigo 374, I · CPC](?doc=direito/5-direito-processual-civil#cpc-art-374-inc-1)
+
 - [ ] A) alegados na réplica.
 - [ ] B) de interesse do autor.
 - [ ] C) controvertidos.
@@ -555,6 +689,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 - [ ] E) ocorridos no exterior.
 
 **PC-68.** O cumprimento provisório de sentença corre
+
+> 🏷️ [Artigo 520, I · CPC](?doc=direito/5-direito-processual-civil#cpc-art-520-inc-1)
 
 - [ ] A) por iniciativa e responsabilidade do exequente.
 - [ ] B) sem qualquer risco ao exequente.
@@ -566,6 +702,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 
 **PC-69.** Os embargos de declaração
 
+> 🏷️ [Artigos 1.023 e 1.026 · CPC](?doc=direito/5-direito-processual-civil#cpc-art-1026)
+
 - [ ] A) têm prazo de 15 dias.
 - [ ] B) suspendem automaticamente a decisão.
 - [ ] C) exigem preparo.
@@ -573,6 +711,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 - [ ] E) interrompem o prazo para outros recursos.
 
 **PC-70.** Não efetuado o preparo no ato da interposição, o recorrente será intimado para
+
+> 🏷️ [Artigo 1.007, §4º · CPC](?doc=direito/5-direito-processual-civil#cpc-art-1007-p-4)
 
 - [ ] A) complementar o valor em 5 dias, de forma simples.
 - [ ] B) recolhê-lo em dobro, sob pena de deserção.
@@ -582,6 +722,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 
 **PC-71.** Dos despachos
 
+> 🏷️ [Artigo 1.001 · CPC](?doc=direito/5-direito-processual-civil#cpc-art-1001)
+
 - [ ] A) cabe agravo interno.
 - [ ] B) cabe agravo de instrumento.
 - [ ] C) não cabe recurso.
@@ -589,6 +731,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 - [ ] E) cabem embargos infringentes.
 
 **PC-72.** O prazo geral para os recursos no CPC, excetuados os embargos de declaração, é de
+
+> 🏷️ [Artigo 1.003, §5º · CPC](?doc=direito/5-direito-processual-civil#cpc-art-1003-p-5)
 
 - [ ] A) 30 dias.
 - [ ] B) 10 dias.
@@ -598,6 +742,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 
 **PC-73.** O recorrente pode desistir do recurso
 
+> 🏷️ [Artigo 998 · CPC](?doc=direito/5-direito-processual-civil#cpc-art-998)
+
 - [ ] A) somente com anuência do recorrido.
 - [ ] B) apenas antes das contrarrazões.
 - [ ] C) a qualquer tempo, sem anuência do recorrido.
@@ -605,6 +751,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 - [ ] E) até a distribuição.
 
 **PC-74.** Contra a sentença cabe
+
+> 🏷️ [Artigo 1.009 · CPC](?doc=direito/5-direito-processual-civil#cpc-art-1009)
 
 - [ ] A) agravo de instrumento.
 - [ ] B) recurso especial direto.
@@ -614,6 +762,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 
 **PC-75.** Contra decisão interlocutória sobre tutela provisória cabe
 
+> 🏷️ [Artigo 1.015, I · CPC](?doc=direito/5-direito-processual-civil#cpc-art-1015-inc-1)
+
 - [ ] A) apelação imediata.
 - [ ] B) recurso ordinário.
 - [ ] C) agravo interno.
@@ -621,6 +771,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 - [ ] E) agravo de instrumento.
 
 **PC-76.** Contra decisão monocrática do relator cabe
+
+> 🏷️ [Artigo 1.021 · CPC](?doc=direito/5-direito-processual-civil#cpc-art-1021)
 
 - [ ] A) embargos de divergência.
 - [ ] B) agravo de instrumento.
@@ -630,6 +782,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 
 **PC-77.** A insuficiência do valor do preparo implica deserção se o recorrente, intimado, não o complementar em
 
+> 🏷️ [Artigo 1.007, §2º · CPC](?doc=direito/5-direito-processual-civil#cpc-art-1007-p-2)
+
 - [ ] A) 30 dias.
 - [ ] B) 5 dias.
 - [ ] C) 10 dias.
@@ -637,6 +791,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 - [ ] E) 15 dias.
 
 **PC-78.** São dispensados de preparo os recursos interpostos
+
+> 🏷️ [Artigo 1.007, §1º · CPC](?doc=direito/5-direito-processual-civil#cpc-art-1007-p-1)
 
 - [ ] A) por todo réu revel.
 - [ ] B) pelo Ministério Público.
@@ -646,6 +802,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 
 **PC-79.** O recurso adesivo é admitido na apelação, no recurso especial e no
 
+> 🏷️ [Artigo 997, §2º, II · CPC](?doc=direito/5-direito-processual-civil#cpc-art-997-p-2-inc-2)
+
 - [ ] A) recurso ordinário.
 - [ ] B) agravo interno.
 - [ ] C) recurso de embargos de declaração.
@@ -653,6 +811,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 - [ ] E) recurso extraordinário.
 
 **PC-80.** Transitado em julgado o acórdão, o escrivão providencia a baixa dos autos ao juízo de origem em
+
+> 🏷️ [Artigo 1.006 · CPC](?doc=direito/5-direito-processual-civil#cpc-art-1006)
 
 - [ ] A) 30 dias.
 - [ ] B) 1 dia, a pedido.
@@ -664,6 +824,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 
 **PC-81.** No Juizado Especial Cível, a parte pode comparecer sem advogado nas causas de valor até
 
+> 🏷️ [Artigo 9º · Lei 9.099/1995](?doc=direito/5-direito-processual-civil#je5-art-9)
+
 - [ ] A) 60 salários mínimos.
 - [ ] B) 30 salários mínimos.
 - [ ] C) 20 salários mínimos.
@@ -671,6 +833,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 - [ ] E) 10 salários mínimos.
 
 **PC-82.** A competência do Juizado Especial Cível alcança causas de menor complexidade de até
+
+> 🏷️ [Artigo 3º · Lei 9.099/1995](?doc=direito/5-direito-processual-civil#je5-art-3)
 
 - [ ] A) 30 salários mínimos.
 - [ ] B) 40 salários mínimos.
@@ -680,6 +844,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 
 **PC-83.** Fica excluída do Juizado Especial Cível a causa de natureza
 
+> 🏷️ [Artigo 3º, §2º · Lei 9.099/1995](?doc=direito/5-direito-processual-civil#je5-art-3-p-2)
+
 - [ ] A) possessória de pequeno valor.
 - [ ] B) de reparação por dano em veículo.
 - [ ] C) alimentar.
@@ -687,6 +853,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 - [ ] E) de despejo para uso próprio.
 
 **PC-84.** **Não** pode ser parte no Juizado Especial Cível o
+
+> 🏷️ [Artigo 8º · Lei 9.099/1995](?doc=direito/5-direito-processual-civil#je5-art-8)
 
 - [ ] A) maior de 18 anos.
 - [ ] B) preso.
@@ -696,6 +864,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 
 **PC-85.** No Juizado Especial Cível, admite-se
 
+> 🏷️ [Artigo 10 · Lei 9.099/1995](?doc=direito/5-direito-processual-civil#je5-art-10)
+
 - [ ] A) o chamamento ao processo.
 - [ ] B) qualquer intervenção de terceiro.
 - [ ] C) a denunciação da lide.
@@ -703,6 +873,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 - [ ] E) a assistência.
 
 **PC-86.** Registrado o pedido no Juizado, a sessão de conciliação é designada para
+
+> 🏷️ [Artigo 16 · Lei 9.099/1995](?doc=direito/5-direito-processual-civil#je5-art-16)
 
 - [ ] A) 30 dias.
 - [ ] B) 5 dias.
@@ -712,6 +884,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 
 **PC-87.** Os juízes leigos do Juizado Cível são recrutados entre advogados com experiência superior a
 
+> 🏷️ [Artigo 7º · Lei 9.099/1995](?doc=direito/5-direito-processual-civil#je5-art-7)
+
 - [ ] A) 5 anos.
 - [ ] B) 2 anos.
 - [ ] C) 3 anos.
@@ -720,6 +894,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 
 **PC-88.** A citação no Juizado Especial Cível faz-se, em regra, por
 
+> 🏷️ [Artigo 18 · Lei 9.099/1995](?doc=direito/5-direito-processual-civil#je5-art-18)
+
 - [ ] A) correspondência com aviso de recebimento em mão própria.
 - [ ] B) publicação oficial.
 - [ ] C) edital.
@@ -727,6 +903,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 - [ ] E) carta rogatória.
 
 **PC-89.** No Juizado Especial Cível, **não** se admite a citação
+
+> 🏷️ [Artigo 18, §2º · Lei 9.099/1995](?doc=direito/5-direito-processual-civil#je5-art-18-p-2)
 
 - [ ] A) pessoal.
 - [ ] B) por oficial de justiça.
@@ -754,6 +932,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 
 **PC-92.** O Juizado Especial da Fazenda Pública julga causas de até
 
+> 🏷️ [Artigo 2º · Lei 12.153/2009](?doc=direito/5-direito-processual-civil#jf-art-2)
+
 - [ ] A) 60 salários mínimos.
 - [ ] B) 20 salários mínimos.
 - [ ] C) 30 salários mínimos.
@@ -761,6 +941,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 - [ ] E) 40 salários mínimos.
 
 **PC-93.** No Juizado da Fazenda, onde instalado, sua competência é
+
+> 🏷️ [Artigo 2º, §4º · Lei 12.153/2009](?doc=direito/5-direito-processual-civil#jf-art-2-p-4)
 
 - [ ] A) recursal.
 - [ ] B) supletiva.
@@ -770,6 +952,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 
 **PC-94.** Está excluída do Juizado da Fazenda a ação de
 
+> 🏷️ [Artigo 2º, §1º · Lei 12.153/2009](?doc=direito/5-direito-processual-civil#jf-art-2-p-1)
+
 - [ ] A) repetição de indébito de baixo valor.
 - [ ] B) anulação de multa de trânsito.
 - [ ] C) obrigação de fazer contra o Estado de pequeno valor.
@@ -777,6 +961,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 - [ ] E) cobrança de pequeno valor contra Município.
 
 **PC-95.** Podem ser autores no Juizado da Fazenda
+
+> 🏷️ [Artigo 5º, I · Lei 12.153/2009](?doc=direito/5-direito-processual-civil#jf-art-5-inc-1)
 
 - [ ] A) pessoas físicas, microempresas e empresas de pequeno porte.
 - [ ] B) empresas de grande porte.
@@ -786,6 +972,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 
 **PC-96.** No Juizado da Fazenda, o ente público
 
+> 🏷️ [Artigo 7º · Lei 12.153/2009](?doc=direito/5-direito-processual-civil#jf-art-7)
+
 - [ ] A) não tem prazo diferenciado.
 - [ ] B) tem prazo em quádruplo para contestar.
 - [ ] C) tem prazo em dobro para recorrer.
@@ -793,6 +981,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 - [ ] E) só pode ser citado por precatória.
 
 **PC-97.** A citação para a audiência de conciliação no Juizado da Fazenda deve ter antecedência mínima de
+
+> 🏷️ [Artigo 7º · Lei 12.153/2009](?doc=direito/5-direito-processual-civil#jf-art-7)
 
 - [ ] A) 15 dias.
 - [ ] B) 5 dias.
@@ -802,6 +992,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 
 **PC-98.** No Juizado da Fazenda, o reexame necessário
 
+> 🏷️ [Artigo 11 · Lei 12.153/2009](?doc=direito/5-direito-processual-civil#jf-art-11)
+
 - [ ] A) depende do valor.
 - [ ] B) é obrigatório.
 - [ ] C) é facultativo ao juiz.
@@ -810,6 +1002,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 
 **PC-99.** A obrigação de pequeno valor é paga em até
 
+> 🏷️ [Artigo 13, I · Lei 12.153/2009](?doc=direito/5-direito-processual-civil#jf-art-13-inc-1)
+
 - [ ] A) 90 dias.
 - [ ] B) 30 dias.
 - [ ] C) 15 dias.
@@ -817,6 +1011,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 - [ ] E) 180 dias.
 
 **PC-100.** Os juízes leigos do Juizado da Fazenda devem ter experiência superior a
+
+> 🏷️ [Artigo 15, §1º · Lei 12.153/2009](?doc=direito/5-direito-processual-civil#jf-art-15-p-1)
 
 - [ ] A) 10 anos.
 - [ ] B) 5 anos.

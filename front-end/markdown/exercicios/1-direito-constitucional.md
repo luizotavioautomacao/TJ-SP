@@ -10,6 +10,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 
 **DC-1.** Uma associação de bairro teve suas atividades questionadas. Para que ela seja compulsoriamente dissolvida, a Constituição exige
 
+> 🏷️ [Artigo 5º, XIX · CF/1988](?doc=direito/1-direito-constitucional#cf-art-5-inc-19)
+
 - [ ] A) decisão judicial liminar.
 - [ ] B) decisão judicial transitada em julgado.
 - [ ] C) ato fundamentado do Prefeito.
@@ -17,6 +19,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 - [ ] E) requerimento do Ministério Público ao delegado.
 
 **DC-2.** A polícia, com ordem judicial, pretende ingressar em uma residência sem o consentimento do morador. O ingresso é permitido
+
+> 🏷️ [Artigo 5º, XI · CF/1988](?doc=direito/1-direito-constitucional#cf-art-5-inc-11)
 
 - [ ] A) a qualquer hora.
 - [ ] B) somente durante o dia.
@@ -26,6 +30,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 
 **DC-3.** Um grupo quer se reunir pacificamente, sem armas, em uma praça. A Constituição exige
 
+> 🏷️ [Artigo 5º, XVI · CF/1988](?doc=direito/1-direito-constitucional#cf-art-5-inc-16)
+
 - [ ] A) autorização do Prefeito.
 - [ ] B) autorização judicial.
 - [ ] C) apenas prévio aviso à autoridade competente.
@@ -33,6 +39,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 - [ ] E) nenhuma comunicação, em nenhum caso.
 
 **DC-4.** A interceptação das comunicações telefônicas depende de ordem judicial e se destina a
+
+> 🏷️ [Artigo 5º, XII · CF/1988](?doc=direito/1-direito-constitucional#cf-art-5-inc-12)
 
 - [ ] A) qualquer processo cível.
 - [ ] B) processo administrativo disciplinar apenas.
@@ -42,6 +50,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 
 **DC-5.** Sobre a manifestação do pensamento, a Constituição
 
+> 🏷️ [Artigo 5º, IV · CF/1988](?doc=direito/1-direito-constitucional#cf-art-5-inc-4)
+
 - [ ] A) a condiciona a licença prévia.
 - [ ] B) permite o anonimato.
 - [ ] C) a restringe a brasileiros natos.
@@ -49,6 +59,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 - [ ] E) a declara livre, vedado o anonimato.
 
 **DC-6.** Em iminente perigo público, a autoridade usa um galpão particular. O proprietário terá
+
+> 🏷️ [Artigo 5º, XXV · CF/1988](?doc=direito/1-direito-constitucional#cf-art-5-inc-25)
 
 - [ ] A) indenização prévia em dinheiro.
 - [ ] B) indenização prévia em títulos.
@@ -58,6 +70,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 
 **DC-7.** A criação de uma associação para fins lícitos
 
+> 🏷️ [Artigo 5º, XVIII · CF/1988](?doc=direito/1-direito-constitucional#cf-art-5-inc-18)
+
 - [ ] A) depende de autorização do Estado.
 - [ ] B) depende de lei específica.
 - [ ] C) depende de decisão judicial.
@@ -65,6 +79,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 - [ ] E) exige no mínimo um ano de funcionamento.
 
 **DC-8.** A obtenção de certidões em repartições para defesa de direitos é assegurada
+
+> 🏷️ [Artigo 5º, XXXIV · CF/1988](?doc=direito/1-direito-constitucional#cf-art-5-inc-34)
 
 - [ ] A) mediante taxa reduzida.
 - [ ] B) apenas aos reconhecidamente pobres.
@@ -76,6 +92,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 
 **DC-9.** São, ao mesmo tempo, inafiançáveis e imprescritíveis
 
+> 🏷️ [Artigo 5º, XLII · CF/1988](?doc=direito/1-direito-constitucional#cf-art-5-inc-42)
+
 - [ ] A) a tortura e o tráfico de drogas.
 - [ ] B) o terrorismo e os crimes hediondos.
 - [ ] C) o racismo e a ação de grupos armados contra a ordem constitucional.
@@ -83,6 +101,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 - [ ] E) o tráfico e o terrorismo.
 
 **DC-10.** A tortura é crime
+
+> 🏷️ [Artigo 5º, XLIII · CF/1988](?doc=direito/1-direito-constitucional#cf-art-5-inc-43)
 
 - [ ] A) inafiançável e insuscetível de graça ou anistia.
 - [ ] B) imprescritível, mas afiançável.
@@ -92,6 +112,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 
 **DC-11.** Brasileiro naturalizado pode ser extraditado
 
+> 🏷️ [Artigo 5º, LI · CF/1988](?doc=direito/1-direito-constitucional#cf-art-5-inc-51)
+
 - [ ] A) por qualquer crime, a qualquer tempo.
 - [ ] B) por crime político posterior à naturalização.
 - [ ] C) em nenhuma hipótese.
@@ -99,6 +121,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 - [ ] E) por crime comum anterior à naturalização ou por envolvimento comprovado em tráfico de drogas.
 
 **DC-12.** A Constituição admite pena de morte
+
+> 🏷️ [Artigo 5º, XLVII · CF/1988](?doc=direito/1-direito-constitucional#cf-art-5-inc-47)
 
 - [ ] A) para crimes hediondos.
 - [ ] B) para o terrorismo.
@@ -108,6 +132,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 
 **DC-13.** Morto o condenado, a obrigação de reparar o dano
 
+> 🏷️ [Artigo 5º, XLV · CF/1988](?doc=direito/1-direito-constitucional#cf-art-5-inc-45)
+
 - [ ] A) pode alcançar os sucessores até o limite do patrimônio transferido.
 - [ ] B) extingue-se.
 - [ ] C) alcança todo o patrimônio dos herdeiros.
@@ -115,6 +141,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 - [ ] E) converte-se em multa dos herdeiros.
 
 **DC-14.** Há prisão civil admitida para o
+
+> 🏷️ [Artigo 5º, LXVII · CF/1988](?doc=direito/1-direito-constitucional#cf-art-5-inc-67)
 
 - [ ] A) devedor de tributos.
 - [ ] B) depositário infiel, conforme a Súmula Vinculante 25.
@@ -124,6 +152,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 
 **DC-15.** A prisão de qualquer pessoa e o local onde se encontre serão comunicados imediatamente
 
+> 🏷️ [Artigo 5º, LXII · CF/1988](?doc=direito/1-direito-constitucional#cf-art-5-inc-62)
+
 - [ ] A) ao juiz competente e à família do preso ou à pessoa por ele indicada.
 - [ ] B) apenas ao Ministério da Justiça.
 - [ ] C) apenas ao advogado em 24 horas.
@@ -131,6 +161,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 - [ ] E) somente depois do interrogatório.
 
 **DC-16.** Quanto às provas obtidas por meios ilícitos, a Constituição estabelece que
+
+> 🏷️ [Artigo 5º, LVI · CF/1988](?doc=direito/1-direito-constitucional#cf-art-5-inc-56)
 
 - [ ] A) valem se a pena for grave.
 - [ ] B) são admitidas no processo civil.
@@ -142,6 +174,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 
 **DC-17.** Renata precisa corrigir um dado errado sobre ela própria em um cadastro de caráter público. O instrumento adequado é o
 
+> 🏷️ [Artigo 5º, LXXII · CF/1988](?doc=direito/1-direito-constitucional#cf-art-5-inc-72)
+
 - [ ] A) habeas data.
 - [ ] B) habeas corpus.
 - [ ] C) mandado de injunção.
@@ -149,6 +183,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 - [ ] E) ação popular.
 
 **DC-18.** A falta de norma regulamentadora que inviabiliza um direito constitucional autoriza
+
+> 🏷️ [Artigo 5º, LXXI · CF/1988](?doc=direito/1-direito-constitucional#cf-art-5-inc-71)
 
 - [ ] A) habeas data.
 - [ ] B) mandado de segurança.
@@ -158,6 +194,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 
 **DC-19.** Tem legitimidade para propor ação popular
 
+> 🏷️ [Artigo 5º, LXXIII · CF/1988](?doc=direito/1-direito-constitucional#cf-art-5-inc-73)
+
 - [ ] A) qualquer pessoa jurídica.
 - [ ] B) somente o Ministério Público.
 - [ ] C) qualquer cidadão.
@@ -166,6 +204,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 
 **DC-20.** Pode impetrar mandado de segurança coletivo
 
+> 🏷️ [Artigo 5º, LXX · CF/1988](?doc=direito/1-direito-constitucional#cf-art-5-inc-70)
+
 - [ ] A) qualquer cidadão.
 - [ ] B) associação constituída há três meses.
 - [ ] C) a Câmara Municipal em nome dos eleitores.
@@ -173,6 +213,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 - [ ] E) partido político com representação no Congresso Nacional.
 
 **DC-21.** São gratuitas para todos as ações de
+
+> 🏷️ [Artigo 5º, LXXVII · CF/1988](?doc=direito/1-direito-constitucional#cf-art-5-inc-77)
 
 - [ ] A) habeas corpus e habeas data.
 - [ ] B) mandado de segurança e ação popular.
@@ -184,6 +226,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 
 **DC-22.** Entre os direitos do artigo 7º que se estendem ao servidor ocupante de cargo público **não** está o
 
+> 🏷️ [Artigo 39, §3º · CF/1988](?doc=direito/1-direito-constitucional#cf-art-39-p-3) [Artigo 39, §3º · CF/1988](?doc=direito/1-direito-constitucional#cf-art-39-p-3)
+
 - [ ] A) décimo terceiro salário.
 - [ ] B) adicional noturno.
 - [ ] C) fundo de garantia do tempo de serviço.
@@ -191,6 +235,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 - [ ] E) salário-família.
 
 **DC-23.** É direito social expresso no artigo 6º
+
+> 🏷️ [Artigo 6º · CF/1988](?doc=direito/1-direito-constitucional#cf-art-6)
 
 - [ ] A) a propriedade.
 - [ ] B) a herança.
@@ -200,6 +246,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 
 **DC-24.** Segundo a redação do artigo 7º, XIII, dada pela EC 141/2026 (fim da escala 6x1), a duração do trabalho normal não será superior a
 
+> 🏷️ [Artigo 7º, XIII · CF/1988](?doc=direito/1-direito-constitucional#cf-art-7-inc-13) [Artigo 6º · CF/1988](?doc=direito/1-direito-constitucional#cf-art-6) [Artigo 7º, XV · CF/1988](?doc=direito/1-direito-constitucional#cf-art-7-inc-15)
+
 - [ ] A) 8 horas diárias e 44 semanais.
 - [ ] B) 8 horas diárias e 40 semanais, facultada a compensação.
 - [ ] C) 6 horas diárias e 36 semanais.
@@ -207,6 +255,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 - [ ] E) 7 horas diárias e 35 semanais.
 
 **DC-25.** A um jovem de 15 anos é permitido trabalhar
+
+> 🏷️ [Artigo 7º, XXXIII · CF/1988](?doc=direito/1-direito-constitucional#cf-art-7-inc-33)
 
 - [ ] A) em qualquer atividade diurna.
 - [ ] B) em atividade noturna leve.
@@ -216,6 +266,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 
 **DC-26.** Sobre o sindicato, é correto afirmar que
 
+> 🏷️ [Artigo 8º, I, II · CF/1988](?doc=direito/1-direito-constitucional#cf-art-8-inc-2)
+
 - [ ] A) há um só por categoria na base territorial, não inferior à área de um Município.
 - [ ] B) sua fundação depende de autorização do Estado.
 - [ ] C) a filiação é obrigatória.
@@ -224,6 +276,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 
 **DC-27.** O aviso prévio é proporcional ao tempo de serviço, sendo de no mínimo
 
+> 🏷️ [Artigo 7º, XXI · CF/1988](?doc=direito/1-direito-constitucional#cf-art-7-inc-21)
+
 - [ ] A) 15 dias.
 - [ ] B) 45 dias.
 - [ ] C) 60 dias.
@@ -231,6 +285,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 - [ ] E) 30 dias.
 
 **DC-28.** A eleição de um representante dos empregados para entendimento direto com o empregador é assegurada nas empresas com mais de
+
+> 🏷️ [Artigo 11 · CF/1988](?doc=direito/1-direito-constitucional#cf-art-11)
 
 - [ ] A) 200 empregados.
 - [ ] B) 50 empregados.
@@ -242,6 +298,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 
 **DC-29.** É privativo de brasileiro nato o cargo de
 
+> 🏷️ [Artigo 12, §3º · CF/1988](?doc=direito/1-direito-constitucional#cf-art-12-p-3)
+
 - [ ] A) Senador.
 - [ ] B) Deputado Federal.
 - [ ] C) Governador de Estado.
@@ -249,6 +307,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 - [ ] E) Ministro do Supremo Tribunal Federal.
 
 **DC-30.** Filho de turistas estrangeiros nascido em São Paulo é
+
+> 🏷️ [Artigo 12, I · CF/1988](?doc=direito/1-direito-constitucional#cf-art-12-inc-1)
 
 - [ ] A) brasileiro nato.
 - [ ] B) estrangeiro.
@@ -258,6 +318,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 
 **DC-31.** Estrangeiros originários de países de língua portuguesa podem naturalizar-se com
 
+> 🏷️ [Artigo 12, II · CF/1988](?doc=direito/1-direito-constitucional#cf-art-12-inc-2)
+
 - [ ] A) quinze anos de residência.
 - [ ] B) quatro anos de residência e emprego fixo.
 - [ ] C) casamento com brasileiro, apenas.
@@ -265,6 +327,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 - [ ] E) cinco anos de residência.
 
 **DC-32.** A naturalização extraordinária exige residência ininterrupta no Brasil há mais de
+
+> 🏷️ [Artigo 12, II · CF/1988](?doc=direito/1-direito-constitucional#cf-art-12-inc-2)
 
 - [ ] A) 15 anos, sem condenação penal, e requerimento.
 - [ ] B) 5 anos.
@@ -274,6 +338,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 
 **DC-33.** **Não** é privativo de brasileiro nato o cargo de
 
+> 🏷️ [Artigo 12, §3º · CF/1988](?doc=direito/1-direito-constitucional#cf-art-12-p-3)
+
 - [ ] A) Presidente da Câmara dos Deputados.
 - [ ] B) oficial das Forças Armadas.
 - [ ] C) Ministro de Estado da Defesa.
@@ -281,6 +347,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 - [ ] E) Ministro da Justiça.
 
 **DC-34.** São símbolos da República Federativa do Brasil
+
+> 🏷️ [Artigo 13, §1º · CF/1988](?doc=direito/1-direito-constitucional#cf-art-13-p-1) [Artigo 13, §2º · CF/1988](?doc=direito/1-direito-constitucional#cf-art-13-p-2)
 
 - [ ] A) a bandeira, o hino e o brasão estadual.
 - [ ] B) apenas a bandeira e o hino.
@@ -292,6 +360,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 
 **DC-35.** O prazo de validade de um concurso público é de
 
+> 🏷️ [Artigo 37, III · CF/1988](?doc=direito/1-direito-constitucional#cf-art-37-inc-3)
+
 - [ ] A) dois anos, improrrogável.
 - [ ] B) até quatro anos, sem prorrogação.
 - [ ] C) até dois anos, prorrogável uma vez por igual período.
@@ -299,6 +369,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 - [ ] E) até dois anos, prorrogável quantas vezes a lei permitir.
 
 **DC-36.** Um motorista de autarquia, em serviço, causa dano a um particular. A responsabilidade da autarquia é
+
+> 🏷️ [Artigo 37, §6º · CF/1988](?doc=direito/1-direito-constitucional#cf-art-37-p-6)
 
 - [ ] A) subjetiva, e depende de prova da culpa do motorista.
 - [ ] B) objetiva, assegurado o regresso contra o agente em caso de dolo ou culpa.
@@ -316,6 +388,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 
 **DC-38.** As funções de confiança são exercidas
 
+> 🏷️ [Artigo 37, V · CF/1988](?doc=direito/1-direito-constitucional#cf-art-37-inc-5)
+
 - [ ] A) por qualquer pessoa nomeada livremente.
 - [ ] B) por empregados terceirizados.
 - [ ] C) exclusivamente por servidores ocupantes de cargo efetivo.
@@ -323,6 +397,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 - [ ] E) apenas por aprovados em concurso de títulos.
 
 **DC-39.** É possível, havendo compatibilidade de horários, acumular
+
+> 🏷️ [Artigo 37, XVI · CF/1988](?doc=direito/1-direito-constitucional#cf-art-37-inc-16)
 
 - [ ] A) dois cargos técnicos administrativos.
 - [ ] B) três cargos de professor.
@@ -332,6 +408,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 
 **DC-40.** A publicidade de obras e programas dos órgãos públicos
 
+> 🏷️ [Artigo 37, §1º · CF/1988](?doc=direito/1-direito-constitucional#cf-art-37-p-1)
+
 - [ ] A) pode exibir a foto do governante.
 - [ ] B) não pode conter nomes, símbolos ou imagens de promoção pessoal.
 - [ ] C) é proibida em qualquer caso.
@@ -339,6 +417,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 - [ ] E) só é vedada em ano eleitoral.
 
 **DC-41.** Entre as consequências dos atos de improbidade previstas na Constituição **não** está
+
+> 🏷️ [Artigo 37, §4º · CF/1988](?doc=direito/1-direito-constitucional#cf-art-37-p-4)
 
 - [ ] A) a suspensão dos direitos políticos.
 - [ ] B) a perda da função pública.
@@ -348,6 +428,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 
 **DC-42.** Lei específica
 
+> 🏷️ [Artigo 37, XIX · CF/1988](?doc=direito/1-direito-constitucional#cf-art-37-inc-19)
+
 - [ ] A) autoriza a autarquia e cria a empresa pública.
 - [ ] B) cria a autarquia e autoriza a instituição de empresa pública.
 - [ ] C) cria a sociedade de economia mista.
@@ -355,6 +437,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 - [ ] E) cria a empresa pública e a autarquia, sem distinção.
 
 **DC-43.** Nos Estados, o teto remuneratório no âmbito do Poder Executivo é o subsídio do
+
+> 🏷️ [Artigo 37, XI · CF/1988](?doc=direito/1-direito-constitucional#cf-art-37-inc-11)
 
 - [ ] A) Presidente do Tribunal de Justiça.
 - [ ] B) Deputado Federal.
@@ -366,6 +450,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 
 **DC-44.** Um servidor efetivo é eleito Prefeito. Ele será
 
+> 🏷️ [Artigo 38, II · CF/1988](?doc=direito/1-direito-constitucional#cf-art-38-inc-2)
+
 - [ ] A) mantido no cargo, acumulando as duas remunerações.
 - [ ] B) exonerado.
 - [ ] C) afastado, recebendo obrigatoriamente o subsídio de Prefeito.
@@ -373,6 +459,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 - [ ] E) afastado do cargo, podendo optar pela remuneração.
 
 **DC-45.** A estabilidade do servidor nomeado por concurso para cargo efetivo é adquirida após
+
+> 🏷️ [Artigo 41 · CF/1988](?doc=direito/1-direito-constitucional#cf-art-41)
 
 - [ ] A) dois anos de efetivo exercício.
 - [ ] B) três anos de efetivo exercício, com avaliação especial de desempenho.
@@ -382,6 +470,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 
 **DC-46.** Servidor eleito Vereador, havendo compatibilidade de horários,
 
+> 🏷️ [Artigo 38, III · CF/1988](?doc=direito/1-direito-constitucional#cf-art-38-inc-3)
+
 - [ ] A) acumula o cargo e o mandato, recebendo as duas remunerações.
 - [ ] B) é obrigatoriamente afastado.
 - [ ] C) deve optar por uma remuneração.
@@ -389,6 +479,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 - [ ] E) trabalha sem remuneração no cargo.
 
 **DC-47.** Anulada por sentença a demissão de servidor estável, ele será
+
+> 🏷️ [Artigo 41, §2º · CF/1988](?doc=direito/1-direito-constitucional#cf-art-41-p-2)
 
 - [ ] A) reconduzido.
 - [ ] B) aproveitado.
@@ -398,6 +490,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 
 **DC-48.** Extinto o cargo, o servidor estável fica em disponibilidade, com remuneração
 
+> 🏷️ [Artigo 41, §3º · CF/1988](?doc=direito/1-direito-constitucional#cf-art-41-p-3)
+
 - [ ] A) integral.
 - [ ] B) proporcional ao tempo de serviço.
 - [ ] C) de metade do vencimento.
@@ -406,6 +500,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 
 **DC-49.** O subsídio é fixado
 
+> 🏷️ [Artigo 39, §4º · CF/1988](?doc=direito/1-direito-constitucional#cf-art-39-p-4)
+
 - [ ] A) em vencimento mais gratificações.
 - [ ] B) com verba de representação.
 - [ ] C) em parcela única.
@@ -413,6 +509,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 - [ ] E) por decreto, com adicionais.
 
 **DC-50.** Ao servidor que ocupa exclusivamente cargo em comissão aplica-se
+
+> 🏷️ [Artigo 40, §13 · CF/1988](?doc=direito/1-direito-constitucional#cf-art-40-p-13)
 
 - [ ] A) o regime próprio dos servidores efetivos.
 - [ ] B) o Regime Geral de Previdência Social.
@@ -424,6 +522,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 
 **DC-51.** Assinale o que **não** é órgão do Poder Judiciário.
 
+> 🏷️ [Artigo 92 · CF/1988](?doc=direito/1-direito-constitucional#cf-art-92) [Artigo 92 · CF/1988](?doc=direito/1-direito-constitucional#cf-art-92)
+
 - [ ] A) O Conselho Nacional de Justiça.
 - [ ] B) Os Juízes Eleitorais.
 - [ ] C) Os Tribunais Militares.
@@ -431,6 +531,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 - [ ] E) O Tribunal de Contas do Estado.
 
 **DC-52.** Têm sede na Capital Federal
+
+> 🏷️ [Artigo 92, §1º · CF/1988](?doc=direito/1-direito-constitucional#cf-art-92-p-1)
 
 - [ ] A) apenas o STF.
 - [ ] B) o STF e os Tribunais de Justiça.
@@ -440,6 +542,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 
 **DC-53.** Têm jurisdição em todo o território nacional
 
+> 🏷️ [Artigo 92, §2º · CF/1988](?doc=direito/1-direito-constitucional#cf-art-92-p-2)
+
 - [ ] A) o STF e o CNJ apenas.
 - [ ] B) o STF e os Tribunais Superiores.
 - [ ] C) os Tribunais de Justiça.
@@ -448,6 +552,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 
 **DC-54.** O Conselho Nacional de Justiça
 
+> 🏷️ [Artigo 92, I · CF/1988](?doc=direito/1-direito-constitucional#cf-art-92-inc-1)
+
 - [ ] A) é órgão do Poder Executivo.
 - [ ] B) integra o Poder Judiciário e tem sede na Capital Federal.
 - [ ] C) integra o Poder Legislativo.
@@ -455,6 +561,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 - [ ] E) tem sede na capital de cada Estado.
 
 **DC-55.** Integram o Poder Judiciário
+
+> 🏷️ [Artigo 92, V · CF/1988](?doc=direito/1-direito-constitucional#cf-art-92-inc-5)
 
 - [ ] A) as Defensorias Públicas.
 - [ ] B) os Tribunais de Contas.

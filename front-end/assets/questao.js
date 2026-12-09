@@ -2,7 +2,7 @@
  * Questão — markup e gabarito comuns a todas as questões do site (Histórias, Simulados, Provas e Jogo da Memória).
  * O visual vem do CSS de questões do index.html (.q, .q-id, .opts, .opt, .letter, .why…).
  *
- *   Questao.html({ id, tag, stem, dica, options, aux, leis, riscar })
+ *   Questao.html({ id, tag, stem, dica, options, aux, refs, leis, riscar })
  *     stem, dica, aux, leis e options[].html já em HTML; riscar = mostra o botão F de cada alternativa.
  *
  *   Questao.porque({ ok, mine, letter, why, anulada })
@@ -16,7 +16,7 @@
  *     F risca e bloqueia a alternativa, e o botão Conferir (habilitado com uma alternativa marcada) corrige.
  */
 (function () {
-  function html({ id, tag = '', stem = '', dica = '', options = [], aux = '', leis = '', riscar = true }) {
+  function html({ id, tag = '', stem = '', dica = '', options = [], aux = '', refs = '', leis = '', riscar = true }) {
     return `<div class="q" id="q-${id}" data-id="${id}">
       ${tag ? `<span class="q-tag">${tag}</span>` : ''}
       <div class="q-stem">${/^\s*<p>/.test(stem) ? stem.replace(/^\s*<p>/, `<p><span class="q-id">${id}</span>`) : `<p><span class="q-id">${id}</span></p>${stem}`}</div>
@@ -26,6 +26,7 @@
       </div>
       <div class="why" hidden></div>
       ${aux ? `<div class="aux" hidden><b>📚 Para complementar:</b> ${aux}</div>` : ''}
+      ${refs ? `<div class="q-refs">${refs}</div>` : ''}
       ${leis}
     </div>`;
   }

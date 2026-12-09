@@ -10,6 +10,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 
 **PD-1.** Pela Lei 13.146/2015, a pessoa com deficiência tem impedimento
 
+> 🏷️ [Artigo 2º · Lei 13.146/2015](?doc=direito/7-direito-pessoas-com-deficiencia#lbi-art-2)
+
 - [ ] A) de longo prazo, físico, mental, intelectual ou sensorial.
 - [ ] B) temporário de qualquer natureza.
 - [ ] C) apenas físico ou sensorial.
@@ -18,6 +20,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 
 **PD-2.** Atitudes que prejudiquem a participação social da pessoa com deficiência são barreiras
 
+> 🏷️ [Artigo 3º, IV · Lei 13.146/2015](?doc=direito/7-direito-pessoas-com-deficiencia#lbi-art-3-inc-4)
+
 - [ ] A) arquitetônicas.
 - [ ] B) urbanísticas.
 - [ ] C) tecnológicas.
@@ -25,6 +29,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 - [ ] E) atitudinais.
 
 **PD-3.** Rampa construída para dar acesso a um fórum é medida ligada a
+
+> 🏷️ [Artigo 3º, I · Lei 13.146/2015](?doc=direito/7-direito-pessoas-com-deficiencia#lbi-art-3-inc-1)
 
 - [ ] A) curatela.
 - [ ] B) acessibilidade.
@@ -36,6 +42,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 
 **PD-4.** A deficiência
 
+> 🏷️ [Artigo 6º · Lei 13.146/2015](?doc=direito/7-direito-pessoas-com-deficiencia#lbi-art-6)
+
 - [ ] A) torna a pessoa absolutamente incapaz.
 - [ ] B) exige curatela em todos os casos.
 - [ ] C) impede o casamento.
@@ -45,6 +53,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 ### Discriminação
 
 **PD-5.** Recusar adaptações razoáveis a pessoa com deficiência
+
+> 🏷️ [Artigo 4º, §1º · Lei 13.146/2015](?doc=direito/7-direito-pessoas-com-deficiencia#lbi-art-4-p-1)
 
 - [ ] A) é direito do fornecedor.
 - [ ] B) é forma de discriminação.
@@ -56,6 +66,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 
 **PD-6.** A pessoa com deficiência tem direito a prioridade na tramitação processual
 
+> 🏷️ [Artigo 9º, VII · Lei 13.146/2015](?doc=direito/7-direito-pessoas-com-deficiencia#lbi-art-9-inc-7)
+
 - [ ] A) somente na primeira instância.
 - [ ] B) apenas nos processos criminais.
 - [ ] C) só se tiver mais de 60 anos.
@@ -65,6 +77,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 ### Trabalho
 
 **PD-7.** Exigir aptidão plena no recrutamento de pessoa com deficiência é
+
+> 🏷️ [Artigo 34, §3º · Lei 13.146/2015](?doc=direito/7-direito-pessoas-com-deficiencia#lbi-art-34-p-3)
 
 - [ ] A) vedado.
 - [ ] B) permitido no setor privado.
@@ -95,6 +109,8 @@ Questões de revisão, escritas para este projeto a partir da legislação, no e
 ### Direito ao trabalho
 
 **PD-10.** A pessoa com deficiência tem direito ao trabalho
+
+> 🏷️ [Artigo 34 · Lei 13.146/2015](?doc=direito/7-direito-pessoas-com-deficiencia#lbi-art-34)
 
 - [ ] A) apenas em oficinas protegidas.
 - [ ] B) somente no serviço público.
