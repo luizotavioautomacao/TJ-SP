@@ -94,7 +94,7 @@ O Juiz Corregedor Permanente efetuará, uma vez por ano, de preferência no mês
 
 <a id="ns-art-8-p-3"></a>
 
-§ 3º - É dispensada a correição ordinária anual estabelecida no caput para os distritos policiais. Prevalecem, contudo, as inspeções mensais nos estabelecimentos penais, nos termos da Resolução CNJ 47/2007.
+§ 3º - É dispensada a correição ordinária anual estabelecida no [caput](#ns-art-8) para os distritos policiais. Prevalecem, contudo, as inspeções mensais nos estabelecimentos penais, nos termos da Resolução CNJ 47/2007.
 
 <a id="ns-art-9"></a>
 
@@ -168,7 +168,7 @@ A sistemática prevista no [artigo 13](#ns-art-13) não desobriga a visita mensa
 
 > ⭐ Caiu: [2021 · Q61](?s=tjsp2021#q-Q61) · [2024 · Q61](?s=tjsp2024#q-Q61)
 
-As apurações preliminares, as sindicâncias e os processos administrativos relativos ao pessoal das serventias judiciais tramitarão no formato digital e serão instaurados e processados pelos Juízes Corregedores Permanentes a que, na atualidade do procedimento, estiverem subordinados os servidores de que trata o artigo 1°, incisos [1 ](#ns-art-15-inc-1)e [2](#ns-art-15-inc-2), do Provimento CSM nº 2.460/2017, alterado pelo Provimento CSM nº 2.496/2019, devendo ser observado o tipo de procedimento disciplinar:
+As apurações preliminares, as sindicâncias e os processos administrativos relativos ao pessoal das serventias judiciais tramitarão no formato digital e serão instaurados e processados pelos Juízes Corregedores Permanentes a que, na atualidade do procedimento, estiverem subordinados os servidores de que trata o artigo 1°, incisos [1](#ns-art-15-inc-1) e [2](#ns-art-15-inc-2), do Provimento CSM nº 2.460/2017, alterado pelo Provimento CSM nº 2.496/2019, devendo ser observado o tipo de procedimento disciplinar:
 
 <a id="ns-art-15-inc-1"></a>
 
@@ -184,7 +184,7 @@ As apurações preliminares, as sindicâncias e os processos administrativos rel
 
 <a id="ns-art-15-p-1"></a>
 
-§ 1° Os procedimentos disciplinares previstos nos incisos [1](#ns-art-15-inc-1), [2 ](#ns-art-15-inc-2)e [3](#ns-art-15-inc-3) serão instaurados por Portaria, dispensado o registro em livro, com a descrição dos fatos e a identificação do servidor (nome completo, matrícula, cargo e posto de trabalho), **exceto** nas apurações preliminares em que não houver autoria definida.
+§ 1° Os procedimentos disciplinares previstos nos incisos [1](#ns-art-15-inc-1), [2](#ns-art-15-inc-2) e [3](#ns-art-15-inc-3) serão instaurados por Portaria, dispensado o registro em livro, com a descrição dos fatos e a identificação do servidor (nome completo, matrícula, cargo e posto de trabalho), **exceto** nas apurações preliminares em que não houver autoria definida.
 
 <a id="ns-art-15-p-2"></a>
 
@@ -224,7 +224,7 @@ Havendo alteração do posto de trabalho dos servidores a que se refere o [artig
 
 <a id="ns-art-16-a-inc-1"></a>
 
-1 – Se o novo posto de trabalho corresponder a uma das unidades de que trata o artigo 1°, incisos [1](#ns-art-16-a-inc-1), [2 ](#ns-art-16-a-inc-2)e 6 do Provimento CSM nº 2.460/2017, alterado pelo Provimento CSM nº 2.496/2019, os procedimentos disciplinares deverão ser encaminhados ao distribuidor em fila própria para envio à unidade de destino utilizando a funcionalidade de redistribuição, preservando-se o número do processo, os andamentos já inseridos pela unidade de origem e a tramitação digital.
+1 – Se o novo posto de trabalho corresponder a uma das unidades de que trata o artigo 1°, incisos [1](#ns-art-16-a-inc-1), [2](#ns-art-16-a-inc-2) e 6 do Provimento CSM nº 2.460/2017, alterado pelo Provimento CSM nº 2.496/2019, os procedimentos disciplinares deverão ser encaminhados ao distribuidor em fila própria para envio à unidade de destino utilizando a funcionalidade de redistribuição, preservando-se o número do processo, os andamentos já inseridos pela unidade de origem e a tramitação digital.
 
 <a id="ns-art-16-a-inc-2"></a>
 
@@ -404,7 +404,7 @@ Constarão do sistema informatizado:
 
 <a id="ns-art-54-inc-2"></a>
 
-2 - nos processos criminais, do júri e do juizado especial criminal: o número do processo; o nome e qualificação do réu; a data do fato; a data do recebimento ou rejeição da denúncia; o artigo de lei em que o réu foi incurso; a data da suspensão do processo (artigo 366 do Código de Processo Penal e juizado especial criminal); a data da prisão; o número, livro e folhas do registro da sentença, quando adotado; o inteiro teor de pronunciamentos judiciais (despachos, decisões interlocutórias, sentenças e acórdãos); anotações sobre recursos; a data da decisão confirmatória da pronúncia; a data do trânsito em julgado; a data da expedição da guia de recolhimento, de tratamento ou de internação; o arquivamento (data e caixa) e outras observações que se entenderem relevantes;
+2 - nos processos criminais, do júri e do juizado especial criminal: o número do processo; o nome e qualificação do réu; a data do fato; a data do recebimento ou rejeição da denúncia; o artigo de lei em que o réu foi incurso; a data da suspensão do processo ([artigo 366](?doc=direito/4-direito-processual-penal#cpp-art-366) do Código de Processo Penal e juizado especial criminal); a data da prisão; o número, livro e folhas do registro da sentença, quando adotado; o inteiro teor de pronunciamentos judiciais (despachos, decisões interlocutórias, sentenças e acórdãos); anotações sobre recursos; a data da decisão confirmatória da pronúncia; a data do trânsito em julgado; a data da expedição da guia de recolhimento, de tratamento ou de internação; o arquivamento (data e caixa) e outras observações que se entenderem relevantes;
 
 <a id="ns-art-54-inc-3"></a>
 
@@ -512,7 +512,7 @@ Parágrafo único. As movimentações pertinentes, como a devolução à origem 
 
 ### Artigo 59
 
-A extinção do processo, em caso de improcedência total da demanda, por força do acolhimento de impugnação do devedor (artigo 1.015, parágrafo único, do CPC) ou em razão da estabilização da tutela (artigo 304 do CPC), e a extinção do processo de execução, por força de procedência de embargos de devedor, serão cadastradas no sistema diretamente pelo ofício de justiça assim que as respectivas sentenças transitarem em julgado (ou quando retornarem de superior instância com trânsito em julgado). No mais, a extinção será cadastrada apenas quando encerrado definitivamente o processo, nada restando a ser deliberado ou cumprido pelo ofício de justiça (sentença ou acordo), considerando-se isoladamente, para tanto, a ação principal, a ação declaratória incidental, a oposição, os embargos de devedor (à execução, à execução fiscal, à adjudicação, à alienação ou à arrematação) e os embargos de terceiro.
+A extinção do processo, em caso de improcedência total da demanda, por força do acolhimento de impugnação do devedor ([artigo 1.015](?doc=direito/5-direito-processual-civil#cpc-art-1015), parágrafo único, do CPC) ou em razão da estabilização da tutela ([artigo 304](?doc=direito/5-direito-processual-civil#cpc-art-304) do CPC), e a extinção do processo de execução, por força de procedência de embargos de devedor, serão cadastradas no sistema diretamente pelo ofício de justiça assim que as respectivas sentenças transitarem em julgado (ou quando retornarem de superior instância com trânsito em julgado). No mais, a extinção será cadastrada apenas quando encerrado definitivamente o processo, nada restando a ser deliberado ou cumprido pelo ofício de justiça (sentença ou acordo), considerando-se isoladamente, para tanto, a ação principal, a ação declaratória incidental, a oposição, os embargos de devedor (à execução, à execução fiscal, à adjudicação, à alienação ou à arrematação) e os embargos de terceiro.
 
 <a id="ns-art-60"></a>
 
@@ -732,7 +732,7 @@ O Livro Registro de Sentenças formar-se-á pelas vias emitidas para tal fim, nu
 
 <a id="ns-art-72-p-8"></a>
 
-§ 8º Registra-se como sentença a decisão que extingue o processo em que houve estabilização da lide, na forma do artigo 304 do Código de Processo Civil.
+§ 8º Registra-se como sentença a decisão que extingue o processo em que houve estabilização da lide, na forma do [artigo 304](?doc=direito/5-direito-processual-civil#cpc-art-304) do Código de Processo Civil.
 
 <a id="ns-art-73"></a>
 
@@ -822,7 +822,7 @@ O classificador referido no inciso [2](#ns-art-75-inc-2) do [artigo 75](#ns-art-
 
 ### Artigo 78
 
-Os ofícios e mensagens eletrônicas expedidos e recebidos, mencionados nos incisos [2](#ns-art-75-inc-2), [3 ](#ns-art-75-inc-3)e [6](#ns-art-75-inc-6) do [artigo 75](#ns-art-75), serão conservadas pelo prazo de **1 (um) ano**, a partir da data de expedição ou do recebimento pelo ofício de justiça. Paragrafo único. Decorrido o prazo estabelecido, e desde que reputados sem utilidade para conservação pelo escrivão judicial, serão inutilizados, mediante a autorização do Juiz Corregedor Permanente, nos termos do § [2º](#ns-art-74-p-2) do [artigo 74](#ns-art-74).
+Os ofícios e mensagens eletrônicas expedidos e recebidos, mencionados nos incisos [2](#ns-art-75-inc-2), [3](#ns-art-75-inc-3) e [6](#ns-art-75-inc-6) do [artigo 75](#ns-art-75), serão conservadas pelo prazo de **1 (um) ano**, a partir da data de expedição ou do recebimento pelo ofício de justiça. Paragrafo único. Decorrido o prazo estabelecido, e desde que reputados sem utilidade para conservação pelo escrivão judicial, serão inutilizados, mediante a autorização do Juiz Corregedor Permanente, nos termos do § [2º](#ns-art-74-p-2) do [artigo 74](#ns-art-74).
 
 <a id="ns-art-79"></a>
 
@@ -1102,7 +1102,7 @@ Todos os atos e termos do processo serão certificados nos autos e anotados no s
 
 <a id="ns-art-94-p-u"></a>
 
-Parágrafo único. Dispensa-se a certificação e anotação de que trata o caput com relação à emissão de documento que passe a fazer imediatamente parte integrante dos autos (ofícios expedidos, mandados, etc.), por original ou por cópia, rubricado pelo emitente. A data constante do documento deverá corresponder à de sua efetiva emissão.
+Parágrafo único. Dispensa-se a certificação e anotação de que trata o [caput](#ns-art-94) com relação à emissão de documento que passe a fazer imediatamente parte integrante dos autos (ofícios expedidos, mandados, etc.), por original ou por cópia, rubricado pelo emitente. A data constante do documento deverá corresponder à de sua efetiva emissão.
 
 <a id="ns-art-95"></a>
 
@@ -1262,7 +1262,7 @@ a) o conteúdo do mandado monitório, com a obrigação de pagar quantia certa, 
 
 b) a data do trânsito em julgado da decisão, que deverá ser considerada a data do decurso do prazo para oposição dos embargos sem pagamento; e
 
-c) a data do decurso do prazo para pagamento voluntário, nos termos do artigo 523 do CPC.
+c) a data do decurso do prazo para pagamento voluntário, nos termos do [artigo 523](?doc=direito/5-direito-processual-civil#cpc-art-523) do CPC.
 
 ## Seção 11 — Dos Mandados
 
@@ -1454,7 +1454,7 @@ Parágrafo único. Tratando-se de medidas urgentes, se frustrada a entrega, ou s
 
 ### Artigo 119
 
-Em se tratando de documentos que devam ser juntados em processo digital, será feita em PDF a impressão de que cuidam os incisos [4 ](#ns-art-115-inc-4)e [8](#ns-art-115-inc-8) do [artigo 115](#ns-art-115) e o inciso [2](#ns-art-116-inc-2) do [artigo 116](#ns-art-116).
+Em se tratando de documentos que devam ser juntados em processo digital, será feita em PDF a impressão de que cuidam os incisos [4](#ns-art-115-inc-4) e [8](#ns-art-115-inc-8) do [artigo 115](#ns-art-115) e o inciso [2](#ns-art-116-inc-2) do [artigo 116](#ns-art-116).
 
 <a id="ns-art-120"></a>
 
@@ -1582,7 +1582,7 @@ Ao retornar cumprida a precatória, o escrivão judicial juntará, aos autos pri
 
 ### Artigo 130
 
-Havendo urgência, transmitir-se-á a carta precatória por fac-símile (fax), telegrama, telefone, radiograma ou correio eletrônico (e-mail), observando-se as cautelas previstas nos artigos 264 e 265 do Código de Processo Civil e nos artigos 354 e 356 do Código de Processo Penal.
+Havendo urgência, transmitir-se-á a carta precatória por fac-símile (fax), telegrama, telefone, radiograma ou correio eletrônico (e-mail), observando-se as cautelas previstas nos artigos [264](?doc=direito/5-direito-processual-civil#cpc-art-264) e [265](?doc=direito/5-direito-processual-civil#cpc-art-265) do Código de Processo Civil e nos artigos [354](?doc=direito/4-direito-processual-penal#cpp-art-354) e [356](?doc=direito/4-direito-processual-penal#cpp-art-356) do Código de Processo Penal.
 
 <a id="ns-art-130-p-u"></a>
 
@@ -1798,7 +1798,7 @@ Parágrafo único. A adoção desses meios de registro e documentação será an
 
 ### Artigo 149-A
 
-O exercício, pela parte, da faculdade de que trata o artigo 367 §6º do Código de Processo Civil será comunidada ao Magistrado previamente ao início da gravação. O Magistrado consignará no termo de audiência o nome da parte e o meio de registro adotado para a gravação.
+O exercício, pela parte, da faculdade de que trata o [artigo 367](?doc=direito/5-direito-processual-civil#cpc-art-367) §6º do Código de Processo Civil será comunidada ao Magistrado previamente ao início da gravação. O Magistrado consignará no termo de audiência o nome da parte e o meio de registro adotado para a gravação.
 
 <a id="ns-art-149-a-p-u"></a>
 
@@ -1900,7 +1900,7 @@ Para garantia do direito de acesso aos autos que não corram em segredo de justi
 
 <a id="ns-art-158-p-u"></a>
 
-Parágrafo único. A carga rápida de que trata este artigo também será concedida à pessoa credenciada pelo advogado ou sociedade de advogados, não sendo dispensada a consulta ao sítio da Ordem dos Advogados do Brasil dos dados referentes ao advogado ou sociedade de advogados que autorizar a retirada dos autos. O preposto deverá apresentar, além da autorização prevista no § 7º do artigo 272 do Código de Processo Civil, o respectivo documento de identidade.
+Parágrafo único. A carga rápida de que trata este artigo também será concedida à pessoa credenciada pelo advogado ou sociedade de advogados, não sendo dispensada a consulta ao sítio da Ordem dos Advogados do Brasil dos dados referentes ao advogado ou sociedade de advogados que autorizar a retirada dos autos. O preposto deverá apresentar, além da autorização prevista no § [7º](?doc=direito/5-direito-processual-civil#cpc-art-272-p-7) do [artigo 272](?doc=direito/5-direito-processual-civil#cpc-art-272) do Código de Processo Civil, o respectivo documento de identidade.
 
 <a id="ns-art-159"></a>
 
@@ -2156,7 +2156,7 @@ O escrivão ou servidor responsável verificará periodicamente o classificador 
 
 <a id="ns-art-175-inc-4"></a>
 
-4 - o procedimento previsto nos incisos [2 ](#ns-art-175-inc-2)e [3](#ns-art-175-inc-3) deverá ser realizado pelo menos uma vez em cada ano, devendo constar na ata de correição anual a data da publicação do edital e o número do expediente.
+4 - o procedimento previsto nos incisos [2](#ns-art-175-inc-2) e [3](#ns-art-175-inc-3) deverá ser realizado pelo menos uma vez em cada ano, devendo constar na ata de correição anual a data da publicação do edital e o número do expediente.
 
 ## Seção 19 — Do Arquivamento, Rearquivamento, Desarquivamento de Processos e Pesquisa Histórica de Acervo Arquivado · Subseção 1 — Disposições Gerais
 
@@ -2164,7 +2164,7 @@ O escrivão ou servidor responsável verificará periodicamente o classificador 
 
 ### Artigo 176
 
-Nenhum processo será arquivado sem sentença definitiva ou decisão terminativa, incluindo nesse último caso a hipótese de decisão de extinção do processo em razão da estabilização da tutela de que trata o artigo 304, § 1º do Código de Processo Civil, **salvo** os casos legais de suspensão do processo por prazo indeterminado, quando **não será** comunicada a sua extinção.
+Nenhum processo será arquivado sem sentença definitiva ou decisão terminativa, incluindo nesse último caso a hipótese de decisão de extinção do processo em razão da estabilização da tutela de que trata o [artigo 304](?doc=direito/5-direito-processual-civil#cpc-art-304), [§ 1º](?doc=direito/5-direito-processual-civil#cpc-art-304-p-1) do Código de Processo Civil, **salvo** os casos legais de suspensão do processo por prazo indeterminado, quando **não será** comunicada a sua extinção.
 
 <a id="ns-art-177"></a>
 
@@ -2176,7 +2176,7 @@ Após a publicação da decisão que determinou o arquivamento, os processos per
 
 ### Artigo 178
 
-Quando o cumprimento da sentença condenatória cível se der em juízo diverso daquele que a proferiu (artigo 516, parágrafo único, do CPC), o arquivamento dos autos, no âmbito do Poder Judiciário do Estado de São Paulo, deverá ser promovido pelo juízo da execução, que realizará todos os cadastramentos pertinentes à extinção do processo, quando for o caso.
+Quando o cumprimento da sentença condenatória cível se der em juízo diverso daquele que a proferiu ([artigo 516](?doc=direito/5-direito-processual-civil#cpc-art-516), parágrafo único, do CPC), o arquivamento dos autos, no âmbito do Poder Judiciário do Estado de São Paulo, deverá ser promovido pelo juízo da execução, que realizará todos os cadastramentos pertinentes à extinção do processo, quando for o caso.
 
 <a id="ns-art-179"></a>
 
@@ -3262,7 +3262,7 @@ Sem prejuízo da anotação correspondente no campo próprio, é **obrigatória*
 
 <a id="ns-art-1233-inc-15"></a>
 
-15 – suspensão do artigo 89 da Lei 9.099/95;
+15 – suspensão do [artigo 89](?doc=direito/4-direito-processual-penal#je4-art-89) da Lei 9.099/95;
 
 <a id="ns-art-1233-inc-16"></a>
 
@@ -3290,7 +3290,7 @@ Sem prejuízo da anotação correspondente no campo próprio, é **obrigatória*
 
 <a id="ns-art-1233-inc-22"></a>
 
-22 – processos suspensos (CPP, artigo 366);
+22 – processos suspensos (CPP, [artigo 366](?doc=direito/4-direito-processual-penal#cpp-art-366));
 
 <a id="ns-art-1233-inc-23"></a>
 
@@ -3588,7 +3588,7 @@ As instituições que gozam de prerrogativa de intimação pessoal serão intima
 
 <a id="ns-art-1248-p-2"></a>
 
-§ 2º Enquanto não disponibilizado o acesso ao portal referido no caput, as intimações dar-se-ão pelos meios ordinários.
+§ 2º Enquanto não disponibilizado o acesso ao portal referido no [caput](#ns-art-1248), as intimações dar-se-ão pelos meios ordinários.
 
 [Artigo 124](#ns-art-124)8-A. Nas intimações realizadas por meio de Portal Eletrônico:
 
@@ -3624,7 +3624,7 @@ A unidade judicial emitirá certidões de remessa e de publicações das intima�
 
 ### Artigo 1.250
 
-Nas citações ou intimações pelo correio, considera-se como data de juntada do aviso de recebimento aos autos, para fins de contagem do prazo (artigo 231 do Código de Processo Civil):
+Nas citações ou intimações pelo correio, considera-se como data de juntada do aviso de recebimento aos autos, para fins de contagem do prazo ([artigo 231](?doc=direito/5-direito-processual-civil#cpc-art-231) do Código de Processo Civil):
 
 <a id="ns-art-1250-inc-1"></a>
 
@@ -3638,7 +3638,7 @@ Nas citações ou intimações pelo correio, considera-se como data de juntada d
 
 ### Artigo 1.251
 
-Quando a citação ou intimação for realizada por oficial de justiça, ao receber o mandado positivo, o ofício de justiça procederá à sua digitalização e liberação nos autos e, ato contínuo, liberará a certidão do oficial de justiça, por este assinada eletronicamente, momento a partir do qual se considera juntado o mandado aos autos digitais, para fins de contagem de prazo (artigo 231 do Código de Processo Civil).
+Quando a citação ou intimação for realizada por oficial de justiça, ao receber o mandado positivo, o ofício de justiça procederá à sua digitalização e liberação nos autos e, ato contínuo, liberará a certidão do oficial de justiça, por este assinada eletronicamente, momento a partir do qual se considera juntado o mandado aos autos digitais, para fins de contagem de prazo ([artigo 231](?doc=direito/5-direito-processual-civil#cpc-art-231) do Código de Processo Civil).
 
 <a id="ns-art-1251-p-u"></a>
 
@@ -3648,11 +3648,11 @@ Parágrafo único. No caso de mandado negativo, o ofício de justiça liberará 
 
 ### Artigo 1.252
 
-Quando a citação ou intimação se realizar por carta precatória ou rogatória, o ofício de justiça, ao receber a carta cumprida, procederá à sua digitalização e liberação nos autos, momento a partir do qual se considera juntada a carta aos autos digitais, para fins de contagem de prazo (artigo 231, inciso 6, do Código de Processo Civil).
+Quando a citação ou intimação se realizar por carta precatória ou rogatória, o ofício de justiça, ao receber a carta cumprida, procederá à sua digitalização e liberação nos autos, momento a partir do qual se considera juntada a carta aos autos digitais, para fins de contagem de prazo ([artigo 231](?doc=direito/5-direito-processual-civil#cpc-art-231), inciso 6, do Código de Processo Civil).
 
 <a id="ns-art-1252-p-u"></a>
 
-Parágrafo único. Em caso de cumprimento do disposto no artigo 232 do Código de Processo Civil, o que será feito pelo juízo deprecado, o prazo será computado a partir da juntada aos autos da comunicação encaminhada.
+Parágrafo único. Em caso de cumprimento do disposto no [artigo 232](?doc=direito/5-direito-processual-civil#cpc-art-232) do Código de Processo Civil, o que será feito pelo juízo deprecado, o prazo será computado a partir da juntada aos autos da comunicação encaminhada.
 
 <a id="ns-art-1253"></a>
 
@@ -3828,7 +3828,7 @@ Os peritos e demais auxiliares da justiça serão intimados da nomeação por me
 
 <a id="ns-art-1261-p-u"></a>
 
-Parágrafo único. A aceitação ou escusa do encargo será formalizada mediante resposta à mensagem eletrônica referida no caput, encaminhada ao correio eletrônico institucional do ofício de justiça, resposta essa que será digitalizada e liberada nos autos digitais.
+Parágrafo único. A aceitação ou escusa do encargo será formalizada mediante resposta à mensagem eletrônica referida no [caput](#ns-art-1261), encaminhada ao correio eletrônico institucional do ofício de justiça, resposta essa que será digitalizada e liberada nos autos digitais.
 
 <a id="ns-art-1262"></a>
 
@@ -4030,7 +4030,7 @@ Interposto o recurso, a remessa de autos digitais à Segunda Instância será re
 
 <a id="ns-art-1275-p-5"></a>
 
-§ 5º Para o envio de recursos aos Colégios Recursais não digitalizados, o Juizado Especial deverá imprimir e autuar o processo, anexar o extrato de movimentações e movê-lo para a fila própria. Após a implementação do processamento eletrônico, observar-se-á o caput deste artigo.
+§ 5º Para o envio de recursos aos Colégios Recursais não digitalizados, o Juizado Especial deverá imprimir e autuar o processo, anexar o extrato de movimentações e movê-lo para a fila própria. Após a implementação do processamento eletrônico, observar-se-á o [caput](#ns-art-1275) deste artigo.
 
 <a id="ns-art-1276"></a>
 
@@ -4286,7 +4286,7 @@ Os pedidos relativos aos precatórios e requisições de pequeno valor devem ser
 
 <a id="ns-art-1292-p-u"></a>
 
-Parágrafo único. Compete ao juízo da fase de conhecimento a análise dos pedidos de cumprimento de sentença autônomo referidos no caput, mesmo que haja concordância do ente devedor e necessidade de prolação de sentença meramente homologatória, **independentemente** da existência de precatório anterior expedido em favor de outros litisconsortes do processo originário.
+Parágrafo único. Compete ao juízo da fase de conhecimento a análise dos pedidos de cumprimento de sentença autônomo referidos no [caput](#ns-art-1292), mesmo que haja concordância do ente devedor e necessidade de prolação de sentença meramente homologatória, **independentemente** da existência de precatório anterior expedido em favor de outros litisconsortes do processo originário.
 
 <a id="ns-art-1293"></a>
 
@@ -4326,7 +4326,7 @@ Antes de encaminhar o processo à UPEFAZ, os juízos das Varas da Fazenda Públi
 
 <a id="ns-art-1297-p-u"></a>
 
-Parágrafo único. Nos casos referidos no caput, **é vedada** a mera determinação de anotação do pedido, devendo ser apreciada a questão levada ao conhecimento do magistrado, procedendo-se às comunicações à DEPRE decorrentes da análise.
+Parágrafo único. Nos casos referidos no [caput](#ns-art-1297), **é vedada** a mera determinação de anotação do pedido, devendo ser apreciada a questão levada ao conhecimento do magistrado, procedendo-se às comunicações à DEPRE decorrentes da análise.
 
 <a id="ns-art-1298"></a>
 

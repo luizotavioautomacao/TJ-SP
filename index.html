@@ -2076,12 +2076,22 @@
     const SOBE_MS = 1200;
     setTimeout(() => {
       const foguete = document.getElementById('back-top');
-      const sobe = window.innerHeight - foguete.getBoundingClientRect().bottom;
+      const sobe = foguete.getBoundingClientRect().top; /* distância até o topo da tela */
       foguete.style.transition = 'transform ' + SOBE_MS + 'ms cubic-bezier(.5,0,.9,.6)';
       foguete.style.transform = 'translateY(' + (-sobe) + 'px)';
       try { window.scrollTo({ top: 0, behavior: 'smooth' }); } catch (_) { window.scrollTo(0, 0); }
       setTimeout(() => { window.location.href = 'front-end/'; }, SOBE_MS + 50);
     }, 400);
+  });
+
+  /* Ao voltar pelo botão "voltar" (cache da página), desfaz a animação: foguete no lugar e botão liberado */
+  window.addEventListener('pageshow', (e) => {
+    if (!e.persisted) return;
+    window.__chamaAcesa = false;
+    const foguete = document.getElementById('back-top');
+    foguete.style.transition = 'none';
+    foguete.style.transform = '';
+    document.getElementById('lampadaImg').style.opacity = '1';
   });
 </script>
 

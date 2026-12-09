@@ -132,7 +132,7 @@ O teletrabalho de servidores(as) sujeita-se às seguintes regras:
 
 <a id="r850-art-9-inc-5"></a>
 
-5 - caso o número de servidores(as) interessados(as) em realizar o teletrabalho supere os limites previstos nos incisos [2 ](#r850-art-9-inc-2)e [3](#r850-art-9-inc-3), caberá ao(à) gestor(a) da unidade a indicação daquele(s) com perfil(s) mais adequado(s) ao exercício da atividade nessa modalidade, sendo-lhe **facultado** propor um revezamento entre os(as) servidores(as), observadas diariamente as porcentagens definidas para o teletrabalho, sempre respeitado o disposto na Resolução CNJ nº 343, de 10 de setembro de 2020, bem como no Capítulo 4 desta Resolução;
+5 - caso o número de servidores(as) interessados(as) em realizar o teletrabalho supere os limites previstos nos incisos [2](#r850-art-9-inc-2) e [3](#r850-art-9-inc-3), caberá ao(à) gestor(a) da unidade a indicação daquele(s) com perfil(s) mais adequado(s) ao exercício da atividade nessa modalidade, sendo-lhe **facultado** propor um revezamento entre os(as) servidores(as), observadas diariamente as porcentagens definidas para o teletrabalho, sempre respeitado o disposto na Resolução CNJ nº 343, de 10 de setembro de 2020, bem como no Capítulo 4 desta Resolução;
 
 <a id="r850-art-9-inc-6"></a>
 
@@ -166,7 +166,7 @@ O teletrabalho, de caráter facultativo e realizado no interesse e a critério d
 
 <a id="r850-art-10-p-1"></a>
 
-§ 1º. A participação do(a) servidor(a) no teletrabalho será informada à Secretaria de Gestão de Pessoas - SGP em até **10 dias úteis** da autorização mencionada no caput deste artigo, e vigorará por tempo indeterminado, enquanto presentes as condições estabelecidas nesta Resolução, ou até que ocorra uma das hipóteses de desligamento previstas no [artigo 19](#r850-art-19) deste ato.
+§ 1º. A participação do(a) servidor(a) no teletrabalho será informada à Secretaria de Gestão de Pessoas - SGP em até **10 dias úteis** da autorização mencionada no [caput](#r850-art-10) deste artigo, e vigorará por tempo indeterminado, enquanto presentes as condições estabelecidas nesta Resolução, ou até que ocorra uma das hipóteses de desligamento previstas no [artigo 19](#r850-art-19) deste ato.
 
 <a id="r850-art-10-p-2"></a>
 
@@ -186,7 +186,7 @@ O teletrabalho, de caráter facultativo e realizado no interesse e a critério d
 
 <a id="r850-art-10-p-6"></a>
 
-§ 6º. O requerimento de que trata o caput deste artigo será dirigido à Secretaria de Gestão de Pessoas - SGP, em formato eletrônico, via sistema informatizado.
+§ 6º. O requerimento de que trata o [caput](#r850-art-10) deste artigo será dirigido à Secretaria de Gestão de Pessoas - SGP, em formato eletrônico, via sistema informatizado.
 
 <a id="r850-art-10-p-7"></a>
 
@@ -366,7 +366,7 @@ A produtividade do(a) servidor(a) em teletrabalho deverá ser superior à produt
 
 <a id="r850-art-18-p-3"></a>
 
-§ 3º - Os(As) servidores(as) em teletrabalho nos termos do Capítulo 4 ficam dispensados(as) do acréscimo de produtividade de que trata o caput deste artigo ([Artigo 2º](#r850-art-2), inciso 4, da Resolução CNJ nº 343/2020).
+§ 3º - Os(As) servidores(as) em teletrabalho nos termos do Capítulo 4 ficam dispensados(as) do acréscimo de produtividade de que trata o [caput](#r850-art-18) deste artigo ([Artigo 2º](#r850-art-2), inciso 4, da Resolução CNJ nº 343/2020).
 
 <a id="r850-art-19"></a>
 
@@ -460,7 +460,7 @@ Os(as) magistrados(as) titulares de comarcas de entrância final e os titulares 
 
 <a id="r850-art-24-p-2"></a>
 
-§ 2º. Para os fins do disposto no caput e no §[1º](#r850-art-24-p-1), aplica-se aos(às) juízes(as) de direito auxiliar o mesmo regime dos(as) juízes(as) titulares da respectiva comarca.
+§ 2º. Para os fins do disposto no [caput](#r850-art-24) e no §[1º](#r850-art-24-p-1), aplica-se aos(às) juízes(as) de direito auxiliar o mesmo regime dos(as) juízes(as) titulares da respectiva comarca.
 
 <a id="r850-art-24-p-3"></a>
 
@@ -522,7 +522,7 @@ O(a) magistrado(a), quer esteja ou não em regime de teletrabalho, deverá perma
 
 <a id="r850-art-27-p-2"></a>
 
-§ 2º. Em que pese a comunicação estabelecer-se prioritariamente pelos meios eletrônicos referidos no caput e no §[1º](#r850-art-27-p-1) deste artigo, todos(as) os(as) magistrados(as) devem manter atualizados, perante a Secretaria da Magistratura (Portal da Magistratura), seus contatos telefônicos, além de disponibilizá-los ao(a) diretor(a) da unidade que esteja assumindo ou auxiliando.
+§ 2º. Em que pese a comunicação estabelecer-se prioritariamente pelos meios eletrônicos referidos no [caput](#r850-art-27) e no §[1º](#r850-art-27-p-1) deste artigo, todos(as) os(as) magistrados(as) devem manter atualizados, perante a Secretaria da Magistratura (Portal da Magistratura), seus contatos telefônicos, além de disponibilizá-los ao(a) diretor(a) da unidade que esteja assumindo ou auxiliando.
 
 ## CAPÍTULO 4 — DO REGIME DE TELETRABALHO DE SERVIDORES(AS) E MAGISTRADOS(AS) COM DEFICIÊNCIA, NECESSIDADES ESPECIAIS OU DOENÇA GRAVE, BEM COMO DAQUELES(AS) QUE TENHAM FILHOS(AS) OU DEPENDENTES LEGAIS NA MESMA CONDIÇÃO
 
@@ -534,7 +534,7 @@ Será regido pelas regras do presente capítulo o regime de teletrabalho exercid
 
 <a id="r850-art-28-p-1"></a>
 
-§ 1º. Para os efeitos desta Resolução, considera-se pessoa com deficiência aquela abrangida pelo artigo 2º da Lei nº 13.146/2015, pela equiparação legal veiculada no artigo 1º, § 2º, da Lei nº 12.764/2012 e, nos casos de doença grave, aquelas expostas no artigo 6º, inciso 14, da Lei nº 7.713/88.
+§ 1º. Para os efeitos desta Resolução, considera-se pessoa com deficiência aquela abrangida pelo [artigo 2º](?doc=direito/7-direito-pessoas-com-deficiencia#lbi-art-2) da Lei nº 13.146/2015, pela equiparação legal veiculada no artigo 1º, § 2º, da Lei nº 12.764/2012 e, nos casos de doença grave, aquelas expostas no artigo 6º, inciso 14, da Lei nº 7.713/88.
 
 <a id="r850-art-28-p-2"></a>
 
@@ -670,7 +670,7 @@ Considerando que, no curso da pandemia da COVID-19, o trabalho remoto extraordin
 
 <a id="r850-art-39-p-u"></a>
 
-Parágrafo único. O prazo mencionado no caput deste artigo poderá ser reduzido ou prorrogado por ato do Presidente do Tribunal de Justiça.
+Parágrafo único. O prazo mencionado no [caput](#r850-art-39) deste artigo poderá ser reduzido ou prorrogado por ato do Presidente do Tribunal de Justiça.
 
 <a id="r850-art-40"></a>
 

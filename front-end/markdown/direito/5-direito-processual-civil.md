@@ -266,7 +266,7 @@ O escrivão ou o chefe de secretaria atenderá, preferencialmente, à ordem cron
 
 <a id="cpc-art-153-p-2"></a>
 
-§ 2º Estão excluídos da regra do caput:
+§ 2º Estão excluídos da regra do [caput](#cpc-art-153):
 
 <a id="cpc-art-153-p-2-inc-1"></a>
 
@@ -446,7 +446,7 @@ Os tribunais divulgarão as informações constantes de seu sistema de automaç�
 
 <a id="cpc-art-197-p-u"></a>
 
-Parágrafo único. Nos casos de problema técnico do sistema e de erro ou omissão do auxiliar da justiça responsável pelo registro dos andamentos, poderá ser configurada a justa causa prevista no [artigo 223](#cpc-art-223), caput e § 1º.
+Parágrafo único. Nos casos de problema técnico do sistema e de erro ou omissão do auxiliar da justiça responsável pelo registro dos andamentos, poderá ser configurada a justa causa prevista no [artigo 223](#cpc-art-223), [caput](#cpc-art-223) e § 1º.
 
 <a id="cpc-art-198"></a>
 
@@ -456,7 +456,7 @@ As unidades do Poder Judiciário deverão manter gratuitamente, à disposição 
 
 <a id="cpc-art-198-p-u"></a>
 
-Parágrafo único. Será admitida a prática de atos por meio não eletrônico no local onde não estiverem disponibilizados os equipamentos previstos no caput.
+Parágrafo único. Será admitida a prática de atos por meio não eletrônico no local onde não estiverem disponibilizados os equipamentos previstos no [caput](#cpc-art-198).
 
 <a id="cpc-art-199"></a>
 
@@ -522,7 +522,7 @@ Os despachos, as decisões, as sentenças e os acórdãos serão redigidos, data
 
 <a id="cpc-art-205-p-1"></a>
 
-§ 1º Quando os pronunciamentos previstos no caput forem proferidos oralmente, o servidor os documentará, submetendo-os aos juízes para revisão e assinatura.
+§ 1º Quando os pronunciamentos previstos no [caput](#cpc-art-205) forem proferidos oralmente, o servidor os documentará, submetendo-os aos juízes para revisão e assinatura.
 
 <a id="cpc-art-205-p-2"></a>
 
@@ -696,7 +696,7 @@ Suspende-se o curso do prazo processual nos dias compreendidos entre 20 de dezem
 
 <a id="cpc-art-220-p-1"></a>
 
-§ 1º **Ressalvadas** as férias individuais e os feriados instituídos por lei, os juízes, os membros do Ministério Público, da Defensoria Pública e da Advocacia Pública e os auxiliares da Justiça exercerão suas atribuições durante o período previsto no caput.
+§ 1º **Ressalvadas** as férias individuais e os feriados instituídos por lei, os juízes, os membros do Ministério Público, da Defensoria Pública e da Advocacia Pública e os auxiliares da Justiça exercerão suas atribuições durante o período previsto no [caput](#cpc-art-220).
 
 <a id="cpc-art-220-p-2"></a>
 
@@ -724,7 +724,7 @@ Na comarca, seção ou subseção judiciária onde for difícil o transporte, o 
 
 <a id="cpc-art-222-p-2"></a>
 
-§ 2º Havendo calamidade pública, o limite previsto no caput para prorrogação de prazos poderá ser excedido.
+§ 2º Havendo calamidade pública, o limite previsto no [caput](#cpc-art-222) para prorrogação de prazos poderá ser excedido.
 
 <a id="cpc-art-223"></a>
 
@@ -822,7 +822,7 @@ Os litisconsortes que tiverem diferentes procuradores, de escritórios de advoca
 
 <a id="cpc-art-229-p-2"></a>
 
-§ 2º Não se aplica o disposto no caput aos processos em autos eletrônicos.
+§ 2º Não se aplica o disposto no [caput](#cpc-art-229) aos processos em autos eletrônicos.
 
 <a id="cpc-art-230"></a>
 
@@ -876,7 +876,7 @@ O prazo para a parte, o procurador, a Advocacia Pública, a Defensoria Pública 
 
 <a id="cpc-art-231-p-1"></a>
 
-§ 1º Quando houver mais de um réu, o dia do começo do prazo para contestar corresponderá à última das datas a que se referem os incisos [1 ](#cpc-art-231-inc-1)a [6](#cpc-art-231-inc-6) do caput.
+§ 1º Quando houver mais de um réu, o dia do começo do prazo para contestar corresponderá à última das datas a que se referem os incisos [1](#cpc-art-231-inc-1) a [6](#cpc-art-231-inc-6) do [caput](#cpc-art-231).
 
 <a id="cpc-art-231-p-2"></a>
 
@@ -888,7 +888,7 @@ O prazo para a parte, o procurador, a Advocacia Pública, a Defensoria Pública 
 
 <a id="cpc-art-231-p-4"></a>
 
-§ 4º Aplica-se o disposto no inciso [2](#cpc-art-231-inc-2) do caput à citação com hora certa.
+§ 4º Aplica-se o disposto no inciso [2](#cpc-art-231-inc-2) do [caput](#cpc-art-231) à citação com hora certa.
 
 <a id="cpc-art-232"></a>
 
@@ -1256,7 +1256,7 @@ Quando, por 2 (duas) vezes, o oficial de justiça houver procurado o citando em 
 
 <a id="cpc-art-252-p-u"></a>
 
-Parágrafo único. Nos condomínios edilícios ou nos loteamentos com controle de acesso, será válida a intimação a que se refere o caput feita a funcionário da portaria responsável pelo recebimento de correspondência.
+Parágrafo único. Nos condomínios edilícios ou nos loteamentos com controle de acesso, será válida a intimação a que se refere o [caput](#cpc-art-252) feita a funcionário da portaria responsável pelo recebimento de correspondência.
 
 <a id="cpc-art-253"></a>
 
@@ -1408,7 +1408,7 @@ São requisitos das cartas de ordem, precatória e rogatória:
 
 <a id="cpc-art-260-p-3"></a>
 
-§ 3º A carta arbitral atenderá, no que couber, aos requisitos a que se refere o caput e será instruída com a convenção de arbitragem e com as provas da nomeação do árbitro e de sua aceitação da função.
+§ 3º A carta arbitral atenderá, no que couber, aos requisitos a que se refere o [caput](#cpc-art-260) e será instruída com a convenção de arbitragem e com as provas da nomeação do árbitro e de sua aceitação da função.
 
 <a id="cpc-art-261"></a>
 
@@ -1426,7 +1426,7 @@ Em todas as cartas o juiz fixará o prazo para cumprimento, atendendo à facilid
 
 <a id="cpc-art-261-p-3"></a>
 
-§ 3º A parte a quem interessar o cumprimento da diligência cooperará para que o prazo a que se refere o caput seja cumprido.
+§ 3º A parte a quem interessar o cumprimento da diligência cooperará para que o prazo a que se refere o [caput](#cpc-art-261) seja cumprido.
 
 <a id="cpc-art-262"></a>
 
@@ -1742,7 +1742,7 @@ Nos casos em que a urgência for contemporânea à propositura da ação, a peti
 
 <a id="cpc-art-303-p-1"></a>
 
-§ 1º Concedida a tutela antecipada a que se refere o caput deste artigo:
+§ 1º Concedida a tutela antecipada a que se refere o [caput](#cpc-art-303) deste artigo:
 
 <a id="cpc-art-303-p-1-inc-1"></a>
 
@@ -1766,11 +1766,11 @@ Nos casos em que a urgência for contemporânea à propositura da ação, a peti
 
 <a id="cpc-art-303-p-4"></a>
 
-§ 4º Na petição inicial a que se refere o caput deste artigo, o autor terá de indicar o valor da causa, que deve levar em consideração o pedido de tutela final.
+§ 4º Na petição inicial a que se refere o [caput](#cpc-art-303) deste artigo, o autor terá de indicar o valor da causa, que deve levar em consideração o pedido de tutela final.
 
 <a id="cpc-art-303-p-5"></a>
 
-§ 5º O autor indicará na petição inicial, ainda, que pretende valer-se do benefício previsto no caput deste artigo.
+§ 5º O autor indicará na petição inicial, ainda, que pretende valer-se do benefício previsto no [caput](#cpc-art-303) deste artigo.
 
 <a id="cpc-art-303-p-6"></a>
 
@@ -1786,11 +1786,11 @@ A tutela antecipada, concedida nos termos do [artigo 303](#cpc-art-303), torna-s
 
 <a id="cpc-art-304-p-1"></a>
 
-§ 1º No caso previsto no caput, o processo será extinto.
+§ 1º No caso previsto no [caput](#cpc-art-304), o processo será extinto.
 
 <a id="cpc-art-304-p-2"></a>
 
-§ 2º Qualquer das partes poderá demandar a outra com o intuito de rever, reformar ou invalidar a tutela antecipada estabilizada nos termos do caput.
+§ 2º Qualquer das partes poderá demandar a outra com o intuito de rever, reformar ou invalidar a tutela antecipada estabilizada nos termos do [caput](#cpc-art-304).
 
 <a id="cpc-art-304-p-3"></a>
 
@@ -1816,7 +1816,7 @@ A petição inicial da ação que visa à prestação de tutela cautelar em car�
 
 <a id="cpc-art-305-p-u"></a>
 
-Parágrafo único. Caso entenda que o pedido a que se refere o caput tem natureza antecipada, o juiz observará o disposto no [artigo 303](#cpc-art-303).
+Parágrafo único. Caso entenda que o pedido a que se refere o [caput](#cpc-art-305) tem natureza antecipada, o juiz observará o disposto no [artigo 303](#cpc-art-303).
 
 <a id="cpc-art-306"></a>
 
@@ -1912,7 +1912,7 @@ A tutela da evidência será concedida, **independentemente** da demonstração 
 
 <a id="cpc-art-311-p-u"></a>
 
-Parágrafo único. Nas hipóteses dos incisos [2 ](#cpc-art-311-inc-2)e [3](#cpc-art-311-inc-3), o juiz poderá decidir liminarmente.
+Parágrafo único. Nas hipóteses dos incisos [2](#cpc-art-311-inc-2) e [3](#cpc-art-311-inc-3), o juiz poderá decidir liminarmente.
 
 ## Procedimento comum
 
@@ -2440,7 +2440,7 @@ Havendo alegação de incompetência relativa ou absoluta, a contestação poder
 
 <a id="cpc-art-340-p-3"></a>
 
-§ 3º Alegada a incompetência nos termos do caput, será suspensa a realização da audiência de conciliação ou de mediação, se tiver sido designada.
+§ 3º Alegada a incompetência nos termos do [caput](#cpc-art-340), será suspensa a realização da audiência de conciliação ou de mediação, se tiver sido designada.
 
 <a id="cpc-art-340-p-4"></a>
 
@@ -2604,7 +2604,7 @@ Ocorrendo qualquer das hipóteses previstas nos artigos [485](#cpc-art-485) e [4
 
 <a id="cpc-art-354-p-u"></a>
 
-Parágrafo único. A decisão a que se refere o caput pode dizer respeito a apenas parcela do processo, caso em que será impugnável por agravo de instrumento.
+Parágrafo único. A decisão a que se refere o [caput](#cpc-art-354) pode dizer respeito a apenas parcela do processo, caso em que será impugnável por agravo de instrumento.
 
 <a id="cpc-art-355"></a>
 
@@ -2688,7 +2688,7 @@ Não ocorrendo nenhuma das hipóteses deste Capítulo, deverá o juiz, em decis�
 
 <a id="cpc-art-357-p-2"></a>
 
-§ 2º As partes podem apresentar ao juiz, para homologação, delimitação consensual das questões de fato e de direito a que se referem os incisos [2 ](#cpc-art-357-inc-2)e [4](#cpc-art-357-inc-4), a qual, se homologada, vincula as partes e o juiz.
+§ 2º As partes podem apresentar ao juiz, para homologação, delimitação consensual das questões de fato e de direito a que se referem os incisos [2](#cpc-art-357-inc-2) e [4](#cpc-art-357-inc-4), a qual, se homologada, vincula as partes e o juiz.
 
 <a id="cpc-art-357-p-3"></a>
 
@@ -2926,7 +2926,7 @@ O ônus da prova incumbe:
 
 <a id="cpc-art-373-p-1"></a>
 
-§ 1º Nos casos previstos em lei ou diante de peculiaridades da causa relacionadas à impossibilidade ou à excessiva dificuldade de cumprir o encargo nos termos do caput ou à maior facilidade de obtenção da prova do fato contrário, poderá o juiz atribuir o ônus da prova de modo diverso, desde que o faça por decisão fundamentada, caso em que deverá dar à parte a oportunidade de se desincumbir do ônus que lhe foi atribuído.
+§ 1º Nos casos previstos em lei ou diante de peculiaridades da causa relacionadas à impossibilidade ou à excessiva dificuldade de cumprir o encargo nos termos do [caput](#cpc-art-373) ou à maior facilidade de obtenção da prova do fato contrário, poderá o juiz atribuir o ônus da prova de modo diverso, desde que o faça por decisão fundamentada, caso em que deverá dar à parte a oportunidade de se desincumbir do ônus que lhe foi atribuído.
 
 <a id="cpc-art-373-p-2"></a>
 
@@ -3226,7 +3226,7 @@ A confissão é irrevogável, mas pode ser anulada se decorreu de erro de fato o
 
 <a id="cpc-art-393-p-u"></a>
 
-Parágrafo único. A legitimidade para a ação prevista no caput é exclusiva do confitente e pode ser transferida a seus herdeiros se ele falecer após a propositura.
+Parágrafo único. A legitimidade para a ação prevista no [caput](#cpc-art-393) é exclusiva do confitente e pode ser transferida a seus herdeiros se ele falecer após a propositura.
 
 <a id="cpc-art-394"></a>
 
@@ -3364,7 +3364,7 @@ A parte e o terceiro se escusam de exibir, em juízo, o documento ou a coisa se:
 
 <a id="cpc-art-404-p-u"></a>
 
-Parágrafo único. Se os motivos de que tratam os incisos [1 ](#cpc-art-404-inc-1)a [6](#cpc-art-404-inc-6) do caput disserem respeito a apenas uma parcela do documento, a parte ou o terceiro exibirá a outra em cartório, para dela ser extraída cópia reprográfica, de tudo sendo lavrado auto circunstanciado.
+Parágrafo único. Se os motivos de que tratam os incisos [1](#cpc-art-404-inc-1) a [6](#cpc-art-404-inc-6) do [caput](#cpc-art-404) disserem respeito a apenas uma parcela do documento, a parte ou o terceiro exibirá a outra em cartório, para dela ser extraída cópia reprográfica, de tudo sendo lavrado auto circunstanciado.
 
 <a id="cpc-art-405"></a>
 
@@ -3720,7 +3720,7 @@ Incumbe à parte instruir a petição inicial ou a contestação com os document
 
 <a id="cpc-art-434-p-u"></a>
 
-Parágrafo único. Quando o documento consistir em reprodução cinematográfica ou fonográfica, a parte deverá trazê-lo nos termos do caput, mas sua exposição será realizada em audiência, intimando-se previamente as partes.
+Parágrafo único. Quando o documento consistir em reprodução cinematográfica ou fonográfica, a parte deverá trazê-lo nos termos do [caput](#cpc-art-434), mas sua exposição será realizada em audiência, intimando-se previamente as partes.
 
 <a id="cpc-art-435"></a>
 
@@ -3756,7 +3756,7 @@ A parte, intimada a falar sobre documento constante dos autos, poderá:
 
 <a id="cpc-art-436-p-u"></a>
 
-Parágrafo único. Nas hipóteses dos incisos [2 ](#cpc-art-436-inc-2)e [3](#cpc-art-436-inc-3), a impugnação deverá basear-se em argumentação específica, não se admitindo alegação genérica de falsidade.
+Parágrafo único. Nas hipóteses dos incisos [2](#cpc-art-436-inc-2) e [3](#cpc-art-436-inc-3), a impugnação deverá basear-se em argumentação específica, não se admitindo alegação genérica de falsidade.
 
 <a id="cpc-art-437"></a>
 
@@ -4124,7 +4124,7 @@ O juiz inquirirá as testemunhas separada e sucessivamente, primeiro as do autor
 
 <a id="cpc-art-456-p-u"></a>
 
-Parágrafo único. O juiz poderá alterar a ordem estabelecida no caput se as partes concordarem.
+Parágrafo único. O juiz poderá alterar a ordem estabelecida no [caput](#cpc-art-456) se as partes concordarem.
 
 <a id="cpc-art-457"></a>
 
@@ -4638,7 +4638,7 @@ O juiz não resolverá o mérito quando:
 
 <a id="cpc-art-485-p-1"></a>
 
-§ 1º Nas hipóteses descritas nos incisos [2 ](#cpc-art-485-inc-2)e [3](#cpc-art-485-inc-3), a parte será intimada pessoalmente para suprir a falta no prazo de **5 (cinco) dias**.
+§ 1º Nas hipóteses descritas nos incisos [2](#cpc-art-485-inc-2) e [3](#cpc-art-485-inc-3), a parte será intimada pessoalmente para suprir a falta no prazo de **5 (cinco) dias**.
 
 <a id="cpc-art-485-p-2"></a>
 
@@ -4646,7 +4646,7 @@ O juiz não resolverá o mérito quando:
 
 <a id="cpc-art-485-p-3"></a>
 
-§ 3º O juiz conhecerá de ofício da matéria constante dos incisos [4](#cpc-art-485-inc-4), [5](#cpc-art-485-inc-5), [6 ](#cpc-art-485-inc-6)e [9](#cpc-art-485-inc-9), em qualquer tempo e grau de jurisdição, enquanto não ocorrer o trânsito em julgado.
+§ 3º O juiz conhecerá de ofício da matéria constante dos incisos [4](#cpc-art-485-inc-4), [5](#cpc-art-485-inc-5), [6](#cpc-art-485-inc-6) e [9](#cpc-art-485-inc-9), em qualquer tempo e grau de jurisdição, enquanto não ocorrer o trânsito em julgado.
 
 <a id="cpc-art-485-p-4"></a>
 
@@ -4672,7 +4672,7 @@ O pronunciamento judicial que não resolve o mérito não obsta a que a parte pr
 
 <a id="cpc-art-486-p-1"></a>
 
-§ 1º No caso de extinção em razão de litispendência e nos casos dos incisos [1](#cpc-art-485-inc-1), [4](#cpc-art-485-inc-4), [6 ](#cpc-art-485-inc-6)e [7](#cpc-art-485-inc-7) do [artigo 485](#cpc-art-485), a propositura da nova ação depende da correção do vício que levou à sentença sem resolução do mérito.
+§ 1º No caso de extinção em razão de litispendência e nos casos dos incisos [1](#cpc-art-485-inc-1), [4](#cpc-art-485-inc-4), [6](#cpc-art-485-inc-6) e [7](#cpc-art-485-inc-7) do [artigo 485](#cpc-art-485), a propositura da nova ação depende da correção do vício que levou à sentença sem resolução do mérito.
 
 <a id="cpc-art-486-p-2"></a>
 
@@ -4796,7 +4796,7 @@ Na ação relativa à obrigação de pagar quantia, ainda que formulado pedido g
 
 <a id="cpc-art-491-p-2"></a>
 
-§ 2º O disposto no caput também se aplica quando o acórdão alterar a sentença.
+§ 2º O disposto no [caput](#cpc-art-491) também se aplica quando o acórdão alterar a sentença.
 
 <a id="cpc-art-492"></a>
 
@@ -4984,7 +4984,7 @@ A decisão que julgar total ou parcialmente o mérito tem força de lei nos limi
 
 <a id="cpc-art-503-p-1"></a>
 
-§ 1º O disposto no caput aplica-se à resolução de questão prejudicial, decidida expressa e incidentemente no processo, se:
+§ 1º O disposto no [caput](#cpc-art-503) aplica-se à resolução de questão prejudicial, decidida expressa e incidentemente no processo, se:
 
 <a id="cpc-art-503-p-1-inc-1"></a>
 
@@ -5122,7 +5122,7 @@ O cumprimento da sentença será feito segundo as regras deste Título, observan
 
 <a id="cpc-art-513-p-2-inc-3"></a>
 
-3 - por meio eletrônico, quando, no caso do § 1º do [artigo 246](#cpc-art-246), não tiver procurador constituído nos autos;
+3 - por meio eletrônico, quando, no caso do § [1º](#cpc-art-513-p-1) do [artigo 246](#cpc-art-246), não tiver procurador constituído nos autos;
 
 <a id="cpc-art-513-p-2-inc-4"></a>
 
@@ -5208,7 +5208,7 @@ O cumprimento da sentença efetuar-se-á perante:
 
 <a id="cpc-art-516-p-u"></a>
 
-Parágrafo único. Nas hipóteses dos incisos [2 ](#cpc-art-516-inc-2)e [3](#cpc-art-516-inc-3), o exequente poderá optar pelo juízo do atual domicílio do executado, pelo juízo do local onde se encontrem os bens sujeitos à execução ou pelo juízo do local onde deva ser executada a obrigação de fazer ou de não fazer, casos em que a remessa dos autos do processo será solicitada ao juízo de origem.
+Parágrafo único. Nas hipóteses dos incisos [2](#cpc-art-516-inc-2) e [3](#cpc-art-516-inc-3), o exequente poderá optar pelo juízo do atual domicílio do executado, pelo juízo do local onde se encontrem os bens sujeitos à execução ou pelo juízo do local onde deva ser executada a obrigação de fazer ou de não fazer, casos em que a remessa dos autos do processo será solicitada ao juízo de origem.
 
 <a id="cpc-art-517"></a>
 
@@ -5350,11 +5350,11 @@ No caso de condenação em quantia certa, ou já fixada em liquidação, e no ca
 
 <a id="cpc-art-523-p-1"></a>
 
-§ 1º Não ocorrendo pagamento voluntário no prazo do caput, o débito será acrescido de **multa** de dez por cento e, também, de honorários de advogado de dez por cento.
+§ 1º Não ocorrendo pagamento voluntário no prazo do [caput](#cpc-art-523), o débito será acrescido de **multa** de dez por cento e, também, de honorários de advogado de dez por cento.
 
 <a id="cpc-art-523-p-2"></a>
 
-§ 2º Efetuado o pagamento parcial no prazo previsto no caput, a **multa** e os honorários previstos no § [1º](#cpc-art-523-p-1) incidirão sobre o restante.
+§ 2º Efetuado o pagamento parcial no prazo previsto no [caput](#cpc-art-523), a **multa** e os honorários previstos no § [1º](#cpc-art-523-p-1) incidirão sobre o restante.
 
 <a id="cpc-art-523-p-3"></a>
 
@@ -5502,11 +5502,11 @@ Transcorrido o prazo previsto no [artigo 523](#cpc-art-523) sem o pagamento volu
 
 <a id="cpc-art-525-p-14"></a>
 
-§ 14. A decisão do Supremo Tribunal Federal referida no § [12 ](#cpc-art-525-p-12)deve ser anterior ao trânsito em julgado da decisão exequenda.
+§ 14. A decisão do Supremo Tribunal Federal referida no § [12](#cpc-art-525-p-12) deve ser anterior ao trânsito em julgado da decisão exequenda.
 
 <a id="cpc-art-525-p-15"></a>
 
-§ 15. Se a decisão referida no § [12 ](#cpc-art-525-p-12)for proferida após o trânsito em julgado da decisão exequenda, caberá ação rescisória, cujo prazo será contado do trânsito em julgado da decisão proferida pelo Supremo Tribunal Federal.
+§ 15. Se a decisão referida no § [12](#cpc-art-525-p-12) for proferida após o trânsito em julgado da decisão exequenda, caberá ação rescisória, cujo prazo será contado do trânsito em julgado da decisão proferida pelo Supremo Tribunal Federal.
 
 <a id="cpc-art-526"></a>
 
@@ -5540,7 +5540,7 @@ No cumprimento de sentença que condene ao pagamento de prestação alimentícia
 
 <a id="cpc-art-528-p-1"></a>
 
-§ 1º Caso o executado, no prazo referido no caput, não efetue o pagamento, não prove que o efetuou ou não apresente justificativa da impossibilidade de efetuá-lo, o juiz mandará protestar o pronunciamento judicial, aplicando-se, no que couber, o disposto no [artigo 517](#cpc-art-517).
+§ 1º Caso o executado, no prazo referido no [caput](#cpc-art-528), não efetue o pagamento, não prove que o efetuou ou não apresente justificativa da impossibilidade de efetuá-lo, o juiz mandará protestar o pronunciamento judicial, aplicando-se, no que couber, o disposto no [artigo 517](#cpc-art-517).
 
 <a id="cpc-art-528-p-2"></a>
 
@@ -5592,7 +5592,7 @@ Quando o executado for funcionário público, militar, diretor ou gerente de emp
 
 <a id="cpc-art-529-p-3"></a>
 
-§ 3º Sem prejuízo do pagamento dos alimentos vincendos, o débito objeto de execução pode ser descontado dos rendimentos ou rendas do executado, de forma parcelada, nos termos do caput deste artigo, contanto que, somado à parcela devida, não ultrapasse cinquenta por cento de seus ganhos líquidos.
+§ 3º Sem prejuízo do pagamento dos alimentos vincendos, o débito objeto de execução pode ser descontado dos rendimentos ou rendas do executado, de forma parcelada, nos termos do [caput](#cpc-art-529) deste artigo, contanto que, somado à parcela devida, não ultrapasse cinquenta por cento de seus ganhos líquidos.
 
 <a id="cpc-art-529-a"></a>
 
@@ -5632,7 +5632,7 @@ Quando a indenização por ato ilícito incluir prestação de alimentos, caber�
 
 <a id="cpc-art-533-p-1"></a>
 
-§ 1º O capital a que se refere o caput, representado por imóveis ou por direitos reais sobre imóveis suscetíveis de alienação, títulos da dívida pública ou aplicações financeiras em banco oficial, será inalienável e impenhorável enquanto durar a obrigação do executado, além de constituir-se em patrimônio de afetação.
+§ 1º O capital a que se refere o [caput](#cpc-art-533), representado por imóveis ou por direitos reais sobre imóveis suscetíveis de alienação, títulos da dívida pública ou aplicações financeiras em banco oficial, será inalienável e impenhorável enquanto durar a obrigação do executado, além de constituir-se em patrimônio de afetação.
 
 <a id="cpc-art-533-p-2"></a>
 
@@ -5744,7 +5744,7 @@ A Fazenda Pública será intimada na pessoa de seu representante judicial, por c
 
 <a id="cpc-art-535-p-5"></a>
 
-§ 5º Para efeito do disposto no inciso [3](#cpc-art-535-inc-3) do caput deste artigo, considera-se também inexigível a obrigação reconhecida em título executivo judicial fundado em lei ou ato normativo considerado inconstitucional pelo Supremo Tribunal Federal, ou fundado em aplicação ou interpretação da lei ou do ato normativo tido pelo Supremo Tribunal Federal como incompatível com a Constituição Federal, em controle de constitucionalidade concentrado ou difuso.
+§ 5º Para efeito do disposto no inciso [3](#cpc-art-535-inc-3) do [caput](#cpc-art-535) deste artigo, considera-se também inexigível a obrigação reconhecida em título executivo judicial fundado em lei ou ato normativo considerado inconstitucional pelo Supremo Tribunal Federal, ou fundado em aplicação ou interpretação da lei ou do ato normativo tido pelo Supremo Tribunal Federal como incompatível com a Constituição Federal, em controle de constitucionalidade concentrado ou difuso.
 
 <a id="cpc-art-535-p-6"></a>
 
@@ -5766,7 +5766,7 @@ No cumprimento de sentença que reconheça a exigibilidade de obrigação de faz
 
 <a id="cpc-art-536-p-1"></a>
 
-§ 1º Para atender ao disposto no caput, o juiz poderá determinar, entre outras medidas, a imposição de **multa**, a busca e apreensão, a remoção de pessoas e coisas, o desfazimento de obras e o impedimento de atividade nociva, podendo, caso necessário, requisitar o auxílio de força policial.
+§ 1º Para atender ao disposto no [caput](#cpc-art-536), o juiz poderá determinar, entre outras medidas, a imposição de **multa**, a busca e apreensão, a remoção de pessoas e coisas, o desfazimento de obras e o impedimento de atividade nociva, podendo, caso necessário, requisitar o auxílio de força policial.
 
 <a id="cpc-art-536-p-2"></a>
 
@@ -5978,7 +5978,7 @@ O prazo para interposição de recurso conta-se da data em que os advogados, a s
 
 <a id="cpc-art-1003-p-1"></a>
 
-§ 1º Os sujeitos previstos no caput considerar-se-ão intimados em audiência quando nesta for proferida a decisão.
+§ 1º Os sujeitos previstos no [caput](#cpc-art-1003) considerar-se-ão intimados em audiência quando nesta for proferida a decisão.
 
 <a id="cpc-art-1003-p-2"></a>
 
@@ -6080,7 +6080,7 @@ Da sentença cabe apelação.
 
 <a id="cpc-art-1009-p-3"></a>
 
-§ 3º O disposto no caput deste artigo aplica-se mesmo quando as questões mencionadas no [artigo 1.015](#cpc-art-1015) integrarem capítulo da sentença.
+§ 3º O disposto no [caput](#cpc-art-1009) deste artigo aplica-se mesmo quando as questões mencionadas no [artigo 1.015](#cpc-art-1015) integrarem capítulo da sentença.
 
 <a id="cpc-art-1010"></a>
 
@@ -6362,7 +6362,7 @@ A petição de agravo de instrumento será instruída:
 
 <a id="cpc-art-1017-p-5"></a>
 
-§ 5º Sendo eletrônicos os autos do processo, dispensam-se as peças referidas nos incisos [1 ](#cpc-art-1017-inc-1)e [2](#cpc-art-1017-inc-2) do caput, facultando-se ao agravante anexar outros documentos que entender úteis para a compreensão da controvérsia.
+§ 5º Sendo eletrônicos os autos do processo, dispensam-se as peças referidas nos incisos [1](#cpc-art-1017-inc-1) e [2](#cpc-art-1017-inc-2) do [caput](#cpc-art-1017), facultando-se ao agravante anexar outros documentos que entender úteis para a compreensão da controvérsia.
 
 <a id="cpc-art-1018"></a>
 
@@ -6376,7 +6376,7 @@ O agravante poderá requerer a juntada, aos autos do processo, de cópia da peti
 
 <a id="cpc-art-1018-p-2"></a>
 
-§ 2º Não sendo eletrônicos os autos, o agravante tomará a providência prevista no caput, no prazo de **3 (três) dias** a contar da interposição do agravo de instrumento.
+§ 2º Não sendo eletrônicos os autos, o agravante tomará a providência prevista no [caput](#cpc-art-1018), no prazo de **3 (três) dias** a contar da interposição do agravo de instrumento.
 
 <a id="cpc-art-1018-p-3"></a>
 
@@ -6386,7 +6386,7 @@ O agravante poderá requerer a juntada, aos autos do processo, de cópia da peti
 
 ### Artigo 1019
 
-Recebido o agravo de instrumento no tribunal e distribuído imediatamente, se não for o caso de aplicação do artigo 932, incisos [3 ](#cpc-art-1019-inc-3)e 4, o relator, no prazo de **5 (cinco) dias**:
+Recebido o agravo de instrumento no tribunal e distribuído imediatamente, se não for o caso de aplicação do artigo 932, incisos [3](#cpc-art-1019-inc-3) e 4, o relator, no prazo de **5 (cinco) dias**:
 
 <a id="cpc-art-1019-inc-1"></a>
 
@@ -6866,7 +6866,7 @@ Parágrafo único. O sistema dos Juizados Especiais dos Estados e do Distrito Fe
 
 <a id="jf-art-2-p-2"></a>
 
-§ 2º Quando a pretensão versar sobre obrigações vincendas, para fins de competência do Juizado Especial, a soma de 12 (doze) parcelas vincendas e de eventuais parcelas vencidas **não poderá** exceder o valor referido no caput deste artigo.
+§ 2º Quando a pretensão versar sobre obrigações vincendas, para fins de competência do Juizado Especial, a soma de 12 (doze) parcelas vincendas e de eventuais parcelas vencidas **não poderá** exceder o valor referido no [caput](#jf-art-2) deste artigo.
 
 <a id="jf-art-2-p-4"></a>
 
@@ -6984,7 +6984,7 @@ Tratando-se de obrigação de pagar quantia certa, após o trânsito em julgado 
 
 <a id="jf-art-13-p-4"></a>
 
-§ 4º **São vedados** o fracionamento, a repartição ou a quebra do valor da execução, de modo que o pagamento se faça, em parte, na forma estabelecida no inciso [1](#jf-art-13-inc-1) do caput e, em parte, mediante expedição de precatório, bem como a expedição de precatório complementar ou suplementar do valor pago.
+§ 4º **São vedados** o fracionamento, a repartição ou a quebra do valor da execução, de modo que o pagamento se faça, em parte, na forma estabelecida no inciso [1](#jf-art-13-inc-1) do [caput](#jf-art-13) e, em parte, mediante expedição de precatório, bem como a expedição de precatório complementar ou suplementar do valor pago.
 
 <a id="jf-art-13-p-5"></a>
 
@@ -7084,7 +7084,7 @@ Quando a orientação acolhida pelas Turmas de Uniformização de que trata o §
 
 <a id="jf-art-19-p-2"></a>
 
-§ 2º Nos casos do caput deste artigo e do § [3º](#jf-art-18-p-3) do [artigo 18](#jf-art-18), presente a plausibilidade do direito invocado e havendo fundado receio de dano de difícil reparação, poderá o relator conceder, de ofício ou a requerimento do interessado, medida liminar determinando a suspensão dos processos nos quais a controvérsia esteja estabelecida.
+§ 2º Nos casos do [caput](#jf-art-19) deste artigo e do § [3º](#jf-art-18-p-3) do [artigo 18](#jf-art-18), presente a plausibilidade do direito invocado e havendo fundado receio de dano de difícil reparação, poderá o relator conceder, de ofício ou a requerimento do interessado, medida liminar determinando a suspensão dos processos nos quais a controvérsia esteja estabelecida.
 
 <a id="jf-art-19-p-3"></a>
 

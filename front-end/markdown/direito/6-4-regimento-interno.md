@@ -88,7 +88,7 @@ Compõem o Tribunal:
 
 <a id="ri-art-2-p-2"></a>
 
-§ 2º Os órgãos previstos nos incisos [2](#ri-art-2-inc-2), [3](#ri-art-2-inc-3), [8](#ri-art-2-inc-8), [10](#ri-art-2-inc-10), [11 ](#ri-art-2-inc-11)e [12](#ri-art-2-inc-12) funcionarão por meio de sessões ordinárias e extraordinárias, e as Comissões, por reuniões.
+§ 2º Os órgãos previstos nos incisos [2](#ri-art-2-inc-2), [3](#ri-art-2-inc-3), [8](#ri-art-2-inc-8), [10](#ri-art-2-inc-10), [11](#ri-art-2-inc-11) e [12](#ri-art-2-inc-12) funcionarão por meio de sessões ordinárias e extraordinárias, e as Comissões, por reuniões.
 
 <a id="ri-art-3"></a>
 
@@ -350,7 +350,7 @@ O Conselho Superior da Magistratura é composto pelo Presidente do Tribunal, que
 
 <a id="ri-art-15-p-1"></a>
 
-§ 1º No impedimento, o Presidente será substituído pelo seu substituto regimental ([artigo 24](#ri-art-24)) ou, se ocasional esse impedimento, pelos demais integrantes do órgão, na ordem do “caput”, observada a antiguidade quanto aos Presidentes das Seções.
+§ 1º No impedimento, o Presidente será substituído pelo seu substituto regimental ([artigo 24](#ri-art-24)) ou, se ocasional esse impedimento, pelos demais integrantes do órgão, na ordem do “[caput](#ri-art-15)”, observada a antiguidade quanto aos Presidentes das Seções.
 
 <a id="ri-art-15-p-2"></a>
 
@@ -466,7 +466,7 @@ Haverá segundo escrutínio, se nenhum dos candidatos alcançar a maioria absolu
 
 <a id="ri-art-19-p-1"></a>
 
-§ 1º Se nenhum dos candidatos for eleito na forma do “caput”, haverá outra eleição, dentro de no máximo **cinco dias**, da qual eles não participarão, caso em que serão convidados os seguintes na ordem de antiguidade.
+§ 1º Se nenhum dos candidatos for eleito na forma do “[caput](#ri-art-19)”, haverá outra eleição, dentro de no máximo **cinco dias**, da qual eles não participarão, caso em que serão convidados os seguintes na ordem de antiguidade.
 
 <a id="ri-art-19-p-2"></a>
 
@@ -618,7 +618,7 @@ n) votar em todas as questões administrativas e disciplinares submetidas ao Ór
 
 o) oficiar como relator:
 
-1) nas reclamações sobre a antiguidade de desembargadores e juízes; 2) nos expedientes administrativos de interesse dos desembargadores, **salvo** quando, atuando comissão, o relator também integre o Órgão Especial; 3) nos procedimentos contra desembargadores, por excesso de prazo para decisão, na forma da lei processual civil ([artigo 235](#ri-art-235), "caput", do CPC); (Redação dada pelo Assento Regimental nº 552/2016) 4) da proposta orçamentária do Poder Judiciário; 5) nos feitos que envolvam interesse do Poder Judiciário, se assim entender;
+1) nas reclamações sobre a antiguidade de desembargadores e juízes; 2) nos expedientes administrativos de interesse dos desembargadores, **salvo** quando, atuando comissão, o relator também integre o Órgão Especial; 3) nos procedimentos contra desembargadores, por excesso de prazo para decisão, na forma da lei processual civil ([artigo 235](#ri-art-235), "[caput](#ri-art-26)", do CPC); (Redação dada pelo Assento Regimental nº 552/2016) 4) da proposta orçamentária do Poder Judiciário; 5) nos feitos que envolvam interesse do Poder Judiciário, se assim entender;
 
 p) executar e fazer executar este Regimento, as decisões do Plenário, do Órgão Especial e do Conselho Superior da Magistratura;
 
@@ -978,11 +978,11 @@ Câmaras de Família e Sucessões; (Redação dada pelo Assento Regimental nº 5
 
 <a id="ri-art-32-p-1"></a>
 
-§ 1° As providências e os julgamentos previstos nos incisos [1 ](#ri-art-32-inc-1)e [2](#ri-art-32-inc-2) competirão, quando relativos a matérias compreendidas na competência das respectivas Câmaras, **exclusivamente** ao Grupo Especial de Câmaras de Direito Ambiental, ao 7º Grupo de Câmaras de Direito Público (especializado em Tributos Municipais), ao 8º Grupo de Câmaras de Direito Público (especializado em Acidentes do Trabalho), ao Grupo de Câmaras Reservadas de Direito Empresarial e ao Grupo de Câmaras Reunidas de Direito de Família e Sucessões, composto pelos integrantes do 1º e do 2º Grupos de Câmaras de Família e Sucessões. (Redação dada pelo Assento Regimental nº 597/2026)
+§ 1° As providências e os julgamentos previstos nos incisos [1](#ri-art-32-inc-1) e [2](#ri-art-32-inc-2) competirão, quando relativos a matérias compreendidas na competência das respectivas Câmaras, **exclusivamente** ao Grupo Especial de Câmaras de Direito Ambiental, ao 7º Grupo de Câmaras de Direito Público (especializado em Tributos Municipais), ao 8º Grupo de Câmaras de Direito Público (especializado em Acidentes do Trabalho), ao Grupo de Câmaras Reservadas de Direito Empresarial e ao Grupo de Câmaras Reunidas de Direito de Família e Sucessões, composto pelos integrantes do 1º e do 2º Grupos de Câmaras de Família e Sucessões. (Redação dada pelo Assento Regimental nº 597/2026)
 
 <a id="ri-art-32-p-2"></a>
 
-§ 2º Os integrantes provenientes das Câmaras e Grupos mencionados no parágrafo anterior não integrarão as turmas julgadoras da Turma Especial relativas aos julgamentos dos incisos [1 ](#ri-art-32-inc-1)e [2](#ri-art-32-inc-2) deste artigo e às reclamações correspondentes, em matérias de competência exclusiva de suas Câmaras gerais. (Redação dada pelo Assento Regimental nº 597/2026)
+§ 2º Os integrantes provenientes das Câmaras e Grupos mencionados no parágrafo anterior não integrarão as turmas julgadoras da Turma Especial relativas aos julgamentos dos incisos [1](#ri-art-32-inc-1) e [2](#ri-art-32-inc-2) deste artigo e às reclamações correspondentes, em matérias de competência exclusiva de suas Câmaras gerais. (Redação dada pelo Assento Regimental nº 597/2026)
 
 <a id="ri-art-32-p-3"></a>
 
@@ -1054,7 +1054,7 @@ A Câmara Especial de Presidentes é integrada pelo Presidente do Tribunal, que 
 
 <a id="ri-art-33-a-p-2-inc-1"></a>
 
-1 - as decisões monocráticas dos Presidentes das Seções de Direito Público, Privado e Criminal, que, na fase de processamento de recursos especial e/ou extraordinário, possam causar prejuízo ao direito da parte ([artigo 253](#ri-art-253), caput); (Incluído pelo Assento Regimental nº 572/2019)
+1 - as decisões monocráticas dos Presidentes das Seções de Direito Público, Privado e Criminal, que, na fase de processamento de recursos especial e/ou extraordinário, possam causar prejuízo ao direito da parte ([artigo 253](#ri-art-253), [caput](#ri-art-253)); (Incluído pelo Assento Regimental nº 572/2019)
 
 <a id="ri-art-33-a-p-2-inc-2"></a>
 
@@ -1630,7 +1630,7 @@ c) sem vencimento ou remuneração do sétimo ao vigésimo mês. (Incluído pelo
 
 <a id="ri-art-64-p-3-inc-3"></a>
 
-3 – Para os efeitos dos incisos [1 ](#ri-art-64-p-3-inc-1)e [2](#ri-art-64-p-3-inc-2), serão somadas as licenças concedidas durante o período de **20 (vinte) meses**, contado da primeira concessão. (Incluído pelo Assento Regimental nº 577/2019)
+3 – Para os efeitos dos incisos [1](#ri-art-64-p-3-inc-1) e [2](#ri-art-64-p-3-inc-2), serão somadas as licenças concedidas durante o período de **20 (vinte) meses**, contado da primeira concessão. (Incluído pelo Assento Regimental nº 577/2019)
 
 <a id="ri-art-64-p-4"></a>
 
@@ -2808,7 +2808,7 @@ O pedido de sustentação oral poderá ser formulado: (“Caput” com redação
 
 inscrição, sem prejuízo das preferências legais e regimentais. A admissão da inscrição por essa ferramenta deverá necessariamente constar da publicação da pauta, juntamente com a informação do email do cartório, havendo os pedidos de ser formulados com antecedência mínima de **24 horas** com relação à hora prevista para o início da sessão de julgamento. (Redação dada pelo Assento Regimental nº 588/2023)
 
-a) a recepção do pedido deverá ser confirmada por expedição de mensagem padrão em resposta, mediante texto a ser estabelecido por ato da Presidência do Tribunal de Justiça. Dele deverão, necessariamente, constar o número de ordem da inscrição, para os fins assinalados no caput, e alerta quanto às consequências do não comparecimento do interessado em tempo oportuno à realização da sustentação oral; (Incluído pelo Assento Regimental nº 581/2019)
+a) a recepção do pedido deverá ser confirmada por expedição de mensagem padrão em resposta, mediante texto a ser estabelecido por ato da Presidência do Tribunal de Justiça. Dele deverão, necessariamente, constar o número de ordem da inscrição, para os fins assinalados no [caput](#ri-art-146), e alerta quanto às consequências do não comparecimento do interessado em tempo oportuno à realização da sustentação oral; (Incluído pelo Assento Regimental nº 581/2019)
 
 b) ficará sem efeito a inscrição em caso de ausência do advogado para sua ratificação até o momento de início da sessão; (Incluído pelo Assento Regimental nº 581/2019)
 
@@ -3942,7 +3942,7 @@ se dentro do prazo de **dez dias**, intimando-se as partes, com observância do 
 
 <a id="ri-art-239-p-5"></a>
 
-§ 5º Os mesmos requisitos do “caput” deverão ser observados no pedido de revisão de norma coletiva em vigor há mais de **um ano**.
+§ 5º Os mesmos requisitos do “[caput](#ri-art-239)” deverão ser observados no pedido de revisão de norma coletiva em vigor há mais de **um ano**.
 
 <a id="ri-art-240"></a>
 
@@ -4080,7 +4080,7 @@ Na falta de peça ou comprometida a admissibilidade do agravo, por algum vício,
 
 <a id="ri-art-254-p-2"></a>
 
-§ 2º Em se tratando de processo eletrônico, dispensam-se as peças **obrigatórias** e a declaração referida no artigo 1.017, 2, do CPC, facultando-se ao agravante anexar os documentos que entender necessários. (Redação dada pelo Assento Regimental nº 552/2016)
+§ 2º Em se tratando de processo eletrônico, dispensam-se as peças **obrigatórias** e a declaração referida no [artigo 1.017](?doc=direito/5-direito-processual-civil#cpc-art-1017), [2](?doc=direito/5-direito-processual-civil#cpc-art-1017-inc-2), do CPC, facultando-se ao agravante anexar os documentos que entender necessários. (Redação dada pelo Assento Regimental nº 552/2016)
 
 <a id="ri-art-255"></a>
 

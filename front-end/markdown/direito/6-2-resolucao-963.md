@@ -314,7 +314,7 @@ Os prazos que se vencerem no dia de indisponibilidade do sistema serão prorroga
 
 <a id="r963-art-21-p-1"></a>
 
-§1º - A indisponibilidade ocorrida entre 00h01min e 11h59min dos dias de expediente forense e a ocorrida em feriados e finais de semana, por qualquer período, não produzirão o efeito do caput deste artigo.
+§1º - A indisponibilidade ocorrida entre 00h01min e 11h59min dos dias de expediente forense e a ocorrida em feriados e finais de semana, por qualquer período, não produzirão o efeito do [caput](#r963-art-21) deste artigo.
 
 <a id="r963-art-21-p-2"></a>
 
@@ -322,7 +322,7 @@ Os prazos que se vencerem no dia de indisponibilidade do sistema serão prorroga
 
 <a id="r963-art-21-p-3"></a>
 
-§3° - Não se aplica a regra prevista no caput deste artigo se a impossibilidade de acesso ao sistema decorrer de falha nos equipamentos ou programas dos usuários ou em suas conexões à rede mundial de computadores, **ressalvada** decisão judicial em contrário.
+§3° - Não se aplica a regra prevista no [caput](#r963-art-21) deste artigo se a impossibilidade de acesso ao sistema decorrer de falha nos equipamentos ou programas dos usuários ou em suas conexões à rede mundial de computadores, **ressalvada** decisão judicial em contrário.
 
 DAS INTEGRAÇÕES
 

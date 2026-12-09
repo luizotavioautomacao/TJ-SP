@@ -580,7 +580,7 @@ São direitos dos trabalhadores urbanos e rurais, além de outros que visem à m
 
 <a id="cf-art-7-p-1"></a>
 
-§ 1º São assegurados à categoria dos trabalhadores domésticos os direitos previstos nos incisos [4](#cf-art-7-inc-4), [6](#cf-art-7-inc-6), [7](#cf-art-7-inc-7), [8](#cf-art-7-inc-8), [10](#cf-art-7-inc-10), [13](#cf-art-7-inc-13), [15](#cf-art-7-inc-15), [16](#cf-art-7-inc-16), [17](#cf-art-7-inc-17), [18](#cf-art-7-inc-18), [19](#cf-art-7-inc-19), [21](#cf-art-7-inc-21), [22](#cf-art-7-inc-22), [24](#cf-art-7-inc-24), [26](#cf-art-7-inc-26), [30](#cf-art-7-inc-30), [31 ](#cf-art-7-inc-31)e [33](#cf-art-7-inc-33) e, atendidas as condições estabelecidas em lei e observada a simplificação do cumprimento das obrigações tributárias, principais e acessórias, decorrentes da relação de trabalho e suas peculiaridades, os previstos nos incisos [1](#cf-art-7-inc-1), [2](#cf-art-7-inc-2), [3](#cf-art-7-inc-3), [9](#cf-art-7-inc-9), [12](#cf-art-7-inc-12), [25 ](#cf-art-7-inc-25)e [28](#cf-art-7-inc-28), bem como a sua integração à previdência social.
+§ 1º São assegurados à categoria dos trabalhadores domésticos os direitos previstos nos incisos [4](#cf-art-7-inc-4), [6](#cf-art-7-inc-6), [7](#cf-art-7-inc-7), [8](#cf-art-7-inc-8), [10](#cf-art-7-inc-10), [13](#cf-art-7-inc-13), [15](#cf-art-7-inc-15), [16](#cf-art-7-inc-16), [17](#cf-art-7-inc-17), [18](#cf-art-7-inc-18), [19](#cf-art-7-inc-19), [21](#cf-art-7-inc-21), [22](#cf-art-7-inc-22), [24](#cf-art-7-inc-24), [26](#cf-art-7-inc-26), [30](#cf-art-7-inc-30), [31](#cf-art-7-inc-31) e [33](#cf-art-7-inc-33) e, atendidas as condições estabelecidas em lei e observada a simplificação do cumprimento das obrigações tributárias, principais e acessórias, decorrentes da relação de trabalho e suas peculiaridades, os previstos nos incisos [1](#cf-art-7-inc-1), [2](#cf-art-7-inc-2), [3](#cf-art-7-inc-3), [9](#cf-art-7-inc-9), [12](#cf-art-7-inc-12), [25](#cf-art-7-inc-25) e [28](#cf-art-7-inc-28), bem como a sua integração à previdência social.
 
 <a id="cf-art-7-p-2"></a>
 
@@ -588,7 +588,7 @@ São direitos dos trabalhadores urbanos e rurais, além de outros que visem à m
 
 <a id="cf-art-7-p-3"></a>
 
-§ 3º Lei poderá dispor sobre hipóteses e condições em que a duração do trabalho e os dias de repouso semanal remunerado poderão observar regimes diferenciados, respeitados os limites previstos nos incisos [13](#cf-art-7-inc-13), [14 ](#cf-art-7-inc-14)e [15](#cf-art-7-inc-15) do caput deste artigo.
+§ 3º Lei poderá dispor sobre hipóteses e condições em que a duração do trabalho e os dias de repouso semanal remunerado poderão observar regimes diferenciados, respeitados os limites previstos nos incisos [13](#cf-art-7-inc-13), [14](#cf-art-7-inc-14) e [15](#cf-art-7-inc-15) do [caput](#cf-art-7) deste artigo.
 
 <a id="cf-art-8"></a>
 
@@ -826,7 +826,7 @@ A administração pública direta e indireta de qualquer dos Poderes da União, 
 
 <a id="cf-art-37-inc-15"></a>
 
-15 - o subsídio e os vencimentos dos ocupantes de cargos e empregos públicos são irredutíveis, **ressalvado** o disposto nos incisos [11 ](#cf-art-37-inc-11)e [14](#cf-art-37-inc-14) deste artigo e nos artigos [39](#cf-art-39), § [4º](#cf-art-37-p-4), 150, 2, 153, 3, e 153, § [2º](#cf-art-37-p-2), 1;
+15 - o subsídio e os vencimentos dos ocupantes de cargos e empregos públicos são irredutíveis, **ressalvado** o disposto nos incisos [11](#cf-art-37-inc-11) e [14](#cf-art-37-inc-14) deste artigo e nos artigos [39](#cf-art-39), § [4º](#cf-art-37-p-4), 150, 2, 153, 3, e 153, § [2º](#cf-art-37-p-2), 1;
 
 <a id="cf-art-37-inc-16"></a>
 
@@ -868,7 +868,7 @@ c) a de dois cargos ou empregos **privativos** de profissionais de saúde, com p
 
 <a id="cf-art-37-p-2"></a>
 
-§ 2º A não-observância do disposto nos incisos [2 ](#cf-art-37-inc-2)e [3](#cf-art-37-inc-3) implicará a **nulidade** do ato e a punição da autoridade responsável, nos termos da lei.
+§ 2º A não-observância do disposto nos incisos [2](#cf-art-37-inc-2) e [3](#cf-art-37-inc-3) implicará a **nulidade** do ato e a punição da autoridade responsável, nos termos da lei.
 
 <a id="cf-art-37-p-3"></a>
 
@@ -928,11 +928,11 @@ c) a de dois cargos ou empregos **privativos** de profissionais de saúde, com p
 
 <a id="cf-art-37-p-11"></a>
 
-§ 11. **Não serão** computadas, para efeito dos limites remuneratórios de que trata o inciso [11](#cf-art-37-inc-11) do caput deste artigo, as parcelas de caráter indenizatório expressamente previstas em lei ordinária, aprovada pelo Congresso Nacional, de caráter nacional, aplicada a todos os Poderes e órgãos constitucionalmente autônomos.
+§ 11. **Não serão** computadas, para efeito dos limites remuneratórios de que trata o inciso [11](#cf-art-37-inc-11) do [caput](#cf-art-37) deste artigo, as parcelas de caráter indenizatório expressamente previstas em lei ordinária, aprovada pelo Congresso Nacional, de caráter nacional, aplicada a todos os Poderes e órgãos constitucionalmente autônomos.
 
 <a id="cf-art-37-p-12"></a>
 
-§ 12. Para os fins do disposto no inciso [11](#cf-art-37-inc-11) do caput deste artigo, fica **facultado** aos Estados e ao Distrito Federal fixar, em seu âmbito, mediante emenda às respectivas Constituições e Lei Orgânica, como limite único, o subsídio mensal dos Desembargadores do respectivo Tribunal de Justiça, limitado a noventa inteiros e vinte e cinco centésimos por cento do subsídio mensal dos Ministros do Supremo Tribunal Federal, não se aplicando o disposto neste parágrafo aos subsídios dos Deputados Estaduais e Distritais e dos Vereadores.
+§ 12. Para os fins do disposto no inciso [11](#cf-art-37-inc-11) do [caput](#cf-art-37) deste artigo, fica **facultado** aos Estados e ao Distrito Federal fixar, em seu âmbito, mediante emenda às respectivas Constituições e Lei Orgânica, como limite único, o subsídio mensal dos Desembargadores do respectivo Tribunal de Justiça, limitado a noventa inteiros e vinte e cinco centésimos por cento do subsídio mensal dos Ministros do Supremo Tribunal Federal, não se aplicando o disposto neste parágrafo aos subsídios dos Deputados Estaduais e Distritais e dos Vereadores.
 
 <a id="cf-art-37-p-13"></a>
 
@@ -944,7 +944,7 @@ c) a de dois cargos ou empregos **privativos** de profissionais de saúde, com p
 
 <a id="cf-art-37-p-15"></a>
 
-§ 15. **É vedada** a complementação de aposentadorias de servidores públicos e de pensões por morte a seus dependentes que não seja decorrente do disposto nos §§ [14 ](#cf-art-40-p-14)a 16 do [artigo 40](#cf-art-40) ou que não seja prevista em lei que extinga regime próprio de previdência social.
+§ 15. **É vedada** a complementação de aposentadorias de servidores públicos e de pensões por morte a seus dependentes que não seja decorrente do disposto nos §§ [14](#cf-art-40-p-14) a 16 do [artigo 40](#cf-art-40) ou que não seja prevista em lei que extinga regime próprio de previdência social.
 
 <a id="cf-art-37-p-16"></a>
 
@@ -1062,7 +1062,7 @@ O regime próprio de previdência social dos servidores titulares de cargos efet
 
 <a id="cf-art-40-p-2"></a>
 
-§ 2º Os proventos de aposentadoria **não poderão** ser inferiores ao valor mínimo a que se refere o § 2º do artigo 201 ou superiores ao limite máximo estabelecido para o Regime Geral de Previdência Social, observado o disposto nos §§ [14 ](#cf-art-40-p-14)a 16.
+§ 2º Os proventos de aposentadoria **não poderão** ser inferiores ao valor mínimo a que se refere o § 2º do artigo 201 ou superiores ao limite máximo estabelecido para o Regime Geral de Previdência Social, observado o disposto nos §§ [14](#cf-art-40-p-14) a 16.
 
 <a id="cf-art-40-p-3"></a>
 
@@ -1078,7 +1078,7 @@ O regime próprio de previdência social dos servidores titulares de cargos efet
 
 <a id="cf-art-40-p-4-b"></a>
 
-§ 4º-B. Poderão ser estabelecidos por lei complementar do respectivo ente federativo idade e tempo de contribuição diferenciados para aposentadoria de ocupantes do cargo de agente penitenciário, de agente socioeducativo ou de policial dos órgãos de que tratam o inciso 4 do caput do artigo 51, o inciso 13 do caput do artigo 52 e os incisos 1 a 4 do caput do artigo 144.
+§ 4º-B. Poderão ser estabelecidos por lei complementar do respectivo ente federativo idade e tempo de contribuição diferenciados para aposentadoria de ocupantes do cargo de agente penitenciário, de agente socioeducativo ou de policial dos órgãos de que tratam o inciso 4 do [caput](#cf-art-40) do artigo 51, o inciso 13 do [caput](#cf-art-40) do artigo 52 e os incisos 1 a 4 do [caput](#cf-art-40) do artigo 144.
 
 <a id="cf-art-40-p-4-c"></a>
 
@@ -1130,11 +1130,11 @@ O regime próprio de previdência social dos servidores titulares de cargos efet
 
 <a id="cf-art-40-p-15"></a>
 
-§ 15. O regime de previdência complementar de que trata o § [14 ](#cf-art-40-p-14)oferecerá plano de benefícios **somente** na modalidade contribuição definida, observará o disposto no artigo 202 e será efetivado por intermédio de entidade fechada de previdência complementar ou de entidade aberta de previdência complementar.
+§ 15. O regime de previdência complementar de que trata o § [14](#cf-art-40-p-14) oferecerá plano de benefícios **somente** na modalidade contribuição definida, observará o disposto no artigo 202 e será efetivado por intermédio de entidade fechada de previdência complementar ou de entidade aberta de previdência complementar.
 
 <a id="cf-art-40-p-16"></a>
 
-§ 16. **Somente** mediante sua prévia e expressa opção, o disposto nos §§ [14 ](#cf-art-40-p-14)e 15 poderá ser aplicado ao servidor que tiver ingressado no serviço público até a data da publicação do ato de instituição do correspondente regime de previdência complementar.
+§ 16. **Somente** mediante sua prévia e expressa opção, o disposto nos §§ [14](#cf-art-40-p-14) e 15 poderá ser aplicado ao servidor que tiver ingressado no serviço público até a data da publicação do ato de instituição do correspondente regime de previdência complementar.
 
 <a id="cf-art-40-p-17"></a>
 

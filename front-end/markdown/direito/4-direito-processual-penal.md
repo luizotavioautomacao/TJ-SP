@@ -686,7 +686,7 @@ O juiz, ao receber a denúncia ou a queixa, ordenará a citação do acusado par
 
 <a id="cpp-art-406-p-1"></a>
 
-§ 1º O prazo previsto no caput deste artigo será contado a partir do efetivo cumprimento do mandado ou do comparecimento, em juízo, do acusado ou de defensor constituído, no caso de citação inválida ou por edital.
+§ 1º O prazo previsto no [caput](#cpp-art-406) deste artigo será contado a partir do efetivo cumprimento do mandado ou do comparecimento, em juízo, do acusado ou de defensor constituído, no caso de citação inválida ou por edital.
 
 <a id="cpp-art-406-p-2"></a>
 
@@ -756,7 +756,7 @@ Na audiência de instrução, proceder-se-á à tomada de declarações do ofend
 
 <a id="cpp-art-411-p-8"></a>
 
-§ 8º A testemunha que comparecer será inquirida, **independentemente** da suspensão da audiência, observada em qualquer caso a ordem estabelecida no caput deste artigo.
+§ 8º A testemunha que comparecer será inquirida, **independentemente** da suspensão da audiência, observada em qualquer caso a ordem estabelecida no [caput](#cpp-art-411) deste artigo.
 
 <a id="cpp-art-411-p-9"></a>
 
@@ -822,7 +822,7 @@ O juiz, fundamentadamente, absolverá desde logo o acusado, quando:
 
 <a id="cpp-art-415-p-u"></a>
 
-Parágrafo único. Não se aplica o disposto no inciso [4](#cpp-art-415-inc-4) do caput deste artigo ao caso de inimputabilidade prevista no caput do artigo 26 do Decreto-Lei nº 2.848, de 7 de dezembro de 1940 - Código Penal, **salvo** quando esta for a única tese defensiva.
+Parágrafo único. Não se aplica o disposto no inciso [4](#cpp-art-415-inc-4) do [caput](#cpp-art-415) deste artigo ao caso de inimputabilidade prevista no caput do artigo 26 do Decreto-Lei nº 2.848, de 7 de dezembro de 1940 - Código Penal, **salvo** quando esta for a única tese defensiva.
 
 <a id="cpp-art-416"></a>
 
@@ -1012,7 +1012,7 @@ O desaforamento também poderá ser determinado, em razão do comprovado excesso
 
 <a id="cpp-art-429-p-1"></a>
 
-§ 1º Antes do dia designado para o primeiro julgamento da reunião periódica, será afixada na porta do edifício do Tribunal do Júri a lista dos processos a serem julgados, obedecida a ordem prevista no caput deste artigo.
+§ 1º Antes do dia designado para o primeiro julgamento da reunião periódica, será afixada na porta do edifício do Tribunal do Júri a lista dos processos a serem julgados, obedecida a ordem prevista no [caput](#cpp-art-429) deste artigo.
 
 <a id="cpp-art-429-p-2"></a>
 
@@ -1648,11 +1648,11 @@ Os quesitos serão formulados na seguinte ordem, indagando sobre:
 
 <a id="cpp-art-483-p-1"></a>
 
-§ 1º A resposta negativa, de mais de 3 (três) jurados, a qualquer dos quesitos referidos nos incisos [1 ](#cpp-art-483-inc-1)e [2](#cpp-art-483-inc-2) do caput deste artigo encerra a votação e implica a absolvição do acusado.
+§ 1º A resposta negativa, de mais de 3 (três) jurados, a qualquer dos quesitos referidos nos incisos [1](#cpp-art-483-inc-1) e [2](#cpp-art-483-inc-2) do [caput](#cpp-art-483) deste artigo encerra a votação e implica a absolvição do acusado.
 
 <a id="cpp-art-483-p-2"></a>
 
-§ 2º Respondidos afirmativamente por mais de 3 (três) jurados os quesitos relativos aos incisos [1 ](#cpp-art-483-inc-1)e [2](#cpp-art-483-inc-2) do caput deste artigo será formulado quesito com a seguinte redação:
+§ 2º Respondidos afirmativamente por mais de 3 (três) jurados os quesitos relativos aos incisos [1](#cpp-art-483-inc-1) e [2](#cpp-art-483-inc-2) do [caput](#cpp-art-483) deste artigo será formulado quesito com a seguinte redação:
 
 <a id="cpp-art-483-p-3"></a>
 
@@ -1696,7 +1696,7 @@ Não havendo dúvida a ser esclarecida, o juiz presidente, os jurados, o Minist�
 
 <a id="cpp-art-485-p-1"></a>
 
-§ 1º Na falta de sala especial, o juiz presidente determinará que o público se retire, permanecendo **somente** as pessoas mencionadas no caput deste artigo.
+§ 1º Na falta de sala especial, o juiz presidente determinará que o público se retire, permanecendo **somente** as pessoas mencionadas no [caput](#cpp-art-485) deste artigo.
 
 <a id="cpp-art-485-p-2"></a>
 
@@ -1780,7 +1780,7 @@ c) imporá, se for o caso, a medida de segurança cabível.
 
 <a id="cpp-art-492-p-1"></a>
 
-§ 1º Se houver desclassificação da infração para outra, de competência do juiz singular, ao presidente do Tribunal do Júri caberá proferir sentença em seguida, aplicando-se, quando o delito resultante da nova tipificação for considerado pela lei como infração penal de menor potencial ofensivo, o disposto nos artigos 69 e seguintes da Lei nº 9.099, de 26 de setembro de 1995.
+§ 1º Se houver desclassificação da infração para outra, de competência do juiz singular, ao presidente do Tribunal do Júri caberá proferir sentença em seguida, aplicando-se, quando o delito resultante da nova tipificação for considerado pela lei como infração penal de menor potencial ofensivo, o disposto nos artigos [69](#je4-art-69) e seguintes da Lei nº 9.099, de 26 de setembro de 1995.
 
 <a id="cpp-art-492-p-2"></a>
 
@@ -1788,7 +1788,7 @@ c) imporá, se for o caso, a medida de segurança cabível.
 
 <a id="cpp-art-492-p-3"></a>
 
-§ 3º O presidente poderá, excepcionalmente, deixar de autorizar a execução provisória das penas de que trata a alínea e do inciso [1](#cpp-art-492-inc-1) do caput deste artigo, se houver questão substancial cuja resolução pelo tribunal ao qual competir o julgamento possa plausivelmente levar à revisão da condenação.
+§ 3º O presidente poderá, excepcionalmente, deixar de autorizar a execução provisória das penas de que trata a alínea e do inciso [1](#cpp-art-492-inc-1) do [caput](#cpp-art-492) deste artigo, se houver questão substancial cuja resolução pelo tribunal ao qual competir o julgamento possa plausivelmente levar à revisão da condenação.
 
 <a id="cpp-art-492-p-4"></a>
 
@@ -2262,7 +2262,7 @@ Os recursos terão efeito suspensivo nos casos de perda da fiança, de concessã
 
 <a id="cpp-art-584-p-4"></a>
 
-§ 4º No caso previsto no inciso [5](#cpp-art-581-inc-5) do caput do [artigo 581](#cpp-art-581), sem prejuízo do disposto no [artigo 589](#cpp-art-589) deste Código, a qualquer tempo, até o julgamento, o recorrente poderá pedir ao Tribunal ad quem concessão de efeito suspensivo ou ativo ao recurso interposto, demonstrando a relevância dos motivos, a plausibilidade do direito alegado e a probabilidade de dano irreparável ou de difícil reparação, durante a tramitação.
+§ 4º No caso previsto no inciso [5](#cpp-art-581-inc-5) do [caput](#cpp-art-581) do [artigo 581](#cpp-art-581), sem prejuízo do disposto no [artigo 589](#cpp-art-589) deste Código, a qualquer tempo, até o julgamento, o recorrente poderá pedir ao Tribunal ad quem concessão de efeito suspensivo ou ativo ao recurso interposto, demonstrando a relevância dos motivos, a plausibilidade do direito alegado e a probabilidade de dano irreparável ou de difícil reparação, durante a tramitação.
 
 <a id="cpp-art-585"></a>
 

@@ -184,7 +184,7 @@ Pena - **reclusão**, de **um a cinco anos**, e **multa**.
 
 <a id="cp-art-298-p-u"></a>
 
-Parágrafo único. Para fins do disposto no caput, equipara-se a documento particular o cartão de crédito ou débito.
+Parágrafo único. Para fins do disposto no [caput](#cp-art-298), equipara-se a documento particular o cartão de crédito ou débito.
 
 <a id="cp-art-299"></a>
 
@@ -318,7 +318,7 @@ Pena - **reclusão**, de **1 (um) a 4 (quatro) anos**, e **multa**.
 
 <a id="cp-art-311-a-p-1"></a>
 
-§ 1º Nas mesmas penas incorre quem permite ou facilita, por qualquer meio, o acesso de pessoas não autorizadas às informações mencionadas no caput.
+§ 1º Nas mesmas penas incorre quem permite ou facilita, por qualquer meio, o acesso de pessoas não autorizadas às informações mencionadas no [caput](#cp-art-311-a).
 
 <a id="cp-art-311-a-p-2"></a>
 

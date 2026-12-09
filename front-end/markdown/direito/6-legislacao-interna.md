@@ -224,7 +224,7 @@
 | 164 ⭐ | Sem prazo correndo | Autos só saem em carga **mediante requerimento** | — |
 | 165 | **Carga rápida** | **1 hora**, com formulário, por advogado, estagiário ou pessoa credenciada | — |
 | 166 ⭐ | Documento | **Vedado reter documento de identidade** do advogado para controle de carga | — |
-| 167 ⭐ | Devolução | Intimado pessoalmente, se o advogado não devolver em **3 dias**: **perde o direito de vista fora do cartório** e paga multa de **metade do salário mínimo** | Igual ao artigo 234, §2º, do CPC |
+| 167 ⭐ | Devolução | Intimado pessoalmente, se o advogado não devolver em **3 dias**: **perde o direito de vista fora do cartório** e paga multa de **metade do salário mínimo** | Igual ao [artigo 234](?doc=direito/5-direito-processual-civil#cpc-art-234), [§2º](?doc=direito/5-direito-processual-civil#cpc-art-234-p-2), do CPC |
 | 170 | Desentranhamento | A pedido do interessado ou de ofício, **facultada cópia simples** | — |
 | 174 ⭐ | Objetos | Após o trânsito, objetos anexados são devolvidos às partes; retirada em **até 30 dias**, sob pena de **destruição** | — |
 | 180 e 181 ⭐ | Arquivo terceirizado | **Vedado** a partes e advogados consultar ou retirar processos no depósito terceirizado. O desarquivamento é pedido no cartório (sistema SGDAU), com **taxa**, salvo gratuidade | — |

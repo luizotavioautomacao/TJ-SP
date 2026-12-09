@@ -60,11 +60,11 @@ Considera-se pessoa com deficiência aquela que tem impedimento de longo prazo d
 
 <a id="lbi-art-2-a-p-1"></a>
 
-§ 1º O uso do símbolo de que trata o caput deste artigo é opcional, e sua ausência não prejudica o exercício de direitos e garantias previstos em lei.
+§ 1º O uso do símbolo de que trata o [caput](#lbi-art-2-a) deste artigo é opcional, e sua ausência não prejudica o exercício de direitos e garantias previstos em lei.
 
 <a id="lbi-art-2-a-p-2"></a>
 
-§ 2º A utilização do símbolo de que trata o caput deste artigo não dispensa a apresentação de documento comprobatório da deficiência, caso seja solicitado pelo atendente ou pela autoridade competente.
+§ 2º A utilização do símbolo de que trata o [caput](#lbi-art-2-a) deste artigo não dispensa a apresentação de documento comprobatório da deficiência, caso seja solicitado pelo atendente ou pela autoridade competente.
 
 <a id="lbi-art-3"></a>
 
@@ -168,7 +168,7 @@ A pessoa com deficiência será protegida de toda forma de negligência, discrim
 
 <a id="lbi-art-5-p-u"></a>
 
-Parágrafo único. Para os fins da proteção mencionada no caput deste artigo, são considerados especialmente vulneráveis a criança, o adolescente, a mulher e o idoso, com deficiência.
+Parágrafo único. Para os fins da proteção mencionada no [caput](#lbi-art-5) deste artigo, são considerados especialmente vulneráveis a criança, o adolescente, a mulher e o idoso, com deficiência.
 
 <a id="lbi-art-6"></a>
 
@@ -256,7 +256,7 @@ A pessoa com deficiência tem direito a receber atendimento prioritário, sobret
 
 <a id="lbi-art-9-p-1"></a>
 
-§ 1º Os direitos previstos neste artigo são extensivos ao acompanhante da pessoa com deficiência ou ao seu atendente pessoal, **exceto** quanto ao disposto nos incisos [6 ](#lbi-art-9-inc-6)e [7](#lbi-art-9-inc-7) deste artigo.
+§ 1º Os direitos previstos neste artigo são extensivos ao acompanhante da pessoa com deficiência ou ao seu atendente pessoal, **exceto** quanto ao disposto nos incisos [6](#lbi-art-9-inc-6) e [7](#lbi-art-9-inc-7) deste artigo.
 
 <a id="lbi-art-9-p-2"></a>
 

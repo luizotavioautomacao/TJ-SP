@@ -134,7 +134,7 @@ Constitui ato de improbidade administrativa importando em enriquecimento ilícit
 
 <a id="lia-art-9-inc-7"></a>
 
-7 - adquirir, para si ou para outrem, no exercício de mandato, de cargo, de emprego ou de função pública, e em razão deles, bens de qualquer natureza, decorrentes dos atos descritos no caput deste artigo, cujo valor seja desproporcional à evolução do patrimônio ou à renda do agente público, assegurada a demonstração pelo agente da licitude da origem dessa evolução;
+7 - adquirir, para si ou para outrem, no exercício de mandato, de cargo, de emprego ou de função pública, e em razão deles, bens de qualquer natureza, decorrentes dos atos descritos no [caput](#lia-art-9) deste artigo, cujo valor seja desproporcional à evolução do patrimônio ou à renda do agente público, assegurada a demonstração pelo agente da licitude da origem dessa evolução;
 
 <a id="lia-art-9-inc-8"></a>
 
@@ -242,9 +242,17 @@ Constitui ato de improbidade administrativa que causa lesão ao erário qualquer
 
 20 - liberar recursos de parcerias firmadas pela administração pública com entidades privadas sem a estrita observância das normas pertinentes ou influir de qualquer forma para a sua aplicação irregular.
 
-<a id="lia-art-10-a"></a>
+<a id="lia-art-10-inc-22"></a>
 
-### Artigo 10-A ⟨80/20 🔥⟩
+22 - conceder, aplicar ou manter benefício financeiro ou tributário contrário ao que dispõem o caput e o § 1º do artigo 8º-A da Lei Complementar nº 116, de 31 de julho de 2003.
+
+<a id="lia-art-10-p-1"></a>
+
+§ 1º Nos casos em que a inobservância de formalidades legais ou regulamentares não implicar perda patrimonial efetiva, não ocorrerá imposição de ressarcimento, **vedado** o enriquecimento sem causa das entidades referidas no [artigo 1º](#lia-art-1) desta Lei.
+
+<a id="lia-art-10-p-2"></a>
+
+§ 2º A mera perda patrimonial decorrente da atividade econômica não acarretará improbidade administrativa, **salvo** se comprovado ato doloso praticado com essa finalidade.
 
 <a id="lia-art-11"></a>
 
@@ -253,6 +261,58 @@ Constitui ato de improbidade administrativa que causa lesão ao erário qualquer
 > ⭐ Caiu: [2018 · Q58](?s=tjsp2018#q-Q58) · [2024 (reaplicação) · Q57](?s=tjsp2024r#q-Q57)
 
 Constitui ato de improbidade administrativa que atenta contra os princípios da administração pública a ação ou omissão dolosa que viole os deveres de honestidade, de imparcialidade e de legalidade, caracterizada por uma das seguintes condutas:
+
+<a id="lia-art-11-inc-3"></a>
+
+3 - revelar fato ou circunstância de que tem ciência em razão das atribuições e que deva permanecer em segredo, propiciando beneficiamento por informação privilegiada ou colocando em risco a segurança da sociedade e do Estado;
+
+<a id="lia-art-11-inc-4"></a>
+
+4 - negar publicidade aos atos oficiais, **exceto** em razão de sua imprescindibilidade para a segurança da sociedade e do Estado ou de outras hipóteses instituídas em lei;
+
+<a id="lia-art-11-inc-5"></a>
+
+5 - frustrar, em ofensa à imparcialidade, o caráter concorrencial de concurso público, de chamamento ou de procedimento licitatório, com vistas à obtenção de benefício próprio, direto ou indireto, ou de terceiros;
+
+<a id="lia-art-11-inc-6"></a>
+
+6 - deixar de prestar contas quando esteja obrigado a fazê-lo, desde que disponha das condições para isso, com vistas a ocultar irregularidades;
+
+<a id="lia-art-11-inc-7"></a>
+
+7 - revelar ou permitir que chegue ao conhecimento de terceiro, antes da respectiva divulgação oficial, teor de medida política ou econômica capaz de afetar o preço de mercadoria, bem ou serviço.
+
+<a id="lia-art-11-inc-8"></a>
+
+8 - descumprir as normas relativas à celebração, fiscalização e aprovação de contas de parcerias firmadas pela administração pública com entidades privadas.
+
+<a id="lia-art-11-inc-11"></a>
+
+11 - nomear cônjuge, companheiro ou parente em linha reta, colateral ou por afinidade, até o terceiro grau, inclusive, da autoridade nomeante ou de servidor da mesma pessoa jurídica investido em cargo de direção, chefia ou assessoramento, para o exercício de cargo em comissão ou de confiança ou, ainda, de função gratificada na administração pública direta e indireta em qualquer dos Poderes da União, dos Estados, do Distrito Federal e dos Municípios, compreendido o ajuste mediante designações recíprocas;
+
+<a id="lia-art-11-inc-12"></a>
+
+12 - praticar, no âmbito da administração pública e com recursos do erário, ato de publicidade que contrarie o disposto no § [1º](?doc=direito/1-direito-constitucional#cf-art-37-p-1) do [artigo 37](?doc=direito/1-direito-constitucional#cf-art-37) da Constituição Federal, de forma a promover inequívoco enaltecimento do agente público e personalização de atos, de programas, de obras, de serviços ou de campanhas dos órgãos públicos.
+
+<a id="lia-art-11-p-1"></a>
+
+§ 1º Nos termos da Convenção das Nações Unidas contra a Corrupção, promulgada pelo Decreto nº 5.687, de 31 de janeiro de 2006, **somente** haverá improbidade administrativa, na aplicação deste artigo, quando for comprovado na conduta funcional do agente público o fim de obter proveito ou benefício indevido para si ou para outra pessoa ou entidade.
+
+<a id="lia-art-11-p-2"></a>
+
+§ 2º Aplica-se o disposto no § [1º](#lia-art-11-p-1) deste artigo a quaisquer atos de improbidade administrativa tipificados nesta Lei e em leis especiais e a quaisquer outros tipos especiais de improbidade administrativa instituídos por lei.
+
+<a id="lia-art-11-p-3"></a>
+
+§ 3º O enquadramento de conduta funcional na categoria de que trata este artigo pressupõe a demonstração objetiva da prática de ilegalidade no exercício da função pública, com a indicação das normas constitucionais, legais ou infralegais violadas.
+
+<a id="lia-art-11-p-4"></a>
+
+§ 4º Os atos de improbidade de que trata este artigo exigem lesividade relevante ao bem jurídico tutelado para serem passíveis de sancionamento e independem do reconhecimento da produção de danos ao erário e de enriquecimento ilícito dos agentes públicos.
+
+<a id="lia-art-11-p-5"></a>
+
+§ 5º Não se configurará improbidade a mera nomeação ou indicação política por parte dos detentores de mandatos eletivos, sendo necessária a aferição de dolo com finalidade ilícita por parte do agente.
 
 <a id="lia-art-12"></a>
 
@@ -274,6 +334,46 @@ Constitui ato de improbidade administrativa que atenta contra os princípios da 
 
 3 - na hipótese do [artigo 11](#lia-art-11) desta Lei, pagamento de **multa** civil de até 24 (vinte e quatro) vezes o valor da remuneração percebida pelo agente e proibição de contratar com o poder público ou de receber benefícios ou incentivos fiscais ou creditícios, direta ou indiretamente, ainda que por intermédio de pessoa jurídica da qual seja sócio majoritário, pelo prazo não superior a **4 (quatro) anos**;
 
+<a id="lia-art-12-p-1"></a>
+
+§ 1º A sanção de perda da função pública, nas hipóteses dos incisos [1](#lia-art-12-inc-1) e [2](#lia-art-12-inc-2) do [caput](#lia-art-12) deste artigo, atinge apenas o vínculo de mesma qualidade e natureza que o agente público ou político detinha com o poder público na época do cometimento da infração, podendo o magistrado, na hipótese do inciso [1](#lia-art-12-inc-1) do [caput](#lia-art-12) deste artigo, e em caráter excepcional, estendê-la aos demais vínculos, consideradas as circunstâncias do caso e a gravidade da infração.
+
+<a id="lia-art-12-p-2"></a>
+
+§ 2º A **multa** pode ser aumentada até o dobro, se o juiz considerar que, em virtude da situação econômica do réu, o valor calculado na forma dos incisos [1](#lia-art-12-inc-1), [2](#lia-art-12-inc-2) e [3](#lia-art-12-inc-3) do [caput](#lia-art-12) deste artigo é ineficaz para reprovação e prevenção do ato de improbidade.
+
+<a id="lia-art-12-p-3"></a>
+
+§ 3º Na responsabilização da pessoa jurídica, deverão ser considerados os efeitos econômicos e sociais das sanções, de modo a viabilizar a manutenção de suas atividades.
+
+<a id="lia-art-12-p-4"></a>
+
+§ 4º Em caráter excepcional e por motivos relevantes devidamente justificados, a sanção de proibição de contratação com o poder público pode extrapolar o ente público lesado pelo ato de improbidade, observados os impactos econômicos e sociais das sanções, de forma a preservar a função social da pessoa jurídica, conforme disposto no § [3º](#lia-art-12-p-3) deste artigo.
+
+<a id="lia-art-12-p-5"></a>
+
+§ 5º No caso de atos de menor ofensa aos bens jurídicos tutelados por esta Lei, a sanção limitar-se-á à aplicação de **multa**, sem prejuízo do ressarcimento do dano e da perda dos valores obtidos, quando for o caso, nos termos do [caput](#lia-art-12) deste artigo.
+
+<a id="lia-art-12-p-6"></a>
+
+§ 6º Se ocorrer lesão ao patrimônio público, a reparação do dano a que se refere esta Lei deverá deduzir o ressarcimento ocorrido nas instâncias criminal, civil e administrativa que tiver por objeto os mesmos fatos.
+
+<a id="lia-art-12-p-7"></a>
+
+§ 7º As sanções aplicadas a pessoas jurídicas com base nesta Lei e na Lei nº 12.846, de 1º de agosto de 2013, deverão observar o princípio constitucional do non bis in idem <span class="info" tabindex="0" role="note" data-dica="Expressão latina: não duas vezes pelo mesmo fato. Ninguém pode ser punido mais de uma vez pelo mesmo fato. Aqui: a pessoa jurídica não sofre duas sanções pelo mesmo ato só porque ele se enquadra nesta Lei e na Lei Anticorrupção (12.846/2013); o juiz deve considerar o que já foi aplicado.">i</span>.
+
+<a id="lia-art-12-p-8"></a>
+
+§ 8º A sanção de proibição de contratação com o poder público deverá constar do Cadastro Nacional de Empresas Inidôneas e Suspensas (CEIS) de que trata a Lei nº 12.846, de 1º de agosto de 2013, observadas as limitações territoriais contidas em decisão judicial, conforme disposto no § [4º](#lia-art-12-p-4) deste artigo.
+
+<a id="lia-art-12-p-9"></a>
+
+§ 9º As sanções previstas neste artigo **somente** poderão ser executadas após o trânsito em julgado da sentença condenatória.
+
+<a id="lia-art-12-p-10"></a>
+
+§ 10. Para efeitos de contagem do prazo da sanção de suspensão dos direitos políticos, computar-se-á retroativamente o intervalo de tempo entre a decisão colegiada e o trânsito em julgado da sentença condenatória.
+
 <a id="lia-art-13"></a>
 
 ### Artigo 13
@@ -282,11 +382,11 @@ A posse e o exercício de agente público ficam condicionados à apresentação 
 
 <a id="lia-art-13-p-2"></a>
 
-§ 2º A declaração de bens a que se refere o caput deste artigo será atualizada anualmente e na data em que o agente público deixar o exercício do mandato, do cargo, do emprego ou da função.
+§ 2º A declaração de bens a que se refere o [caput](#lia-art-13) deste artigo será atualizada anualmente e na data em que o agente público deixar o exercício do mandato, do cargo, do emprego ou da função.
 
 <a id="lia-art-13-p-3"></a>
 
-§ 3º Será apenado com a pena de demissão, sem prejuízo de outras sanções cabíveis, o agente público que se recusar a prestar a declaração dos bens a que se refere o caput deste artigo dentro do prazo determinado ou que prestar declaração falsa.
+§ 3º Será apenado com a pena de demissão, sem prejuízo de outras sanções cabíveis, o agente público que se recusar a prestar a declaração dos bens a que se refere o [caput](#lia-art-13) deste artigo dentro do prazo determinado ou que prestar declaração falsa.
 
 <a id="lia-art-14"></a>
 
@@ -328,15 +428,15 @@ Na ação por improbidade administrativa poderá ser formulado, em caráter ante
 
 <a id="lia-art-16-p-1-a"></a>
 
-§ 1º-A O pedido de indisponibilidade de bens a que se refere o caput deste artigo poderá ser formulado **independentemente** da representação de que trata o [artigo 7º](#lia-art-7) desta Lei.
+§ 1º-A O pedido de indisponibilidade de bens a que se refere o [caput](#lia-art-16) deste artigo poderá ser formulado **independentemente** da representação de que trata o [artigo 7º](#lia-art-7) desta Lei.
 
 <a id="lia-art-16-p-2"></a>
 
-§ 2º Quando for o caso, o pedido de indisponibilidade de bens a que se refere o caput deste artigo incluirá a investigação, o exame e o bloqueio de bens, contas bancárias e aplicações financeiras mantidas pelo indiciado no exterior, nos termos da lei e dos tratados internacionais.
+§ 2º Quando for o caso, o pedido de indisponibilidade de bens a que se refere o [caput](#lia-art-16) deste artigo incluirá a investigação, o exame e o bloqueio de bens, contas bancárias e aplicações financeiras mantidas pelo indiciado no exterior, nos termos da lei e dos tratados internacionais.
 
 <a id="lia-art-16-p-3"></a>
 
-§ 3º O pedido de indisponibilidade de bens a que se refere o caput deste artigo apenas será deferido mediante a demonstração no caso concreto de perigo de dano irreparável ou de risco ao resultado útil do processo, desde que o juiz se convença da probabilidade da ocorrência dos atos descritos na petição inicial com fundamento nos respectivos elementos de instrução, após a oitiva do réu em **5 (cinco) dias**.
+§ 3º O pedido de indisponibilidade de bens a que se refere o [caput](#lia-art-16) deste artigo apenas será deferido mediante a demonstração no caso concreto de perigo de dano irreparável ou de risco ao resultado útil do processo, desde que o juiz se convença da probabilidade da ocorrência dos atos descritos na petição inicial com fundamento nos respectivos elementos de instrução, após a oitiva do réu em **5 (cinco) dias**.
 
 <a id="lia-art-16-p-4"></a>
 
@@ -372,7 +472,7 @@ Na ação por improbidade administrativa poderá ser formulado, em caráter ante
 
 <a id="lia-art-16-p-12"></a>
 
-§ 12. O juiz, ao apreciar o pedido de indisponibilidade de bens do réu a que se refere o caput deste artigo, observará os efeitos práticos da decisão, **vedada** a adoção de medida capaz de acarretar prejuízo à prestação de serviços públicos.
+§ 12. O juiz, ao apreciar o pedido de indisponibilidade de bens do réu a que se refere o [caput](#lia-art-16) deste artigo, observará os efeitos práticos da decisão, **vedada** a adoção de medida capaz de acarretar prejuízo à prestação de serviços públicos.
 
 <a id="lia-art-16-p-13"></a>
 
@@ -392,11 +492,11 @@ A ação para a aplicação das sanções de que trata esta Lei será proposta p
 
 <a id="lia-art-17-p-4-a"></a>
 
-§ 4º-A A ação a que se refere o caput deste artigo deverá ser proposta perante o foro do local onde ocorrer o dano ou da pessoa jurídica prejudicada.
+§ 4º-A A ação a que se refere o [caput](#lia-art-17) deste artigo deverá ser proposta perante o foro do local onde ocorrer o dano ou da pessoa jurídica prejudicada.
 
 <a id="lia-art-17-p-5"></a>
 
-§ 5º A propositura da ação a que se refere o caput deste artigo prevenirá a competência do juízo para todas as ações posteriormente intentadas que possuam a mesma causa de pedir ou o mesmo objeto.
+§ 5º A propositura da ação a que se refere o [caput](#lia-art-17) deste artigo prevenirá a competência do juízo para todas as ações posteriormente intentadas que possuam a mesma causa de pedir ou o mesmo objeto.
 
 <a id="lia-art-17-p-6"></a>
 
@@ -538,7 +638,7 @@ O Ministério Público poderá, conforme as circunstâncias do caso concreto, ce
 
 <a id="lia-art-17-b-p-1"></a>
 
-§ 1º A celebração do acordo a que se refere o caput deste artigo dependerá, cumulativamente:
+§ 1º A celebração do acordo a que se refere o [caput](#lia-art-17-b) deste artigo dependerá, cumulativamente:
 
 <a id="lia-art-17-b-p-1-inc-1"></a>
 
@@ -554,7 +654,7 @@ O Ministério Público poderá, conforme as circunstâncias do caso concreto, ce
 
 <a id="lia-art-17-b-p-2"></a>
 
-§ 2º Em qualquer caso, a celebração do acordo a que se refere o caput deste artigo considerará a personalidade do agente, a natureza, as circunstâncias, a gravidade e a repercussão social do ato de improbidade, bem como as vantagens, para o interesse público, da rápida solução do caso.
+§ 2º Em qualquer caso, a celebração do acordo a que se refere o [caput](#lia-art-17-b) deste artigo considerará a personalidade do agente, a natureza, as circunstâncias, a gravidade e a repercussão social do ato de improbidade, bem como as vantagens, para o interesse público, da rápida solução do caso.
 
 <a id="lia-art-17-b-p-3"></a>
 
@@ -562,19 +662,19 @@ O Ministério Público poderá, conforme as circunstâncias do caso concreto, ce
 
 <a id="lia-art-17-b-p-4"></a>
 
-§ 4º O acordo a que se refere o caput deste artigo poderá ser celebrado no curso da investigação de apuração do ilícito, no curso da ação de improbidade ou no momento da execução da sentença condenatória.
+§ 4º O acordo a que se refere o [caput](#lia-art-17-b) deste artigo poderá ser celebrado no curso da investigação de apuração do ilícito, no curso da ação de improbidade ou no momento da execução da sentença condenatória.
 
 <a id="lia-art-17-b-p-5"></a>
 
-§ 5º As negociações para a celebração do acordo a que se refere o caput deste artigo ocorrerão entre o Ministério Público, de um lado, e, de outro, o investigado ou demandado e o seu defensor.
+§ 5º As negociações para a celebração do acordo a que se refere o [caput](#lia-art-17-b) deste artigo ocorrerão entre o Ministério Público, de um lado, e, de outro, o investigado ou demandado e o seu defensor.
 
 <a id="lia-art-17-b-p-6"></a>
 
-§ 6º O acordo a que se refere o caput deste artigo poderá contemplar a adoção de mecanismos e procedimentos internos de integridade, de auditoria e de incentivo à denúncia de irregularidades e a aplicação efetiva de códigos de ética e de conduta no âmbito da pessoa jurídica, se for o caso, bem como de outras medidas em favor do interesse público e de boas práticas administrativas.
+§ 6º O acordo a que se refere o [caput](#lia-art-17-b) deste artigo poderá contemplar a adoção de mecanismos e procedimentos internos de integridade, de auditoria e de incentivo à denúncia de irregularidades e a aplicação efetiva de códigos de ética e de conduta no âmbito da pessoa jurídica, se for o caso, bem como de outras medidas em favor do interesse público e de boas práticas administrativas.
 
 <a id="lia-art-17-b-p-7"></a>
 
-§ 7º Em caso de descumprimento do acordo a que se refere o caput deste artigo, o investigado ou o demandado ficará impedido de celebrar novo acordo pelo prazo de **5 (cinco) anos**, contado do conhecimento pelo Ministério Público do efetivo descumprimento.
+§ 7º Em caso de descumprimento do acordo a que se refere o [caput](#lia-art-17-b) deste artigo, o investigado ou o demandado ficará impedido de celebrar novo acordo pelo prazo de **5 (cinco) anos**, contado do conhecimento pelo Ministério Público do efetivo descumprimento.
 
 <a id="lia-art-17-c"></a>
 
@@ -763,6 +863,58 @@ Parágrafo único. Na apuração dos ilícitos previstos nesta Lei, será garant
 > ⭐ Caiu: [2023 · Q54](?s=tjsp2023#q-Q54)
 
 A ação para a aplicação das sanções previstas nesta Lei prescreve em **8 (oito) anos**, contados a partir da ocorrência do fato ou, no caso de infrações permanentes, do dia em que cessou a permanência.
+
+<a id="lia-art-23-p-1"></a>
+
+§ 1º A instauração de inquérito civil ou de processo administrativo para apuração dos ilícitos referidos nesta Lei suspende o curso do prazo prescricional por, no máximo, **180 (cento e oitenta) dias** corridos, recomeçando a correr após a sua conclusão ou, caso não concluído o processo, esgotado o prazo de suspensão.
+
+<a id="lia-art-23-p-2"></a>
+
+§ 2º O inquérito civil para apuração do ato de improbidade será concluído no prazo de **365 (trezentos e sessenta e cinco) dias** corridos, prorrogável uma única vez por igual período, mediante ato fundamentado submetido à revisão da instância competente do órgão ministerial, conforme dispuser a respectiva lei orgânica.
+
+<a id="lia-art-23-p-3"></a>
+
+§ 3º Encerrado o prazo previsto no § [2º](#lia-art-23-p-2) deste artigo, a ação deverá ser proposta no prazo de **30 (trinta) dias**, se não for caso de arquivamento do inquérito civil.
+
+<a id="lia-art-23-p-4"></a>
+
+§ 4º O prazo da prescrição referido no [caput](#lia-art-23) deste artigo interrompe-se:
+
+<a id="lia-art-23-p-4-inc-1"></a>
+
+1 - pelo ajuizamento da ação de improbidade administrativa;
+
+<a id="lia-art-23-p-4-inc-2"></a>
+
+2 - pela publicação da sentença condenatória;
+
+<a id="lia-art-23-p-4-inc-3"></a>
+
+3 - pela publicação de decisão ou acórdão de Tribunal de Justiça ou Tribunal Regional Federal que confirma sentença condenatória ou que reforma sentença de improcedência;
+
+<a id="lia-art-23-p-4-inc-4"></a>
+
+4 - pela publicação de decisão ou acórdão do Superior Tribunal de Justiça que confirma acórdão condenatório ou que reforma acórdão de improcedência;
+
+<a id="lia-art-23-p-4-inc-5"></a>
+
+5 - pela publicação de decisão ou acórdão do Supremo Tribunal Federal que confirma acórdão condenatório ou que reforma acórdão de improcedência.
+
+<a id="lia-art-23-p-5"></a>
+
+§ 5º Interrompida a prescrição, o prazo recomeça a correr do dia da interrupção, pela **metade** do prazo previsto no [caput](#lia-art-23) deste artigo.
+
+<a id="lia-art-23-p-6"></a>
+
+§ 6º A suspensão e a interrupção da prescrição produzem efeitos relativamente a todos os que concorreram para a prática do ato de improbidade.
+
+<a id="lia-art-23-p-7"></a>
+
+§ 7º Nos atos de improbidade conexos que sejam objeto do mesmo processo, a suspensão e a interrupção relativas a qualquer deles estendem-se aos demais.
+
+<a id="lia-art-23-p-8"></a>
+
+§ 8º O juiz ou o tribunal, depois de ouvido o Ministério Público, deverá, de ofício ou a requerimento da parte interessada, reconhecer a prescrição intercorrente da pretensão sancionadora e decretá-la de imediato, caso, entre os marcos interruptivos referidos no § [4º](#lia-art-23-p-4), transcorra o prazo previsto no § [5º](#lia-art-23-p-5) deste artigo.
 
 <a id="lia-art-23-a"></a>
 
@@ -2146,7 +2298,7 @@ O disposto no [artigo 243](#est-art-243), inciso 4, desta lei, não se aplica ao
 
 <a id="est-art-243-a-p-u"></a>
 
-Parágrafo único - O funcionário de que trata o ‘caput’ deste artigo deverá evitar qualquer conflito de interesses e estará sujeito, inclusive, aos deveres de:
+Parágrafo único - O funcionário de que trata o ‘[caput](#est-art-243-a)’ deste artigo deverá evitar qualquer conflito de interesses e estará sujeito, inclusive, aos deveres de:
 
 <a id="est-art-243-a-p-u-inc-1"></a>
 
@@ -2752,7 +2904,7 @@ A celebração do Termo de Ajustamento de Conduta poderá ser proposta pela auto
 
 <a id="est-art-267-f-p-u"></a>
 
-Parágrafo único - **Exclusivamente** para os fins do disposto no ‘caput’ deste artigo, o Termo de Ajustamento de Conduta será registrado nos assentos funcionais do funcionário.
+Parágrafo único - **Exclusivamente** para os fins do disposto no ‘[caput](#est-art-267-f)’ deste artigo, o Termo de Ajustamento de Conduta será registrado nos assentos funcionais do funcionário.
 
 <a id="est-art-267-g"></a>
 

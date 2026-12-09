@@ -238,6 +238,19 @@ hr { display: none; }
 .chips { display: flex; flex-wrap: wrap; gap: 8px; margin: 14px 0 4px; }
 .chip { font-size: .85rem; padding: 6px 12px; border-radius: 99px; background: var(--accent-soft); color: var(--accent); text-decoration: none; font-weight: 500; }
 .chip:hover { text-decoration: underline; }
+/* "i" com balão explicativo (ao passar o mouse ou focar): <span class="info" tabindex="0" data-dica="texto">i</span> */
+.info { position: relative; display: inline-flex; align-items: center; justify-content: center; width: 1.15em; height: 1.15em; margin: 0 .15em; border-radius: 50%;
+  border: 1px solid var(--accent); color: var(--accent); font: italic 700 .72em/1 Georgia, serif; cursor: help; vertical-align: .15em; }
+.info::after { content: attr(data-dica); position: absolute; left: 50%; bottom: calc(100% + 8px); transform: translateX(-50%); width: max-content; max-width: min(320px, 80vw);
+  padding: 8px 10px; border-radius: 8px; background: #1e293b; color: #fff; font: normal 400 .85rem/1.4 system-ui, sans-serif; text-align: left; white-space: normal;
+  box-shadow: var(--shadow); opacity: 0; visibility: hidden; pointer-events: none; transition: opacity .15s; z-index: 20; }
+.info:hover::after, .info:focus::after { opacity: 1; visibility: visible; }
+/* Botão flutuante "Voltar": aparece depois de seguir uma âncora e leva ao ponto exato do clique */
+.volta-ancora { position: fixed; top: calc(12px + env(safe-area-inset-top)); left: 12px; z-index: 30; padding: 8px 14px; border-radius: 99px; border: 1px solid var(--accent);
+  background: var(--surface); color: var(--accent); font: 600 .9rem system-ui, sans-serif; box-shadow: var(--shadow); cursor: pointer;
+  opacity: 0; visibility: hidden; transform: translateY(-8px); transition: opacity .2s, transform .2s, visibility .2s; }
+.volta-ancora.visivel { opacity: 1; visibility: visible; transform: none; }
+.volta-ancora:hover, .volta-ancora:focus-visible { background: var(--accent); color: #fff; }
 .topo { position: fixed; right: 16px; bottom: calc(16px + env(safe-area-inset-bottom)); width: 44px; height: 44px; border-radius: 50%;
   border: 1px solid var(--border); background: var(--surface); color: var(--muted); box-shadow: var(--shadow); font-size: 1.1rem; cursor: pointer;
   opacity: 0; visibility: hidden; transform: translateY(8px); transition: opacity .2s, transform .2s, visibility .2s; z-index: 5; }
@@ -273,7 +286,7 @@ h2.section { scroll-margin-top: 16px; }
   @page { margin: 12mm; }
   html, body { background: #fff !important; }
   main { max-width: none; padding: 0; }
-  .back, .topo, .chips, .toc, .sumario, .dica-rola, #bar { display: none !important; }
+  .back, .topo, .volta-ancora, .chips, .toc, .sumario, .dica-rola, #bar { display: none !important; }
   .doc { font-size: 10.5pt; color: #000; overflow-wrap: break-word; }
   .doc .table-wrap { width: auto !important; margin: 8px 0 12px !important; max-height: none !important; overflow: visible !important;
     border: 0; border-radius: 0; background: none; }
@@ -828,6 +841,55 @@ function botaoCopiar(slot, texto) {
 }
 
 // Botão discreto no canto inferior direito; aparece depois de rolar e fica acima da barra de Conferir/Zerar
+// Botão "← Voltar" flutuante: depois de seguir um link de âncora (#id na mesma página ou ?doc=...#id em outra), leva de volta
+// ao ponto exato do clique e some. Guarda a origem em sessionStorage; some também se o usuário voltar pelo navegador.
+(function voltaAncora() {
+  const CH = 'tjsp:volta', ROLA = 'tjsp:volta-rola';
+  const ler = () => { try { return JSON.parse(sessionStorage.getItem(CH)); } catch { return null; } };
+  const guarda = v => { try { sessionStorage.setItem(CH, JSON.stringify(v)); } catch {} };
+  const btn = document.createElement('button');
+  btn.type = 'button'; btn.className = 'volta-ancora'; btn.textContent = '← Voltar';
+  btn.title = 'Voltar para onde você clicou'; btn.setAttribute('aria-label', 'Voltar para onde você clicou');
+  document.body.appendChild(btn);
+  const mostra = () => btn.classList.add('visivel');
+  const esconde = () => { btn.classList.remove('visivel'); try { sessionStorage.removeItem(CH); } catch {} };
+  const aqui = () => location.pathname + location.search;
+
+  document.addEventListener('click', e => {
+    if (e.defaultPrevented || e.button || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
+    const a = e.target.closest && e.target.closest('#app a[href]');
+    if (!a || a.matches('[data-abre], .ancora') || a.target === '_blank') return;
+    let u; try { u = new URL(a.href, location.href); } catch { return; }
+    if (u.origin !== location.origin || u.pathname !== location.pathname || !u.hash) return;
+    guarda({ url: aqui(), hash: location.hash, y: scrollY });
+    if (!u.search || u.search === location.search) setTimeout(mostra, 0); // mesma página: o navegador só rola até a âncora
+  }, true);
+
+  btn.addEventListener('click', () => {
+    const v = ler(); esconde();
+    if (!v) return;
+    if (v.url === aqui()) { history.replaceState(null, '', v.url + v.hash); scrollTo({ top: v.y, behavior: 'instant' }); return; }
+    try { sessionStorage.setItem(ROLA, String(v.y)); } catch {}
+    location.href = v.url + v.hash;
+  });
+
+  addEventListener('hashchange', () => { const v = ler(); if (v && v.url === aqui() && location.hash === v.hash) esconde(); });
+
+  // Ao carregar: se chegou por um link de âncora de outro documento, mostra o botão; se voltou ao ponto de origem, recoloca a rolagem
+  const v = ler();
+  if (v && location.hash && (v.url !== aqui() || location.hash !== v.hash)) mostra(); else if (v) esconde();
+  const y = Number(sessionStorage.getItem(ROLA));
+  if (y) {
+    try { sessionStorage.removeItem(ROLA); } catch {}
+    let t = 0;
+    const tenta = () => {
+      if (document.documentElement.scrollHeight >= y + innerHeight * 0.5 || ++t > 40) scrollTo({ top: y, behavior: 'instant' });
+      else setTimeout(tenta, 100);
+    };
+    tenta();
+  }
+})();
+
 function botaoTopo() {
   const topo = document.createElement('button');
   topo.className = 'topo'; topo.type = 'button'; topo.title = 'Voltar ao topo'; topo.setAttribute('aria-label', 'Voltar ao topo'); topo.textContent = '↑';
