@@ -436,7 +436,7 @@ Na ação por improbidade administrativa poderá ser formulado, em caráter ante
 
 <a id="lia-art-16-p-3"></a>
 
-§ 3º O pedido de indisponibilidade de bens a que se refere o [caput](#lia-art-16) deste artigo apenas será deferido mediante a demonstração no caso concreto de perigo de dano irreparável ou de risco ao resultado útil do processo, desde que o juiz se convença da probabilidade da ocorrência dos atos descritos na petição inicial com fundamento nos respectivos elementos de instrução, após a oitiva do réu em **5 (cinco) dias**.
+§ 3º O pedido de indisponibilidade de bens a que se refere o [caput](#lia-art-16) deste artigo apenas será deferido mediante a demonstração no caso concreto de **perigo de dano irreparável ou de risco ao resultado útil do processo, desde que o juiz se convença da probabilidade da ocorrência dos atos descritos na petição** inicial com fundamento nos respectivos elementos de instrução, **após a oitiva do réu em 5 (cinco) dias**.
 
 <a id="lia-art-16-p-4"></a>
 
@@ -456,7 +456,7 @@ Na ação por improbidade administrativa poderá ser formulado, em caráter ante
 
 <a id="lia-art-16-p-8"></a>
 
-§ 8º Aplica-se à indisponibilidade de bens regida por esta Lei, no que for cabível, o regime da tutela provisória de urgência da Lei nº 13.105, de 16 de março de 2015 (Código de Processo Civil).
+§ 8º Aplica-se à indisponibilidade de bens regida por esta Lei, no que for cabível, o regime da [tutela provisória de urgência](?doc=direito/5-direito-processual-civil#cpc-art-300) da Lei nº 13.105, de 16 de março de 2015 ([Código de Processo Civil](?doc=direito/5-direito-processual-civil#cpc-art-294)).
 
 <a id="lia-art-16-p-9"></a>
 
@@ -512,15 +512,15 @@ A ação para a aplicação das sanções de que trata esta Lei será proposta p
 
 <a id="lia-art-17-p-6-a"></a>
 
-§ 6º-A O Ministério Público poderá requerer as tutelas provisórias adequadas e necessárias, nos termos dos artigos 294 a 310 da Lei nº 13.105, de 16 de março de 2015 (Código de Processo Civil).
+§ 6º-A O Ministério Público poderá requerer as tutelas provisórias adequadas e necessárias, nos termos dos artigos [294](?doc=direito/5-direito-processual-civil#cpc-art-294) a [310](?doc=direito/5-direito-processual-civil#cpc-art-310) da Lei nº 13.105, de 16 de março de 2015 (Código de Processo Civil).
 
 <a id="lia-art-17-p-6-b"></a>
 
-§ 6º-B A petição inicial será rejeitada nos casos do artigo 330 da Lei nº 13.105, de 16 de março de 2015 (Código de Processo Civil), bem como quando não preenchidos os requisitos a que se referem os incisos 1 e 2 do § [6º](#lia-art-17-p-6) deste artigo, ou ainda quando manifestamente inexistente o ato de improbidade imputado.
+§ 6º-B A petição inicial será rejeitada nos casos do [artigo 330](?doc=direito/5-direito-processual-civil#cpc-art-330) da Lei nº 13.105, de 16 de março de 2015 (Código de Processo Civil), bem como quando não preenchidos os requisitos a que se referem os incisos 1 e 2 do § [6º](#lia-art-17-p-6) deste artigo, ou ainda quando manifestamente inexistente o ato de improbidade imputado.
 
 <a id="lia-art-17-p-7"></a>
 
-§ 7º Se a petição inicial estiver em devida forma, o juiz mandará autuá-la e ordenará a citação dos requeridos para que a contestem no prazo comum de **30 (trinta) dias**, iniciado o prazo na forma do artigo 231 da Lei nº 13.105, de 16 de março de 2015 (Código de Processo Civil).
+§ 7º Se a petição inicial estiver em devida forma, o juiz mandará autuá-la e ordenará a citação dos requeridos para que a contestem no prazo comum de **30 (trinta) dias**, iniciado o prazo na forma do [artigo 231](?doc=direito/5-direito-processual-civil#cpc-art-231) da Lei nº 13.105, de 16 de março de 2015 (Código de Processo Civil).
 
 <a id="lia-art-17-p-9-a"></a>
 
@@ -600,7 +600,7 @@ A ação para a aplicação das sanções de que trata esta Lei será proposta p
 
 <a id="lia-art-17-p-19-inc-2"></a>
 
-2 - a imposição de ônus da prova ao réu, na forma dos §§ 1º e 2º do artigo 373 da Lei nº 13.105, de 16 de março de 2015 (Código de Processo Civil);
+2 - a imposição de ônus da prova ao réu, na forma dos §§ [1º](?doc=direito/5-direito-processual-civil#cpc-art-373-p-1) e [2º](?doc=direito/5-direito-processual-civil#cpc-art-373-p-2) do [artigo 373](?doc=direito/5-direito-processual-civil#cpc-art-373) da Lei nº 13.105, de 16 de março de 2015 (Código de Processo Civil);
 
 <a id="lia-art-17-p-19-inc-3"></a>
 
@@ -680,7 +680,7 @@ O Ministério Público poderá, conforme as circunstâncias do caso concreto, ce
 
 ### Artigo 17-C
 
-A sentença proferida nos processos a que se refere esta Lei deverá, além de observar o disposto no artigo 489 da Lei nº 13.105, de 16 de março de 2015 (Código de Processo Civil):
+A sentença proferida nos processos a que se refere esta Lei deverá, além de observar o disposto no [artigo 489](?doc=direito/5-direito-processual-civil#cpc-art-489) da Lei nº 13.105, de 16 de março de 2015 (Código de Processo Civil):
 
 <a id="lia-art-17-c-inc-1"></a>
 

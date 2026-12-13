@@ -101,6 +101,11 @@ hr { display: none; }
 .exp > .list { margin: 0; padding: 16px; }
 .exp .card-link { box-shadow: none; }
 /* âncoras da home: 🔗 copia o endereço do expander (?sec=) ou do cartão (?sec=&card=) */
+.link-art { border: 0; background: none; cursor: pointer; font-size: .8rem; line-height: 1; padding: 2px 5px; margin-left: 6px; border-radius: 6px; opacity: 0; vertical-align: middle; transition: opacity .15s; }
+*:hover > .link-art, .link-art:focus-visible { opacity: .55; }
+.link-art:hover { opacity: 1; background: var(--surface-2); }
+@media (hover: none) { .link-art { opacity: .4; } }
+@media print { .link-art { display: none; } }
 .ancora { border: 0; background: none; cursor: pointer; font-size: .85rem; line-height: 1; padding: 6px; border-radius: 6px; opacity: .45; }
 .ancora:hover, .ancora:focus-visible { opacity: 1; background: var(--surface-2); }
 .card-wrap { position: relative; display: grid; scroll-margin-top: 16px; }
@@ -1046,6 +1051,21 @@ async function renderDoc(doc) {
   art.querySelectorAll('h2, h3, h4').forEach(h => {
     let id = slug(h.textContent) || 'secao'; usados[id] = (usados[id] || 0) + 1; if (usados[id] > 1) id += '-' + usados[id];
     h.id = id;
+  });
+  // 🔗 em cada artigo/§/inciso com âncora da lei seca: grava #id no endereço e copia o link para compartilhar
+  art.querySelectorAll('a[id]').forEach(a => {
+    if (!/^(cf|cp|cpp|cpc|lia|est|je4|je5|jf|lbi|r850|r963|lc|ri|ns)-art-/.test(a.id)) return;
+    const pai = a.parentElement;
+    const alvo = pai && pai !== art && !pai.textContent.trim() ? pai.nextElementSibling : pai;
+    if (!alvo || !/^(H[1-6]|P|LI)$/.test(alvo.tagName) || alvo.querySelector('.link-art')) return;
+    const b = document.createElement('button');
+    b.type = 'button'; b.className = 'link-art'; b.textContent = '🔗'; b.title = 'Copiar o link deste trecho';
+    b.addEventListener('click', e => {
+      e.preventDefault(); e.stopPropagation();
+      history.replaceState(null, '', location.pathname + location.search + '#' + a.id);
+      navigator.clipboard?.writeText(location.href).then(() => { b.textContent = '✅'; setTimeout(() => { b.textContent = '🔗'; }, 1500); }, () => {});
+    });
+    alvo.append(b);
   });
   const h2s = [...art.querySelectorAll('h2')];
   // "ANEXO VIII" + título do anexo (próximo h3), em caixa normal
