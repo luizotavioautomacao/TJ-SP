@@ -30,6 +30,18 @@
    "titulo": "Informática, Matemática e Lógica",
    "desc": "3 histórias · Excel, razão e proporção, negação, e-mail e porcentagem"
   },
+  "atualidades.md": {
+   "titulo": "Atualidades (LBI)",
+   "desc": "3 histórias · conceito e barreiras, capacidade civil e consentimento, prioridade e trabalho"
+  },
+  "matematica.md": {
+   "titulo": "Matemática",
+   "desc": "6 histórias · porcentagem e juros, regra de três, razão e proporção, MMC e MDC, equações, geometria"
+  },
+  "raciocinio-logico.md": {
+   "titulo": "Raciocínio Lógico",
+   "desc": "teoria com macetes · 2 histórias · exercícios com gabarito"
+  },
   "direito.md": {
    "titulo": "Direito integrado (todas as matérias)",
    "desc": "6 casos · desacato e JECrim, senha do eproc e improbidade, intérprete e falso testemunho, Juizado da Fazenda, tráfico de influência e concurso PcD, restauração de autos"

@@ -460,6 +460,12 @@
    "questoes": 0
   },
   {
+   "arquivo": "historias/atualidades.md",
+   "pasta": "historias",
+   "titulo": "Histórias de fixação — Atualidades (Estatuto da Pessoa com Deficiência)",
+   "questoes": 0
+  },
+  {
    "arquivo": "historias/direito-administrativo.md",
    "pasta": "historias",
    "titulo": "Histórias de fixação — Direito Administrativo",
@@ -505,6 +511,54 @@
    "arquivo": "historias/legislacao-interna.md",
    "pasta": "historias",
    "titulo": "Histórias de fixação — Legislação Interna do TJ-SP",
+   "questoes": 0
+  },
+  {
+   "arquivo": "historias/matematica.md",
+   "pasta": "historias",
+   "titulo": "Histórias de fixação — Matemática",
+   "questoes": 0
+  },
+  {
+   "arquivo": "historias/raciocinio-logico.md",
+   "pasta": "historias",
+   "titulo": "Raciocínio Lógico — proposições, negações e equivalências (com Matemática)",
+   "questoes": 16
+  },
+  {
+   "arquivo": "mapas/1-direito-constitucional.md",
+   "pasta": "mapas",
+   "titulo": "Mapas — Direito Constitucional",
+   "questoes": 0
+  },
+  {
+   "arquivo": "mapas/2-direito-administrativo.md",
+   "pasta": "mapas",
+   "titulo": "Mapas — Direito Administrativo",
+   "questoes": 0
+  },
+  {
+   "arquivo": "mapas/3-direito-penal.md",
+   "pasta": "mapas",
+   "titulo": "Mapas — Direito Penal",
+   "questoes": 0
+  },
+  {
+   "arquivo": "mapas/4-direito-processual-penal.md",
+   "pasta": "mapas",
+   "titulo": "Mapas — Direito Processual Penal",
+   "questoes": 0
+  },
+  {
+   "arquivo": "mapas/5-direito-processual-civil.md",
+   "pasta": "mapas",
+   "titulo": "Mapas — Direito Processual Civil",
+   "questoes": 0
+  },
+  {
+   "arquivo": "mapas/6-legislacao-interna.md",
+   "pasta": "mapas",
+   "titulo": "Mapas — Legislação Interna",
    "questoes": 0
   },
   {
@@ -721,48 +775,6 @@
    "file": "../recursos/markdown/material/tjsp-esquematizada-especificas/7-direito-pessoas-com-deficiencia/exercicios.md",
    "pasta": "material",
    "titulo": "Direito das Pessoas com Deficiência — Exercícios",
-   "questoes": 0
-  },
-  {
-   "arquivo": "mapas/1-direito-constitucional.md",
-   "file": "../recursos/markdown/mapas/1-direito-constitucional.md",
-   "pasta": "mapas",
-   "titulo": "Mapas — Direito Constitucional",
-   "questoes": 0
-  },
-  {
-   "arquivo": "mapas/2-direito-administrativo.md",
-   "file": "../recursos/markdown/mapas/2-direito-administrativo.md",
-   "pasta": "mapas",
-   "titulo": "Mapas — Direito Administrativo",
-   "questoes": 0
-  },
-  {
-   "arquivo": "mapas/3-direito-penal.md",
-   "file": "../recursos/markdown/mapas/3-direito-penal.md",
-   "pasta": "mapas",
-   "titulo": "Mapas — Direito Penal",
-   "questoes": 0
-  },
-  {
-   "arquivo": "mapas/4-direito-processual-penal.md",
-   "file": "../recursos/markdown/mapas/4-direito-processual-penal.md",
-   "pasta": "mapas",
-   "titulo": "Mapas — Direito Processual Penal",
-   "questoes": 0
-  },
-  {
-   "arquivo": "mapas/5-direito-processual-civil.md",
-   "file": "../recursos/markdown/mapas/5-direito-processual-civil.md",
-   "pasta": "mapas",
-   "titulo": "Mapas — Direito Processual Civil",
-   "questoes": 0
-  },
-  {
-   "arquivo": "mapas/6-legislacao-interna.md",
-   "file": "../recursos/markdown/mapas/6-legislacao-interna.md",
-   "pasta": "mapas",
-   "titulo": "Mapas — Legislação Interna",
    "questoes": 0
   }
  ],
@@ -1229,6 +1241,18 @@
     "informatica-matematica-logica.md": {
      "titulo": "Informática, Matemática e Lógica",
      "desc": "3 histórias · Excel, razão e proporção, negação, e-mail e porcentagem"
+    },
+    "atualidades.md": {
+     "titulo": "Atualidades (LBI)",
+     "desc": "3 histórias · conceito e barreiras, capacidade civil e consentimento, prioridade e trabalho"
+    },
+    "matematica.md": {
+     "titulo": "Matemática",
+     "desc": "6 histórias · porcentagem e juros, regra de três, razão e proporção, MMC e MDC, equações, geometria"
+    },
+    "raciocinio-logico.md": {
+     "titulo": "Raciocínio Lógico",
+     "desc": "teoria com macetes · 2 histórias · exercícios com gabarito"
     },
     "direito.md": {
      "titulo": "Direito integrado (todas as matérias)",
