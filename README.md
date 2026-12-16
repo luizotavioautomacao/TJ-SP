@@ -9,7 +9,7 @@ Material de estudo para o concurso de **Escrevente Técnico Judiciário do TJ-SP
 | Edital | vunesp.com.br/TJSP2607 |
 | Meta | ~80% de acertos (56 de 70). Em 2024, a nota de corte ficou entre 7,0 e 7,7 |
 
-## Estrutura
+## Estrutura  
 
 ```
 planos/

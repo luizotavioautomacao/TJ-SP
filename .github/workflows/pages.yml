@@ -27,6 +27,9 @@ jobs:
         with:
           submodules: false
 
+      - name: Baixar o submódulo DPE-SP (público; o `recursos` privado fica de fora)
+        run: git submodule update --init --depth 1 DPE-SP
+
       - uses: actions/configure-pages@v5
 
       - name: Montar o site

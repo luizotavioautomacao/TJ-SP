@@ -41,3 +41,7 @@ cat > _site/404.html <<'HTML'
 </script>
 <p>Página não encontrada. <a href="/TJ-SP/">Ir para os estudos</a></p>
 HTML
+
+# app da DPE-SP (submódulo) em /DPE-SP/
+mkdir -p _site/DPE-SP
+cp -r DPE-SP/index.html DPE-SP/assets DPE-SP/markdown _site/DPE-SP/
