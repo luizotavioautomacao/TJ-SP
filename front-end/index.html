@@ -186,6 +186,7 @@ hr { display: none; }
 .result { background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 20px; margin: 24px 0; box-shadow: var(--shadow); }
 .result .score { font: 600 2.4rem/1 "Source Serif 4", Georgia, serif; }
 .result .score small { font: 500 1rem Inter, sans-serif; color: var(--muted); margin-left: 6px; }
+.result .score.parcial { font-size: 1.6rem; margin-top: 8px; }
 .result table { width: 100%; border-collapse: collapse; margin-top: 16px; font-size: .92rem; }
 .result td { padding: 6px 0; border-top: 1px solid var(--border); }
 .result td:last-child { text-align: right; font-variant-numeric: tabular-nums; }
@@ -819,8 +820,13 @@ async function renderSimulado(sim) {
     const pct = Math.round(100 * correct / qs.length);
     const branco = qs.length - certas - erradas - anuladas; // não respondidas, sem contar as anuladas
     const plural = (n, um, varios) => `${n} ${n === 1 ? um : varios}`;
+    // parcial: só entre as questões respondidas (em branco não entra, nem as anuladas sem resposta)
+    const feitas = qs.filter(q => state.answers[q.id]);
+    const acertosFeitas = feitas.filter(q => { const a = data.answers[q.id]; return a && (a.anulada || state.answers[q.id] === a.letter); }).length;
+    const parcial = feitas.length ? `<div class="score parcial">${Math.round(100 * acertosFeitas / feitas.length)}%<small>parcial: ${acertosFeitas} de ${plural(feitas.length, 'respondida', 'respondidas')}</small></div>` : '';
     res.innerHTML = `<div class="result">
-      <div class="score">${pct}%<small>${correct} de ${qs.length} acertos</small></div>
+      <div class="score">${pct}%<small>total: ${correct} de ${qs.length} acertos</small></div>
+      ${parcial}
       <div class="resumo">
         <span><b>${certas}</b> ${certas === 1 ? 'certa' : 'certas'}</span><span><b>${erradas}</b> ${erradas === 1 ? 'errada' : 'erradas'}</span><span><b>${branco}</b> em branco</span>
         ${anuladas ? `<span><b>${anuladas}</b> ${anuladas === 1 ? 'anulada' : 'anuladas'} (ponto para todos, mesmo em branco)</span>` : ''}

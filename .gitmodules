@@ -1,3 +1,6 @@
 [submodule "recursos"]
 	path = recursos
 	url = https://github.com/luizotavioautomacao/recursos-TJ-SP
+[submodule "DPE-SP"]
+	path = DPE-SP
+	url = https://github.com/luizotavioautomacao/DPE-SP
