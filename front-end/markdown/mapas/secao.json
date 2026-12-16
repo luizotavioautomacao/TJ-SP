@@ -1,0 +1,36 @@
+{
+ "titulo": "🗺️ Mapas Complementares",
+ "tipo": "doc",
+ "arquivos": {
+  "1-direito-constitucional.md": {
+   "titulo": "Direito Constitucional",
+   "desc": "Esquemas em tabelas e diagramas",
+   "ordem": 1
+  },
+  "2-direito-administrativo.md": {
+   "titulo": "Direito Administrativo",
+   "desc": "Esquemas em tabelas e diagramas",
+   "ordem": 2
+  },
+  "3-direito-penal.md": {
+   "titulo": "Direito Penal",
+   "desc": "Esquemas em tabelas e diagramas",
+   "ordem": 3
+  },
+  "4-direito-processual-penal.md": {
+   "titulo": "Direito Processual Penal",
+   "desc": "Esquemas em tabelas e diagramas",
+   "ordem": 4
+  },
+  "5-direito-processual-civil.md": {
+   "titulo": "Direito Processual Civil",
+   "desc": "Esquemas em tabelas e diagramas",
+   "ordem": 5
+  },
+  "6-legislacao-interna.md": {
+   "titulo": "Legislação Interna",
+   "desc": "Esquemas em tabelas e diagramas",
+   "ordem": 6
+  }
+ }
+}
