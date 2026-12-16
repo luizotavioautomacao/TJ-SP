@@ -6,6 +6,21 @@ rm -rf _site
 mkdir -p _site/TJ-SP _site/front-end
 cp -r front-end/. _site/TJ-SP/
 cp .nojekyll _site/
+
+# Áudios: os MP3 ficam num release do GitHub (não no git). Baixa cada um para o lugar que o audios.json indica.
+# Se um MP3 já existe em front-end/assets/audios (máquina local), não baixa de novo.
+AUDIOS_TAG="${AUDIOS_TAG:-audios-v1}"
+REPO="${GITHUB_REPOSITORY:-luizotavioautomacao/TJ-SP}"
+python3 - <<'PY' | while read -r arquivo asset; do
+import json
+for a in json.load(open('front-end/assets/audios/audios.json', encoding='utf-8')):
+    print(a['arquivo'], a['asset'])
+PY
+  destino="_site/TJ-SP/$arquivo"
+  [ -s "$destino" ] && continue
+  mkdir -p "$(dirname "$destino")"
+  curl -fsSL --retry 3 -o "$destino" "https://github.com/$REPO/releases/download/$AUDIOS_TAG/$asset"
+done
 # "front-end/" vira "TJ-SP/" na landing e nos metadados de compartilhamento
 sed 's#front-end/#TJ-SP/#g' index.html > _site/index.html
 sed -i 's#hero\.gotech\.education/front-end/#hero.gotech.education/TJ-SP/#g' _site/TJ-SP/index.html

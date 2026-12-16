@@ -313,6 +313,20 @@ h2.section { scroll-margin-top: 16px; }
   .doc .diagrama svg { min-width: 0 !important; width: 100% !important; max-width: min(100%, var(--mmd-w, 100%)) !important;
     height: auto !important; max-height: 240mm; }
 }
+/* 🎧 Áudios: lista de players (?audios) e link direto para um áudio com o tempo (?audio=id&t=90) */
+.audios-link { margin: 18px 0 6px; } .audios-link .card-link { display: flex; align-items: center; gap: 12px; } .audios-link .card-link > span:first-child { font-size: 1.6rem; color: inherit; }
+.audios-filtros { display: flex; flex-wrap: wrap; gap: 8px; margin: 14px 0 18px; }
+.audios-filtros button { font: inherit; font-size: .85rem; padding: 6px 12px; border-radius: 999px; border: 1px solid var(--border); background: var(--surface); color: var(--text); cursor: pointer; }
+.audios-filtros button[aria-pressed="true"] { background: var(--accent); border-color: var(--accent); color: #fff; }
+.audio-card { padding: 16px 18px; margin: 0 0 12px; background: var(--surface); border: 1px solid var(--border); border-radius: 12px; box-shadow: var(--shadow); scroll-margin-top: 16px; }
+.audio-card.alvo { border-color: var(--accent); box-shadow: 0 0 0 3px var(--accent-soft); }
+.audio-card h2 { margin: 0 0 2px; font-size: 1.05rem; } .audio-dur { color: var(--muted); font-size: .85rem; }
+.audio-card audio { width: 100%; margin: 10px 0 4px; }
+.audio-acoes { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin-top: 6px; }
+.audio-acoes button, .audio-acoes select { font: inherit; font-size: .82rem; padding: 6px 10px; border-radius: 8px; border: 1px solid var(--border); background: var(--surface-2); color: var(--text); cursor: pointer; }
+.audio-acoes button:hover { border-color: var(--accent); }
+.audio-card .tags { margin: 8px 0 0; }
+@media print { .audios-link, .audio-card audio, .audio-acoes { display: none; } }
 </style>
 </head>
 <body>
@@ -577,6 +591,7 @@ function renderList(secoes) {
     <h1>Estudos TJ-SP</h1>
     <p class="intro">Escrevente Técnico Judiciário · Vunesp. Suas respostas ficam salvas neste navegador;
     use <b>Conferir</b> para ver o resultado, <b>Continuar</b> para voltar a responder sem perder as marcações e <b>Zerar</b> para recomeçar.</p>
+    <p class="audios-link"><a class="card-link" href="?audios"><span aria-hidden="true">🎧</span><span><strong>Áudios</strong><span>Histórias e flash cards em áudio.</span></span></a></p>
     <nav class="sumario-home" aria-label="Sumário"><h2>Sumário</h2><ol>${secoes.map(sec => `
       <li><a href="#sec-${sec.pasta || 'outros'}" data-abre="${sec.pasta || 'outros'}">${sec.titulo}</a> <span class="exp-qtd">${sec.itens.length}</span></li>`).join('')}
     </ol></nav>
@@ -1112,6 +1127,79 @@ function ocultaNoModoLeitura(art) {
   });
 }
 
+// 🎧 Áudios: assets/audios/audios.json (gerado por .github/scripts/audios_json.py). ?audios lista; ?audio=<id>&t=<segundos ou mm:ss> abre no ponto.
+const hms = n => { n = Math.max(0, Math.round(n)); const h = Math.floor(n / 3600), m = Math.floor(n % 3600 / 60), s = n % 60; return (h ? h + ':' + String(m).padStart(2, '0') : m) + ':' + String(s).padStart(2, '0'); };
+const lerTempo = v => { if (!v) return 0; if (/^\d+$/.test(v)) return +v; const p = v.split(':').map(Number); return p.some(isNaN) ? 0 : p.reduce((t, x) => t * 60 + x, 0); };
+async function renderAudios(params) {
+  document.title = 'Áudios · Estudos TJ-SP';
+  let lista;
+  try { const r = await fetch('assets/audios/audios.json', { cache: 'no-cache' }); if (!r.ok) throw 0; lista = await r.json(); }
+  catch { app.innerHTML = `<nav class="nav-topo"><a class="back" href="./">← Estudos TJ-SP</a></nav><p class="err">Não foi possível carregar a lista de áudios.</p>`; return; }
+  const alvoId = params.get('audio'), alvoT = lerTempo(params.get('t'));
+  const grupos = ['Todos', ...new Set(lista.map(a => a.tags[0]))];
+  const link = (id, t) => { const u = new URL(location.href); u.search = ''; u.hash = ''; u.searchParams.set('audio', id); if (t) u.searchParams.set('t', Math.floor(t)); return u.href; };
+  app.innerHTML = `<nav class="nav-topo"><a class="back" href="./">← Estudos TJ-SP</a></nav>
+    <h1>🎧 Áudios</h1>
+    <p class="intro">Escolha um áudio e aperte play. Depois de começar, ele continua tocando com o celular bloqueado e dá para pausar e avançar pela tela de bloqueio. Cada áudio lembra onde você parou neste navegador.</p>
+    <div class="audios-filtros" role="group" aria-label="Filtrar por tipo">${grupos.map((g, i) => `<button type="button" data-g="${g}" aria-pressed="${i === 0}">${g}</button>`).join('')}</div>
+    <div id="audios-lista">${lista.map(a => `
+      <article class="audio-card" id="audio-${a.id}" data-id="${a.id}" data-g="${a.tags[0]}">
+        <h2>${mdi(a.titulo)}</h2><span class="audio-dur">${hms(a.segundos)}</span>
+        <audio controls preload="none" src="${a.arquivo}"></audio>
+        <div class="audio-acoes">
+          <button type="button" data-ac="link">🔗 Copiar link</button>
+          <button type="button" data-ac="linkt">🔗 Copiar link neste ponto (<span class="audio-agora">0:00</span>)</button>
+          <label>Velocidade <select data-ac="vel" aria-label="Velocidade">${[0.75, 1, 1.25, 1.5, 1.75, 2].map(v => `<option value="${v}"${v === 1 ? ' selected' : ''}>${v}×</option>`).join('')}</select></label>
+        </div>
+        ${etiquetas(a.tags)}
+      </article>`).join('')}</div>`;
+  const cards = [...app.querySelectorAll('.audio-card')];
+  const porId = Object.fromEntries(lista.map(a => [a.id, a]));
+  const chave = id => 'tjsp:audio:' + id;
+  const sessao = (a, el) => {
+    if (!('mediaSession' in navigator)) return;
+    const ms = navigator.mediaSession;
+    ms.metadata = new MediaMetadata({ title: a.titulo, artist: 'Estudos TJ-SP', album: a.tags[0], artwork: [{ src: 'assets/gotech/icone-192.png', sizes: '192x192', type: 'image/png' }] });
+    const pula = d => { el.currentTime = Math.min(el.duration || Infinity, Math.max(0, el.currentTime + d)); };
+    const vizinho = d => { const k = lista.indexOf(a) + d, o = lista[k]; if (!o) return; const e = document.querySelector(`#audio-${CSS.escape(o.id)} audio`); el.pause(); e.play().catch(() => {}); };
+    const acoes = { play: () => el.play(), pause: () => el.pause(), seekbackward: () => pula(-15), seekforward: () => pula(15),
+      seekto: d => { el.currentTime = d.seekTime; }, previoustrack: () => vizinho(-1), nexttrack: () => vizinho(1) };
+    for (const [k, f] of Object.entries(acoes)) { try { ms.setActionHandler(k, f); } catch {} }
+  };
+  let ultimoSalvo = 0;
+  cards.forEach(card => {
+    const a = porId[card.dataset.id], el = card.querySelector('audio'), agora = card.querySelector('.audio-agora');
+    const salvo = store.get(chave(a.id));
+    const vai = t => { const aplica = () => { el.currentTime = Math.min(t, (el.duration || t) - 1); }; el.readyState ? aplica() : el.addEventListener('loadedmetadata', aplica, { once: true }); };
+    if (a.id === alvoId && alvoT) { el.preload = 'metadata'; vai(alvoT); }
+    else if (salvo > 5 && salvo < a.segundos - 5) { el.preload = 'metadata'; vai(salvo); }
+    el.addEventListener('play', () => { cards.forEach(o => { const x = o.querySelector('audio'); if (x !== el) x.pause(); }); sessao(a, el); });
+    el.addEventListener('timeupdate', () => {
+      agora.textContent = hms(el.currentTime);
+      if (Date.now() - ultimoSalvo > 3000) { ultimoSalvo = Date.now(); store.set(chave(a.id), el.ended ? 0 : Math.floor(el.currentTime)); }
+      if ('mediaSession' in navigator && navigator.mediaSession.setPositionState && el.duration) {
+        try { navigator.mediaSession.setPositionState({ duration: el.duration, position: el.currentTime, playbackRate: el.playbackRate }); } catch {}
+      }
+    });
+    el.addEventListener('pause', () => store.set(chave(a.id), Math.floor(el.currentTime)));
+    el.addEventListener('ended', () => store.set(chave(a.id), 0));
+    card.addEventListener('click', e => {
+      const b = e.target.closest('button[data-ac]'); if (!b) return;
+      const url = b.dataset.ac === 'linkt' ? link(a.id, el.currentTime) : link(a.id, 0);
+      const feito = ok => { const t = b.innerHTML; b.textContent = ok ? '✅ Link copiado' : url; setTimeout(() => { b.innerHTML = t; }, 2000); };
+      if (!navigator.clipboard || !window.isSecureContext) return feito(false);
+      navigator.clipboard.writeText(url).then(() => feito(true), () => feito(false));
+    });
+    card.querySelector('select[data-ac="vel"]').addEventListener('change', e => { el.playbackRate = +e.target.value; });
+  });
+  app.querySelector('.audios-filtros').addEventListener('click', e => {
+    const b = e.target.closest('button[data-g]'); if (!b) return;
+    app.querySelectorAll('.audios-filtros button').forEach(x => x.setAttribute('aria-pressed', x === b));
+    cards.forEach(c => { c.hidden = b.dataset.g !== 'Todos' && c.dataset.g !== b.dataset.g; });
+  });
+  if (alvoId) { const c = document.getElementById('audio-' + alvoId); if (c) { c.classList.add('alvo'); c.scrollIntoView({ block: 'center' }); } }
+}
+
 (async () => {
   let indice;
   try { const r = await fetch('markdown/index.json', { cache: 'no-cache' }); if (!r.ok) throw 0; indice = await r.json(); }
@@ -1133,6 +1221,7 @@ function ocultaNoModoLeitura(art) {
     if (v && !store.get('tjsp:' + novo)) store.set('tjsp:' + novo, v);
     if (v) try { localStorage.removeItem('tjsp:' + velho); } catch {}
   }
+  if (params.has('audios') || params.has('audio')) return renderAudios(params);
   const item = id && itens.find(i => i.id === (ANTIGOS[id] || id));
   if (!item) return renderList(secoes);
   ATUAL = item;

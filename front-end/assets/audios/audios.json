@@ -1,0 +1,230 @@
+[
+ {
+  "id": "historias-direito-administrativo",
+  "titulo": "Histórias de fixação: Direito Administrativo",
+  "arquivo": "assets/audios/historias/direito-administrativo-v1.mp3",
+  "asset": "historias-direito-administrativo.mp3",
+  "segundos": 1091,
+  "tags": [
+   "Histórias de fixação",
+   "Direito Administrativo",
+   "Lei 10.261/1968",
+   "Lei 8.429/1992"
+  ]
+ },
+ {
+  "id": "historias-direito-constitucional",
+  "titulo": "Histórias de fixação: Direito Constitucional",
+  "arquivo": "assets/audios/historias/direito-constitucional-v1.mp3",
+  "asset": "historias-direito-constitucional.mp3",
+  "segundos": 1027,
+  "tags": [
+   "Histórias de fixação",
+   "Direito Constitucional",
+   "Constituição Federal/1988"
+  ]
+ },
+ {
+  "id": "historias-direito-penal",
+  "titulo": "Histórias de fixação: Direito Penal",
+  "arquivo": "assets/audios/historias/direito-penal-v1.mp3",
+  "asset": "historias-direito-penal.mp3",
+  "segundos": 1287,
+  "tags": [
+   "Histórias de fixação",
+   "Direito Penal",
+   "Código Penal"
+  ]
+ },
+ {
+  "id": "historias-direito-processual-civil",
+  "titulo": "Histórias de fixação: Direito Processual Civil",
+  "arquivo": "assets/audios/historias/direito-processual-civil-v1.mp3",
+  "asset": "historias-direito-processual-civil.mp3",
+  "segundos": 1057,
+  "tags": [
+   "Histórias de fixação",
+   "Direito Processual Civil",
+   "Código de Processo Civil"
+  ]
+ },
+ {
+  "id": "historias-direito-processual-penal",
+  "titulo": "Histórias de fixação: Direito Processual Penal",
+  "arquivo": "assets/audios/historias/direito-processual-penal-v1.mp3",
+  "asset": "historias-direito-processual-penal.mp3",
+  "segundos": 978,
+  "tags": [
+   "Histórias de fixação",
+   "Direito Processual Penal",
+   "Código de Processo Penal"
+  ]
+ },
+ {
+  "id": "historias-direito",
+  "titulo": "Histórias de fixação: Direito integrado",
+  "arquivo": "assets/audios/historias/direito-v1.mp3",
+  "asset": "historias-direito.mp3",
+  "segundos": 2959,
+  "tags": [
+   "Histórias de fixação",
+   "Direito integrado",
+   "Todas as matérias"
+  ]
+ },
+ {
+  "id": "historias-legislacao-interna",
+  "titulo": "Histórias de fixação: Legislação Interna do TJ-SP",
+  "arquivo": "assets/audios/historias/legislacao-interna-v1.mp3",
+  "asset": "historias-legislacao-interna.mp3",
+  "segundos": 1095,
+  "tags": [
+   "Histórias de fixação",
+   "Legislação Interna do TJ-SP",
+   "Resolução 850/2021",
+   "Resolução 963/2025",
+   "Normas da Corregedoria"
+  ]
+ },
+ {
+  "id": "flash-cards-direito-administrativo",
+  "titulo": "Flash cards: Direito Administrativo",
+  "arquivo": "assets/audios/flash-cards/direito-administrativo.mp3",
+  "asset": "flash-cards-direito-administrativo.mp3",
+  "segundos": 2681,
+  "tags": [
+   "Flash cards",
+   "Direito Administrativo",
+   "Lei 10.261/1968",
+   "Lei 8.429/1992"
+  ]
+ },
+ {
+  "id": "flash-cards-direito-constitucional",
+  "titulo": "Flash cards: Direito Constitucional",
+  "arquivo": "assets/audios/flash-cards/direito-constitucional.mp3",
+  "asset": "flash-cards-direito-constitucional.mp3",
+  "segundos": 2087,
+  "tags": [
+   "Flash cards",
+   "Direito Constitucional",
+   "Constituição Federal/1988"
+  ]
+ },
+ {
+  "id": "flash-cards-direito-penal",
+  "titulo": "Flash cards: Direito Penal",
+  "arquivo": "assets/audios/flash-cards/direito-penal.mp3",
+  "asset": "flash-cards-direito-penal.mp3",
+  "segundos": 2352,
+  "tags": [
+   "Flash cards",
+   "Direito Penal",
+   "Código Penal"
+  ]
+ },
+ {
+  "id": "flash-cards-direito-processual-civil",
+  "titulo": "Flash cards: Direito Processual Civil",
+  "arquivo": "assets/audios/flash-cards/direito-processual-civil.mp3",
+  "asset": "flash-cards-direito-processual-civil.mp3",
+  "segundos": 3233,
+  "tags": [
+   "Flash cards",
+   "Direito Processual Civil",
+   "Código de Processo Civil"
+  ]
+ },
+ {
+  "id": "flash-cards-direito-processual-penal",
+  "titulo": "Flash cards: Direito Processual Penal",
+  "arquivo": "assets/audios/flash-cards/direito-processual-penal.mp3",
+  "asset": "flash-cards-direito-processual-penal.mp3",
+  "segundos": 2118,
+  "tags": [
+   "Flash cards",
+   "Direito Processual Penal",
+   "Código de Processo Penal"
+  ]
+ },
+ {
+  "id": "flash-cards-legislacao-interna",
+  "titulo": "Flash cards: Legislação Interna do TJ-SP",
+  "arquivo": "assets/audios/flash-cards/legislacao-interna.mp3",
+  "asset": "flash-cards-legislacao-interna.mp3",
+  "segundos": 2081,
+  "tags": [
+   "Flash cards",
+   "Legislação Interna do TJ-SP",
+   "Resolução 850/2021",
+   "Resolução 963/2025",
+   "Normas da Corregedoria"
+  ]
+ },
+ {
+  "id": "flash-cards-mapa-direito",
+  "titulo": "Flash cards: Mapa do Direito",
+  "arquivo": "assets/audios/flash-cards/mapa-direito.mp3",
+  "asset": "flash-cards-mapa-direito.mp3",
+  "segundos": 612,
+  "tags": [
+   "Flash cards",
+   "Mapa do Direito",
+   "Todas as matérias"
+  ]
+ },
+ {
+  "id": "estudar-1-historia-i",
+  "titulo": "Questões para Estudar: História I",
+  "arquivo": "assets/audios/estudar/1-historia-i.mp3",
+  "asset": "estudar-1-historia-i.mp3",
+  "segundos": 1743,
+  "tags": [
+   "Questões para Estudar"
+  ]
+ },
+ {
+  "id": "estudar-2-historia-ii",
+  "titulo": "Questões para Estudar: História II",
+  "arquivo": "assets/audios/estudar/2-historia-ii.mp3",
+  "asset": "estudar-2-historia-ii.mp3",
+  "segundos": 1464,
+  "tags": [
+   "Questões para Estudar"
+  ]
+ },
+ {
+  "id": "estudar-3-historia-iii",
+  "titulo": "Questões para Estudar: História III",
+  "arquivo": "assets/audios/estudar/3-historia-iii.mp3",
+  "asset": "estudar-3-historia-iii.mp3",
+  "segundos": 1265,
+  "tags": [
+   "Questões para Estudar"
+  ]
+ },
+ {
+  "id": "contos-direito",
+  "titulo": "Conto: Direito integrado",
+  "arquivo": "assets/audios/contos/direito-conto.mp3",
+  "asset": "contos-direito.mp3",
+  "segundos": 1809,
+  "tags": [
+   "Só a narrativa (conto)",
+   "Direito integrado",
+   "Todas as matérias"
+  ]
+ },
+ {
+  "id": "contos-direito-penal",
+  "titulo": "Conto: Direito Penal",
+  "arquivo": "assets/audios/contos/direito-penal-conto.mp3",
+  "asset": "contos-direito-penal.mp3",
+  "segundos": 677,
+  "tags": [
+   "Só a narrativa (conto)",
+   "Direito Penal",
+   "Código Penal"
+  ]
+ }
+]

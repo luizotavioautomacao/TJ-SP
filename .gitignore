@@ -9,3 +9,6 @@ tools
 *.pyc
 
 front-end/markdown/material
+
+# MP3 do site: ficam no release audios-v1 do GitHub (veja .github/scripts/audios_release.sh)
+front-end/assets/audios/*/*.mp3
