@@ -34,4 +34,4 @@ up: $(INDICE)
 	@echo "App:      http://localhost:$(PORTA)/front-end/   (Ctrl+C para parar)"
 	@echo ""
 	@[ -z "$(ABRIR)" ] || ( sleep 1; $(ABRIR) http://localhost:$(PORTA)/ >/dev/null 2>&1 ) &
-	cd $(ROOT) && $(PYTHON) -m http.server $(PORTA) --bind 127.0.0.1
+	cd $(ROOT) && $(PYTHON) .github/scripts/serve.py $(PORTA) --bind 127.0.0.1   # com Range (áudio com tempo e avanço/retorno)
