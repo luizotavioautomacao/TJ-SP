@@ -10,7 +10,7 @@
 
 ## Desapropriação × requisição
 
-| | Desapropriação (artigo 5º, 24) | Requisição (artigo 5º, 25) |
+| | Desapropriação ([artigo 5º](?doc=direito/1-direito-constitucional#cf-art-5), [24](?doc=direito/1-direito-constitucional#cf-art-5-inc-24)) | Requisição ([artigo 5º](?doc=direito/1-direito-constitucional#cf-art-5), [25](?doc=direito/1-direito-constitucional#cf-art-5-inc-25)) |
 |---|---|---|
 | Motivo | **Necessidade** ou **utilidade pública**, ou **interesse social** | **Iminente perigo público** |
 | Indenização | **Justa** e **prévia** | **Posterior** |
@@ -38,6 +38,8 @@ flowchart LR
 
 ## Extradição de brasileiro (artigo 5º, 51)
 
+📖 Ver na lei: [artigo 5º](?doc=direito/1-direito-constitucional#cf-art-5), [51](?doc=direito/1-direito-constitucional#cf-art-5-inc-51)
+
 ```mermaid
 flowchart TD
   B["Brasileiro"] --> N["Nato: nunca é extraditado"]
@@ -53,6 +55,8 @@ flowchart TD
 | Atos processuais são **públicos** | Defesa da **intimidade** ou **interesse social** |
 
 ## Direitos sociais (artigo 6º)
+
+📖 Ver na lei: [artigo 6º](?doc=direito/1-direito-constitucional#cf-art-6)
 
 Mnemônico: as sílabas em negrito.
 
@@ -74,7 +78,7 @@ Mnemônico: as sílabas em negrito.
 
 | | Propriedade | Moradia |
 |---|---|---|
-| Onde está | Artigo 5º | Artigo 6º |
+| Onde está | [Artigo 5º](?doc=direito/1-direito-constitucional#cf-art-5) | [Artigo 6º](?doc=direito/1-direito-constitucional#cf-art-6) |
 | Natureza | Direito fundamental **individual** | Direito **social** |
 | Papel do Estado | Deve se **abster** | Deve **prestar** |
 
@@ -87,12 +91,14 @@ flowchart LR
 
 ## Associação sindical × associação comum
 
-| | Artigo 8º | Artigo 5º, 17 |
+| | [Artigo 8º](?doc=direito/1-direito-constitucional#cf-art-8) | [Artigo 5º](?doc=direito/1-direito-constitucional#cf-art-5), [17](?doc=direito/1-direito-constitucional#cf-art-5-inc-17) |
 |---|---|---|
 | Associação | **Profissional** ou **sindical** | Para **fins lícitos**; **vedada a paramilitar** |
 | Natureza | Direito **social** (dos trabalhadores) | Direito **individual e coletivo** (ex.: do bairro) |
 
 ## Contribuição confederativa × sindical (artigo 8º, 4)
+
+📖 Ver na lei: [artigo 8º](?doc=direito/1-direito-constitucional#cf-art-8), [4](?doc=direito/1-direito-constitucional#cf-art-8-inc-4)
 
 | | Confederativa | Sindical (a prevista em lei) |
 |---|---|---|
@@ -101,6 +107,8 @@ flowchart LR
 | Quem paga | Só o **filiado** (Súmula Vinculante 40) | **Facultativa**, com autorização prévia e expressa |
 
 ## Brasileiros natos (artigo 12, 1)
+
+📖 Ver na lei: [artigo 12](?doc=direito/1-direito-constitucional#cf-art-12), [1](?doc=direito/1-direito-constitucional#cf-art-12-inc-1)
 
 ```mermaid
 flowchart LR
@@ -125,7 +133,7 @@ flowchart LR
 
 | Artigo | Regra |
 |---|---|
-| 5º, 51 | **Nenhum** brasileiro é extraditado, **salvo** o naturalizado, por crime comum **anterior** à naturalização ou por **tráfico** |
+| [5º](?doc=direito/1-direito-constitucional#cf-art-5), [51](?doc=direito/1-direito-constitucional#cf-art-5-inc-51) | **Nenhum** brasileiro é extraditado, **salvo** o naturalizado, por crime comum **anterior** à naturalização ou por **tráfico** |
 | 89 | No Conselho da República há **seis cidadãos natos**, com mais de 35 anos e mandato de 3 anos, sem recondução: 2 nomeados pelo Presidente, 2 pelo Senado e 2 pela Câmara |
 | 222 | Empresa jornalística e de radiodifusão: natos ou naturalizados **há mais de 10 anos**, ou pessoa jurídica brasileira com sede no País |
 
@@ -141,6 +149,8 @@ flowchart TD
 ```
 
 ## Teto remuneratório (artigo 37, 11)
+
+📖 Ver na lei: [artigo 37](?doc=direito/1-direito-constitucional#cf-art-37), [11](?doc=direito/1-direito-constitucional#cf-art-37-inc-11)
 
 | Âmbito | Limite |
 |---|---|

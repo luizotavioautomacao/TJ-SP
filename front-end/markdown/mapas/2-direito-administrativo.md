@@ -19,6 +19,8 @@ flowchart LR
   C["Contra os princípios<br/>artigo 11 (doloso)"] --> C1["Multa até 24 vezes a remuneração<br/>Proibição de contratar até 4 anos"]
 ```
 
+📖 Artigos do diagrama: [artigo 9º](?doc=direito/2-direito-administrativo#lia-art-9), [artigo 10](?doc=direito/2-direito-administrativo#lia-art-10), [artigo 11](?doc=direito/2-direito-administrativo#lia-art-11)
+
 ## Esferas de responsabilização
 
 | Esfera | Observação |
@@ -34,12 +36,14 @@ flowchart LR
 
 ## Petição inicial: indeferimento (CPC, artigo 330)
 
+📖 Ver na lei: [artigo 330](?doc=direito/5-direito-processual-civil#cpc-art-330)
+
 | Indeferida quando | É inepta quando |
 |---|---|
 | For inepta | Faltar pedido ou causa de pedir |
 | A parte for manifestamente ilegítima | O pedido for indeterminado, fora dos casos de pedido genérico |
 | Faltar interesse processual | Dos fatos não decorrer logicamente a conclusão |
-| Não atendidos os artigos 106 e 321 | Houver pedidos incompatíveis |
+| Não atendidos os artigos 106 e [321](?doc=direito/5-direito-processual-civil#cpc-art-321) | Houver pedidos incompatíveis |
 
 ## Rito da ação de improbidade
 

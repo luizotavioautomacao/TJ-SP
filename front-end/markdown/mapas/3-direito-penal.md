@@ -28,8 +28,8 @@ flowchart LR
 
 | Crime | Núcleo |
 |---|---|
-| Peculato (artigo 312) | **Apropriar-se** de bem de que tem a posse em razão do cargo, ou **desviá-lo** |
-| Corrupção passiva (artigo 317) | **Solicitar** ou **receber** vantagem indevida, ou **aceitar promessa** |
+| Peculato ([artigo 312](?doc=direito/3-direito-penal#cp-art-312)) | **Apropriar-se** de bem de que tem a posse em razão do cargo, ou **desviá-lo** |
+| Corrupção passiva ([artigo 317](?doc=direito/3-direito-penal#cp-art-317)) | **Solicitar** ou **receber** vantagem indevida, ou **aceitar promessa** |
 
 ## Mapa dos crimes do programa
 

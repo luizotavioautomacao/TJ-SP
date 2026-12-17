@@ -51,7 +51,7 @@ flowchart LR
 |---|---|---|
 | Audiência em até | 60 dias | 30 dias |
 | Testemunhas por parte | até 8 | até 5 |
-| Alegações | Orais; escritas por complexidade ou número de réus (artigo 403, § 3º) | Orais (as escritas são alvo de divergência) |
+| Alegações | Orais; escritas por complexidade ou número de réus ([artigo 403](?doc=direito/4-direito-processual-penal#cpp-art-403), [§ 3º](?doc=direito/4-direito-processual-penal#cpp-art-403-p-3)) | Orais (as escritas são alvo de divergência) |
 
 ```mermaid
 flowchart TD
@@ -60,6 +60,8 @@ flowchart TD
   B --> C["Diligências (artigo 402)"] --> E["Alegações escritas"] --> F["Sentença"]
   B --> D["Alegações finais orais"] --> F
 ```
+
+📖 Artigos do diagrama: [artigo 402](?doc=direito/4-direito-processual-penal#cpp-art-402)
 
 ## Júri: decisões da primeira fase
 
@@ -89,6 +91,8 @@ flowchart TD
   B --> C["Distribuição no tribunal"] --> D["Relator pode suspender o julgamento"]
 ```
 
+📖 Artigos do diagrama: [artigo 428](?doc=direito/4-direito-processual-penal#cpp-art-428)
+
 O juiz presidente é ouvido quando não for o autor do pedido. **Não se admite** com recurso contra a pronúncia pendente, nem depois do julgamento (salvo fato ocorrido durante ou após julgamento anulado).
 
 ## Plenário
@@ -102,7 +106,7 @@ flowchart TD
 
 Os jurados perguntam **por intermédio do juiz presidente**.
 
-| Debates (artigo 477) | Tempo |
+| Debates ([artigo 477](?doc=direito/4-direito-processual-penal#cpp-art-477)) | Tempo |
 |---|---|
 | Acusação | 1h30 |
 | Defesa | 1h30 |
@@ -129,7 +133,7 @@ Princípios: **voluntariedade** e **interesse recursal**. Efeitos: devolutivo, s
 
 | Item | Regra |
 |---|---|
-| Cabimento | Rol do artigo 581 |
+| Cabimento | Rol do [artigo 581](?doc=direito/4-direito-processual-penal#cpp-art-581) |
 | Interposição | 5 dias (lista de jurados: 20) |
 | Razões / contrarrazões | 2 dias / 2 dias |
 | Retratação | 2 dias |

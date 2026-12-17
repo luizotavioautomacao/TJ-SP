@@ -17,9 +17,9 @@ O juiz dirige o processo em relação a todos; **partes** são autor e réu; adv
 
 ## Escrivão × Oficial de Justiça
 
-Atribuições do **escrivão** no artigo 152 e do **oficial de justiça** no artigo 154 do CPC, em ordem alfabética do tema:
+Atribuições do **escrivão** no [artigo 152](?doc=direito/5-direito-processual-civil#cpc-art-152) e do **oficial de justiça** no [artigo 154](?doc=direito/5-direito-processual-civil#cpc-art-154) do CPC, em ordem alfabética do tema:
 
-| Tema | Escrivão (artigo 152) | Oficial de justiça (artigo 154) |
+| Tema | Escrivão ([artigo 152](?doc=direito/5-direito-processual-civil#cpc-art-152)) | Oficial de justiça ([artigo 154](?doc=direito/5-direito-processual-civil#cpc-art-154)) |
 |---|---|---|
 | Atos ordinatórios | Pratica **de ofício** os atos meramente ordinatórios | — |
 | Audiências | **Comparece**; se não puder, designa servidor para substituí-lo | **Auxilia o juiz** na manutenção da ordem |
@@ -42,7 +42,7 @@ flowchart LR
   S -->|recurso| T["2ª instância: tribunal"]
 ```
 
-Procedimento comum: artigos 318 a 538. Recursos: artigos 994 a 1.044. Valem para todo o processo: impedimento e suspeição, auxiliares da justiça, atos processuais e tutelas provisórias.
+Procedimento comum: artigos [318](?doc=direito/5-direito-processual-civil#cpc-art-318) a [538](?doc=direito/5-direito-processual-civil#cpc-art-538). Recursos: artigos [994](?doc=direito/5-direito-processual-civil#cpc-art-994) a 1.044. Valem para todo o processo: impedimento e suspeição, auxiliares da justiça, atos processuais e tutelas provisórias.
 
 ## Parentesco (impedimento e suspeição)
 
@@ -77,7 +77,7 @@ flowchart LR
 
 ## Processo eletrônico
 
-| Garantias (artigo 194) | Requisitos (artigo 195) |
+| Garantias ([artigo 194](?doc=direito/5-direito-processual-civil#cpc-art-194)) | Requisitos ([artigo 195](?doc=direito/5-direito-processual-civil#cpc-art-195)) |
 |---|---|
 | Disponibilidade (acesso sem interrupção) | Autenticidade (autoria) |
 | Independência da plataforma | Integridade (conteúdo) |
@@ -95,6 +95,8 @@ flowchart LR
 
 ## Começo do prazo (artigo 231)
 
+📖 Ver na lei: [artigo 231](?doc=direito/5-direito-processual-civil#cpc-art-231)
+
 | Forma | Começa em |
 |---|---|
 | Correio | Juntada do aviso de recebimento |
@@ -102,7 +104,7 @@ flowchart LR
 | Escrivão ou chefe de secretaria | Data da ocorrência |
 | Edital | Dia útil seguinte ao fim da dilação |
 | Intimação eletrônica | Dia útil seguinte à consulta ou ao fim do prazo para consultar |
-| Carta | Juntada do comunicado do artigo 232 ou da carta cumprida |
+| Carta | Juntada do comunicado do [artigo 232](?doc=direito/5-direito-processual-civil#cpc-art-232) ou da carta cumprida |
 | Diário da Justiça | Data da publicação |
 | Carga dos autos | Dia da carga |
 | Citação eletrônica | 5º dia útil após a confirmação |
@@ -111,11 +113,11 @@ flowchart LR
 
 | Assunto | Artigos |
 |---|---|
-| Disposições gerais | 294 a 299 |
-| Urgência | 300 a 302 |
-| Antecipada antecedente | 303 e 304 |
-| Cautelar antecedente | 305 a 310 |
-| Evidência | 311 |
+| Disposições gerais | [294](?doc=direito/5-direito-processual-civil#cpc-art-294) a [299](?doc=direito/5-direito-processual-civil#cpc-art-299) |
+| Urgência | [300](?doc=direito/5-direito-processual-civil#cpc-art-300) a [302](?doc=direito/5-direito-processual-civil#cpc-art-302) |
+| Antecipada antecedente | [303](?doc=direito/5-direito-processual-civil#cpc-art-303) e [304](?doc=direito/5-direito-processual-civil#cpc-art-304) |
+| Cautelar antecedente | [305](?doc=direito/5-direito-processual-civil#cpc-art-305) a [310](?doc=direito/5-direito-processual-civil#cpc-art-310) |
+| Evidência | [311](?doc=direito/5-direito-processual-civil#cpc-art-311) |
 
 ```mermaid
 flowchart LR
@@ -127,6 +129,8 @@ flowchart LR
   U --> L["Liminar ou após justificação prévia"]
   E --> L2["Liminar nos incisos 2 e 3 do artigo 311"]
 ```
+
+📖 Artigos do diagrama: [artigo 311](?doc=direito/5-direito-processual-civil#cpc-art-311)
 
 **Requisitos da urgência:** probabilidade do direito **+** perigo de dano ou risco ao resultado útil. A antecipada ainda exige que os efeitos **não sejam irreversíveis**.
 
@@ -142,7 +146,9 @@ flowchart TD
   J -->|Defere| AC["Audiência de conciliação ou mediação (334)"]
 ```
 
-O juiz também deve ser imparcial: impedimento e suspeição (artigos 144 a 148). A audiência é marcada com **30 dias** de antecedência mínima e o réu é citado com **20**.
+📖 Artigos do diagrama: [artigo 228](?doc=direito/5-direito-processual-civil#cpc-art-228)
+
+O juiz também deve ser imparcial: impedimento e suspeição (artigos [144](?doc=direito/5-direito-processual-civil#cpc-art-144) a [148](?doc=direito/5-direito-processual-civil#cpc-art-148)). A audiência é marcada com **30 dias** de antecedência mínima e o réu é citado com **20**.
 
 ## Emenda e indeferimento da inicial
 
@@ -195,6 +201,8 @@ flowchart TD
 
 ## Julgamento parcial do mérito (artigo 356)
 
+📖 Ver na lei: [artigo 356](?doc=direito/5-direito-processual-civil#cpc-art-356)
+
 Cabe quando o pedido ou parte dele é **incontroverso** ou está **maduro**. A obrigação pode ser líquida ou ilíquida; liquida-se ou executa-se desde já, **sem caução**, mesmo com recurso; definitiva se houver trânsito; pode correr em autos suplementares. Recurso: **agravo de instrumento**.
 
 ## Audiência de instrução e julgamento (pública)
@@ -228,7 +236,7 @@ flowchart LR
 
 | Fonte | Quando |
 |---|---|
-| Lei ou juiz (artigo 373, § 1º) | Impossibilidade, excessiva dificuldade ou maior facilidade da outra parte; decisão **fundamentada**, com contraditório, sem criar encargo impossível |
+| Lei ou juiz ([artigo 373](?doc=direito/5-direito-processual-civil#cpc-art-373), [§ 1º](?doc=direito/5-direito-processual-civil#cpc-art-373-p-1)) | Impossibilidade, excessiva dificuldade ou maior facilidade da outra parte; decisão **fundamentada**, com contraditório, sem criar encargo impossível |
 | Convenção das partes (§§ 3º e 4º) | Antes ou durante o processo, **salvo** direito indisponível ou se tornar o exercício excessivamente difícil |
 | CDC, artigo 6º, 8 | A favor do consumidor, se verossímil a alegação ou hipossuficiente |
 
@@ -314,8 +322,8 @@ flowchart TD
   R --> V["Elabora voto para o colegiado"]
 ```
 
-**Efeitos:** devolutivo e, em regra, suspensivo (artigo 1.012). **Sem suspensivo:** divisão ou demarcação; alimentos; extinção sem mérito ou improcedência dos embargos do executado; instituição de arbitragem; tutela provisória; interdição.
+**Efeitos:** devolutivo e, em regra, suspensivo ([artigo 1.012](?doc=direito/5-direito-processual-civil#cpc-art-1012)). **Sem suspensivo:** divisão ou demarcação; alimentos; extinção sem mérito ou improcedência dos embargos do executado; instituição de arbitragem; tutela provisória; interdição.
 
 ## Causas do procedimento sumário do CPC de 1973 (artigo 275, 2)
 
-Continuam podendo ir ao Juizado Cível (CPC, artigo 1.063; Lei 9.099, artigo 3º, 2): arrendamento rural e parceria agrícola; cobrança de condômino; danos em prédio; danos em acidente de veículo; cobrança de seguro de veículo; honorários de profissionais liberais, entre outras.
+Continuam podendo ir ao Juizado Cível (CPC, artigo 1.063; Lei 9.099, [artigo 3º](?doc=direito/5-direito-processual-civil#je5-art-3), [2](?doc=direito/5-direito-processual-civil#je5-art-3-inc-2)): arrendamento rural e parceria agrícola; cobrança de condômino; danos em prédio; danos em acidente de veículo; cobrança de seguro de veículo; honorários de profissionais liberais, entre outras.

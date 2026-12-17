@@ -2,11 +2,13 @@
 
 ## Sistema informatizado oficial (Normas da Corregedoria, artigos 46 a 48)
 
+📖 Ver na lei: [46](?doc=direito/6-5-normas-corregedoria#ns-art-46) a [48](?doc=direito/6-5-normas-corregedoria#ns-art-48)
+
 | Artigo | Regra |
 |---|---|
-| 46 | Registro no sistema oficial ou em livros e classificadores, para preservar a memória dos dados e controlar os processos |
-| 47 | Servidores **devem** se adaptar às evoluções do sistema; cada processo recebe também um **número de controle interno da unidade** |
-| 48 | Iniciado o SAJ/PG, seu uso é obrigatório e os demais programas são excluídos |
+| [46](?doc=direito/6-5-normas-corregedoria#ns-art-46) | Registro no sistema oficial ou em livros e classificadores, para preservar a memória dos dados e controlar os processos |
+| [47](?doc=direito/6-5-normas-corregedoria#ns-art-47) | Servidores **devem** se adaptar às evoluções do sistema; cada processo recebe também um **número de controle interno da unidade** |
+| [48](?doc=direito/6-5-normas-corregedoria#ns-art-48) | Iniciado o SAJ/PG, seu uso é obrigatório e os demais programas são excluídos |
 
 ## Cartório: hierarquia
 
