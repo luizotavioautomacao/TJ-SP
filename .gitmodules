@@ -4,3 +4,6 @@
 [submodule "DPE-SP"]
 	path = DPE-SP
 	url = https://github.com/luizotavioautomacao/DPE-SP
+[submodule "agent-build-gte"]
+	path = agent-build-gte
+	url = https://github.com/luizotavioautomacao/agent-build-gte
