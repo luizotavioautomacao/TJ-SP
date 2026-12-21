@@ -352,6 +352,12 @@
    "questoes": 10
   },
   {
+   "arquivo": "exercicios/8-portugues.md",
+   "pasta": "exercicios",
+   "titulo": "Língua Portuguesa — Exercícios",
+   "questoes": 207
+  },
+  {
    "arquivo": "fixacao/historia-i.md",
    "pasta": "fixacao",
    "titulo": "Fixação — História I — O atalho de Rui",
@@ -451,6 +457,12 @@
    "arquivo": "flash-cards/legislacao-interna.md",
    "pasta": "flash-cards",
    "titulo": "Legislação Interna — TJ-SP Escrevente (Vunesp) — Tabela de revisão",
+   "questoes": 0
+  },
+  {
+   "arquivo": "flash-cards/lingua-portuguesa.md",
+   "pasta": "flash-cards",
+   "titulo": "Língua Portuguesa — TJ-SP Escrevente (Vunesp) — Tabela de revisão",
    "questoes": 0
   },
   {
@@ -1057,6 +1069,11 @@
      "titulo": "Direito das Pessoas com Deficiência",
      "desc": "10 questões de revisão",
      "ordem": 7
+    },
+    "8-portugues.md": {
+     "titulo": "Língua Portuguesa",
+     "desc": "207 questões de revisão",
+     "ordem": 8
     }
    }
   },
