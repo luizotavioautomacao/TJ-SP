@@ -81,7 +81,7 @@ Editar um `.md` existente não exige regerar nada: salve e recarregue a página.
 
 ## Respostas salvas
 
-As respostas ficam no `localStorage` do navegador, guardadas pelo `id` do simulado e separadas por origem. Por isso `localhost:8000` e o site publicado guardam respostas diferentes, e trocar a porta também começa do zero. Os `id`s antigos (`tjsp2025`, `simulado1`...) estão fixados em `EXTRA`, para os links e as respostas salvas continuarem valendo. O botão **Zerar** (clicar duas vezes para confirmar) apaga as respostas do simulado aberto.
+As respostas ficam no `localStorage` do navegador, guardadas pelo `id` do simulado e separadas por origem. Por isso `localhost:8000` e o site publicado guardam respostas diferentes, e trocar a porta também começa do zero. Os `id`s antigos (`tjsp2025`, `simulado1`...) estão fixados em `EXTRA`, para os links e as respostas salvas continuarem valendo. O botão **Resetar** (clicar duas vezes para confirmar) apaga as respostas do simulado aberto.
 
 ## Publicação
 

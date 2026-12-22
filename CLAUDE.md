@@ -49,7 +49,7 @@ node recursos/.claude/skills/simulado-tjsp/scripts/validar.js <arquivo.md>      
 | XII-1 | **C** | por quê, com o artigo |
 ```
 
-Regras: questões **originais** (não copiar provas nem apostilas); gabarito distribuído entre A–E; fatos conferidos no flash card ou na lei seca (**fonte de verdade jurídica: lei seca de `recursos/…/material/`**); pessoas e lugares fictícios (Fórum de Vila Esperança). Histórias: `estudar/<nº>-historia-<romano>.md` + `fixacao/historia-<romano>.md` + entrada em `fixacao/secao.json`; use as skills `/questao-tjsp` e `/simulado-tjsp`. Uma história entra em qualquer `.md` com `<!-- historia: XII -->`.
+Regras: questões **originais** (não copiar provas nem apostilas); gabarito distribuído entre A–E; fatos conferidos no flash card ou na lei seca (**fonte de verdade jurídica: lei seca de `recursos/…/material/`**); pessoas e lugares fictícios (Fórum de Vila Esperança). Histórias: `estudar/<nº>-historia-<romano>.md` + `fixacao/historia-<romano>.md` + entrada em `fixacao/secao.json`; use as skills `/questao-tjsp` e `/simulado-tjsp`. Uma história entra em qualquer `.md` com `<!-- historia: XII -->`. Numere os períodos da história como `(1) … (2) …` e cite na questão "período (N)": o site copia o período para dentro da questão.
 
 ## Prioridade de estudo (marcas nos flash cards)
 

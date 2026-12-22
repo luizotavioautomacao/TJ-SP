@@ -1,6 +1,8 @@
 // Plugin Ampulheta: cronômetro flutuante com start/pause, igual em front-end/ e DPE-SP/ (ao mudar, copie para os dois).
 //   const amp = Ampulheta.criar({ chave: 'tjsp:prova', depois: botao });  // entra à direita do botão; o tempo fica salvo em <chave>:tempo
 //   amp.start(); amp.pause(); amp.zerar(); amp.ms(); amp.rodando(); amp.trava(true); Ampulheta.formata(ms), Ampulheta.media(ms)
+//   Opção aoContinuar: com trava(true) o botão fica ativo ("Continuar a prova") e chama essa função em vez de começar o tempo.
+//   Fora da aba por TEMPOS.ausente o tempo para e, ao voltar, pergunta "Você ainda está por aí?".
 // A areia escoa em um ciclo; ao fim de cada ciclo a ampulheta dá meio giro e a areia volta para cima.
 window.Ampulheta = (() => {
   // ⏱️ Tempos (em milissegundos): troque aqui para testar
@@ -8,6 +10,7 @@ window.Ampulheta = (() => {
     ciclo: 10_000,     // areia escoa e a ampulheta vira a cada ciclo
     animacaoGiro: 900, // duração do meio giro
     atualiza: 250,     // de quanto em quanto tempo a tela é atualizada
+    ausente: 60_000,   // fora da aba por tanto tempo: o tempo para e, ao voltar, aparece o aviso
   };
   const CSS = `
 .ampulheta { display: inline-flex; align-items: center; gap: 8px; flex: none; padding: 5px 12px 5px 9px; border-radius: 99px; cursor: pointer;
@@ -26,7 +29,14 @@ window.Ampulheta = (() => {
   .bar-inner:has(.ampulheta) .progress { flex-basis: 100%; } }
 @media (max-width: 420px) { .ampulheta { gap: 5px; padding: 4px 8px 4px 6px; font-size: .85rem; } .ampulheta .a-vidro { width: 18px; height: 26px; } }
 @media (prefers-reduced-motion: reduce) { .ampulheta .a-fio { animation: none !important; } }
-@media print { .ampulheta { display: none !important; } }`;
+@media print { .ampulheta { display: none !important; } }
+.a-aviso { position: fixed; inset: 0; z-index: 1000; display: grid; place-items: center; padding: 16px; background: rgba(15,23,42,.45); }
+.a-aviso > div { max-width: 340px; padding: 22px; border-radius: 14px; background: var(--surface, #fff); color: inherit; box-shadow: 0 20px 50px rgba(0,0,0,.3); font: 500 1rem system-ui, sans-serif; text-align: center; }
+.a-aviso h2 { margin: 0 0 6px; font-size: 1.15rem; }
+.a-aviso p { margin: 0 0 16px; opacity: .8; font-size: .92rem; }
+.a-aviso .a-bt { display: flex; gap: 8px; justify-content: center; flex-wrap: wrap; }
+.a-aviso button { font: 600 .92rem system-ui, sans-serif; border-radius: 9px; padding: 9px 14px; cursor: pointer; border: 1.5px solid var(--border, #ccc); background: var(--surface, #fff); color: inherit; }
+.a-aviso button.principal { background: var(--accent, #1f4e79); border-color: var(--accent, #1f4e79); color: var(--surface, #fff); }`;
 
   const SVG = `<svg class="a-vidro" viewBox="0 0 24 34" aria-hidden="true">
     <defs><linearGradient id="a-areia" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f6d27a"/><stop offset="1" stop-color="#c8862a"/></linearGradient>
@@ -47,7 +57,9 @@ window.Ampulheta = (() => {
   // média curta aparece em segundos com uma casa ("0,5 s"), senão em mm:ss
   const media = ms => ms < 60000 ? (ms / 1000).toFixed(1).replace('.', ',') + ' s' : formata(ms);
 
-  function criar({ chave, depois } = {}) {
+  let limpaAusencia = null; // um só ouvinte de visibilidade, mesmo se criar() rodar de novo
+
+  function criar({ chave, depois, aoContinuar } = {}) {
     if (!document.getElementById('ampulheta-css')) {
       const st = document.createElement('style'); st.id = 'ampulheta-css'; st.textContent = CSS; document.head.appendChild(st);
     }
@@ -76,11 +88,11 @@ window.Ampulheta = (() => {
       if (n > ciclos && !matchMedia('(prefers-reduced-motion: reduce)').matches)
         svg.animate([{ transform: 'rotate(-180deg)' }, { transform: 'rotate(0deg)' }], { duration: TEMPOS.animacaoGiro, easing: 'ease-in-out' });
       ciclos = n;
-      const rotulo = desde ? 'Pausar o tempo' : t ? 'Continuar o tempo' : 'Start: começar o tempo';
+      const rotulo = desde ? 'Pausar o tempo' : travada && aoContinuar ? 'Continuar a prova' : t ? 'Continuar o tempo' : 'Start: começar o tempo';
       acao.textContent = desde ? '❚❚' : '▶';
       el.classList.toggle('rodando', !!desde);
       el.title = rotulo; el.setAttribute('aria-label', `${rotulo} (${formata(t)})`);
-      el.disabled = travada;
+      el.disabled = travada && !aoContinuar;
     }
     function start() {
       if (desde || travada) return;
@@ -88,15 +100,44 @@ window.Ampulheta = (() => {
       relogio = setInterval(() => { pinta(); salva(); }, TEMPOS.atualiza);
       pinta();
     }
-    function pause() {
+    function pause(em = Date.now()) { // em: instante em que o tempo deve ter parado
       if (!desde) return;
-      acumulado = ms(); desde = null; clearInterval(relogio);
+      acumulado += Math.max(0, em - desde); desde = null; clearInterval(relogio);
       salva(); pinta();
     }
     function zerar() { pause(); acumulado = 0; salva(); pinta(); }
     function trava(v) { if (v) pause(); travada = v; pinta(); }
-    el.onclick = () => (desde ? pause() : start());
-    addEventListener('pagehide', pause); // tempo com a página fechada não conta
+    el.onclick = () => (desde ? pause() : travada && aoContinuar ? aoContinuar() : start());
+    addEventListener('pagehide', () => pause()); // tempo com a página fechada não conta
+
+    // Saiu da aba: depois de TEMPOS.ausente o tempo para (no instante saída + ausente) e, ao voltar, pergunta se ainda está aí
+    function pergunta() {
+      if (document.querySelector('.a-aviso')) return;
+      const d = document.createElement('div'); d.className = 'a-aviso';
+      d.innerHTML = `<div role="alertdialog" aria-modal="true" aria-labelledby="a-tit"><h2 id="a-tit">Você ainda está por aí?</h2>
+        <p>O tempo foi pausado porque você ficou fora desta aba.</p>
+        <div class="a-bt"><button type="button" class="principal" data-a="seguir">Continuar estudando</button><button type="button" data-a="pausar">Pausar o tempo</button></div></div>`;
+      const fecha = seguir => { d.remove(); removeEventListener('keydown', tecla, true); if (seguir) start(); };
+      const tecla = e => { if (e.key === 'Escape') fecha(false); };
+      d.onclick = e => { const a = e.target.closest('[data-a]')?.dataset.a; if (a) fecha(a === 'seguir'); };
+      document.body.appendChild(d); addEventListener('keydown', tecla, true);
+      d.querySelector('[data-a=seguir]').focus();
+    }
+    limpaAusencia?.();
+    let saiuEm = null, tAus = null, rodavaAoSair = false;
+    const visivel = () => {
+      if (document.hidden) {
+        if (!desde) return;
+        saiuEm = Date.now(); rodavaAoSair = true;
+        tAus = setTimeout(() => { pause(saiuEm + TEMPOS.ausente); }, TEMPOS.ausente);
+        return;
+      }
+      clearTimeout(tAus);
+      if (rodavaAoSair && Date.now() - saiuEm >= TEMPOS.ausente) { pause(saiuEm + TEMPOS.ausente); pergunta(); }
+      rodavaAoSair = false;
+    };
+    document.addEventListener('visibilitychange', visivel);
+    limpaAusencia = () => { document.removeEventListener('visibilitychange', visivel); clearTimeout(tAus); };
     pinta();
     return { start, pause, zerar, trava, ms, rodando: () => !!desde };
   }

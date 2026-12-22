@@ -24,7 +24,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 <script src="https://cdn.jsdelivr.net/npm/marked@12.0.2/marked.min.js"></script>
-<script src="assets/ampulheta.js?v=5"></script>
+<script src="assets/ampulheta.js?v=6"></script>
 <script src="assets/questao.js?v=13"></script> <!-- ao mudar assets/*.js, suba o v (aqui e em ASSETS_V) para o navegador não usar a cópia antiga -->
 <style>
 :root {
@@ -128,6 +128,7 @@ hr { display: none; }
 /* Questões */
 .q { background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 18px 20px; margin: 14px 0; box-shadow: var(--shadow); scroll-margin-top: 16px; }
 .q-stem p { margin: 0 0 10px; }
+.q-stem .periodo-ref { margin: 0 0 10px; padding: 8px 12px; border-left: 3px solid var(--accent); background: var(--accent-soft); border-radius: 0 8px 8px 0; font-size: .92rem; }
 .q-stem ul { margin: 0 0 10px; padding-left: 22px; }
 .q-id { display: inline-block; font-weight: 700; font-size: .8rem; color: var(--accent); background: var(--accent-soft); border-radius: 6px; padding: 1px 8px; margin-right: 6px; vertical-align: 1px; }
 .opts { display: grid; gap: 8px; margin-top: 12px; }
@@ -203,6 +204,13 @@ hr { display: none; }
 .btn { font: 600 .92rem Inter, sans-serif; border-radius: 9px; padding: 10px 16px; cursor: pointer; border: 1.5px solid var(--border); background: var(--surface); color: var(--text); white-space: nowrap; }
 .btn.primary { background: var(--accent); border-color: var(--accent); color: var(--surface); }
 .btn.danger { border-color: var(--bad); color: var(--bad); }
+@media (min-width: 521px) { .bar-inner.conferido::after { content: ''; flex: none; width: var(--amp-w, 0px); } }
+.btn[hidden] { display: none; }
+.confirma { position: fixed; inset: 0; z-index: 1000; display: grid; place-items: center; padding: 16px; background: rgba(15,23,42,.45); }
+.confirma > div { max-width: 360px; padding: 22px; border-radius: 14px; background: var(--surface); box-shadow: 0 20px 50px rgba(0,0,0,.3); text-align: center; }
+.confirma h2 { margin: 0 0 6px; font-size: 1.1rem; }
+.confirma p { margin: 0 0 16px; color: var(--muted); font-size: .92rem; }
+.confirma .cf-bt { display: flex; gap: 8px; justify-content: center; flex-wrap: wrap; }
 .btn:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
 .q img, blockquote img, .md img { max-width: 100%; height: auto; vertical-align: middle; background: #fff; border-radius: 4px; }
 .q img[alt="símbolo"] { height: 1.15em; width: auto; border-radius: 0; }
@@ -339,7 +347,7 @@ h2.section { scroll-margin-top: 16px; }
       <div class="progress-label" id="progLabel"></div>
       <div class="progress-track"><div class="progress-fill" id="progFill"></div></div>
     </div>
-    <button class="btn" id="btnReset" type="button">Zerar</button>
+    <button class="btn" id="btnReset" type="button">Resetar</button>
     <button class="btn primary" id="btnCheck" type="button">Conferir</button>
   </div>
 </div>
@@ -593,7 +601,7 @@ function renderList(secoes) {
   app.innerHTML = `
     <h1>Estudos TJ-SP</h1>
     <p class="intro">Escrevente Técnico Judiciário · Vunesp. Suas respostas ficam salvas neste navegador;
-    use <b>Conferir</b> para ver o resultado, <b>Continuar</b> para voltar a responder sem perder as marcações e <b>Zerar</b> para recomeçar.</p>
+    use <b>Conferir</b> para ver o resultado, o <b>▶</b> da ampulheta (Continuar a prova) para voltar a responder sem perder as marcações e <b>Resetar</b> para recomeçar.</p>
     <p class="audios-link"><a class="card-link" href="?audios"><span aria-hidden="true">🎧</span><span><strong>Áudios</strong><span>Histórias e flash cards em áudio.</span></span></a></p>
     <nav class="sumario-home" aria-label="Sumário"><h2>Sumário</h2><ol>${secoes.map(sec => `
       <li><a href="#sec-${sec.pasta || 'outros'}" data-abre="${sec.pasta || 'outros'}">${sec.titulo}</a> <span class="exp-qtd">${sec.itens.length}</span></li>`).join('')}
@@ -644,6 +652,26 @@ const ajustaImagens = (text, file) => {
   return text.replace(/(!\[[^\]]*\]\()(?!https?:|\/)([^)]+\))/g, `$1${dir}$2`);
 };
 
+// Histórias numeradas "(1) ... (2) ...": a questão que cita "período (N)" traz o período dentro dela (sem rolar até o texto)
+function periodosDasQuestoes(text) {
+  const porQuestao = {}; let atual = {}, bloco = [];
+  const fecha = () => {
+    const t = bloco.join(' ').replace(/\s+/g, ' ').trim(); bloco = [];
+    if (!/\(1\)\s/.test(t) || !/\(2\)\s/.test(t)) return;
+    atual = {}; for (const m of t.matchAll(/\((\d+)\)\s+([\s\S]*?)(?=\s*\(\d+\)\s|$)/g)) atual[m[1]] = m[2].trim();
+  };
+  for (const l of text.split('\n')) {
+    if (/^>/.test(l)) { bloco.push(l.replace(/^>\s?/, '')); continue; }
+    if (bloco.length) fecha();
+    const q = l.match(/^\*\*([A-Za-z]+-?\d+)\.\*\*/); if (q) porQuestao[q[1]] = atual;
+  }
+  return porQuestao;
+}
+const periodosHtml = (stem, mapa) => {
+  const ns = [...new Set([...stem.matchAll(/per[ií]odos?\s*\(?(\d+)\)?/gi)].map(m => m[1]))].filter(n => mapa[n]);
+  return ns.map(n => `<blockquote class="periodo-ref"><strong>📖 Período (${n})</strong> ${mdi(mapa[n])}</blockquote>`).join('');
+};
+
 async function renderSimulado(sim) {
   let text;
   try { const r = await fetch(sim.file, { cache: 'no-cache' }); if (!r.ok) throw 0; text = await comporFixacao(await comporHistorias(await r.text())); }
@@ -651,6 +679,7 @@ async function renderSimulado(sim) {
 
   text = ajustaImagens(text, sim.file);
   const data = parse(text);
+  const periodos = periodosDasQuestoes(text);
   const qs = data.segs.filter(s => s.type === 'q');
   const key = 'tjsp:' + sim.id;
   let state = store.get(key) || { answers: {}, checked: false };
@@ -684,7 +713,7 @@ async function renderSimulado(sim) {
     if (s.type === 'section') return `<h2 class="section" id="${secId[s.title]}">${mdi(s.title)}</h2>`;
     if (s.type === 'md') return md(s.text);
     return Questao.html({ // markup comum: assets/questao.js
-      id: s.id, tag: s.tag ? mdi(s.tag) : '', stem: md(s.stem.join('\n')),
+      id: s.id, tag: s.tag ? mdi(s.tag) : '', stem: md(s.stem.join('\n')) + periodosHtml(s.stem.join(' '), periodos[s.id] || {}),
       dica: s.dica.length ? md(s.dica.join('\n')) : '',
       options: s.options.map(o => ({ letter: o.letter, html: mdi(o.text) })),
       aux: s.aux.length ? md(s.aux.join('\n')).replace(/^<p>/, '').replace(/<\/p>\s*$/, '') : '',
@@ -714,10 +743,9 @@ async function renderSimulado(sim) {
   });
 
   const bar = document.getElementById('bar'); bar.hidden = false;
-  const btnCheck = document.getElementById('btnCheck');
-  ampulheta = Ampulheta.criar({ chave: key, depois: btnCheck });
-  const btnReset = document.getElementById('btnReset');
-  let resetTimer;
+  const btnCheck = document.getElementById('btnCheck'), btnReset = document.getElementById('btnReset');
+  // Depois de Conferir, o botão Continuar some: o ▶ da ampulheta faz esse papel (volta a responder e o tempo volta a contar)
+  ampulheta = Ampulheta.criar({ chave: key, depois: btnCheck, aoContinuar: () => { btnCheck.onclick(); ampulheta.start(); } });
 
   // Conferir mostra o gabarito; Continuar esconde o gabarito e mantém as respostas marcadas
   btnCheck.onclick = () => {
@@ -728,16 +756,23 @@ async function renderSimulado(sim) {
     state.checked = !state.checked; save(); paint();
     if (ancora) window.scrollBy({ top: ancora.getBoundingClientRect().top - antes, behavior: 'instant' });
   };
+  // Resetar apaga respostas e tempo: pede confirmação (foco em Cancelar; Esc e clique fora cancelam)
   btnReset.onclick = () => {
-    if (!btnReset.classList.contains('danger')) {
-      btnReset.classList.add('danger'); btnReset.textContent = 'Confirmar?';
-      clearTimeout(resetTimer);
-      resetTimer = setTimeout(() => { btnReset.classList.remove('danger'); btnReset.textContent = 'Zerar'; }, 3000);
-      return;
-    }
-    clearTimeout(resetTimer); btnReset.classList.remove('danger'); btnReset.textContent = 'Zerar';
-    state = { answers: {}, checked: false, riscadas: {} }; save(); ampulheta.zerar(); paint();
-    window.scrollTo({ top: 0, behavior: 'smooth' });
+    if (document.querySelector('.confirma')) return;
+    const d = document.createElement('div'); d.className = 'confirma';
+    d.innerHTML = `<div role="alertdialog" aria-modal="true" aria-labelledby="cf-tit"><h2 id="cf-tit">Você tem certeza que quer recomeçar a prova do zero?</h2>
+      <p>As respostas marcadas e o tempo serão apagados.</p>
+      <div class="cf-bt"><button type="button" class="btn" data-r="nao">Cancelar</button><button type="button" class="btn danger" data-r="sim">Sim, recomeçar</button></div></div>`;
+    const fecha = sim => {
+      d.remove(); removeEventListener('keydown', tecla, true);
+      if (!sim) return;
+      state = { answers: {}, checked: false, riscadas: {} }; save(); ampulheta.zerar(); paint();
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    };
+    const tecla = e => { if (e.key === 'Escape') fecha(false); };
+    d.onclick = e => { if (e.target === d) fecha(false); const r = e.target.closest('[data-r]')?.dataset.r; if (r) fecha(r === 'sim'); };
+    document.body.appendChild(d); addEventListener('keydown', tecla, true);
+    d.querySelector('[data-r=nao]').focus();
   };
 
   // Importar respostas dadas nos conjuntos por história (seção Comece aqui) para o simulado completo
@@ -807,7 +842,19 @@ async function renderSimulado(sim) {
     document.getElementById('progLabel').textContent = state.checked
       ? `${correct} de ${qs.length} acertos`
       : `${answered} de ${qs.length} respondidas`;
-    btnCheck.textContent = state.checked ? 'Continuar' : 'Conferir';
+    // A ampulheta desliza da posição antiga para a nova (FLIP): mede antes, muda o layout, mede depois
+    const barra = document.querySelector('.bar-inner'), amp = document.querySelector('.ampulheta');
+    const muda = amp && barra.classList.contains('conferido') !== state.checked;
+    const xAntes = muda ? amp.getBoundingClientRect().left : 0;
+    btnCheck.hidden = state.checked; // conferido: quem continua é o ▶ da ampulheta
+    // A ampulheta vai para o lugar do Conferir e o Resetar não anda: um espaçador (::after) guarda a largura dela à direita
+    barra.classList.toggle('conferido', state.checked);
+    if (amp) barra.style.setProperty('--amp-w', amp.offsetWidth + 'px');
+    if (muda && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
+      const dx = xAntes - amp.getBoundingClientRect().left;
+      if (dx) amp.animate([{ transform: `translateX(${dx}px)` }, { transform: 'translateX(0)' }], { duration: 550, easing: 'cubic-bezier(.4, 0, .2, 1)' });
+    }
+    btnCheck.textContent = 'Conferir';
     btnCheck.title = state.checked ? 'Esconde o gabarito e volta a responder, mantendo as respostas marcadas' : 'Mostra o resultado e o gabarito comentado';
 
     const res = document.getElementById('result');
@@ -842,7 +889,7 @@ async function renderSimulado(sim) {
       ${leisEl ? `<p class="hint leis-link">🔎 No fim da página: <a href="#leis">leis para aprofundar</a> (${leisEl.querySelectorAll('li').length} questões).</p>` : aprofEl ? `<p class="hint leis-link">🔬 No fim da página: <a href="#aprof">aprofundamento</a> dos artigos destas questões.</p>` : ''}
       ${Object.keys(byTag).length ? `<div class="sumario-t">Por matéria</div>` : ''}
       <table>${(Object.keys(byTag).length ? Object.entries(byTag) : Object.entries(bySec)).map(([s, v]) => `<tr><td>${byTag[s] ? `<a href="#q-${v.primeira}" title="Ir para a primeira questão de ${s.replace(/"/g, '&quot;')}">${mdi(s)}</a>` : secId[s] ? `<a href="#${secId[s]}" title="Ir para as questões de ${s.replace(/"/g, '&quot;')}">${mdi(s)}</a>` : mdi(s)}</td><td>${v.anul ? `<span class="anul" title="Questões anuladas contam como acerto">${plural(v.anul, 'anulada', 'anuladas')}</span>` : ''}${v.ok}/${v.n}</td></tr>`).join('')}</table>
-      <p class="hint">Clique numa matéria para ir às questões dela. As explicações aparecem embaixo de cada questão. Clique em <b>Continuar</b> para esconder o gabarito e seguir respondendo (as respostas marcadas ficam) ou em <b>Zerar</b> para recomeçar do zero.</p>
+      <p class="hint">Clique numa matéria para ir às questões dela. As explicações aparecem embaixo de cada questão. Clique no <b>▶</b> da ampulheta (Continuar a prova) para esconder o gabarito e seguir respondendo (as respostas marcadas ficam) ou em <b>Resetar</b> para recomeçar do zero.</p>
     </div>`;
   }
   paint();
@@ -883,7 +930,7 @@ function botaoCopiar(slot, texto) {
   slot.replaceWith(b);
 }
 
-// Botão discreto no canto inferior direito; aparece depois de rolar e fica acima da barra de Conferir/Zerar
+// Botão discreto no canto inferior direito; aparece depois de rolar e fica acima da barra de Conferir/Resetar
 // Botão "← Voltar" flutuante: depois de seguir um link de âncora (#id na mesma página ou ?doc=...#id em outra), leva de volta
 // ao ponto exato do clique e some. Guarda a origem em sessionStorage; some também se o usuário voltar pelo navegador.
 (function voltaAncora() {
