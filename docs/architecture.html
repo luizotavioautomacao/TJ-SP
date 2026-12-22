@@ -7410,6 +7410,18 @@ html:is([data-reader-rail="true"], [data-reader-rail="overlay"]) .rail-controls 
 html:is([data-reader-rail="true"], [data-reader-rail="overlay"]) .node-outline:not([hidden]) {
   order: -1; margin-top: 0; margin-bottom: 0.25rem; border-top: 0; border-bottom: 1px solid var(--panel-border);
 }
+/* Botão "Notas e índice" (aparece com o painel recolhido): respiração lenta só do halo (sem escalar o texto) */
+@keyframes rail-respira {
+  0%, 100% { box-shadow: 0 0 0 0 color-mix(in srgb, var(--frontend-stroke) 45%, transparent), 0 0 4px 0 color-mix(in srgb, var(--frontend-stroke) 25%, transparent); }
+  50% { box-shadow: 0 0 0 9px color-mix(in srgb, var(--frontend-stroke) 0%, transparent), 0 0 16px 3px color-mix(in srgb, var(--frontend-stroke) 45%, transparent); }
+}
+#rail-reveal:not([hidden]) {
+  color: var(--text); background: var(--panel);
+  border: 1.5px solid var(--frontend-stroke); border-radius: 999px; font-weight: 600;
+  animation: rail-respira 4.5s ease-in-out infinite;
+}
+#rail-reveal:hover, #rail-reveal:focus-visible { animation-play-state: paused; }
+@media (prefers-reduced-motion: reduce) { #rail-reveal:not([hidden]) { animation: none; } }
 </style>
 </head>
 <body>
@@ -15143,7 +15155,7 @@ aluno · Navegador do aluno — As respostas e marcações ficam salvas no naveg
           var comfortWidth = labelWidth(RAIL_COMFORT_PRIMARY_PX);
           var comfortable = fitsReadable && (!comfortWidth || comfortWidth + chrome.diagramX + railExtra <= maxWidth);
           var collapsedPreference = readPreference(RAIL_COLLAPSED_KEY);
-          if (collapsedPreference === '1' || (collapsedPreference !== '0' && !comfortable)) mode = 'collapsed';
+          if (collapsedPreference === '1') mode = 'collapsed'; else if (collapsedPreference !== '0' && !comfortable) mode = 'bottom';
           else mode = fitsReadable ? 'true' : 'overlay';
         }
         // Height-fit families with notes below the fold may shrink to their
