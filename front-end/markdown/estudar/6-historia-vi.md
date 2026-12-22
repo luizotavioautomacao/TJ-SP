@@ -3,6 +3,7 @@
 > Lei 10.261/1968, **artigos [241](?doc=direito/2-direito-administrativo#est-art-241) a [311](?doc=direito/2-direito-administrativo#est-art-311)**: deveres e proibições, penalidades e prescrição, e o procedimento disciplinar (seções 4, 5 e 6 do flash card de Direito Administrativo, com prioridade para os artigos ⭐).
 > Leia a história, responda as 20 questões e confira. Personagens e lugares são fictícios (Fórum de Vila Esperança).
 > Para usar em uma prova, simulado ou aula, ponha numa linha do arquivo: `<!-- historia: VI -->`.
+> Legenda das marcas nas questões: ⭐ = núcleo 80/20 (`planos/regra-pareto.md`) · 🔥 = alta probabilidade (`planos/temas-alta-probabilidade.md`). Questão sem marca: tema fora dos dois planos (veja `planos/temas-complementares.md`).
 
 ---
 
@@ -20,7 +21,7 @@
 >
 > (13) Enquanto isso, Jonas, escrevente com sete anos de casa e nenhuma punição, derrubou sem querer um notebook do fórum, que quebrou. (14) Ele procurou Seu Zé no mesmo dia e se ofereceu para pagar o conserto inteiro.
 
-**VI-1.** {Língua Portuguesa} De acordo com o texto, Paula deixou de cumprir a ordem de Seu Zé porque
+**VI-1.** {Língua Portuguesa} ⭐🔥 De acordo com o texto, Paula deixou de cumprir a ordem de Seu Zé porque
 
 > 📚 Na interpretação, a causa está no período (4): "a ordem era manifestamente ilegal". Desconfie de alternativas que trazem motivos plausíveis, mas não escritos, como medo ou amizade.
 
@@ -40,7 +41,7 @@
 - [ ] D) marcar a elipse do verbo.
 - [ ] E) separar orações coordenadas assindéticas.
 
-**VI-3.** {Direito Administrativo} A conduta de Paula diante da ordem de destruir a certidão está de acordo com a Lei 10.261/1968 porque
+**VI-3.** {Direito Administrativo} ⭐🔥 A conduta de Paula diante da ordem de destruir a certidão está de acordo com a Lei 10.261/1968 porque
 
 > 📚 O artigo 241 também traz o dever de **representar sobre irregularidades** de que tiver conhecimento e de guardar **sigilo** sobre despachos, decisões e providências. A dignidade exigida vale na vida pública **e na privada**.
 
@@ -52,7 +53,7 @@
 - [ ] D) o dever de obediência só vale para ordens do juiz.
 - [ ] E) é dever cumprir as ordens superiores, representando quando forem manifestamente ilegais.
 
-**VI-4.** {Direito Administrativo} Vender perfumes aos colegas com lista de encomendas no mural e levar o processo para casa sem permissão são, pela Lei 10.261/1968,
+**VI-4.** {Direito Administrativo} ⭐🔥 Vender perfumes aos colegas com lista de encomendas no mural e levar o processo para casa sem permissão são, pela Lei 10.261/1968,
 
 > 📚 Também são proibições do artigo 242: referir-se depreciativamente a autoridades (a crítica em trabalho assinado é permitida), entreter-se com atividades estranhas ao serviço, tratar de interesses particulares na repartição e usar material do serviço em serviço particular.
 
@@ -64,7 +65,7 @@
 - [ ] D) deveres descumpridos que não geram nenhuma punição.
 - [ ] E) condutas proibidas apenas se houver prejuízo ao erário.
 
-**VI-5.** {Direito Administrativo} Renato quer saber o que poderia fazer sem violar o [artigo 243](?doc=direito/2-direito-administrativo#est-art-243) da Lei 10.261/1968. Ele **poderia**
+**VI-5.** {Direito Administrativo} ⭐🔥 Renato quer saber o que poderia fazer sem violar o [artigo 243](?doc=direito/2-direito-administrativo#est-art-243) da Lei 10.261/1968. Ele **poderia**
 
 > 📚 Ficam fora das proibições: participar de sociedade em que o **Estado é acionista** e dirigir ou integrar **cooperativas e associações de classe** (artigo 243, §ú, e 243-A). Advocacia administrativa leva a demissão a bem do serviço público (artigo 257, IX).
 
@@ -76,7 +77,7 @@
 - [ ] D) ser quotista de uma sociedade comercial, sem participar da gerência.
 - [ ] E) emprestar dinheiro a juros abusivos aos colegas.
 
-**VI-6.** {Direito Administrativo} A irmã de Renato trabalhava sob as ordens imediatas dele, em função que não era de confiança. Pela Lei 10.261/1968, essa situação
+**VI-6.** {Direito Administrativo} ⭐🔥 A irmã de Renato trabalhava sob as ordens imediatas dele, em função que não era de confiança. Pela Lei 10.261/1968, essa situação
 
 > 📚 Compare: na Lei de Improbidade (artigo 11, XI), o nepotismo vai até o **3º grau**, inclusive o cruzado; no Estatuto, a vedação é até o **2º grau**.
 
@@ -88,7 +89,7 @@
 - [ ] D) é permitida, desde que o chefe autorize por escrito.
 - [ ] E) é vedada até o 4º grau, sem exceção.
 
-**VI-7.** {Direito Administrativo} Renato responde ao processo administrativo e, pelo mesmo fato, ao inquérito policial. Sobre as esferas de responsabilidade, é correto afirmar que
+**VI-7.** {Direito Administrativo} ⭐🔥 Renato responde ao processo administrativo e, pelo mesmo fato, ao inquérito policial. Sobre as esferas de responsabilidade, é correto afirmar que
 
 > 📚 O processo administrativo só fica **sobrestado** à espera de decisão judicial por **despacho motivado** da autoridade competente para punir (artigo 250, §3º). Se o fato também é crime, o inquérito policial é instaurado **simultaneamente** (artigo 302).
 
@@ -100,7 +101,7 @@
 - [ ] D) a responsabilidade administrativa exime a civil.
 - [ ] E) o processo administrativo fica suspenso automaticamente até o fim da ação penal.
 
-**VI-8.** {Direito Administrativo} Assinale a alternativa que traz uma penalidade que **não** existe na Lei 10.261/1968.
+**VI-8.** {Direito Administrativo} ⭐🔥 Assinale a alternativa que traz uma penalidade que **não** existe na Lei 10.261/1968.
 
 > 📚 As 6 penas: repreensão, suspensão, multa, demissão, demissão a bem do serviço público e cassação de aposentadoria ou disponibilidade. A cassação atinge o inativo que, **quando em atividade**, praticou falta punível com demissão (artigo 259). Pegadinha: a **suspensão do pagamento** de quem deixa de atender exigência com prazo certo (artigo 262) **não é pena disciplinar**.
 
@@ -112,7 +113,7 @@
 - [ ] D) Demissão a bem do serviço público.
 - [ ] E) Advertência.
 
-**VI-9.** {Direito Administrativo} Sobre a repreensão e a suspensão na Lei 10.261/1968, é correto afirmar que
+**VI-9.** {Direito Administrativo} ⭐🔥 Sobre a repreensão e a suspensão na Lei 10.261/1968, é correto afirmar que
 
 > 📚 A suspensão pode ser **convertida em multa** de 50% por dia de vencimento, e o servidor **continua trabalhando** (artigo 254, §2º). A dosimetria considera natureza e gravidade, danos, circunstâncias e antecedentes (artigo 252). Quem aplica (artigo 260): Chefes de Gabinete **até suspensão**, Coordenadores até suspensão de **60 dias**, Diretores de Departamento e Divisão até **30 dias**; com vários infratores, a autoridade da pena mais grave.
 
@@ -138,7 +139,7 @@
 - [ ] D) R$ 3.000,00.
 - [ ] E) R$ 2.000,00.
 
-**VI-11.** {Direito Administrativo} Receber dinheiro de uma parte para atrasar o andamento de um processo sujeita Renato, pela Lei 10.261/1968, à pena de
+**VI-11.** {Direito Administrativo} ⭐🔥 Receber dinheiro de uma parte para atrasar o andamento de um processo sujeita Renato, pela Lei 10.261/1968, à pena de
 
 > 📚 Demissão simples (artigo 256): procedimento irregular grave, ineficiência (se impossível readaptar), aplicação indevida de dinheiro público e inassiduidade. A bem do serviço (artigo 257): crime contra a Administração, propina, insubordinação grave, ato de improbidade, entre outros. Na inassiduidade, **não se instaura** processo contra quem pediu exoneração, e o processo só de inassiduidade se extingue se o pedido vier até o interrogatório (artigos 309 e 310).
 
@@ -150,7 +151,7 @@
 - [ ] D) demissão simples, por inassiduidade.
 - [ ] E) multa, apenas.
 
-**VI-12.** {Direito Administrativo} Sobre a prescrição das infrações disciplinares na Lei 10.261/1968, é correto afirmar que
+**VI-12.** {Direito Administrativo} ⭐🔥 Sobre a prescrição das infrações disciplinares na Lei 10.261/1968, é correto afirmar que
 
 > 📚 Se a infração também é crime, vale o prazo da prescrição penal **em abstrato**, quando superior a 5 anos. A prescrição **não corre** enquanto o processo estiver sobrestado aguardando decisão judicial, durante o TAC e com a sindicância suspensa.
 
@@ -234,7 +235,7 @@
 - [ ] D) 20 anos.
 - [ ] E) 10 anos.
 
-**VI-19.** {Raciocínio Lógico} Considere verdadeira a afirmação: "Se a falta pode gerar demissão, então o processo administrativo é obrigatório." Uma afirmação **equivalente** é:
+**VI-19.** {Raciocínio Lógico} ⭐ Considere verdadeira a afirmação: "Se a falta pode gerar demissão, então o processo administrativo é obrigatório." Uma afirmação **equivalente** é:
 
 > 📚 A contrapositiva ("se não Q, então não P") é sempre equivalente ao condicional. A recíproca ("se Q, então P") e a inversa ("se não P, então não Q") não são.
 

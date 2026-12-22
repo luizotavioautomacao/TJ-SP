@@ -3,6 +3,7 @@
 > Constituição Federal: os **pares que a Vunesp adora confundir** (quadro final do flash card de Direito Constitucional), com os artigos de cada lado do par (artigo 5º, artigo 12, artigos 37 a 41 e artigo 92).
 > Leia a história, responda as 21 questões e confira. Personagens e lugares são fictícios (Fórum de Vila Esperança).
 > Para usar em uma prova, simulado ou aula, ponha numa linha do arquivo: `<!-- historia: V -->`.
+> Legenda das marcas nas questões: ⭐ = núcleo 80/20 (`planos/regra-pareto.md`) · 🔥 = alta probabilidade (`planos/temas-alta-probabilidade.md`). Questão sem marca: tema fora dos dois planos (veja `planos/temas-complementares.md`).
 
 ---
 
@@ -18,7 +19,7 @@
 >
 > (9) No fim do dia, a juíza comentou com Diego as notícias da semana: Tânia, escrevente estável demitida ilegalmente, voltaria ao cargo por sentença, e o colega que ocupava a vaga dela, também estável, voltaria ao cargo de origem. (10) "Eu sou vitalícia; você e Tânia são estáveis. Não é a mesma coisa", disse Helena.
 
-**V-1.** {Língua Portuguesa} De acordo com o texto, os policiais puderam entrar na segunda casa sem mandado porque
+**V-1.** {Língua Portuguesa} ⭐🔥 De acordo com o texto, os policiais puderam entrar na segunda casa sem mandado porque
 
 > 📚 Interpretação: a causa vem no próprio período (3), introduzida por "porque". A primeira casa e a segunda tratam de situações diferentes; não misture os dois motivos.
 
@@ -28,7 +29,7 @@
 - [ ] D) já era dia quando entraram.
 - [ ] E) tinham o mesmo mandado da primeira casa.
 
-**V-2.** {Língua Portuguesa} No período (1), em "quis cumpri-lo à noite", o acento indicativo de crase está correto porque
+**V-2.** {Língua Portuguesa} ⭐🔥 No período (1), em "quis cumpri-lo à noite", o acento indicativo de crase está correto porque
 
 > 📚 Locuções adverbiais femininas de tempo, modo e lugar levam crase: **à noite**, **às pressas**, **à tarde**, **às 15h**. Antes de "noite" sem artigo e com outro sentido ("de noite"), não há crase.
 
@@ -38,7 +39,7 @@
 - [ ] D) "à noite" é locução adverbial de tempo formada por palavra feminina.
 - [ ] E) há crase antes de qualquer complemento verbal.
 
-**V-3.** {Direito Constitucional} Sobre as duas entradas em casas narradas na história, é correto afirmar, de acordo com a Constituição Federal, que
+**V-3.** {Direito Constitucional} ⭐🔥 Sobre as duas entradas em casas narradas na história, é correto afirmar, de acordo com a Constituição Federal, que
 
 > 📚 **Ordem judicial: só de dia. Flagrante, desastre e socorro: dia ou noite.** O consentimento do morador permite a entrada a qualquer hora.
 
@@ -50,7 +51,7 @@
 - [ ] D) nenhuma entrada sem consentimento é permitida à noite.
 - [ ] E) a ordem judicial dispensa o horário se expedida no plantão.
 
-**V-4.** {Direito Constitucional} A associação de moradores apenas avisou a Prefeitura da passeata. Sobre reunião e associação, a Constituição Federal estabelece que
+**V-4.** {Direito Constitucional} ⭐🔥 A associação de moradores apenas avisou a Prefeitura da passeata. Sobre reunião e associação, a Constituição Federal estabelece que
 
 > 📚 A reunião deve ser **pacífica, sem armas**, em local aberto, e não pode frustrar outra já convocada para o mesmo local. A associação deve ter fins lícitos; a **paramilitar** é vedada. A **dissolução compulsória** só vem com decisão judicial **transitada em julgado** (XIX).
 
@@ -62,7 +63,7 @@
 - [ ] D) a reunião pode ser armada, se pacífica.
 - [ ] E) a reunião exige apenas prévio aviso, sem autorização, e a criação de associação independe de autorização.
 
-**V-5.** {Direito Constitucional} O Prefeito quis "fechar a associação" por portaria. Pela Constituição Federal,
+**V-5.** {Direito Constitucional} ⭐🔥 O Prefeito quis "fechar a associação" por portaria. Pela Constituição Federal,
 
 > 📚 Ninguém é obrigado a se associar nem a permanecer associado (artigo 5º, XX). As associações, autorizadas expressamente, podem representar seus filiados (XXI).
 
@@ -74,7 +75,7 @@
 - [ ] D) a dissolução e a suspensão podem ser feitas por portaria.
 - [ ] E) a dissolução depende apenas de decisão judicial, mesmo sem trânsito em julgado.
 
-**V-6.** {Direito Constitucional} A Prefeitura ocupou o galpão de Seu Aurélio durante a enchente e desapropriou um terreno para a creche. Pela Constituição Federal,
+**V-6.** {Direito Constitucional} ⭐🔥 A Prefeitura ocupou o galpão de Seu Aurélio durante a enchente e desapropriou um terreno para a creche. Pela Constituição Federal,
 
 > 📚 A requisição exige **iminente perigo público**. A desapropriação pode ser por **necessidade ou utilidade pública, ou interesse social**.
 
@@ -86,7 +87,7 @@
 - [ ] D) a desapropriação dispensa indenização quando o fim é uma creche.
 - [ ] E) nenhuma das duas gera indenização.
 
-**V-7.** {Direito Constitucional} Os advogados dos presos por racismo e por tráfico pediram fiança. Pela Constituição Federal,
+**V-7.** {Direito Constitucional} ⭐🔥 Os advogados dos presos por racismo e por tráfico pediram fiança. Pela Constituição Federal,
 
 > 📚 Macete **RAÇÃO**: só **racismo** e **ação de grupos armados** são imprescritíveis. **TTTH** (tortura, tráfico, terrorismo e hediondos): inafiançáveis e sem graça ou anistia, mas **prescrevem**.
 
@@ -98,7 +99,7 @@
 - [ ] D) os dois são inafiançáveis; o racismo é imprescritível, e o tráfico é insuscetível de graça ou anistia, mas prescreve.
 - [ ] E) o tráfico é inafiançável, mas o racismo admite fiança.
 
-**V-8.** {Direito Constitucional} Ana, brasileira naturalizada, é acusada de tráfico de drogas praticado depois da naturalização. Pela Constituição Federal, ela
+**V-8.** {Direito Constitucional} ⭐🔥 Ana, brasileira naturalizada, é acusada de tráfico de drogas praticado depois da naturalização. Pela Constituição Federal, ela
 
 > 📚 O **nato nunca** é extraditado. O **estrangeiro** não é extraditado por **crime político ou de opinião** (artigo 5º, LII).
 
@@ -110,7 +111,7 @@
 - [ ] D) só pode ser extraditada por crime político.
 - [ ] E) só pode ser extraditada se perder antes a nacionalidade.
 
-**V-9.** {Direito Constitucional} Seu Lauro queria saber o que constava sobre ele no cadastro de um órgão público. Se o pedido fosse negado, o remédio constitucional adequado seria
+**V-9.** {Direito Constitucional} ⭐🔥 Seu Lauro queria saber o que constava sobre ele no cadastro de um órgão público. Se o pedido fosse negado, o remédio constitucional adequado seria
 
 > 📚 **HC:** liberdade de locomoção, impetrado por qualquer pessoa, sem advogado. **MS:** direito líquido e certo **não amparado por HC ou HD** (residual).
 
@@ -122,7 +123,7 @@
 - [ ] D) o mandado de injunção.
 - [ ] E) o habeas data.
 
-**V-10.** {Direito Constitucional} Sobre a gratuidade prevista na Constituição Federal, é correto afirmar que
+**V-10.** {Direito Constitucional} ⭐🔥 Sobre a gratuidade prevista na Constituição Federal, é correto afirmar que
 
 > 📚 O mandado de segurança e a ação popular **não** estão na lista de gratuidade para todos. A assistência jurídica integral e gratuita é para quem **comprovar insuficiência de recursos** (artigo 5º, LXXIV).
 
@@ -134,7 +135,7 @@
 - [ ] D) o mandado de segurança é sempre gratuito.
 - [ ] E) nenhuma ação constitucional é gratuita.
 
-**V-11.** {Direito Constitucional} O filho de Diego nasceu em Lisboa, de pai brasileiro, e foi registrado no consulado brasileiro. Pela Constituição Federal, ele é
+**V-11.** {Direito Constitucional} 🔥 O filho de Diego nasceu em Lisboa, de pai brasileiro, e foi registrado no consulado brasileiro. Pela Constituição Federal, ele é
 
 > 📚 Artigo 12, I, "a": nascido **no Brasil**, ainda que de pais estrangeiros, desde que não estejam a serviço de seu país. Artigo 12, I, "b": nascido fora, de pai ou mãe **a serviço do Brasil**.
 
@@ -146,7 +147,7 @@
 - [ ] D) brasileiro nato só se o pai estivesse a serviço do Brasil.
 - [ ] E) português equiparado.
 
-**V-12.** {Direito Constitucional} Inês, portuguesa, mora em Vila Esperança com residência permanente. Pela Constituição Federal, havendo reciprocidade em favor dos brasileiros, ela
+**V-12.** {Direito Constitucional} 🔥 Inês, portuguesa, mora em Vila Esperança com residência permanente. Pela Constituição Federal, havendo reciprocidade em favor dos brasileiros, ela
 
 > 📚 Originários de **países de língua portuguesa** podem se naturalizar com só **1 ano de residência ininterrupta** e idoneidade moral (artigo 12, II, "a"). Equiparação e naturalização são caminhos diferentes.
 
@@ -158,7 +159,7 @@
 - [ ] D) recebe os direitos de brasileiro, salvo os casos da Constituição, sem deixar de ser portuguesa.
 - [ ] E) não tem nenhum direito de brasileiro.
 
-**V-13.** {Direito Constitucional} No fórum, a chefia de uma seção foi dada a uma pessoa de fora do serviço público. Sobre funções de confiança e cargos em comissão, a Constituição Federal estabelece que
+**V-13.** {Direito Constitucional} ⭐🔥 No fórum, a chefia de uma seção foi dada a uma pessoa de fora do serviço público. Sobre funções de confiança e cargos em comissão, a Constituição Federal estabelece que
 
 > 📚 Os dois servem só para **direção, chefia e assessoramento**.
 
@@ -170,7 +171,7 @@
 - [ ] D) os dois podem ser usados para atividades técnicas comuns.
 - [ ] E) os cargos em comissão exigem concurso público.
 
-**V-14.** {Direito Constitucional} Sobre a criação das entidades da Administração indireta, a Constituição Federal estabelece que
+**V-14.** {Direito Constitucional} ⭐🔥 Sobre a criação das entidades da Administração indireta, a Constituição Federal estabelece que
 
 > 📚 Lei complementar define as áreas de atuação da **fundação**. A proibição de acumular cargos alcança empregos e funções em todas essas entidades (artigo 37, XVII).
 
@@ -182,7 +183,7 @@
 - [ ] D) a sociedade de economia mista é criada por lei, e a autarquia é autorizada.
 - [ ] E) lei específica cria a autarquia e autoriza a criação da empresa pública.
 
-**V-15.** {Direito Constitucional} Marcos, escrevente, foi eleito vereador. Pela Constituição Federal, se houver compatibilidade de horários,
+**V-15.** {Direito Constitucional} ⭐🔥 Marcos, escrevente, foi eleito vereador. Pela Constituição Federal, se houver compatibilidade de horários,
 
 > 📚 Mandato **federal, estadual ou distrital**: o servidor fica afastado do cargo (artigo 38, I). Prefeito: afastado, pode **optar** pela remuneração (artigo 38, II).
 
@@ -194,7 +195,7 @@
 - [ ] D) ele se afasta sem remuneração.
 - [ ] E) ele só pode acumular se for estável.
 
-**V-16.** {Direito Constitucional} Tânia, estável, teve a demissão invalidada por sentença, e o colega estável que ocupava a vaga dela voltou ao cargo de origem. Pela Constituição Federal, os nomes dessas duas situações são, respectivamente,
+**V-16.** {Direito Constitucional} ⭐🔥 Tânia, estável, teve a demissão invalidada por sentença, e o colega estável que ocupava a vaga dela voltou ao cargo de origem. Pela Constituição Federal, os nomes dessas duas situações são, respectivamente,
 
 > 📚 Readaptação: na CF ([artigo 37](?doc=direito/1-direito-constitucional#cf-art-37), [§13](?doc=direito/1-direito-constitucional#cf-art-37-p-13)), o servidor mantém a remuneração do **cargo de origem**; na Lei 10.261 ([artigo 41](?doc=direito/2-direito-administrativo#est-art-41)), a readaptação não aumenta nem reduz o vencimento. Também é par que a Vunesp troca.
 
@@ -206,7 +207,7 @@
 - [ ] D) aproveitamento e disponibilidade.
 - [ ] E) readmissão e remoção.
 
-**V-17.** {Direito Constitucional} Pela Constituição Federal, o tempo de contribuição de outro ente federativo e o tempo de serviço correspondente contam, respectivamente, para
+**V-17.** {Direito Constitucional} ⭐🔥 Pela Constituição Federal, o tempo de contribuição de outro ente federativo e o tempo de serviço correspondente contam, respectivamente, para
 
 > 📚 Extinto o cargo, o estável fica em **disponibilidade com remuneração proporcional ao tempo de serviço**, até ser aproveitado (artigo 41, §3º). Proporcional, não integral.
 
@@ -232,7 +233,7 @@
 - [ ] D) 11 de março de 2026.
 - [ ] E) 10 de março de 2030.
 
-**V-19.** {Direito Constitucional} Helena disse que é vitalícia, e Diego e Tânia são estáveis. Sobre a diferença, é correto afirmar que
+**V-19.** {Direito Constitucional} ⭐🔥 Helena disse que é vitalícia, e Diego e Tânia são estáveis. Sobre a diferença, é correto afirmar que
 
 > 📚 A estabilidade exige **avaliação especial de desempenho** por comissão (artigo 41, §4º). O estável também perde o cargo por **avaliação periódica de desempenho**, na forma de lei complementar (artigo 41, §1º).
 
@@ -244,7 +245,7 @@
 - [ ] D) a vitaliciedade vale para todos os servidores do Judiciário.
 - [ ] E) o estável (servidor efetivo, após 3 anos) pode perder o cargo por processo administrativo; o vitalício (magistrados e MP) só por sentença judicial.
 
-**V-20.** {Direito Constitucional} Sobre os órgãos do Poder Judiciário ([artigo 92](?doc=direito/1-direito-constitucional#cf-art-92) da Constituição Federal), é correto afirmar que
+**V-20.** {Direito Constitucional} ⭐🔥 Sobre os órgãos do Poder Judiciário ([artigo 92](?doc=direito/1-direito-constitucional#cf-art-92) da Constituição Federal), é correto afirmar que
 
 > 📚 O CNJ é órgão do Judiciário, mas **não tem jurisdição**. Tribunal de Contas, MP, Defensoria e OAB **não** são órgãos do Judiciário.
 
@@ -256,7 +257,7 @@
 - [ ] D) só o STF tem sede na Capital Federal.
 - [ ] E) o Ministério Público integra o artigo 92.
 
-**V-21.** {Raciocínio Lógico} Considere verdadeira a afirmação: "Se a entrada na casa é por ordem judicial, então ela ocorre durante o dia." Uma afirmação **equivalente** é:
+**V-21.** {Raciocínio Lógico} ⭐ Considere verdadeira a afirmação: "Se a entrada na casa é por ordem judicial, então ela ocorre durante o dia." Uma afirmação **equivalente** é:
 
 > 📚 Contrapositiva: "se não Q, então não P". Também equivale a "não P **ou** Q": "a entrada não é por ordem judicial ou ocorre durante o dia".
 

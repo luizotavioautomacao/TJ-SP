@@ -3,6 +3,7 @@
 > Aulas de 04 a 07/12: **Constituição Federal** (artigos [37](?doc=direito/1-direito-constitucional#cf-art-37), [38](?doc=direito/1-direito-constitucional#cf-art-38), [40](?doc=direito/1-direito-constitucional#cf-art-40), [41](?doc=direito/1-direito-constitucional#cf-art-41) e [92](?doc=direito/1-direito-constitucional#cf-art-92)), **CPC** (artigos [144](?doc=direito/5-direito-processual-civil#cpc-art-144) a [155](?doc=direito/5-direito-processual-civil#cpc-art-155)), **Língua Portuguesa** (predicação verbal e concordância) e **razão e proporção**.
 > Leia, responda as 13 questões e confira. Personagens e lugares são fictícios (Fórum de Vila Esperança).
 > Para usar em uma prova, simulado ou aula, ponha numa linha do arquivo: `<!-- historia: X -->`.
+> Legenda das marcas nas questões: ⭐ = núcleo 80/20 (`planos/regra-pareto.md`) · 🔥 = alta probabilidade (`planos/temas-alta-probabilidade.md`). Questão sem marca: tema fora dos dois planos (veja `planos/temas-complementares.md`).
 
 ---
 
@@ -34,7 +35,7 @@
 - [ ] D) "quem advogava para o autor".
 - [ ] E) "As publicações permaneciam em ordem".
 
-**X-3.** {Língua Portuguesa} Assinale a alternativa correta quanto à concordância verbal.
+**X-3.** {Língua Portuguesa} ⭐🔥 Assinale a alternativa correta quanto à concordância verbal.
 
 > 📚 **Haver** (existir) e **fazer** (tempo) são impessoais e contaminam o auxiliar: "**deve** haver atrasos", "**vai** fazer semanas". "Existir" concorda normalmente.
 
@@ -80,7 +81,7 @@
 - [ ] D) atenda preferencialmente à ordem cronológica de recebimento para publicar e efetivar os pronunciamentos judiciais.
 - [ ] E) pratique atos ordinatórios apenas mediante ordem escrita em cada processo.
 
-**X-7.** {Direito Constitucional} Davi, eleito vereador,
+**X-7.** {Direito Constitucional} ⭐🔥 Davi, eleito vereador,
 
 > 📚 Só o **vereador** pode acumular. Mandato federal, estadual ou distrital afasta; Prefeito afasta e **opta** pela remuneração. No afastamento, o tempo conta para tudo, menos promoção por merecimento.
 
@@ -92,7 +93,7 @@
 - [ ] D) havendo compatibilidade de horários, exercerá os dois, mas escolherá uma só remuneração.
 - [ ] E) será afastado, e o tempo de mandato não contará para nenhum efeito.
 
-**X-8.** {Direito Constitucional} Sobre o dano causado por Olga ao portão do morador,
+**X-8.** {Direito Constitucional} ⭐🔥 Sobre o dano causado por Olga ao portão do morador,
 
 > 📚 STF, Tema 940: a vítima aciona o **Estado**, não o agente. No regresso, a responsabilidade do servidor é **subjetiva**.
 
@@ -104,7 +105,7 @@
 - [ ] D) o Estado responde, sem direito de regresso.
 - [ ] E) Olga e o Estado respondem objetivamente.
 
-**X-9.** {Direito Constitucional} Se Davi, estável, fosse demitido e a demissão fosse invalidada por sentença judicial, ele seria
+**X-9.** {Direito Constitucional} ⭐🔥 Se Davi, estável, fosse demitido e a demissão fosse invalidada por sentença judicial, ele seria
 
 > 📚 O ocupante da vaga, se estável, é **reconduzido** (sem indenização), **aproveitado** ou posto em **disponibilidade proporcional**. Não confunda reintegração com recondução.
 
@@ -116,7 +117,7 @@
 - [ ] D) posto em disponibilidade com remuneração integral.
 - [ ] E) reintegrado.
 
-**X-10.** {Direito Constitucional} Assinale a alternativa que indica um órgão do Poder Judiciário que tem sede na Capital Federal, mas **não** tem jurisdição em todo o território nacional.
+**X-10.** {Direito Constitucional} ⭐🔥 Assinale a alternativa que indica um órgão do Poder Judiciário que tem sede na Capital Federal, mas **não** tem jurisdição em todo o território nacional.
 
 > 📚 Ministério Público, Tribunal de Contas e Defensoria **não** estão no artigo 92. TSE e STM são superiores, embora sem inciso próprio.
 
@@ -128,7 +129,7 @@
 - [ ] D) Tribunal Superior do Trabalho.
 - [ ] E) Tribunal de Contas da União.
 
-**X-11.** {Raciocínio Lógico} Considere verdadeira a afirmação: "Se o juiz é amigo íntimo da parte, então ele é suspeito". Uma afirmação logicamente equivalente é
+**X-11.** {Raciocínio Lógico} ⭐ Considere verdadeira a afirmação: "Se o juiz é amigo íntimo da parte, então ele é suspeito". Uma afirmação logicamente equivalente é
 
 > 📚 Contrapositiva: inverte **e** nega. "P → Q" também equivale a "não P **ou** Q".
 
@@ -138,7 +139,7 @@
 - [ ] D) Se o juiz não é suspeito, então ele não é amigo íntimo da parte.
 - [ ] E) O juiz é amigo íntimo da parte ou é suspeito.
 
-**X-12.** {Matemática} Na fila de Denise, a razão entre o número de publicações e o de mandados é de 5 para 3. Se há 96 itens ao todo, o número de publicações supera o de mandados em
+**X-12.** {Matemática} ⭐ Na fila de Denise, a razão entre o número de publicações e o de mandados é de 5 para 3. Se há 96 itens ao todo, o número de publicações supera o de mandados em
 
 > 📚 Some as partes (5 + 3 = 8) e ache o valor de uma parte (96 ÷ 8 = 12). A diferença são 2 partes.
 
@@ -148,7 +149,7 @@
 - [ ] D) 60.
 - [ ] E) 48.
 
-**X-13.** {Direito Constitucional} Davi ocupa cargo efetivo; sua colega Lia ocupa **apenas** cargo em comissão. Quanto à previdência,
+**X-13.** {Direito Constitucional} ⭐🔥 Davi ocupa cargo efetivo; sua colega Lia ocupa **apenas** cargo em comissão. Quanto à previdência,
 
 > 📚 Vão para o Regime Geral também o contratado temporário, o empregado público e o ocupante de mandato eletivo. Tempo de **contribuição** conta para aposentadoria; o de **serviço**, para disponibilidade.
 

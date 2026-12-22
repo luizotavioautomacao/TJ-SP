@@ -3,6 +3,7 @@
 > Aulas de 04 a 07/12: **Lei 8.429/1992** (artigos [9º](?doc=direito/2-direito-administrativo#lia-art-9) e [10](?doc=direito/2-direito-administrativo#lia-art-10)), **CPC** (artigos [189](?doc=direito/5-direito-processual-civil#cpc-art-189) a [192](?doc=direito/5-direito-processual-civil#cpc-art-192)), **Excel** (fórmulas básicas, SOMA, MÉDIA, CONCAT, ARRED, HOJE e AGORA), **Língua Portuguesa** (transitividade e concordância) e **razão e proporção**.
 > Leia, responda as 13 questões e confira. Personagens, empresas e lugares são fictícios (Fórum de Vila Esperança).
 > Para usar em uma prova, simulado ou aula, ponha numa linha do arquivo: `<!-- historia: XI -->`.
+> Legenda das marcas nas questões: ⭐ = núcleo 80/20 (`planos/regra-pareto.md`) · 🔥 = alta probabilidade (`planos/temas-alta-probabilidade.md`). Questão sem marca: tema fora dos dois planos (veja `planos/temas-complementares.md`).
 
 ---
 
@@ -24,7 +25,7 @@
 > | **4** | Pastas | Outubro | 0 |
 > | **5** | Grampos | Outubro | (vazia) |
 
-**XI-1.** {Língua Portuguesa} Assinale a alternativa correta quanto à concordância verbal, considerando o período (4).
+**XI-1.** {Língua Portuguesa} ⭐🔥 Assinale a alternativa correta quanto à concordância verbal, considerando o período (4).
 
 > 📚 Com "a maioria de + plural", valem o singular (concorda com "maioria") e o plural (concorda com o especificador). O que não vale é misturar: verbo no plural com predicativo no singular.
 
@@ -44,7 +45,7 @@
 - [ ] D) intransitivo.
 - [ ] E) transitivo direto e indireto.
 
-**XI-3.** {Língua Portuguesa} Assinale a alternativa correta quanto à concordância.
+**XI-3.** {Língua Portuguesa} ⭐🔥 Assinale a alternativa correta quanto à concordância.
 
 > 📚 Com **se** apassivador (verbo transitivo direto), o verbo concorda com o sujeito: "descobriram-**se** fraudes". Com índice de indeterminação (verbo com preposição), fica no singular: "precisa-se **de** servidores".
 
@@ -54,7 +55,7 @@
 - [ ] D) Houveram várias fraudes nas compras.
 - [ ] E) Conferiu-se todas as notas.
 
-**XI-4.** {Direito Administrativo} A conduta dolosa de Nivaldo, segundo a Lei 8.429/1992, caracteriza ato de improbidade que
+**XI-4.** {Direito Administrativo} ⭐🔥 A conduta dolosa de Nivaldo, segundo a Lei 8.429/1992, caracteriza ato de improbidade que
 
 > 📚 Compare os lados: **usar** em proveito próprio é artigo 9º; **permitir que terceiro** use é artigo 10. A pergunta-chave é quem enriqueceu.
 
@@ -66,7 +67,7 @@
 - [ ] D) é mera infração disciplinar, excluída da lei.
 - [ ] E) importa enriquecimento ilícito.
 
-**XI-5.** {Direito Administrativo} A conduta dolosa de Vera, que não recebeu nada em troca, é ato de improbidade que
+**XI-5.** {Direito Administrativo} ⭐🔥 A conduta dolosa de Vera, que não recebeu nada em troca, é ato de improbidade que
 
 > 📚 Se Vera tivesse recebido vantagem para aceitar o sobrepreço, o ato passaria ao artigo 9º. O juiz indica **um só** tipo por ato (artigo 17).
 
@@ -78,7 +79,7 @@
 - [ ] D) só existe se o fornecedor for servidor.
 - [ ] E) é culposa e, por isso, punida como lesão ao erário.
 
-**XI-6.** {Direito Administrativo} Suponha que Vera tivesse apenas se descuidado na conferência dos preços, por imprudência, sem intenção ilícita. Pela Lei 8.429/1992,
+**XI-6.** {Direito Administrativo} ⭐🔥 Suponha que Vera tivesse apenas se descuidado na conferência dos preços, por imprudência, sem intenção ilícita. Pela Lei 8.429/1992,
 
 > 📚 Dolo não é mera voluntariedade: exige vontade livre e consciente de alcançar o resultado ilícito. O dano culposo ainda pode ser cobrado **fora** da improbidade.
 
@@ -90,7 +91,7 @@
 - [ ] D) haveria improbidade do artigo 9º.
 - [ ] E) a improbidade dependeria da rejeição das contas.
 
-**XI-7.** {Direito Administrativo} Assinale a alternativa que descreve ato que importa enriquecimento ilícito.
+**XI-7.** {Direito Administrativo} ⭐🔥 Assinale a alternativa que descreve ato que importa enriquecimento ilícito.
 
 > 📚 Artigo 9º começa com o agente ganhando: **receber, perceber, utilizar, adquirir, incorporar, usar**. O artigo 10 fala em **facilitar, permitir, conceder**.
 
@@ -114,7 +115,7 @@
 - [ ] D) o contrato exige tradução juramentada ou via diplomática, e o mero interesse comercial na discrição não está entre as hipóteses de segredo.
 - [ ] E) o segredo de justiça depende só do acordo do fornecedor.
 
-**XI-9.** {Informática} No Excel, as fórmulas =SOMA(C2:C5) e =MÉDIA(C2:C5), aplicadas à planilha, retornam, respectivamente,
+**XI-9.** {Informática} ⭐🔥 No Excel, as fórmulas =SOMA(C2:C5) e =MÉDIA(C2:C5), aplicadas à planilha, retornam, respectivamente,
 
 > 📚 MÉDIA **conta o zero** e **ignora a célula vazia** e os textos. Dois-pontos é intervalo ("até"); ponto e vírgula separa argumentos ("e").
 
@@ -124,7 +125,7 @@
 - [ ] D) 1200 e 400.
 - [ ] E) um erro, por causa da célula vazia.
 
-**XI-10.** {Informática} A fórmula =CONCAT(A2;" - ";B2) retorna
+**XI-10.** {Informática} ⭐🔥 A fórmula =CONCAT(A2;" - ";B2) retorna
 
 > 📚 Texto fixo vai entre aspas, inclusive os espaços. O operador **&** faz o mesmo: =A2&" - "&B2.
 
@@ -134,7 +135,7 @@
 - [ ] D) 0.
 - [ ] E) Papel - Outubro.
 
-**XI-11.** {Informática} Sobre as funções do Excel, assinale a alternativa correta.
+**XI-11.** {Informática} ⭐🔥 Sobre as funções do Excel, assinale a alternativa correta.
 
 > 📚 HOJE e AGORA não têm argumentos, mas exigem os parênteses, e se atualizam a cada recálculo. ARRED(número; casas) muda o **valor**, diferente de só formatar a célula.
 
@@ -144,7 +145,7 @@
 - [ ] D) =ARRED(C2/7;2) retorna 171,42.
 - [ ] E) =HOJE retorna a data, sem precisar de parênteses.
 
-**XI-12.** {Raciocínio Lógico} A negação de "Nivaldo usou servidores do órgão e Vera pagou preço acima do mercado" é
+**XI-12.** {Raciocínio Lógico} ⭐ A negação de "Nivaldo usou servidores do órgão e Vera pagou preço acima do mercado" é
 
 > 📚 De Morgan: nega as duas partes e troca **e** por **ou**.
 
@@ -154,7 +155,7 @@
 - [ ] D) Nivaldo usou servidores do órgão ou Vera pagou preço acima do mercado.
 - [ ] E) Nivaldo usou servidores do órgão e Vera não pagou preço acima do mercado.
 
-**XI-13.** {Matemática} O prejuízo de um contrato, de R$ 8.400,00, será dividido entre duas notas fiscais na razão de 3 para 4. O valor da maior parte é
+**XI-13.** {Matemática} ⭐ O prejuízo de um contrato, de R$ 8.400,00, será dividido entre duas notas fiscais na razão de 3 para 4. O valor da maior parte é
 
 > 📚 Uma parte = total ÷ soma dos termos (3 + 4 = 7). Confira somando as duas fatias.
 

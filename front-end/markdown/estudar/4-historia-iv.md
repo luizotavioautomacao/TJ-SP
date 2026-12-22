@@ -3,6 +3,7 @@
 > Lei 10.261/1968, **artigos [1º](?doc=direito/2-direito-administrativo#est-art-1) a [45](?doc=direito/2-direito-administrativo#est-art-45)** (conceitos e provimento), com eixo no **artigo 11**: as **7 formas de provimento**. Mnemônico: **NO-TRA-RAR**.
 > Leia a história em voz alta e repita as palavras em maiúsculas; depois responda as 21 questões e confira. As regras vêm do quadro 1 do flash card de Direito Administrativo (artigos 1º a 45) e dos artigos 52 e 86.
 > Personagens e lugares são fictícios (Fórum de Vila Esperança).
+> Legenda das marcas nas questões: ⭐ = núcleo 80/20 (`planos/regra-pareto.md`) · 🔥 = alta probabilidade (`planos/temas-alta-probabilidade.md`). Questão sem marca: tema fora dos dois planos (veja `planos/temas-complementares.md`).
 <!--Para usar em uma prova, simulado ou aula, ponha numa linha do arquivo: `<- historia: IV ->`. -->
 
 ---
@@ -38,7 +39,7 @@
 >
 > **Pegadinha:** na **Lei 8.112/1990** (servidores federais), a readaptação **é** forma de provimento (artigo 8º); a remoção, também lá, não é. A prova do TJ-SP cobra a **Lei 10.261**, em que a readaptação fica fora do [artigo 11](?doc=direito/2-direito-administrativo#est-art-11).
 
-**IV-1.** {Língua Portuguesa} De acordo com o texto, Marta deixou duas pastas fora do quadro porque
+**IV-1.** {Língua Portuguesa} ⭐🔥 De acordo com o texto, Marta deixou duas pastas fora do quadro porque
 
 > 📚 Em interpretação, a Vunesp troca a causa dada no texto por uma causa plausível, mas não escrita. Procure o conectivo ou o período que explica (aqui, o período 12).
 
@@ -58,7 +59,7 @@
 - [ ] D) subordinada adverbial causal.
 - [ ] E) coordenada sindética explicativa.
 
-**IV-3.** {Língua Portuguesa} Assinale a frase, construída a partir do texto, em que o acento indicativo de crase está **correto**.
+**IV-3.** {Língua Portuguesa} ⭐🔥 Assinale a frase, construída a partir do texto, em que o acento indicativo de crase está **correto**.
 
 > 💡 **Acordo Ortográfico de 1990, Base XIX (Decreto 6.583/2008): maiúscula em nomes de instituições e repartições.** "Seção de Pessoal" é o **nome próprio do setor** do Fórum de Vila Esperança, como "Secretaria da Fazenda" ou "Vara Cível"; por isso vai com maiúscula. Como descrição comum, sem ser nome, ficaria em minúscula: "o setor de pessoal".
 > 💡
@@ -74,7 +75,7 @@
 - [ ] D) Hugo voltaria sem receber nada à respeito do tempo fora.
 - [ ] E) Davi voltou à Seção de Pessoal com a decisão judicial.
 
-**IV-4.** {Direito Administrativo} Segundo o [artigo 11](?doc=direito/2-direito-administrativo#est-art-11) da Lei 10.261/1968, a alternativa que contém **apenas** formas de provimento de cargo público é:
+**IV-4.** {Direito Administrativo} ⭐🔥 Segundo o [artigo 11](?doc=direito/2-direito-administrativo#est-art-11) da Lei 10.261/1968, a alternativa que contém **apenas** formas de provimento de cargo público é:
 
 > 📚 Remoção (artigos 43 e 44) é deslocamento entre repartições, sem novo cargo. Readaptação (artigos 41 e 42) exige inspeção médica e é feita por transferência, mas não está na lista do artigo 11. Promoção e recondução também não estão na lista do artigo 11.
 
@@ -86,7 +87,7 @@
 - [ ] D) promoção, reintegração, aproveitamento e readmissão.
 - [ ] E) nomeação, recondução, transferência e reversão.
 
-**IV-5.** {Direito Administrativo} Davi e Hugo voltaram ao serviço público. Sobre a diferença entre os dois casos, é correto afirmar que
+**IV-5.** {Direito Administrativo} ⭐🔥 Davi e Hugo voltaram ao serviço público. Sobre a diferença entre os dois casos, é correto afirmar que
 
 > 📚 Macete: reINTEGRAção = volta INTEIRA (com ressarcimento); reADMISSÃO = nova admissão, sem pagar o passado. O decreto de reintegração sai em até 30 dias do trânsito em julgado.
 
@@ -98,7 +99,7 @@
 - [ ] D) a reintegração de Davi dispensa decisão judicial, bastando requerimento à Administração.
 - [ ] E) Hugo terá todo o tempo em que ficou fora contado para todos os efeitos.
 
-**IV-6.** {Direito Administrativo} Assinale a associação correta entre a pessoa da história e a forma de provimento.
+**IV-6.** {Direito Administrativo} ⭐🔥 Assinale a associação correta entre a pessoa da história e a forma de provimento.
 
 > 📚 Macete das duas: REVERSÃO = aposentado (reVERte a aposentadoria); APROVEITAMENTO = disponibilidade (a Administração aproveita quem está parado). A reversão pode ser a pedido ou *ex officio*; o aproveitamento é obrigatório.
 
@@ -110,7 +111,7 @@
 - [ ] D) Celina (outro cargo efetivo) → reintegração.
 - [ ] E) Gilda (em disponibilidade) → aproveitamento.
 
-**IV-7.** {Direito Administrativo} Elisa subirá a um cargo de mesma natureza e de maior responsabilidade. Pela Lei 10.261/1968, essa forma de provimento
+**IV-7.** {Direito Administrativo} ⭐🔥 Elisa subirá a um cargo de mesma natureza e de maior responsabilidade. Pela Lei 10.261/1968, essa forma de provimento
 
 > 📚 Não confunda acesso com transferência: na transferência o servidor passa para outro cargo efetivo, em regra de mesmo padrão (a pedido, pode ser inferior); no acesso ele sobe na mesma carreira, com maior responsabilidade.
 
@@ -122,7 +123,7 @@
 - [ ] D) é o acesso e dispensa qualquer tempo de exercício.
 - [ ] E) é a promoção e depende de concurso público externo.
 
-**IV-8.** {Direito Administrativo} Quando Celina for transferida, o cargo que ela ocupava ficará vago. Duas formas de provimento do artigo 11 também aparecem na lista de **vacância** do [artigo 86](?doc=direito/2-direito-administrativo#est-art-86) da Lei 10.261/1968. São elas:
+**IV-8.** {Direito Administrativo} ⭐🔥 Quando Celina for transferida, o cargo que ela ocupava ficará vago. Duas formas de provimento do artigo 11 também aparecem na lista de **vacância** do [artigo 86](?doc=direito/2-direito-administrativo#est-art-86) da Lei 10.261/1968. São elas:
 
 > 💡 **Lei 10.261, [artigo 86](?doc=direito/2-direito-administrativo#est-art-86) — vacância (6 formas): "EDiTA A Folha".** Quando um cargo fica vago, Marta **EDiTA A Folha** de vagas: **E**xoneração, **D**emissão, **T**ransferência, **A**cesso, **A**posentadoria e **F**alecimento (o "i" de EDiTA é só para ler).
 > 💡
@@ -140,7 +141,7 @@
 - [ ] D) transferência e acesso.
 - [ ] E) nomeação e aproveitamento.
 
-**IV-9.** {Raciocínio Lógico} Considere verdadeira a afirmação: "Toda pasta que Marta prendeu no quadro trata de uma forma de provimento." A **negação** dessa afirmação é:
+**IV-9.** {Raciocínio Lógico} ⭐ Considere verdadeira a afirmação: "Toda pasta que Marta prendeu no quadro trata de uma forma de provimento." A **negação** dessa afirmação é:
 
 > 📚 Negação de "todo A é B" é "algum A não é B" (pelo menos um). "Nenhum A é B" é a contrária, não a negação: as duas podem ser falsas ao mesmo tempo.
 
@@ -206,7 +207,7 @@
 - [ ] D) errada, porque o desvio de função é livre quando há falta de pessoal.
 - [ ] E) correta, porque nenhuma função além das do cargo pode ser exercida, nem mesmo de chefia.
 
-**IV-14.** {Direito Administrativo} A nomeação de Bruno, para cargo de provimento efetivo, foi feita em caráter
+**IV-14.** {Direito Administrativo} ⭐🔥 A nomeação de Bruno, para cargo de provimento efetivo, foi feita em caráter
 
 > 📚 Pegadinha: vitalício não é efetivo. Vitalício só nos casos da Constituição (magistrados, por exemplo); em comissão, quando a lei assim determinar.
 
@@ -218,7 +219,7 @@
 - [ ] D) temporário, até a posse.
 - [ ] E) efetivo, porque o cargo é de provimento efetivo.
 
-**IV-15.** {Matemática} No concurso de provas e títulos, Bruno obteve 80% da pontuação máxima das provas e 60% da pontuação máxima dos títulos. Somando provas e títulos, ele obteve
+**IV-15.** {Matemática} ⭐ No concurso de provas e títulos, Bruno obteve 80% da pontuação máxima das provas e 60% da pontuação máxima dos títulos. Somando provas e títulos, ele obteve
 
 > 💡 **Lei 10.261, [artigo 14](?doc=direito/2-direito-administrativo#est-art-14):** provas avaliadas de **0 a 100** pontos; títulos valem **no máximo 50** pontos.
 
@@ -232,7 +233,7 @@
 - [ ] D) 100 pontos.
 - [ ] E) 90 pontos.
 
-**IV-16.** {Direito Administrativo} Considere as afirmações sobre o concurso e a nomeação de Bruno.
+**IV-16.** {Direito Administrativo} ⭐🔥 Considere as afirmações sobre o concurso e a nomeação de Bruno.
 I. O cargo efetivo exige concurso de provas ou de provas e títulos.
 II. A Administração pode nomear fora da ordem de classificação, por conveniência.
 III. Os títulos podem valer até 100 pontos, como as provas.
@@ -249,7 +250,7 @@ Está correto o que se afirma em
 - [ ] D) I e III, apenas.
 - [ ] E) I, II e III.
 
-**IV-17.** {Direito Administrativo} Marta substituiu Seu Zé, chefe da seção, durante as férias dele. Sobre a substituição na Lei 10.261/1968, é correto afirmar que
+**IV-17.** {Direito Administrativo} ⭐🔥 Marta substituiu Seu Zé, chefe da seção, durante as férias dele. Sobre a substituição na Lei 10.261/1968, é correto afirmar que
 
 > 📚 A substituição é para cargo de chefia ou direção, no impedimento legal e temporário do titular. Não confunda com desvio de função (artigo 10), que é vedado.
 
@@ -261,7 +262,7 @@ Está correto o que se afirma em
 - [ ] D) só ocorre em caso de vacância definitiva do cargo.
 - [ ] E) ocorre no impedimento legal e temporário do ocupante de cargo de chefia ou direção e recai sempre em funcionário público.
 
-**IV-18.** {Direito Administrativo} Celina pediu transferência para outro cargo efetivo, de padrão inferior ao seu. Pela Lei 10.261/1968,
+**IV-18.** {Direito Administrativo} ⭐🔥 Celina pediu transferência para outro cargo efetivo, de padrão inferior ao seu. Pela Lei 10.261/1968,
 
 > 📚 A transferência *ex officio* é para cargo de mesmo padrão; a pedido, pode ser para padrão inferior. A permuta é uma transferência feita a requerimento dos dois funcionários.
 
@@ -273,7 +274,7 @@ Está correto o que se afirma em
 - [ ] D) Celina deveria pedir remoção, que é a forma de provimento adequada.
 - [ ] E) a transferência depende de novo concurso público.
 
-**IV-19.** {Direito Administrativo} Ivo foi removido, a pedido, para outra repartição da mesma Secretaria; Joana foi readaptada após inspeção médica. Sobre os dois casos, é correto afirmar que
+**IV-19.** {Direito Administrativo} ⭐🔥 Ivo foi removido, a pedido, para outra repartição da mesma Secretaria; Joana foi readaptada após inspeção médica. Sobre os dois casos, é correto afirmar que
 
 > 📚 Remoção muda o lugar, não o cargo. Readaptação muda o cargo (por transferência) para um mais compatível com a capacidade, sem aumentar nem reduzir o vencimento.
 
@@ -285,7 +286,7 @@ Está correto o que se afirma em
 - [ ] D) a remoção de Ivo só pode ser feita *ex officio*.
 - [ ] E) a remoção exige novo concurso público.
 
-**IV-20.** {Direito Administrativo} O aviso de Marta no quadro trata do período eleitoral. Pela Lei 10.261/1968, é vedada a remoção ou a transferência *ex officio* para fora da localidade de residência do funcionário
+**IV-20.** {Direito Administrativo} ⭐🔥 O aviso de Marta no quadro trata do período eleitoral. Pela Lei 10.261/1968, é vedada a remoção ou a transferência *ex officio* para fora da localidade de residência do funcionário
 
 > 📚 A vedação é só para o *ex officio*: a pedido, a remoção ou a transferência continuam possíveis no período.
 
@@ -297,7 +298,7 @@ Está correto o que se afirma em
 - [ ] D) de 6 meses antes até 3 meses depois das eleições.
 - [ ] E) apenas no mês das eleições.
 
-**IV-21.** {Direito Administrativo} A nomeação de Bruno foi publicada no Diário Oficial. Pela Lei 10.261/1968, sobre o prazo para ele tomar posse, é correto afirmar que
+**IV-21.** {Direito Administrativo} ⭐🔥 A nomeação de Bruno foi publicada no Diário Oficial. Pela Lei 10.261/1968, sobre o prazo para ele tomar posse, é correto afirmar que
 
 > 💡 **Lei 10.261, [artigo 60](?doc=direito/2-direito-administrativo#est-art-60) — prazo do exercício:** depois da posse, o funcionário tem **30 dias** para entrar em exercício (assumir as atribuições), **prorrogável por mais 30**. Quem não entra em exercício no prazo é **exonerado** (artigo 86, § 1º, 3).
 

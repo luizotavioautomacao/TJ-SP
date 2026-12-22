@@ -53,7 +53,7 @@ Regras: questões **originais** (não copiar provas nem apostilas); gabarito dis
 
 ## Prioridade de estudo (marcas nos flash cards)
 
-🔴 = alta probabilidade (`planos/temas-alta-probabilidade.md`) · ⭐ = núcleo 80/20 (`planos/regra-pareto.md`). Artigo em **negrito** em tabela = núcleo.
+🔴 = alta probabilidade (`planos/temas-alta-probabilidade.md`) · ⭐ = núcleo 80/20 (`planos/regra-pareto.md`). Artigo em **negrito** em tabela = núcleo. Nas questões das histórias (`estudar/`) a marca vem depois de `{Matéria}`: `**XII-5.** {Direito Processual Civil} ⭐🔥 enunciado` (⭐ núcleo 80/20, 🔥 alta probabilidade; o site mostra ao lado da matéria). Só marque se o tema está nos dois planos; o que está só em `temas-complementares.md` fica sem marca.
 
 ## Deploy
 

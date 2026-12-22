@@ -2,6 +2,7 @@
 
 > História do **Simulado 3**. Também fica sozinha na seção **Comece aqui: Questões para Estudar**.
 > Para usar em outra prova, simulado ou aula, ponha numa linha do arquivo: `<!-- historia: III -->`.
+> Legenda das marcas nas questões: ⭐ = núcleo 80/20 (`planos/regra-pareto.md`) · 🔥 = alta probabilidade (`planos/temas-alta-probabilidade.md`). Questão sem marca: tema fora dos dois planos (veja `planos/temas-complementares.md`).
 
 ---
 
@@ -13,7 +14,7 @@
 >
 > (5) Semanas antes, o oficial de justiça tinha ido citar Seu Ivo no dia seguinte à morte do pai dele e voltara sem cumprir o mandado. (6) O processo tramita no eproc. (7) No último dia do prazo para recorrer, a neta tentou enviar o recurso às 23h20, mas o sistema ficou fora do ar das 23h10 às 23h50. (8) Duas semanas antes, em outro processo, uma queda das 9h às 11h no último dia do prazo já havia atrapalhado o escritório. (9) Quem explicou à neta como o prazo seria contado foi Paula, escrevente que trabalha em casa porque o filho tem deficiência.
 
-**III-1.** {Língua Portuguesa} De acordo com o primeiro parágrafo, a fala do servidor:
+**III-1.** {Língua Portuguesa} ⭐🔥 De acordo com o primeiro parágrafo, a fala do servidor:
 
 > 📚 Na LBI, **discriminação** é toda distinção, restrição ou exclusão, por ação ou **omissão**, que prejudique direitos da pessoa com deficiência, **inclusive a recusa de adaptações razoáveis** (artigo 4º, § 1º).
 
@@ -23,7 +24,7 @@
 - [ ] D) não pôde ser comprovada, porque não houve registro.
 - [ ] E) revela tratamento discriminatório em razão da deficiência.
 
-**III-2.** {Língua Portuguesa} No período (1), a palavra "conserto" pode ser substituída, sem alteração de sentido, por:
+**III-2.** {Língua Portuguesa} 🔥 No período (1), a palavra "conserto" pode ser substituída, sem alteração de sentido, por:
 
 > 📚 Parônimos e homônimos que caem: conserto (reparo) x concerto (harmonia, show); cessão (ceder) x sessão (reunião) x seção (divisão); ratificar (confirmar) x retificar (corrigir).
 
@@ -43,7 +44,7 @@
 - [ ] D) A neta assistiu à audiência ao lado da avó.
 - [ ] E) Seu Ivo esqueceu do prazo para se defender.
 
-**III-4.** {Língua Portuguesa} A colocação pronominal está de acordo com a norma-padrão em:
+**III-4.** {Língua Portuguesa} ⭐🔥 A colocação pronominal está de acordo com a norma-padrão em:
 
 > 📚 Atraem a **próclise**: palavras negativas, pronomes relativos e indefinidos, advérbios sem pausa e conjunções subordinativas. No futuro do presente e do pretérito: **mesóclise** ou próclise, nunca ênclise.
 
@@ -77,7 +78,7 @@
 - [ ] D) atendimento prioritário apenas no transporte coletivo.
 - [ ] E) atendimento prioritário, inclusive prioridade na tramitação dos processos judiciais e administrativos em que for parte ou interessada.
 
-**III-7.** {Direito Administrativo} Na esfera disciplinar da Lei 10.261/1968, a conduta do servidor do balcão:
+**III-7.** {Direito Administrativo} ⭐🔥 Na esfera disciplinar da Lei 10.261/1968, a conduta do servidor do balcão:
 
 > 📚 Quem pune (Lei 10.261, [artigo 260](?doc=direito/2-direito-administrativo#est-art-260)): Chefes de Gabinete até a **suspensão**; Coordenadores até a suspensão de **60 dias**; Diretores até a de **30 dias**. Para repreensão, suspensão e multa, o procedimento é a **sindicância** (artigo 269).
 
@@ -101,7 +102,7 @@
 - [ ] D) é prorrogado para o primeiro dia útil seguinte, porque houve indisponibilidade entre 23h01 e 24h.
 - [ ] E) só é prorrogado se a advogada provar a queda com imagens da tela do próprio computador.
 
-**III-9.** {Legislação Interna} Paula está em teletrabalho porque o filho tem deficiência (Capítulo IV da Resolução TJSP 850/2021). Nesse regime:
+**III-9.** {Legislação Interna} ⭐🔥 Paula está em teletrabalho porque o filho tem deficiência (Capítulo IV da Resolução TJSP 850/2021). Nesse regime:
 
 > 📚 No regime do Cap. IV, a **mudança no quadro de saúde** deve ser comunicada em **5 dias** (Res. 850, artigo 33), e o servidor fica **dispensado** da produtividade superior à do trabalho presencial (artigo 18).
 
@@ -113,7 +114,7 @@
 - [ ] D) Paula não entra no cálculo dos limites de 70% e 50% da unidade.
 - [ ] E) Paula precisa compensar as horas em que cuida do filho.
 
-**III-10.** {Direito Processual Civil} Sobre a contagem do prazo para recorrer no processo de Dona Lurdes, que segue o Código de Processo Civil, é correto afirmar que ele:
+**III-10.** {Direito Processual Civil} ⭐🔥 Sobre a contagem do prazo para recorrer no processo de Dona Lurdes, que segue o Código de Processo Civil, é correto afirmar que ele:
 
 > 📚 Prazo em **dobro**: litisconsortes com advogados de escritórios diferentes (**só em autos físicos**, artigo 229), Fazenda, MP e Defensoria. Prazos do juiz (artigo 226): despacho **5**, decisão interlocutória **10**, sentença **30** dias.
 
@@ -137,7 +138,7 @@
 - [ ] D) errou, porque a proteção do luto vale apenas para o cônjuge do falecido.
 - [ ] E) agiu corretamente, porque não se cita parente do morto no dia do falecimento e nos 7 dias seguintes, salvo para evitar o perecimento do direito.
 
-**III-12.** {Raciocínio Lógico} Pela Resolução TJSP 963/2025, é verdadeira a afirmação: "Se a indisponibilidade ocorre entre 23h01 e 24h, então o prazo que vence no dia é prorrogado". Sabe-se que o prazo do período (8) **não** foi prorrogado. Logo:
+**III-12.** {Raciocínio Lógico} ⭐🔥 Pela Resolução TJSP 963/2025, é verdadeira a afirmação: "Se a indisponibilidade ocorre entre 23h01 e 24h, então o prazo que vence no dia é prorrogado". Sabe-se que o prazo do período (8) **não** foi prorrogado. Logo:
 
 > 📚 *Modus ponens*: P → Q e P, logo Q. *Modus tollens*: P → Q e ¬Q, logo ¬P. Falácias comuns: **afirmar o consequente** (Q, logo P) e **negar o antecedente** (¬P, logo ¬Q).
 
@@ -147,7 +148,7 @@
 - [ ] D) o sistema não ficou indisponível naquele dia.
 - [ ] E) a indisponibilidade daquele dia ocorreu entre 12h e 23h.
 
-**III-13.** {Matemática} Para garantir a acessibilidade de Dona Lurdes, o fórum vai construir uma rampa com inclinação de 1:12 (cada 1 m de altura exige 12 m de comprimento horizontal) para vencer um degrau de 0,60 m. O comprimento horizontal mínimo da rampa é de:
+**III-13.** {Matemática} ⭐ Para garantir a acessibilidade de Dona Lurdes, o fórum vai construir uma rampa com inclinação de 1:12 (cada 1 m de altura exige 12 m de comprimento horizontal) para vencer um degrau de 0,60 m. O comprimento horizontal mínimo da rampa é de:
 
 > 📚 Inclinação em porcentagem = altura ÷ comprimento × 100. A rampa de 1:12 tem cerca de **8,33%** de inclinação.
 
@@ -157,7 +158,7 @@
 - [ ] D) 7,2 m
 - [ ] E) 12,0 m
 
-**III-14.** {Matemática} A sentença condenou Seu Ivo a devolver R$ 2.400,00, com acréscimo de 15%, e a pagar R$ 3.000,00 por danos morais. A neta cobra honorários de 20% sobre o total recebido. Quanto sobra para Dona Lurdes?
+**III-14.** {Matemática} ⭐ A sentença condenou Seu Ivo a devolver R$ 2.400,00, com acréscimo de 15%, e a pagar R$ 3.000,00 por danos morais. A neta cobra honorários de 20% sobre o total recebido. Quanto sobra para Dona Lurdes?
 
 > 📚 Aumento de x% = multiplicar por (1 + x/100); desconto de x% = multiplicar por (1 − x/100). Aumentos ou descontos **sucessivos se multiplicam**, não se somam.
 

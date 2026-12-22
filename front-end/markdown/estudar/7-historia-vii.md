@@ -3,6 +3,7 @@
 > Lei 10.261/1968, **artigos [312](?doc=direito/2-direito-administrativo#est-art-312) a [323](?doc=direito/2-direito-administrativo#est-art-323)** (recursos e revisão), e Lei 8.429/1992, **regras gerais** (só dolo, agente público, particular, herdeiros e sucessoras), conforme as seções 7 e 8 do flash card de Direito Administrativo, com prioridade para os artigos ⭐ e em negrito.
 > Continua a História VI. Leia, responda as 20 questões e confira. Personagens e lugares são fictícios (Fórum de Vila Esperança).
 > Para usar em uma prova, simulado ou aula, ponha numa linha do arquivo: `<!-- historia: VII -->`.
+> Legenda das marcas nas questões: ⭐ = núcleo 80/20 (`planos/regra-pareto.md`) · 🔥 = alta probabilidade (`planos/temas-alta-probabilidade.md`). Questão sem marca: tema fora dos dois planos (veja `planos/temas-complementares.md`).
 
 ---
 
@@ -16,7 +17,7 @@
 >
 > (7) Durante a investigação, Fábio morreu, e a Construtora Horizonte foi incorporada por outra empresa. (8) O MP também apurou que a Associação Bairro Vivo, entidade privada que recebia subvenção do Estado, desviara parte do dinheiro para festas da diretoria. (9) Já Jonas, o escrevente que quebrara o notebook por descuido, não foi incluído na investigação: não houve dolo.
 
-**VII-1.** {Língua Portuguesa} De acordo com o texto, Jonas não foi incluído na investigação do Ministério Público porque
+**VII-1.** {Língua Portuguesa} ⭐🔥 De acordo com o texto, Jonas não foi incluído na investigação do Ministério Público porque
 
 > 📚 Na interpretação, a justificativa vem depois dos dois-pontos do período (9). Dois-pontos costumam introduzir explicação, enumeração ou citação.
 
@@ -26,7 +27,7 @@
 - [ ] D) era amigo da Corregedoria.
 - [ ] E) o notebook não pertencia ao Estado.
 
-**VII-2.** {Língua Portuguesa} No período (2), em "recorreu à autoridade que aplicou a pena", o acento indicativo de crase ocorre porque
+**VII-2.** {Língua Portuguesa} ⭐🔥 No período (2), em "recorreu à autoridade que aplicou a pena", o acento indicativo de crase ocorre porque
 
 > 📚 Teste prático: troque por um masculino. "Recorreu **ao** juiz" mostra que há preposição + artigo, logo "à autoridade". Antes de verbo, de pronome pessoal e de palavra masculina não há crase.
 
@@ -134,7 +135,7 @@
 - [ ] D) 31 de outubro.
 - [ ] E) 6 de novembro.
 
-**VII-11.** {Direito Administrativo} Jonas quebrou o notebook por descuido e não foi incluído na investigação. Pela Lei 8.429/1992, depois da Lei 14.230/2021, constitui ato de improbidade administrativa
+**VII-11.** {Direito Administrativo} ⭐🔥 Jonas quebrou o notebook por descuido e não foi incluído na investigação. Pela Lei 8.429/1992, depois da Lei 14.230/2021, constitui ato de improbidade administrativa
 
 > 📚 Aplicam-se à improbidade os princípios do **direito administrativo sancionador** (artigo 1º, §4º). Culpa pode gerar responsabilidade civil e disciplinar (Lei 10.261, [artigo 245](?doc=direito/2-direito-administrativo#est-art-245)), mas não improbidade.
 
@@ -146,7 +147,7 @@
 - [ ] D) a conduta imprudente de quem tem cargo em comissão.
 - [ ] E) a conduta negligente que viole princípios.
 
-**VII-12.** {Direito Administrativo} Para a Lei 8.429/1992, o dolo que caracteriza a improbidade é
+**VII-12.** {Direito Administrativo} ⭐🔥 Para a Lei 8.429/1992, o dolo que caracteriza a improbidade é
 
 > 📚 O mero exercício da função ou de competências públicas, **sem dolo com fim ilícito**, afasta a responsabilidade por improbidade (artigo 1º, §3º).
 
@@ -218,7 +219,7 @@
 - [ ] D) a entidade que recebe subvenção é protegida, e o ressarcimento se limita à contribuição pública.
 - [ ] E) só o Tribunal de Contas pode apurar o caso.
 
-**VII-18.** {Raciocínio Lógico} Considere verdadeira a afirmação: "Todo ato de improbidade exige dolo." A negação dessa afirmação é:
+**VII-18.** {Raciocínio Lógico} ⭐ Considere verdadeira a afirmação: "Todo ato de improbidade exige dolo." A negação dessa afirmação é:
 
 > 📚 A negação de "todo A é B" é "algum A não é B" (ou "existe A que não é B"). "Nenhum A é B" é o contrário, não a negação.
 

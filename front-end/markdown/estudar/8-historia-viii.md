@@ -3,6 +3,7 @@
 > Lei 8.429/1992 (com a Lei 14.230/2021): **os três tipos de ato** (artigos 9º, 10 e 11), **as sanções** (14 – 12 – 4) e **o processo** (indisponibilidade, ação, ANPC, afastamento, prescrição e o crime do artigo 19), conforme a seção 8 do flash card de Direito Administrativo, com prioridade para o que está em negrito.
 > Continua a História VII. Leia, responda as 20 questões e confira. Personagens e lugares são fictícios (Fórum de Vila Esperança).
 > Para usar em uma prova, simulado ou aula, ponha numa linha do arquivo: `<!-- historia: VIII -->`.
+> Legenda das marcas nas questões: ⭐ = núcleo 80/20 (`planos/regra-pareto.md`) · 🔥 = alta probabilidade (`planos/temas-alta-probabilidade.md`). Questão sem marca: tema fora dos dois planos (veja `planos/temas-complementares.md`).
 
 ---
 
@@ -14,7 +15,7 @@
 >
 > (5) No processo de Renato, o juiz decretou a indisponibilidade de bens para garantir o ressarcimento, mas preservou a poupança dele, de valor inferior a 40 salários mínimos, e a casa onde morava com a família. (6) Sérgio foi afastado do cargo para não atrapalhar a coleta de provas e, depois, propôs ao MP um acordo para devolver todo o valor. (7) Houve ainda uma surpresa: descobriu-se que alguém tinha representado contra Jonas por improbidade sabendo que ele era inocente.
 
-**VIII-1.** {Língua Portuguesa} De acordo com o texto, a nomeação feita por Carla
+**VIII-1.** {Língua Portuguesa} ⭐🔥 De acordo com o texto, a nomeação feita por Carla
 
 > 📚 Interpretação: "em troca de" indica reciprocidade. O texto não fala em dinheiro nem em concurso; alternativas que acrescentam fatos estão erradas.
 
@@ -24,7 +25,7 @@
 - [ ] D) causou perda comprovada de dinheiro público.
 - [ ] E) foi feita a pedido do Ministério Público.
 
-**VIII-2.** {Língua Portuguesa} No período (7), em "Houve ainda uma surpresa", o verbo "haver" está no singular porque
+**VIII-2.** {Língua Portuguesa} ⭐🔥 No período (7), em "Houve ainda uma surpresa", o verbo "haver" está no singular porque
 
 > 📚 "Haver" no sentido de existir ou acontecer é **impessoal**: fica no singular mesmo com plural ("Houve surpresas"), e o auxiliar acompanha ("Deve haver surpresas"). Já "existir" concorda ("Existiram surpresas").
 
@@ -34,7 +35,7 @@
 - [ ] D) concorda com o advérbio "ainda".
 - [ ] E) no sentido de existir ou acontecer, é impessoal e fica sempre no singular.
 
-**VIII-3.** {Direito Administrativo} Receber dinheiro de Fábio para atrasar um processo configura, na Lei 8.429/1992, ato de improbidade
+**VIII-3.** {Direito Administrativo} ⭐🔥 Receber dinheiro de Fábio para atrasar um processo configura, na Lei 8.429/1992, ato de improbidade
 
 > 📚 Também é enriquecimento ilícito ter patrimônio **desproporcional** à renda; aí cabe ao agente provar a origem lícita. O artigo 9º **não exige dano** ao erário, exige o enriquecimento.
 
@@ -46,7 +47,7 @@
 - [ ] D) culposo, punido só com multa.
 - [ ] E) nenhum, porque o processo não foi julgado.
 
-**VIII-4.** {Direito Administrativo} Sérgio dispensou indevidamente a licitação e causou perda comprovada de dinheiro público. Sobre o ato de improbidade do [artigo 10](?doc=direito/2-direito-administrativo#lia-art-10) da Lei 8.429/1992, é correto afirmar que
+**VIII-4.** {Direito Administrativo} ⭐🔥 Sérgio dispensou indevidamente a licitação e causou perda comprovada de dinheiro público. Sobre o ato de improbidade do [artigo 10](?doc=direito/2-direito-administrativo#lia-art-10) da Lei 8.429/1992, é correto afirmar que
 
 > 📚 Também são do artigo 10: facilitar que terceiro enriqueça e conceder benefício fiscal sem as formalidades. O rol dos artigos 9º e 10 é **exemplificativo**; o do artigo 11 é **taxativo** desde 2021.
 
@@ -58,7 +59,7 @@
 - [ ] D) exige perda patrimonial efetiva e comprovada.
 - [ ] E) só se aplica a quem enriqueceu.
 
-**VIII-5.** {Direito Administrativo} A nomeação feita por Carla, em troca de outra nomeação na Câmara, é ato de improbidade que viola princípios. Sobre o [artigo 11](?doc=direito/2-direito-administrativo#lia-art-11) da Lei 8.429/1992, é correto afirmar que
+**VIII-5.** {Direito Administrativo} ⭐🔥 A nomeação feita por Carla, em troca de outra nomeação na Câmara, é ato de improbidade que viola princípios. Sobre o [artigo 11](?doc=direito/2-direito-administrativo#lia-art-11) da Lei 8.429/1992, é correto afirmar que
 
 > 📚 A **mera nomeação ou indicação política**, sem dolo com fim ilícito, não é improbidade (artigo 11, §5º). Compare: no Estatuto (Lei 10.261, [artigo 244](?doc=direito/2-direito-administrativo#est-art-244)) a vedação vai só até o 2º grau.
 
@@ -70,7 +71,7 @@
 - [ ] D) o nepotismo cruzado não é improbidade.
 - [ ] E) exige perda patrimonial efetiva.
 
-**VIII-6.** {Direito Administrativo} Se condenada apenas pelo [artigo 11](?doc=direito/2-direito-administrativo#lia-art-11) da Lei 8.429/1992, Carla
+**VIII-6.** {Direito Administrativo} ⭐🔥 Se condenada apenas pelo [artigo 11](?doc=direito/2-direito-administrativo#lia-art-11) da Lei 8.429/1992, Carla
 
 > 📚 Macete **14 – 12 – 4**: suspensão dos direitos políticos até 14 (artigo 9º) e até 12 (artigo 10) anos; proibição de contratar até 14, 12 e 4 anos. O artigo 11 não tem perda de bens acrescidos.
 
@@ -82,7 +83,7 @@
 - [ ] D) tem os direitos políticos suspensos por até 12 anos.
 - [ ] E) fica proibida de contratar com o Poder Público por até 14 anos.
 
-**VIII-7.** {Direito Administrativo} Renato foi condenado pelo [artigo 9º](?doc=direito/2-direito-administrativo#lia-art-9) da Lei 8.429/1992. As sanções máximas de suspensão dos direitos políticos e de proibição de contratar com o Poder Público são, respectivamente,
+**VIII-7.** {Direito Administrativo} ⭐🔥 Renato foi condenado pelo [artigo 9º](?doc=direito/2-direito-administrativo#lia-art-9) da Lei 8.429/1992. As sanções máximas de suspensão dos direitos políticos e de proibição de contratar com o Poder Público são, respectivamente,
 
 > 📚 A perda da função atinge só o vínculo da **mesma qualidade e natureza** da época do ato (artigo 12, §1º). As sanções só são executadas **após o trânsito em julgado** (artigo 12, §9º).
 
@@ -94,7 +95,7 @@
 - [ ] D) até 10 anos e até 14 anos.
 - [ ] E) até 14 anos e até 14 anos.
 
-**VIII-8.** {Direito Administrativo} Sobre a multa civil em cada tipo de ato da Lei 8.429/1992, é correto afirmar que
+**VIII-8.** {Direito Administrativo} ⭐🔥 Sobre a multa civil em cada tipo de ato da Lei 8.429/1992, é correto afirmar que
 
 > 📚 A multa pode ser **aumentada até o dobro** se for ineficaz pela situação econômica do réu (artigo 12, §2º). Para atos de menor ofensa, cabe só multa (artigo 12, §5º).
 
@@ -228,7 +229,7 @@
 - [ ] D) a recusa gera apenas repreensão.
 - [ ] E) a declaração é facultativa para cargos em comissão.
 
-**VIII-19.** {Raciocínio Lógico} Considere a afirmação: "Se o ato é do artigo 11, então não há perda da função." A negação dessa afirmação é:
+**VIII-19.** {Raciocínio Lógico} ⭐ Considere a afirmação: "Se o ato é do artigo 11, então não há perda da função." A negação dessa afirmação é:
 
 > 📚 A negação de "se P, então Q" é "P **e** não Q": mantém o antecedente e nega o consequente. Não troque por outro condicional.
 
@@ -238,7 +239,7 @@
 - [ ] D) O ato é do artigo 11 e há perda da função.
 - [ ] E) O ato não é do artigo 11 e há perda da função.
 
-**VIII-20.** {Direito Administrativo} Sobre a aplicação da Lei 14.230/2021 aos casos antigos, o STF decidiu (Tema 1.199) que a lei nova
+**VIII-20.** {Direito Administrativo} ⭐🔥 Sobre a aplicação da Lei 14.230/2021 aos casos antigos, o STF decidiu (Tema 1.199) que a lei nova
 
 > 📚 A Lei 14.230/2021 também acabou com a improbidade **culposa**; por isso, atos culposos sem condenação definitiva não podem mais ser punidos como improbidade.
 

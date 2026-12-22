@@ -3,6 +3,7 @@
 > Três matérias a partir do mesmo fato: **Lei 10.261/1968** (posse, exercício, tempo de serviço, acumulação e direito de petição, artigos 46 a 86, 171, 172, 239 e 240), **Constituição Federal** ([artigo 5º](?doc=direito/1-direito-constitucional#cf-art-5), XXXIV; artigo 12, §3º; artigo 37, III, XI e XVI) e **Código Penal** (artigos [304](?doc=direito/3-direito-penal#cp-art-304), [311-A](?doc=direito/3-direito-penal#cp-art-311-a), [316](?doc=direito/3-direito-penal#cp-art-316), [320](?doc=direito/3-direito-penal#cp-art-320), [324](?doc=direito/3-direito-penal#cp-art-324) e [339](?doc=direito/3-direito-penal#cp-art-339)).
 > Continua a História IV: o prazo de posse de Bruno estava correndo. Leia, responda as 24 questões e confira. Personagens e lugares são fictícios (Fórum de Vila Esperança).
 > Para usar em uma prova, simulado ou aula, ponha numa linha do arquivo: `<!-- historia: IX -->`.
+> Legenda das marcas nas questões: ⭐ = núcleo 80/20 (`planos/regra-pareto.md`) · 🔥 = alta probabilidade (`planos/temas-alta-probabilidade.md`). Questão sem marca: tema fora dos dois planos (veja `planos/temas-complementares.md`).
 
 ---
 
@@ -16,7 +17,7 @@
 >
 > (8) Já em exercício, Bruno pediu informações sobre dar aulas à noite numa escola estadual e soube que a mudança da sede da vara lhe daria alguns dias de trânsito. (9) No mês seguinte, faltou dois dias pela morte do avô. (10) Um candidato reprovado, então, acusou Bruno na Corregedoria de ter recebido as questões antes da prova, sabendo que era mentira, e foi aberto um processo administrativo contra ele.
 
-**IX-1.** {Língua Portuguesa} De acordo com o texto, Bruno tomou posse por procuração porque
+**IX-1.** {Língua Portuguesa} ⭐🔥 De acordo com o texto, Bruno tomou posse por procuração porque
 
 > 📚 Na interpretação, a causa vem no período (1), não no (3), que só relata a posse. Cuidado com alternativas que usam informações verdadeiras de outro período como se fossem a causa.
 
@@ -36,7 +37,7 @@
 - [ ] D) pretérito perfeito, indicando ação concluída no presente.
 - [ ] E) presente histórico, indicando ação atual.
 
-**IX-3.** {Direito Administrativo} Sobre a posse e o exercício de Bruno, pela Lei 10.261/1968, é correto afirmar que
+**IX-3.** {Direito Administrativo} ⭐🔥 Sobre a posse e o exercício de Bruno, pela Lei 10.261/1968, é correto afirmar que
 
 > 📚 Quem dá posse verifica, **sob pena de responsabilidade**, se as condições legais foram cumpridas (artigo 51), como fez Marta. O prazo do exercício é de **30 dias** da posse, prorrogável por 30 (artigo 60).
 
@@ -48,7 +49,7 @@
 - [ ] D) o exercício dispensa a posse quando o funcionário já é servidor.
 - [ ] E) a posse investe o cidadão no cargo, e o exercício é o ato pelo qual ele assume as atribuições.
 
-**IX-4.** {Direito Administrativo} A perícia considerou Bruno apto, apesar da perda de dois dedos. Pela Lei 10.261/1968, a deficiência física estacionária
+**IX-4.** {Direito Administrativo} ⭐🔥 A perícia considerou Bruno apto, apesar da perda de dois dedos. Pela Lei 10.261/1968, a deficiência física estacionária
 
 > 📚 Os requisitos da posse incluem: ser brasileiro, **18 anos**, obrigações militares em dia, gozo dos direitos políticos, boa conduta, boa saúde comprovada em inspeção médica e os requisitos especiais do cargo.
 
@@ -60,7 +61,7 @@
 - [ ] D) exige nova perícia a cada ano.
 - [ ] E) dispensa a inspeção médica.
 
-**IX-5.** {Direito Administrativo} Bruno estava em Minas Gerais quando foi nomeado. Pela Lei 10.261/1968, a posse
+**IX-5.** {Direito Administrativo} ⭐🔥 Bruno estava em Minas Gerais quando foi nomeado. Pela Lei 10.261/1968, a posse
 
 > 📚 O prazo da posse é de **30 dias** da publicação, prorrogável por mais 30 a requerimento; sem posse no prazo, o ato de provimento fica **sem efeito** (artigo 52).
 
@@ -120,7 +121,7 @@
 - [ ] D) o tempo gratuito conta para aposentadoria.
 - [ ] E) nenhum dos dois conta, porque foi antes da posse.
 
-**IX-10.** {Direito Constitucional} Bruno quer saber se pode acumular o cargo com o de professor. Pela Constituição Federal, a acumulação remunerada de cargos públicos
+**IX-10.** {Direito Constitucional} ⭐🔥 Bruno quer saber se pode acumular o cargo com o de professor. Pela Constituição Federal, a acumulação remunerada de cargos públicos
 
 > 📚 A Lei 10.261 ([artigo 171](?doc=direito/2-direito-administrativo#est-art-171)) traz uma lista antiga (juiz + professor; 2 privativos de médico); hoje prevalece a **CF, [artigo 37](?doc=direito/1-direito-constitucional#cf-art-37), XVI**, que fala em **2 cargos de profissionais de saúde** com profissão regulamentada.
 
@@ -144,7 +145,7 @@
 - [ ] D) receberia metade de cada vencimento.
 - [ ] E) não poderia ser nomeado sem se exonerar do efetivo.
 
-**IX-12.** {Direito Administrativo} Ciro recusou o protocolo da petição do advogado. Pela Lei 10.261/1968 e pela Constituição Federal,
+**IX-12.** {Direito Administrativo} ⭐🔥 Ciro recusou o protocolo da petição do advogado. Pela Lei 10.261/1968 e pela Constituição Federal,
 
 > 📚 Na CF ([artigo 5º](?doc=direito/1-direito-constitucional#cf-art-5), XXXIV), são assegurados, **independentemente de taxas**, o direito de petição e a **obtenção de certidões** para defesa de direitos e esclarecimento de situações de interesse pessoal.
 
@@ -182,7 +183,7 @@
 - [ ] D) 120 dias.
 - [ ] E) 90 dias.
 
-**IX-15.** {Direito Constitucional} O concurso de Bruno tinha validade de 2 anos. Pela Constituição Federal, a validade do concurso público
+**IX-15.** {Direito Constitucional} ⭐🔥 O concurso de Bruno tinha validade de 2 anos. Pela Constituição Federal, a validade do concurso público
 
 > 📚 Durante a validade, o aprovado tem **prioridade** sobre novos concursados (artigo 37, IV). "Até" 2 anos: o edital pode fixar prazo menor.
 
@@ -194,7 +195,7 @@
 - [ ] D) é de até 2 anos, prorrogável uma vez, por igual período.
 - [ ] E) termina com a primeira nomeação.
 
-**IX-16.** {Direito Constitucional} A irmã de Bruno é brasileira naturalizada. Pela Constituição Federal, ela **não** pode ocupar o cargo de
+**IX-16.** {Direito Constitucional} 🔥 A irmã de Bruno é brasileira naturalizada. Pela Constituição Federal, ela **não** pode ocupar o cargo de
 
 > 📚 Mnemônico **MP3.COM**: Ministro do STF, Presidentes (da República e Vice, da Câmara, do Senado), Carreira diplomática, Oficial das Forças Armadas, Ministro da Defesa.
 
@@ -206,7 +207,7 @@
 - [ ] D) Juíza de Direito.
 - [ ] E) Escrevente técnica judiciária.
 
-**IX-17.** {Direito Constitucional} No Poder Judiciário do Estado de São Paulo, o teto remuneratório de Bruno é
+**IX-17.** {Direito Constitucional} ⭐🔥 No Poder Judiciário do Estado de São Paulo, o teto remuneratório de Bruno é
 
 > 📚 Teto geral: subsídio dos **Ministros do STF**. Nos Municípios, o do **Prefeito**; no Executivo estadual, o do **Governador**; no Legislativo estadual, o dos **Deputados Estaduais**.
 
@@ -218,7 +219,7 @@
 - [ ] D) o subsídio do Prefeito da capital.
 - [ ] E) o subsídio integral dos Ministros do STF.
 
-**IX-18.** {Direito Penal} Júlio começou a despachar processos antes de tomar posse. Pelo Código Penal, a conduta de entrar no exercício de função pública antes de satisfeitas as exigências legais é
+**IX-18.** {Direito Penal} ⭐ Júlio começou a despachar processos antes de tomar posse. Pelo Código Penal, a conduta de entrar no exercício de função pública antes de satisfeitas as exigências legais é
 
 > 📚 O mesmo artigo pune quem **continua** a exercer a função depois de saber **oficialmente** que foi exonerado, removido, substituído ou suspenso. Pena de detenção de 15 dias a 1 mês **ou** multa.
 
@@ -230,7 +231,7 @@
 - [ ] D) abandono de função.
 - [ ] E) exercício funcional ilegalmente antecipado.
 
-**IX-19.** {Direito Penal} Lúcia comprou pronto o diploma falso e o apresentou para tomar posse. Pelo Código Penal,
+**IX-19.** {Direito Penal} ⭐🔥 Lúcia comprou pronto o diploma falso e o apresentou para tomar posse. Pelo Código Penal,
 
 > 📚 Quem **falsifica e usa** responde só pela falsificação: o uso é pós-fato impunível. Pela Súmula 546 do STJ, a competência é definida pelo órgão a quem o documento foi apresentado.
 
@@ -242,7 +243,7 @@
 - [ ] D) o uso de documento falso tem sempre pena de detenção.
 - [ ] E) ela responde por estelionato, apenas.
 
-**IX-20.** {Direito Penal} Ciro exigiu R$ 200,00 do advogado para receber a petição, e o advogado não pagou. Pelo Código Penal, Ciro
+**IX-20.** {Direito Penal} ⭐🔥 Ciro exigiu R$ 200,00 do advogado para receber a petição, e o advogado não pagou. Pelo Código Penal, Ciro
 
 > 📚 Verbos que a Vunesp troca: **exigir** = concussão (316); **solicitar, receber ou aceitar promessa** = corrupção passiva (317); **oferecer ou prometer** = corrupção ativa (333), do particular.
 
@@ -254,7 +255,7 @@
 - [ ] D) cometeu concussão, crime formal que se consuma com a exigência.
 - [ ] E) cometeu corrupção ativa.
 
-**IX-21.** {Direito Penal} Seu Zé, com pena de Ciro, não o responsabilizou pela infração. Pelo Código Penal, a conduta de Seu Zé é
+**IX-21.** {Direito Penal} ⭐🔥 Seu Zé, com pena de Ciro, não o responsabilizou pela infração. Pelo Código Penal, a conduta de Seu Zé é
 
 > 📚 Na **prevaricação** (artigo 319), o motivo é **interesse ou sentimento pessoal**; na condescendência, é a **indulgência** com o subordinado. Pena: detenção de 15 dias a 1 mês **ou** multa.
 
@@ -266,7 +267,7 @@
 - [ ] D) favorecimento pessoal.
 - [ ] E) atípica, porque ele não recebeu vantagem.
 
-**IX-22.** {Direito Penal} O candidato reprovado deu causa a um processo administrativo contra Bruno, imputando-lhe infração de que o sabia inocente. Pelo Código Penal, essa conduta é
+**IX-22.** {Direito Penal} ⭐🔥 O candidato reprovado deu causa a um processo administrativo contra Bruno, imputando-lhe infração de que o sabia inocente. Pelo Código Penal, essa conduta é
 
 > 📚 Compare: na **comunicação falsa de crime** (artigo 340), não se aponta pessoa. E a Lei de Improbidade (Lei 8.429, [artigo 19](?doc=direito/2-direito-administrativo#lia-art-19)) tem crime próprio para quem representa por improbidade sabendo da inocência.
 
@@ -278,7 +279,7 @@
 - [ ] D) atípica, porque o processo é só administrativo.
 - [ ] E) falso testemunho.
 
-**IX-23.** {Direito Penal} Se fosse verdade que alguém usou, para se beneficiar, as questões sigilosas do concurso antes da prova, o crime seria
+**IX-23.** {Direito Penal} ⭐🔥 Se fosse verdade que alguém usou, para se beneficiar, as questões sigilosas do concurso antes da prova, o crime seria
 
 > 📚 Também comete o crime quem **permite ou facilita** o acesso de pessoa não autorizada (§1º). A pena aumenta se resulta dano à Administração (§2º) ou se o autor é funcionário público (§3º).
 
@@ -290,7 +291,7 @@
 - [ ] D) falsidade ideológica.
 - [ ] E) fraude em certame de interesse público.
 
-**IX-24.** {Raciocínio Lógico} Considere verdadeira a afirmação: "Se o funcionário não entra em exercício no prazo, então é exonerado." Sabendo que Júlio não foi exonerado, conclui-se que
+**IX-24.** {Raciocínio Lógico} ⭐ Considere verdadeira a afirmação: "Se o funcionário não entra em exercício no prazo, então é exonerado." Sabendo que Júlio não foi exonerado, conclui-se que
 
 > 📚 *Modus tollens*: de "se P, então Q" e "não Q", conclui-se "não P". Da afirmação "Q" (foi exonerado) não se conclui nada sobre P.
 

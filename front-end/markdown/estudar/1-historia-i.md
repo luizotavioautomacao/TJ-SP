@@ -2,6 +2,7 @@
 
 > História do **Simulado 3**. Também fica sozinha na seção **Comece aqui: Questões para Estudar**.
 > Para usar em outra prova, simulado ou aula, ponha numa linha do arquivo: `<!-- historia: I -->`.
+> Legenda das marcas nas questões: ⭐ = núcleo 80/20 (`planos/regra-pareto.md`) · 🔥 = alta probabilidade (`planos/temas-alta-probabilidade.md`). Questão sem marca: tema fora dos dois planos (veja `planos/temas-complementares.md`).
 
 ---
 
@@ -15,7 +16,7 @@
 >
 > (7) A rastreabilidade do sistema denunciou o esquema em poucas semanas: cada movimentação trazia data, hora e o usuário responsável. (8) Rui foi denunciado, mas mudou-se sem deixar endereço; citado por edital, não compareceu nem constituiu advogado. (9) Enquanto isso, respondia a processo administrativo disciplinar e a uma ação de improbidade. (10) "Um mesmo fato, três processos", resumiu a juíza, sem esconder o cansaço.
 
-**I-1.** {Língua Portuguesa} De acordo com o texto, o esquema de Rui foi descoberto porque:
+**I-1.** {Língua Portuguesa} ⭐🔥 De acordo com o texto, o esquema de Rui foi descoberto porque:
 
 > 📚 Os **eventos** do eproc equivalem à certidão: conclusão, publicação e trânsito em julgado **não são certificados à mão** (Res. 963/2025, artigo 28). E a certidão narratória tem a mesma validade da certidão de objeto e pé (artigo 31).
 
@@ -25,7 +26,7 @@
 - [ ] D) o advogado denunciou Rui depois de um desentendimento.
 - [ ] E) uma correição presencial encontrou as certidões irregulares.
 
-**I-2.** {Língua Portuguesa} A fala da juíza no período (10) sintetiza a ideia de que:
+**I-2.** {Língua Portuguesa} ⭐🔥 A fala da juíza no período (10) sintetiza a ideia de que:
 
 > 📚 A independência tem exceção: a absolvição penal por **inexistência do fato** ou **negativa de autoria** repercute no administrativo (Lei 10.261, [artigo 250](?doc=direito/2-direito-administrativo#est-art-250), [§ 2º](?doc=direito/2-direito-administrativo#est-art-250-p-2)) e na improbidade (Lei 8.429, [artigo 21](?doc=direito/2-direito-administrativo#lia-art-21), [§ 3º](?doc=direito/2-direito-administrativo#lia-art-21-p-3)). Absolvição por **falta de provas** não repercute.
 
@@ -35,7 +36,7 @@
 - [ ] D) os três processos dependiam do resultado da ação penal.
 - [ ] E) o teletrabalho deveria ser extinto na unidade.
 
-**I-3.** {Língua Portuguesa} No período (3), a expressão "para minutar certidões em seu lugar" exprime, em relação ao pagamento feito ao primo, ideia de:
+**I-3.** {Língua Portuguesa} ⭐🔥 No período (3), a expressão "para minutar certidões em seu lugar" exprime, em relação ao pagamento feito ao primo, ideia de:
 
 > 📚 Orações reduzidas de infinitivo: **para** + infinitivo = finalidade; **por** + infinitivo = causa; **ao** + infinitivo = tempo ("Ao chegar, assinou o ponto").
 
@@ -55,7 +56,7 @@
 - [ ] D) O dinheiro tinha sido aceito por Rui.
 - [ ] E) Rui foi aceito pelo dinheiro.
 
-**I-5.** {Língua Portuguesa} Assinale a alternativa que preenche corretamente as lacunas: "Rui enviou as certidões ___ juíza, referiu-se ___ meta da unidade e, depois do escândalo, voltou ___ trabalhar no fórum."
+**I-5.** {Língua Portuguesa} ⭐🔥 Assinale a alternativa que preenche corretamente as lacunas: "Rui enviou as certidões ___ juíza, referiu-se ___ meta da unidade e, depois do escândalo, voltou ___ trabalhar no fórum."
 
 > 📚 Nunca há crase antes de verbo, de palavra masculina e de pronomes pessoais e de tratamento (salvo senhora, senhorita e dona). Teste: troque por um masculino; se virar "ao", há crase ("ao juiz" → "à juíza").
 
@@ -65,7 +66,7 @@
 - [ ] D) à – à – à
 - [ ] E) à – à – a
 
-**I-6.** {Língua Portuguesa} A concordância verbal está de acordo com a norma-padrão em:
+**I-6.** {Língua Portuguesa} ⭐🔥 A concordância verbal está de acordo com a norma-padrão em:
 
 > 📚 A impessoalidade de **haver** (existir) e **fazer** (tempo) passa para o auxiliar: "**Deve** haver erros", "**Vai** fazer dez anos". Já existir, ocorrer e acontecer concordam com o sujeito.
 
@@ -75,7 +76,7 @@
 - [ ] D) Devem haver muitas certidões minutadas pelo primo.
 - [ ] E) Existe, na unidade, treze escreventes.
 
-**I-7.** {Direito Penal} Ao receber os R$ 5.000,00 para antecipar as publicações, Rui e o advogado que lhe ofereceu o dinheiro cometeram, respectivamente, os crimes de:
+**I-7.** {Direito Penal} ⭐ Ao receber os R$ 5.000,00 para antecipar as publicações, Rui e o advogado que lhe ofereceu o dinheiro cometeram, respectivamente, os crimes de:
 
 > 📚 Compare: corrupção passiva (**solicitar, receber, aceitar promessa**, artigo 317) x concussão (**exigir**, artigo 316) x excesso de exação (exigir **tributo** indevido ou cobrar por meio vexatório, artigo 316, § 1º). Corrupção ativa (artigo 333) é **oferecer ou prometer**; quem só **paga** o que o funcionário pediu não comete corrupção ativa.
 
@@ -87,7 +88,7 @@
 - [ ] D) corrupção passiva; o advogado não comete crime, porque não é funcionário público.
 - [ ] E) peculato e corrupção ativa.
 
-**I-8.** {Direito Penal} Rui era usuário autorizado do eproc. Ao inserir no sistema a informação falsa de urgência, para manter a vantagem recebida, praticou especificamente o crime de:
+**I-8.** {Direito Penal} ⭐🔥 Rui era usuário autorizado do eproc. Ao inserir no sistema a informação falsa de urgência, para manter a vantagem recebida, praticou especificamente o crime de:
 
 > 📚 Artigo 313-A: funcionário **autorizado** insere ou facilita dado falso, ou altera ou exclui dado correto, com fim de vantagem ou dano (reclusão de 2 a 12 anos). Artigo 313-B: **modificar ou alterar o sistema ou programa** sem autorização (detenção de 3 meses a 2 anos, aumentada se houver dano).
 
@@ -99,7 +100,7 @@
 - [ ] D) inserção de dados falsos em sistema de informações ([artigo 313-A](?doc=direito/3-direito-penal#cp-art-313-a) do CP).
 - [ ] E) supressão de documento ([artigo 305](?doc=direito/3-direito-penal#cp-art-305) do CP).
 
-**I-9.** {Legislação Interna} Sobre a conduta descrita no período (3), à luz da Resolução TJSP 850/2021 (teletrabalho), é correto afirmar que ela:
+**I-9.** {Legislação Interna} ⭐🔥 Sobre a conduta descrita no período (3), à luz da Resolução TJSP 850/2021 (teletrabalho), é correto afirmar que ela:
 
 > 📚 Outras **vedações** ao teletrabalho (Res. 850, artigo 11): penalidade disciplinar nos **últimos 2 anos**; desligamento por descumprimento ou **remoção** nos **últimos 6 meses**; o **1º ano** do estágio probatório; contraindicação médica.
 
@@ -111,7 +112,7 @@
 - [ ] D) é vedada, mas só gera consequência se a meta deixar de ser cumprida.
 - [ ] E) é vedada e implica, automaticamente, a demissão do servidor, sem processo.
 
-**I-10.** {Direito Administrativo} No processo administrativo disciplinar, a penalidade prevista na Lei estadual 10.261/1968 para a conduta de Rui de receber vantagem indevida em razão do cargo é a:
+**I-10.** {Direito Administrativo} ⭐🔥 No processo administrativo disciplinar, a penalidade prevista na Lei estadual 10.261/1968 para a conduta de Rui de receber vantagem indevida em razão do cargo é a:
 
 > 📚 Prescrição da pena disciplinar: **5 anos** para demissão. Se a falta também é crime, vale o prazo da prescrição penal **em abstrato**, quando superior a 5 anos (Lei 10.261, [artigo 261](?doc=direito/2-direito-administrativo#est-art-261), III). A pena máxima da corrupção passiva é de 12 anos.
 
@@ -123,7 +124,7 @@
 - [ ] D) cassação da disponibilidade.
 - [ ] E) demissão a bem do serviço público, por crime contra a Administração.
 
-**I-11.** {Direito Administrativo} Na ação de improbidade (Lei 8.429/1992), o recebimento dos R$ 5.000,00 enquadra-se como ato que:
+**I-11.** {Direito Administrativo} ⭐🔥 Na ação de improbidade (Lei 8.429/1992), o recebimento dos R$ 5.000,00 enquadra-se como ato que:
 
 > 📚 O **ressarcimento** do dano não é pena. A indisponibilidade de bens garante só o ressarcimento, **não a multa** (Lei 8.429, [artigo 16](?doc=direito/2-direito-administrativo#lia-art-16), [§ 10](?doc=direito/2-direito-administrativo#lia-art-16-p-10)). A ação prescreve em **8 anos** do fato (artigo 23).
 
@@ -135,7 +136,7 @@
 - [ ] D) importa enriquecimento ilícito (artigo 9º), punível também na modalidade culposa.
 - [ ] E) não configura improbidade, porque o mesmo fato já é objeto de ação penal.
 
-**I-12.** {Direito Constitucional} Supondo que Rui fosse servidor estável, a Constituição Federal ([artigo 41](?doc=direito/1-direito-constitucional#cf-art-41), [§ 1º](?doc=direito/1-direito-constitucional#cf-art-41-p-1)) prevê que ele só perderia o cargo:
+**I-12.** {Direito Constitucional} ⭐🔥 Supondo que Rui fosse servidor estável, a Constituição Federal ([artigo 41](?doc=direito/1-direito-constitucional#cf-art-41), [§ 1º](?doc=direito/1-direito-constitucional#cf-art-41-p-1)) prevê que ele só perderia o cargo:
 
 > 📚 Além do artigo 41, § 1º, o estável pode perder o cargo por **excesso de despesa com pessoal** (CF, artigo 169, § 4º), depois de cortados os cargos em comissão e os não estáveis. Para adquirir a estabilidade, a avaliação especial de desempenho é **obrigatória** (artigo 41, § 4º).
 
@@ -147,7 +148,7 @@
 - [ ] D) por decisão do juiz corregedor da vara, independentemente de processo.
 - [ ] E) se condenado por improbidade, porque a estabilidade impede a demissão administrativa.
 
-**I-13.** {Direito Processual Penal} Conforme o período (8), Rui foi citado por edital e não compareceu nem constituiu advogado. Segundo o Código de Processo Penal ([artigo 366](?doc=direito/4-direito-processual-penal#cpp-art-366)):
+**I-13.** {Direito Processual Penal} ⭐🔥 Conforme o período (8), Rui foi citado por edital e não compareceu nem constituiu advogado. Segundo o Código de Processo Penal ([artigo 366](?doc=direito/4-direito-processual-penal#cpp-art-366)):
 
 > 📚 Compare: a citação por **hora certa** no CPP **não** suspende o processo; nomeia-se defensor dativo (artigo 362). Súmula 415 do STJ: a suspensão da prescrição do artigo 366 dura, no máximo, o prazo prescricional da pena máxima cominada.
 
@@ -159,7 +160,7 @@
 - [ ] D) ficarão suspensos o processo e o curso do prazo prescricional, podendo o juiz determinar a produção antecipada das provas urgentes e, se for o caso, decretar a prisão preventiva.
 - [ ] E) Rui deverá ser citado por hora certa, pois se ocultou.
 
-**I-14.** {Raciocínio Lógico} Segundo o [artigo 250](?doc=direito/2-direito-administrativo#est-art-250), [§ 2º](?doc=direito/2-direito-administrativo#est-art-250-p-2), da Lei 10.261/1968, é verdadeira a afirmação: "Se o servidor for absolvido criminalmente por negativa do fato ou da autoria, então será reintegrado". Uma afirmação **logicamente equivalente** a essa é:
+**I-14.** {Raciocínio Lógico} ⭐🔥 Segundo o [artigo 250](?doc=direito/2-direito-administrativo#est-art-250), [§ 2º](?doc=direito/2-direito-administrativo#est-art-250-p-2), da Lei 10.261/1968, é verdadeira a afirmação: "Se o servidor for absolvido criminalmente por negativa do fato ou da autoria, então será reintegrado". Uma afirmação **logicamente equivalente** a essa é:
 
 > 📚 Equivalências da condicional: **P → Q ≡ ¬Q → ¬P ≡ ¬P ∨ Q**. A recíproca (Q → P) e a inversa (¬P → ¬Q) são equivalentes **entre si**, mas não à original.
 
@@ -169,7 +170,7 @@
 - [ ] D) O servidor foi absolvido por negativa do fato ou da autoria e não foi reintegrado.
 - [ ] E) O servidor será reintegrado se, e somente se, for absolvido por negativa do fato ou da autoria.
 
-**I-15.** {Raciocínio Lógico} Considere a afirmação verdadeira, de acordo com a história: "Rui recebeu vantagem indevida e inseriu dado falso no eproc". A **negação lógica** dessa afirmação é:
+**I-15.** {Raciocínio Lógico} ⭐ Considere a afirmação verdadeira, de acordo com a história: "Rui recebeu vantagem indevida e inseriu dado falso no eproc". A **negação lógica** dessa afirmação é:
 
 > 📚 De Morgan: **¬(P ∧ Q) ≡ ¬P ∨ ¬Q** e **¬(P ∨ Q) ≡ ¬P ∧ ¬Q**. A negação da conjunção também pode ser escrita como **P → ¬Q** ("Se recebeu, então não inseriu").
 
@@ -179,7 +180,7 @@
 - [ ] D) Se Rui não recebeu vantagem indevida, então não inseriu dado falso no eproc.
 - [ ] E) Rui não recebeu vantagem indevida ou não inseriu dado falso no eproc.
 
-**I-16.** {Raciocínio Lógico} Desde a reforma de 2021, é verdadeira a afirmação: "Todo ato de improbidade administrativa exige dolo". A **negação lógica** dessa afirmação é:
+**I-16.** {Raciocínio Lógico} ⭐ Desde a reforma de 2021, é verdadeira a afirmação: "Todo ato de improbidade administrativa exige dolo". A **negação lógica** dessa afirmação é:
 
 > 📚 Negações dos quantificadores: "Todo A é B" → "Algum A **não** é B"; "Nenhum A é B" → "Algum A é B"; "Algum A é B" → "Nenhum A é B".
 
@@ -189,7 +190,7 @@
 - [ ] D) Algum ato de improbidade administrativa exige dolo.
 - [ ] E) Nenhum ato culposo é ato de improbidade administrativa.
 
-**I-17.** {Matemática} A unidade de Rui, de primeiro grau, tem 13 escreventes. Aplicando os limites de teletrabalho da Resolução TJSP 850/2021, quantos escreventes **a mais** poderiam estar em teletrabalho se a mesma equipe estivesse numa unidade vinculada à Presidência do Tribunal?
+**I-17.** {Matemática} ⭐🔥 A unidade de Rui, de primeiro grau, tem 13 escreventes. Aplicando os limites de teletrabalho da Resolução TJSP 850/2021, quantos escreventes **a mais** poderiam estar em teletrabalho se a mesma equipe estivesse numa unidade vinculada à Presidência do Tribunal?
 
 > 💡 **Res. TJSP 850/2021, artigo 9º, II e III:** podem ficar em teletrabalho até **50%** do quadro nas unidades de **1º grau** e até **70%** nas unidades ligadas à **Presidência, Vice-Presidência, Corregedoria e Presidências de Seção**. Nos dois casos, a fração é arredondada **para cima**.
 
@@ -203,7 +204,7 @@
 - [ ] D) 4
 - [ ] E) 5
 
-**I-18.** {Matemática} O primo de Rui minutava 180 certidões em 6 dias, trabalhando 5 horas por dia. Mantido o mesmo ritmo, quantos dias ele levaria para minutar 240 certidões trabalhando 4 horas por dia?
+**I-18.** {Matemática} ⭐ O primo de Rui minutava 180 certidões em 6 dias, trabalhando 5 horas por dia. Mantido o mesmo ritmo, quantos dias ele levaria para minutar 240 certidões trabalhando 4 horas por dia?
 
 > 📚 Na regra de três composta, ache a constante (produção ÷ dias ÷ horas) ou verifique, grandeza por grandeza, se ela é **direta ou inversamente** proporcional à incógnita.
 
@@ -213,7 +214,7 @@
 - [ ] D) 10
 - [ ] E) 15
 
-**I-19.** {Matemática} Na ação de improbidade, o acréscimo patrimonial de Rui foi de R$ 5.000,00. O juiz aplicou a multa civil máxima prevista para o artigo 9º, já com o aumento máximo permitido quando a multa seria ineficaz diante da situação econômica do réu. Essa multa corresponde a que porcentagem do salário mensal de Rui, de R$ 8.000,00?
+**I-19.** {Matemática} ⭐ Na ação de improbidade, o acréscimo patrimonial de Rui foi de R$ 5.000,00. O juiz aplicou a multa civil máxima prevista para o artigo 9º, já com o aumento máximo permitido quando a multa seria ineficaz diante da situação econômica do réu. Essa multa corresponde a que porcentagem do salário mensal de Rui, de R$ 8.000,00?
 
 > 💡 **Lei 8.429/1992, [artigo 12](?doc=direito/2-direito-administrativo#lia-art-12), I, e § 2º:** no [artigo 9º](?doc=direito/2-direito-administrativo#lia-art-9) (enriquecimento ilícito), a multa civil é **equivalente ao valor do acréscimo patrimonial** e pode ser **aumentada até o dobro** se for ineficaz pela situação econômica do réu.
 

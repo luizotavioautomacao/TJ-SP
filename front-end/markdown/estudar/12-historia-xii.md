@@ -3,6 +3,7 @@
 > Aulas de 17 a 21/12: **CPC** (artigos [193](?doc=direito/5-direito-processual-civil#cpc-art-193) a [235](?doc=direito/5-direito-processual-civil#cpc-art-235)): atos processuais, forma, tempo e lugar, prazos e contagem; e a aula de comunicação dos atos (cartas, citação e intimação, artigos [236](?doc=direito/5-direito-processual-civil#cpc-art-236) a [263](?doc=direito/5-direito-processual-civil#cpc-art-263)). Também **Língua Portuguesa** (concordância, porquês e regência), **Raciocínio Lógico** (condicional) e **Matemática** (conta com a multa do artigo 234).
 > Leia, responda as 20 questões e confira. Personagens, empresas e lugares são fictícios (Fórum de Vila Esperança).
 > Para usar em uma prova, simulado ou aula, ponha numa linha do arquivo: `<!-- historia: XII -->`.
+> Legenda das marcas nas questões: ⭐ = núcleo 80/20 (`planos/regra-pareto.md`) · 🔥 = alta probabilidade (`planos/temas-alta-probabilidade.md`). Questão sem marca: tema fora dos dois planos (veja `planos/temas-complementares.md`).
 
 ---
 
@@ -14,7 +15,7 @@
 >
 > (7) Em outro processo, uma testemunha, impossibilitada de sair de casa por doença, foi ouvida em sua residência. (8) Na mesma semana, o juiz levou 12 dias para decidir uma questão incidente, e a parte contrária reclamou, dizendo que a decisão seria nula. (9) Noutro caso, uma empresa foi citada por e-mail e confirmou o recebimento na segunda-feira, 7 de dezembro de 2026. (10) O advogado de Cíntia perdeu o prazo de um recurso porque foi internado de urgência na véspera do vencimento. (11) Em um quarto processo, o juiz, para acelerar o andamento, reduziu de 15 para 8 dias um prazo peremptório, sem ouvir as partes. (12) Por fim, o advogado Heitor, intimado a devolver os autos físicos, não o fez em 3 dias. (13) Em outra ação, o juiz de Vila Esperança precisou ouvir uma testemunha que mora em outra comarca do mesmo Estado. Expediu uma carta precatória, fixou prazo para o cumprimento e não avisou as partes da expedição. (14) Na ação de cobrança contra a Gamma Ltda., a citação foi ordenada por um juízo que depois se declarou incompetente. A Gamma sustentou que, por isso, a citação não produziria nenhum efeito. (15) Em outra ação, o autor pediu a citação pelo correio de dois réus: um menor de idade, representado pelos pais, e o Município de Vila Esperança. (16) O advogado da Alfa quis comunicar ao advogado da Beta uma decisão do juiz. Enviou-lhe um ofício pelo correio, instruído com cópia da decisão, e juntou aos autos cópia do ofício e do aviso de recebimento. (17) A carta precatória foi enviada ao juízo de Monte Verde, mas a testemunha já morava em Rio Claro. O juízo de Monte Verde, em vez de devolver a carta, encaminhou-a ao juízo de Rio Claro.
 
-**XII-1.** {Língua Portuguesa} Assinale a alternativa em que o verbo está de acordo com a norma-padrão.
+**XII-1.** {Língua Portuguesa} ⭐🔥 Assinale a alternativa em que o verbo está de acordo com a norma-padrão.
 
 > 📚 **Fazer** indicando tempo decorrido e **haver** no sentido de existir são impessoais: ficam no singular, mesmo antes de plural ("faz quatro dias", "houve dúvidas"). **Existir** varia: "existem dúvidas".
 
@@ -44,7 +45,7 @@
 - [ ] D) Preferiu protocolar cedo que deixar a petição para o último dia.
 - [ ] E) Preferiu protocolar cedo a deixar a petição para o último dia.
 
-**XII-4.** {Direito Processual Civil} Na situação do período (3), o prazo para as partes se manifestarem sobre o laudo é de
+**XII-4.** {Direito Processual Civil} ⭐🔥 Na situação do período (3), o prazo para as partes se manifestarem sobre o laudo é de
 
 > 📚 Cuidado com os dois números: **48 horas** é o prazo para **comparecer** (intimação sem prazo); **5 dias** é o prazo para a parte **praticar ato**. Aqui, a parte vai se manifestar.
 
@@ -56,7 +57,7 @@
 - [ ] D) 15 dias.
 - [ ] E) 30 dias.
 
-**XII-5.** {Direito Processual Civil} Considerando o período (4), um prazo de 5 dias, sem dobra e sem feriados no período, vence em
+**XII-5.** {Direito Processual Civil} ⭐🔥 Considerando o período (4), um prazo de 5 dias, sem dobra e sem feriados no período, vence em
 
 > 📚 **Disponibilização** (sexta) → **publicação** é o primeiro dia útil seguinte (segunda) → o prazo **começa no dia útil seguinte à publicação** (terça), que é o dia 1. Sábados e domingos não contam.
 
@@ -68,7 +69,7 @@
 - [ ] D) 14 de dezembro de 2026.
 - [ ] E) 15 de dezembro de 2026.
 
-**XII-6.** {Direito Processual Civil} Em outro processo, a parte foi intimada por Diário da Justiça eletrônico disponibilizado na quarta-feira, 16 de dezembro de 2026, para praticar um ato em 3 dias. Não há outros feriados a considerar. O prazo vence em
+**XII-6.** {Direito Processual Civil} ⭐🔥 Em outro processo, a parte foi intimada por Diário da Justiça eletrônico disponibilizado na quarta-feira, 16 de dezembro de 2026, para praticar um ato em 3 dias. Não há outros feriados a considerar. O prazo vence em
 
 > 📚 Dia 1: sexta, 18/12. Depois, de **20 de dezembro a 20 de janeiro (inclusive)** o prazo fica **suspenso**: não se perde nem se conta. A contagem retoma em 21/01 (dia 2) e termina em 22/01 (dia 3).
 
@@ -80,7 +81,7 @@
 - [ ] D) 25 de janeiro de 2027.
 - [ ] E) 20 de janeiro de 2027.
 
-**XII-7.** {Direito Processual Civil} Quanto ao pedido de prazo em dobro feito pelo advogado da Beta (período 5), é correto afirmar que deve ser
+**XII-7.** {Direito Processual Civil} ⭐🔥 Quanto ao pedido de prazo em dobro feito pelo advogado da Beta (período 5), é correto afirmar que deve ser
 
 > 📚 O prazo em dobro do litisconsórcio exige **procuradores de escritórios distintos**, mas **não** depende de requerimento e **não vale** em autos eletrônicos.
 
@@ -92,7 +93,7 @@
 - [ ] D) indeferido, porque faltou requerimento fundamentado.
 - [ ] E) deferido, desde que o juiz declare a necessidade.
 
-**XII-8.** {Direito Processual Civil} Sobre a petição protocolada pelo advogado da Alfa às 22 horas do último dia do prazo (período 6), é correto afirmar que ela é
+**XII-8.** {Direito Processual Civil} ⭐🔥 Sobre a petição protocolada pelo advogado da Alfa às 22 horas do último dia do prazo (período 6), é correto afirmar que ela é
 
 > 📚 No papel, o protocolo segue o **horário do fórum**. No eletrônico, vai **até as 24 horas** do último dia, no horário do juízo. Não confunda com as **6h às 20h** do artigo 212, que valem para os atos em geral.
 
@@ -104,7 +105,7 @@
 - [ ] D) válida só se o juiz aceitar o atraso.
 - [ ] E) tempestiva, porque o ato eletrônico pode ser praticado até as 24 horas do último dia.
 
-**XII-9.** {Direito Processual Civil} A oitiva da testemunha em sua residência (período 7) é
+**XII-9.** {Direito Processual Civil} ⭐🔥 A oitiva da testemunha em sua residência (período 7) é
 
 > 📚 O lugar dos atos é, em regra, a **sede do juízo**. Mas o ato pode ocorrer fora por **deferência**, **interesse da justiça**, **natureza do ato** ou **obstáculo**. Testemunha com enfermidade é caso de obstáculo.
 
@@ -116,7 +117,7 @@
 - [ ] D) condicionada à concordância de todas as partes.
 - [ ] E) reservada ao Presidente da República.
 
-**XII-10.** {Direito Processual Civil} A decisão proferida após 12 dias (período 8) é
+**XII-10.** {Direito Processual Civil} ⭐🔥 A decisão proferida após 12 dias (período 8) é
 
 > 📚 Os prazos do juiz são **impróprios**: **5 dias** para despachos, **10** para decisões interlocutórias, **30** para sentenças. O excesso não anula o ato, mas pode ter consequência administrativa. Com motivo justificado, o juiz pode exceder por igual tempo.
 
@@ -128,7 +129,7 @@
 - [ ] D) válida, porque o prazo de 10 dias é impróprio, e o excesso não gera nulidade.
 - [ ] E) válida, mas só se as partes consentirem.
 
-**XII-11.** {Direito Processual Civil} Na citação por e-mail do período (9), o prazo começa a contar no
+**XII-11.** {Direito Processual Civil} ⭐🔥 Na citação por e-mail do período (9), o prazo começa a contar no
 
 > 📚 Pegadinha: **eletrônica** (portal) = dia útil seguinte à **consulta**; por **meio eletrônico** (e-mail) = **quinto dia útil** seguinte à **confirmação** do recebimento. Segunda 7/12: terça 8 (1º), quarta 9 (2º), quinta 10 (3º), sexta 11 (4º), segunda 14 (5º).
 
@@ -140,7 +141,7 @@
 - [ ] D) quarto dia útil seguinte à confirmação, 11 de dezembro.
 - [ ] E) sexto dia útil seguinte à confirmação, 15 de dezembro.
 
-**XII-12.** {Direito Processual Civil} Sobre o recurso de Cíntia (período 10), é correto afirmar que o advogado
+**XII-12.** {Direito Processual Civil} ⭐🔥 Sobre o recurso de Cíntia (período 10), é correto afirmar que o advogado
 
 > 📚 Vencido o prazo, o direito se extingue **sem precisar de declaração do juiz** (preclusão temporal). A saída é provar **justa causa**: evento alheio à vontade da parte que a impediu de agir. Reconhecida, o juiz assina novo prazo.
 
@@ -152,7 +153,7 @@
 - [ ] D) renunciou tacitamente ao prazo.
 - [ ] E) perdeu o direito, sem possibilidade de prova em contrário.
 
-**XII-13.** {Direito Processual Civil} A redução do prazo peremptório feita pelo juiz (período 11) é
+**XII-13.** {Direito Processual Civil} ⭐🔥 A redução do prazo peremptório feita pelo juiz (período 11) é
 
 > 📚 Em comarca de transporte difícil, o juiz pode **prorrogar** até 2 meses (e mais, em calamidade). Mas é **vedado reduzir** prazo peremptório **sem anuência das partes**.
 
@@ -176,7 +177,7 @@
 - [ ] D) R$ 690,00.
 - [ ] E) R$ 1.470,00.
 
-**XII-15.** {Raciocínio Lógico} A frase "Se o prazo é processual, então é contado em dias úteis" é equivalente a
+**XII-15.** {Raciocínio Lógico} ⭐ A frase "Se o prazo é processual, então é contado em dias úteis" é equivalente a
 
 > 📚 A condicional "1 → 2" equivale à **contrapositiva** "~2 → ~1" (Inverte, Nega, Nega) e a "~1 Ou 2". A **recíproca** (2 → 1) e a **inversa** (~1 → ~2) **não** são equivalentes.
 

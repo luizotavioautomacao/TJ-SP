@@ -128,6 +128,7 @@ hr { display: none; }
 /* Questões */
 .q { background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 18px 20px; margin: 14px 0; box-shadow: var(--shadow); scroll-margin-top: 16px; }
 .q-stem p { margin: 0 0 10px; }
+.q-marca { cursor: help; text-transform: none; }
 .q-stem .periodo-ref { margin: 0 0 10px; padding: 8px 12px; border-left: 3px solid var(--accent); background: var(--accent-soft); border-radius: 0 8px 8px 0; font-size: .92rem; }
 .q-stem ul { margin: 0 0 10px; padding-left: 22px; }
 .q-id { display: inline-block; font-weight: 700; font-size: .8rem; color: var(--accent); background: var(--accent-soft); border-radius: 6px; padding: 1px 8px; margin-right: 6px; vertical-align: 1px; }
@@ -444,6 +445,7 @@ const store = {
 
 const OPT_RE = /^- (?:\[[ xX]\] )?([A-E])\) (.*)$/;
 const QID_RE = /^\*\*([A-Z]+-?\d+)\.\*\*\s*/;     // **Q1.**, **A1.** ou **II-16.** (história em algarismo romano)
+const MARCAS_RE = /^((?:⭐|🔥)+)\s*/;           // **XII-5.** {Direito Processual Civil} ⭐🔥 enunciado
 const TAG_RE = /^\{([^}]+)\}\s*/;          // **A1.** {Direito Penal} enunciado
 const DICA_RE = /^>\s*💡\s?(.*)$/;
 const AUX_RE = /^>\s*📚\s?(.*)$/;
@@ -577,7 +579,8 @@ function parse(text) {
     if (qm) {
       flush(); let resto = l.replace(QID_RE, ''); const tm = resto.match(TAG_RE);
       if (tm) resto = resto.replace(TAG_RE, '');
-      q = { type: 'q', id: qm[1], section, tag: tm ? tm[1].trim() : '', stem: [resto], dica: [], aux: [], lei: [], ref: [], options: [] }; continue;
+      const mm = resto.match(MARCAS_RE); if (mm) resto = resto.replace(MARCAS_RE, ''); // ⭐ núcleo 80/20 · 🔥 alta probabilidade
+      q = { type: 'q', id: qm[1], section, tag: tm ? tm[1].trim() : '', marcas: mm ? mm[1] : '', stem: [resto], dica: [], aux: [], lei: [], ref: [], options: [] }; continue;
     }
     const dm = q && l.match(DICA_RE);
     if (dm) { q.dica.push(dm[1]); continue; }
@@ -667,6 +670,11 @@ function periodosDasQuestoes(text) {
   }
   return porQuestao;
 }
+const marcasHtml = m => {
+  if (!m) return '';
+  const nome = { '⭐': 'Núcleo 80/20', '🔥': 'Alta probabilidade' };
+  return ' ' + [...m].map(c => `<span class="q-marca" title="${nome[c]}" aria-label="${nome[c]}">${c}</span>`).join('');
+};
 const periodosHtml = (stem, mapa) => {
   const ns = [...new Set([...stem.matchAll(/per[ií]odos?\s*\(?(\d+)\)?/gi)].map(m => m[1]))].filter(n => mapa[n]);
   return ns.map(n => `<blockquote class="periodo-ref"><strong>📖 Período (${n})</strong> ${mdi(mapa[n])}</blockquote>`).join('');
@@ -713,7 +721,7 @@ async function renderSimulado(sim) {
     if (s.type === 'section') return `<h2 class="section" id="${secId[s.title]}">${mdi(s.title)}</h2>`;
     if (s.type === 'md') return md(s.text);
     return Questao.html({ // markup comum: assets/questao.js
-      id: s.id, tag: s.tag ? mdi(s.tag) : '', stem: md(s.stem.join('\n')) + periodosHtml(s.stem.join(' '), periodos[s.id] || {}),
+      id: s.id, tag: (s.tag ? mdi(s.tag) : '') + marcasHtml(s.marcas), stem: md(s.stem.join('\n')) + periodosHtml(s.stem.join(' '), periodos[s.id] || {}),
       dica: s.dica.length ? md(s.dica.join('\n')) : '',
       options: s.options.map(o => ({ letter: o.letter, html: mdi(o.text) })),
       aux: s.aux.length ? md(s.aux.join('\n')).replace(/^<p>/, '').replace(/<\/p>\s*$/, '') : '',

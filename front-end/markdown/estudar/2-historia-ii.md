@@ -2,6 +2,7 @@
 
 > História do **Simulado 3**. Também fica sozinha na seção **Comece aqui: Questões para Estudar**.
 > Para usar em outra prova, simulado ou aula, ponha numa linha do arquivo: `<!-- historia: II -->`.
+> Legenda das marcas nas questões: ⭐ = núcleo 80/20 (`planos/regra-pareto.md`) · 🔥 = alta probabilidade (`planos/temas-alta-probabilidade.md`). Questão sem marca: tema fora dos dois planos (veja `planos/temas-complementares.md`).
 
 ---
 
@@ -13,7 +14,7 @@
 >
 > (4) Numa manhã chuvosa, Caio, motorista da Limpa Já, dirigia o caminhão de coleta com pressa para terminar a rota e, sem querer, atingiu Marta, que atravessava na faixa. (5) Ela sofreu lesões leves e passou duas semanas sem trabalhar. (6) Na mesma semana, descobriu-se que Caio desviava parte do diesel pago pela prefeitura e o revendia a um posto. (7) Marta, que não queria "briga com o pobre do motorista", decidiu cobrar a indenização de quem tinha condições de pagar.
 
-**II-1.** {Língua Portuguesa} Infere-se do primeiro parágrafo que:
+**II-1.** {Língua Portuguesa} ⭐🔥 Infere-se do primeiro parágrafo que:
 
 > 📚 Na Vunesp, alternativas de inferência erram quando **extrapolam**: generalizam ("sempre", "todos"), acrescentam fatos ou invertem a relação de causa. A certa se apoia em trechos do texto.
 
@@ -23,7 +24,7 @@
 - [ ] D) o prefeito desconhecia quem era o dono da Limpa Já.
 - [ ] E) o contrato era mais barato que a média cobrada na região.
 
-**II-2.** {Língua Portuguesa} No período (7), a atitude de Marta indica que ela:
+**II-2.** {Língua Portuguesa} ⭐🔥 No período (7), a atitude de Marta indica que ela:
 
 > 📚 A vítima aciona a **pessoa jurídica** (responsabilidade objetiva); o agente responde só **em regresso**, por dolo ou culpa. O STF (Tema 940) não admite ação direta da vítima contra o agente.
 
@@ -33,7 +34,7 @@
 - [ ] D) preferiu cobrar a indenização de quem responde pelo serviço e tem patrimônio, poupando o motorista.
 - [ ] E) acredita que nem a empresa nem a prefeitura respondem pelo dano.
 
-**II-3.** {Língua Portuguesa} No período (3), a conjunção "embora" pode ser substituída, sem alteração de sentido e mantida a forma verbal "cobrassem", por:
+**II-3.** {Língua Portuguesa} ⭐🔥 No período (3), a conjunção "embora" pode ser substituída, sem alteração de sentido e mantida a forma verbal "cobrassem", por:
 
 > 📚 Concessivas: **embora, ainda que, mesmo que, conquanto, posto que** (com subjuntivo). Condicionais: **se, caso, desde que, contanto que**. Trocar uma pela outra muda o sentido.
 
@@ -43,7 +44,7 @@
 - [ ] D) desde que.
 - [ ] E) logo.
 
-**II-4.** {Língua Portuguesa} Passando para o plural a expressão "não havia emergência alguma", do período (1), obtém-se, de acordo com a norma-padrão:
+**II-4.** {Língua Portuguesa} ⭐🔥 Passando para o plural a expressão "não havia emergência alguma", do período (1), obtém-se, de acordo com a norma-padrão:
 
 > 📚 Ficam no singular: **haver** = existir ou acontecer, e **haver e fazer** indicando tempo. Concordam com o sujeito: existir, ocorrer, acontecer, faltar, restar.
 
@@ -53,7 +54,7 @@
 - [ ] D) não podiam haver emergências.
 - [ ] E) não houveram emergências.
 
-**II-5.** {Língua Portuguesa} No período (6), em "o revendia a um posto", o pronome "o" refere-se a:
+**II-5.** {Língua Portuguesa} ⭐🔥 No período (6), em "o revendia a um posto", o pronome "o" refere-se a:
 
 > 📚 "**O**" retoma objeto direto e "**lhe**", objeto indireto: "revendia-**o** a um posto" (o diesel) x "revendia-**lhe** o diesel" (ao posto).
 
@@ -63,7 +64,7 @@
 - [ ] D) prefeito.
 - [ ] E) parte do diesel.
 
-**II-6.** {Direito Administrativo} A contratação da Limpa Já, sem licitação, por meio de uma emergência inexistente e com preço acima do mercado, configura, em tese, ato de improbidade:
+**II-6.** {Direito Administrativo} ⭐🔥 A contratação da Limpa Já, sem licitação, por meio de uma emergência inexistente e com preço acima do mercado, configura, em tese, ato de improbidade:
 
 > 📚 Contexto (Lei 14.133/2021, fora do edital): a **emergência real** permite dispensa de licitação, com contrato de até **1 ano**, sem prorrogação (artigo 75, VIII). O que torna a dispensa indevida é **fabricar** a emergência.
 
@@ -75,7 +76,7 @@
 - [ ] D) do artigo 10 (lesão ao erário), desde que comprovado o dolo, com suspensão dos direitos políticos de até 12 anos e multa equivalente ao valor do dano.
 - [ ] E) do artigo 10 (lesão ao erário), ainda que a conduta tenha sido apenas culposa.
 
-**II-7.** {Direito Penal} Caio é empregado da Limpa Já, contratada para executar a coleta de lixo do município. Ao desviar e revender o diesel pago pela prefeitura, que estava sob sua posse para abastecer o caminhão, ele cometeu:
+**II-7.** {Direito Penal} ⭐🔥 Caio é empregado da Limpa Já, contratada para executar a coleta de lixo do município. Ao desviar e revender o diesel pago pela prefeitura, que estava sob sua posse para abastecer o caminhão, ele cometeu:
 
 > 📚 Modalidades de peculato: **apropriação** (tinha a posse e fica com o bem), **desvio** (dá outro destino), **furto** (não tinha a posse e subtrai valendo-se do cargo) e **culposo** (concorre por culpa para o crime de outro). A pena aumenta de **1/3** para ocupantes de cargo em comissão ou de direção (artigo 327, § 2º).
 
@@ -87,7 +88,7 @@
 - [ ] D) concussão, porque exigiu vantagem em razão da função.
 - [ ] E) receptação, porque vendeu o combustível a terceiro.
 
-**II-8.** {Direito Constitucional} Quanto à indenização pelos danos sofridos por Marta, de acordo com o [artigo 37](?doc=direito/1-direito-constitucional#cf-art-37), [§ 6º](?doc=direito/1-direito-constitucional#cf-art-37-p-6), da Constituição Federal:
+**II-8.** {Direito Constitucional} ⭐🔥 Quanto à indenização pelos danos sofridos por Marta, de acordo com o [artigo 37](?doc=direito/1-direito-constitucional#cf-art-37), [§ 6º](?doc=direito/1-direito-constitucional#cf-art-37-p-6), da Constituição Federal:
 
 > 📚 A responsabilidade objetiva da prestadora vale também perante **não usuários** do serviço (STF, RE 591.874): Marta, pedestre, não precisava ser usuária da coleta.
 
@@ -99,7 +100,7 @@
 - [ ] D) a Limpa Já responde apenas se Marta provar a culpa da empresa na escolha do motorista.
 - [ ] E) Caio responde diretamente e de forma objetiva, sem direito de regresso.
 
-**II-9.** {Direito Processual Penal} Na esfera penal, o atropelamento gerou lesão corporal culposa, cuja pena máxima é de 1 ano de detenção. À luz da Lei 9.099/1995:
+**II-9.** {Direito Processual Penal} ⭐🔥 Na esfera penal, o atropelamento gerou lesão corporal culposa, cuja pena máxima é de 1 ano de detenção. À luz da Lei 9.099/1995:
 
 > 📚 A **transação penal** (artigo 76) não gera reincidência nem antecedentes; só impede nova transação por **5 anos**. O **sursis processual** (artigo 89) cabe em crimes com pena **mínima** de até 1 ano e é proposto pelo MP.
 
@@ -111,7 +112,7 @@
 - [ ] D) cabe suspensão condicional do processo, proposta pelo juiz de ofício.
 - [ ] E) a ação depende de representação, e a composição civil dos danos homologada acarreta a renúncia ao direito de representação.
 
-**II-10.** {Direito Processual Civil} Marta pede R$ 40.000,00 de indenização contra a Limpa Já. Considere o salário mínimo de R$ 1.600,00 (valor fictício para a questão). De acordo com a Lei 9.099/1995, Marta:
+**II-10.** {Direito Processual Civil} ⭐🔥 Marta pede R$ 40.000,00 de indenização contra a Limpa Já. Considere o salário mínimo de R$ 1.600,00 (valor fictício para a questão). De acordo com a Lei 9.099/1995, Marta:
 
 > 📚 Ao optar pelo JEC, a parte **renuncia** ao que exceder 40 salários mínimos, salvo conciliação (Lei 9.099, artigo 3º, § 3º). No **recurso** (10 dias), o advogado é sempre obrigatório (artigo 41, § 2º).
 
@@ -147,7 +148,7 @@
 - [ ] D) IBS, de competência compartilhada entre estados e municípios.
 - [ ] E) IPI, de competência federal.
 
-**II-13.** {Raciocínio Lógico} Considere as proposições:
+**II-13.** {Raciocínio Lógico} ⭐ Considere as proposições:
 P: "A lesão corporal culposa depende de representação." (verdadeira, [artigo 88](?doc=direito/4-direito-processual-penal#je4-art-88) da Lei 9.099/1995)
 Q: "O peculato é infração de menor potencial ofensivo." (falsa, pois a pena máxima é de 12 anos)
 
@@ -161,7 +162,7 @@ Q: "O peculato é infração de menor potencial ofensivo." (falsa, pois a pena m
 - [ ] D) Não P ou Q.
 - [ ] E) P se, e somente se, Q.
 
-**II-14.** {Raciocínio Lógico} É verdadeira, pela Lei 9.099/1995, a afirmação: "Se a lesão corporal é leve ou culposa, então a ação penal depende de representação". A **negação lógica** dessa afirmação é:
+**II-14.** {Raciocínio Lógico} ⭐🔥 É verdadeira, pela Lei 9.099/1995, a afirmação: "Se a lesão corporal é leve ou culposa, então a ação penal depende de representação". A **negação lógica** dessa afirmação é:
 
 > 📚 **¬(P → Q) ≡ P ∧ ¬Q**. Quando o antecedente é composto ("leve **ou** culposa"), ele é mantido inteiro, sem negar.
 
@@ -171,7 +172,7 @@ Q: "O peculato é infração de menor potencial ofensivo." (falsa, pois a pena m
 - [ ] D) Se a ação penal não depende de representação, então a lesão corporal não é leve nem culposa.
 - [ ] E) A lesão corporal é leve ou culposa, e a ação penal não depende de representação.
 
-**II-15.** {Matemática} O preço anual do contrato da Limpa Já supera a média cobrada pelas outras empresas da região em, aproximadamente:
+**II-15.** {Matemática} ⭐ O preço anual do contrato da Limpa Já supera a média cobrada pelas outras empresas da região em, aproximadamente:
 
 > 📚 Variação percentual = (valor comparado − base) ÷ **base**. Em "A supera B em x%", a base é **B**.
 
@@ -195,7 +196,7 @@ Q: "O peculato é infração de menor potencial ofensivo." (falsa, pois a pena m
 - [ ] D) R$ 50.000,00
 - [ ] E) R$ 6.250,00
 
-**II-17.** {Matemática} O orçamento anual de Vila Serena é de R$ 48 milhões. O prejuízo de um ano de contrato (a diferença para a média da região) representa que porcentagem desse orçamento?
+**II-17.** {Matemática} ⭐ O orçamento anual de Vila Serena é de R$ 48 milhões. O prejuízo de um ano de contrato (a diferença para a média da região) representa que porcentagem desse orçamento?
 
 > 📚 Confira por aproximação: 1% de R$ 48 milhões = R$ 480 mil. R$ 600 mil é um pouco mais que isso, ou seja, **1,25%**.
 
