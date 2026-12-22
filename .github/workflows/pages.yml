@@ -17,11 +17,11 @@ concurrency:
   cancel-in-progress: true
 
 jobs:
-  deploy:
+  # Dois jobs (modelo oficial do Pages): o deploy só começa depois que o artefato está registrado.
+  # Num job único, o deploy-pages consultava o artefato menos de 1 s depois do upload e às vezes
+  # recebia "Found 0 artifact(s)" (runs 51147355221 e 51153973350), mesmo com o upload concluído.
+  build:
     runs-on: ubuntu-latest
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
     steps:
       - uses: actions/checkout@v4
         with:
@@ -41,5 +41,12 @@ jobs:
         with:
           path: _site
 
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
       - id: deployment
         uses: actions/deploy-pages@v4
