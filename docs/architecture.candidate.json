@@ -1,0 +1,40 @@
+{
+ "schema_version": 1,
+ "diagram_type": "architecture",
+ "meta": {
+  "title": "Arquitetura do TJ-SP: do material de estudo ao site",
+  "locale": "pt-BR",
+  "output": "docs/architecture.html",
+  "quality_profile": "showcase"
+ },
+ "layout": {"mode": "auto"},
+ "components": [
+  {"id": "recursos", "type": "database", "label": "recursos/ (privado)", "sublabel": "Provas, livros, leis e planos por aluno", "detail": "Submódulo recursos-TJ-SP: provas oficiais, livros, leis (lei seca), cronogramas e planos de estudos, personalização por aluno (cronogramas individuais, como planos/cronograma-lais.md) e o estudo de benchmark da plataforma de cursos. É o ativo vendável do projeto e por isso o repositório é privado. O CI não o baixa."},
+  {"id": "skills", "type": "backend", "label": "Skills de conteúdo", "sublabel": "/questao-tjsp, /simulado-tjsp", "detail": "Criam histórias, simulados e exercícios a partir das fontes, e validam o formato das questões."},
+  {"id": "markdown", "type": "database", "label": "front-end/markdown/", "sublabel": "Flash cards, histórias, exercícios", "detail": "Fonte única do conteúdo público. Cada pasta é uma seção do site (secao.json dá título e ordem)."},
+  {"id": "indice", "type": "backend", "label": "indice_markdown.py", "sublabel": "Gera index.json", "detail": "Lista os .md de cada seção, conta questões e compõe as histórias incluídas por <!-- historia: R -->."},
+  {"id": "pages", "type": "cloud", "label": "GitHub Actions e Pages", "sublabel": "pages.yml + monta_site.sh", "detail": "A cada push na main: roda o índice, monta _site/ e publica. O submódulo privado recursos/ fica de fora."},
+  {"id": "landing", "type": "frontend", "label": "Landing", "sublabel": "index.html da raiz", "detail": "Página inicial de hero.gotech.education, com links para o site de estudo."},
+  {"id": "site", "type": "frontend", "label": "Site de estudo", "sublabel": "front-end/index.html, sem build", "detail": "HTML, CSS e JS num único arquivo: lê os .md por fetch, monta simulados e flash cards e corrige as respostas."},
+  {"id": "audios", "type": "external", "label": "Release de áudios", "sublabel": "MP3 no GitHub (audios-v1)", "detail": "Os MP3 não ficam no git: o deploy baixa cada um para o lugar indicado em audios.json."},
+  {"id": "dpe", "type": "frontend", "label": "DPE-SP", "sublabel": "Submódulo público, /DPE-SP/", "detail": "Outro site de estudo, publicado junto, em /DPE-SP/."},
+  {"id": "aluno", "type": "external", "label": "Navegador do aluno", "sublabel": "Respostas no localStorage", "detail": "As respostas e marcações ficam salvas no navegador de cada aluno."}
+ ],
+ "connections": [
+  {"id": "fontes", "from": "recursos", "to": "skills", "label": "Fontes e lei seca", "variant": "dashed"},
+  {"id": "gera", "from": "skills", "to": "markdown", "label": "Gera e valida", "variant": "emphasis"},
+  {"id": "lista", "from": "markdown", "to": "indice", "label": "Lê os .md"},
+  {"id": "push", "from": "markdown", "to": "pages", "label": "Push na main", "variant": "emphasis"},
+  {"id": "roda", "from": "pages", "to": "indice", "label": "Roda no deploy", "variant": "dashed"},
+  {"id": "publica-site", "from": "pages", "to": "site", "label": "Publica /TJ-SP/", "variant": "emphasis"},
+  {"id": "publica-landing", "from": "pages", "to": "landing", "label": "Publica a raiz"},
+  {"id": "baixa", "from": "audios", "to": "pages", "label": "MP3 no deploy", "variant": "dashed"},
+  {"id": "copia", "from": "dpe", "to": "pages", "label": "Copia /DPE-SP/"},
+  {"id": "serve", "from": "site", "to": "aluno", "label": "Serve a página", "variant": "emphasis"},
+  {"id": "entra", "from": "landing", "to": "site", "label": "Link de entrada"}
+ ],
+ "cards": [
+  {"dot": "cyan", "title": "Sem build", "items": ["O site é um único HTML que lê os .md por fetch.", "index.json é a única peça gerada antes de publicar."]},
+  {"dot": "amber", "title": "Fonte privada", "items": ["recursos/ reúne provas, livros, leis, cronogramas e planos de estudos.", "A personalização por aluno pode ser vendida, por isso não vai ao Pages.", "O site público mostra o que foi copiado para front-end/markdown/."]}
+ ]
+}

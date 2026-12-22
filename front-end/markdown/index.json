@@ -190,6 +190,19 @@
    ]
   },
   {
+   "arquivo": "estudar/12-historia-xii.md",
+   "pasta": "estudar",
+   "titulo": "História XII — Os prazos de Caio",
+   "questoes": 15,
+   "tags": [
+    "Prazos processuais",
+    "Contagem de prazos",
+    "Atos processuais",
+    "Recesso forense",
+    "CPC"
+   ]
+  },
+  {
    "arquivo": "estudar/2-historia-ii.md",
    "pasta": "estudar",
    "titulo": "História II — O caminhão de Vila Serena",
@@ -421,6 +434,12 @@
    "arquivo": "fixacao/historia-xi.md",
    "pasta": "fixacao",
    "titulo": "Fixação — História XI — A planilha de Otávia",
+   "questoes": 0
+  },
+  {
+   "arquivo": "fixacao/historia-xii.md",
+   "pasta": "fixacao",
+   "titulo": "Fixação — História XII — Os prazos de Caio",
    "questoes": 0
   },
   {
@@ -1230,6 +1249,19 @@
       "História XI"
      ],
      "ordem": 11
+    },
+    "historia-xii.md": {
+     "titulo": "Fixação — História XII",
+     "desc": "8 itens · Os prazos de Caio",
+     "tags": [
+      "Prazos processuais",
+      "Contagem de prazos",
+      "Recesso forense",
+      "Prazo em dobro",
+      "Concordância",
+      "História XII"
+     ],
+     "ordem": 12
     }
    }
   },

@@ -151,6 +151,12 @@
     "História XI"
    ],
    "ordem": 11
+  },
+  "historia-xii.md": {
+   "titulo": "Fixação — História XII",
+   "desc": "8 itens · Os prazos de Caio",
+   "tags": ["Prazos processuais", "Contagem de prazos", "Recesso forense", "Prazo em dobro", "Concordância", "História XII"],
+   "ordem": 12
   }
  }
 }

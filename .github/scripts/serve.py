@@ -14,6 +14,14 @@ from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
 
 
 class Handler(SimpleHTTPRequestHandler):
+    # Como no deploy (monta_site.sh): /architecture e /architecture/ mostram docs/architecture.html
+    ROTAS = {'/architecture': '/docs/architecture.html'}
+
+    def translate_path(self, path):
+        base, sep, resto = path.partition('?')
+        destino = self.ROTAS.get(base.rstrip('/') or '/')
+        return super().translate_path(destino + sep + resto if destino else path)
+
     def send_head(self):
         faixa = self.headers.get('Range')
         caminho = self.translate_path(self.path)

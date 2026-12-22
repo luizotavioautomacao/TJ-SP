@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "receiptId": "b66da522-ef96-41a5-94e7-71d972883d41",
+  "status": "current",
+  "command": "deliver",
+  "type": "architecture",
+  "input": "/home/luizotavio/workspace/TJ-SP/docs/architecture.candidate.json",
+  "output": "/home/luizotavio/workspace/TJ-SP/docs/architecture.html",
+  "specification": {
+    "sha256": "a2720572d8adf37996443626050bd3e32b9ab8278e3adc2d885bfd8480293de3",
+    "bytes": 4179
+  },
+  "artifact": {
+    "sha256": "57a591ab76ad5a72dd7e4c0ab466808a9152662f63a217abb3384dd710c4a144",
+    "bytes": 1231073
+  }
+}

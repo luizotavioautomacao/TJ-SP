@@ -1,0 +1,70 @@
+{
+  "schemaVersion": 1,
+  "ok": false,
+  "command": "finalize",
+  "status": "fail",
+  "type": "architecture",
+  "quality": "showcase",
+  "specification": {
+    "path": "/home/luizotavio/workspace/TJ-SP/docs/architecture.candidate.json",
+    "sha256": "738945eae89c6862e71846c5140e078842777db7c0f8b8ef8f04132ef04ed127",
+    "bytes": 4198
+  },
+  "artifact": {
+    "path": "/home/luizotavio/workspace/TJ-SP/docs/architecture.html",
+    "sha256": "7211b41a6747210d5d23905ac5fc51ae5fcd8e42bafff7be7e1f28fa37ffd128",
+    "bytes": 1231092
+  },
+  "gates": {
+    "validate": "pass",
+    "deliver": "pass",
+    "check": "pass",
+    "browser-check": "fail"
+  },
+  "failedStage": "browser-check",
+  "diagnostics": [
+    {
+      "code": "viewer/evidence-path-conflict",
+      "severity": "error",
+      "message": "browser-check will not replace the existing unowned evidence path \"/home/luizotavio/workspace/TJ-SP/docs/architecture.browser-check.json\".",
+      "subject": {
+        "artifact": "/home/luizotavio/workspace/TJ-SP/docs/architecture.html",
+        "evidencePath": "/home/luizotavio/workspace/TJ-SP/docs/architecture.browser-check.json"
+      },
+      "evidence": {
+        "reason": {
+          "code": "ownership-artifact-mismatch"
+        }
+      },
+      "supportedFixes": [
+        "move the conflicting file aside, or choose a separate --out-dir, then rerun browser-check"
+      ]
+    }
+  ],
+  "diagnosticSummary": {
+    "total": 1,
+    "shown": 1,
+    "truncated": false
+  },
+  "evidence": {
+    "receipt": "/home/luizotavio/workspace/TJ-SP/docs/architecture.finalize.json",
+    "summaryReceipt": "/home/luizotavio/workspace/TJ-SP/docs/architecture.finalize-summary.json",
+    "browserCheckReceipt": "/home/luizotavio/workspace/TJ-SP/docs/architecture.browser-check.json"
+  },
+  "update": {
+    "status": "current",
+    "installedVersion": "3.4.0",
+    "availableVersion": "3.4.0",
+    "releaseNotes": null,
+    "checkedAt": "2026-12-22T02:10:07.542Z",
+    "source": "cache",
+    "noticeRequired": false,
+    "noticeText": null
+  },
+  "visualReview": "not-requested",
+  "durationMs": 3618,
+  "browserCheck": {
+    "requested": true,
+    "ran": false
+  }
+}
