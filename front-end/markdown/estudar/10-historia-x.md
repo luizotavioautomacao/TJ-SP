@@ -3,7 +3,7 @@
 > Aulas de 04 a 07/12: **Constituição Federal** (artigos [37](?doc=direito/1-direito-constitucional#cf-art-37), [38](?doc=direito/1-direito-constitucional#cf-art-38), [40](?doc=direito/1-direito-constitucional#cf-art-40), [41](?doc=direito/1-direito-constitucional#cf-art-41) e [92](?doc=direito/1-direito-constitucional#cf-art-92)), **CPC** (artigos [144](?doc=direito/5-direito-processual-civil#cpc-art-144) a [155](?doc=direito/5-direito-processual-civil#cpc-art-155)), **Língua Portuguesa** (predicação verbal e concordância) e **razão e proporção**.
 > Leia, responda as 13 questões e confira. Personagens e lugares são fictícios (Fórum de Vila Esperança).
 > Para usar em uma prova, simulado ou aula, ponha numa linha do arquivo: `<!-- historia: X -->`.
-> Legenda das marcas nas questões: ⭐ = núcleo 80/20 (`planos/regra-pareto.md`) · 🔥 = alta probabilidade (`planos/temas-alta-probabilidade.md`). Questão sem marca: tema fora dos dois planos (veja `planos/temas-complementares.md`).
+> Legenda das marcas nas questões: ⭐ = núcleo 80/20 · 🔥 = alta probabilidade. Questão sem marca: tema fora desses dois grupos.
 
 ---
 

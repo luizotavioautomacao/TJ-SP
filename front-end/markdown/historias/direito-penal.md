@@ -1,6 +1,6 @@
 # Histórias de fixação — Direito Penal
 
-> Narrativas curtas para fixar os temas 🔴 de Direito Penal (`planos/temas-alta-probabilidade.md`) e o núcleo 80/20 (`planos/regra-pareto.md`). Os fatos jurídicos vêm de `flash-cards/direito-penal.md`.
+> Narrativas curtas para fixar os temas 🔴 de Direito Penal e o núcleo 80/20. Os fatos jurídicos vêm de `flash-cards/direito-penal.md`.
 > Cada história termina com um **Fixe** (o que decorar) e um bloco de **Português Vunesp**.
 > Personagens e lugares são fictícios. O cenário de todas as histórias é o Fórum da Comarca de **Vila Esperança**.
 

@@ -3,7 +3,7 @@
 > Lei 8.429/1992 (com a Lei 14.230/2021): **os três tipos de ato** (artigos 9º, 10 e 11), **as sanções** (14 – 12 – 4) e **o processo** (indisponibilidade, ação, ANPC, afastamento, prescrição e o crime do artigo 19), conforme a seção 8 do flash card de Direito Administrativo, com prioridade para o que está em negrito.
 > Continua a História VII. Leia, responda as 20 questões e confira. Personagens e lugares são fictícios (Fórum de Vila Esperança).
 > Para usar em uma prova, simulado ou aula, ponha numa linha do arquivo: `<!-- historia: VIII -->`.
-> Legenda das marcas nas questões: ⭐ = núcleo 80/20 (`planos/regra-pareto.md`) · 🔥 = alta probabilidade (`planos/temas-alta-probabilidade.md`). Questão sem marca: tema fora dos dois planos (veja `planos/temas-complementares.md`).
+> Legenda das marcas nas questões: ⭐ = núcleo 80/20 · 🔥 = alta probabilidade. Questão sem marca: tema fora desses dois grupos.
 
 ---
 

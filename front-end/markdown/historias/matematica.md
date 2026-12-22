@@ -1,6 +1,6 @@
 # Histórias de fixação — Matemática
 
-> Narrativas curtas para fixar a Matemática do Bloco III (4 questões). O núcleo 80/20 de `planos/regra-pareto.md` é **porcentagem e regra de três**. As outras histórias cobrem o restante do edital: MMC e MDC, razão e proporção, médias, juros simples, equações, sistemas, tabelas, medidas e geometria.
+> Narrativas curtas para fixar a Matemática do Bloco III (4 questões). O núcleo 80/20 é **porcentagem e regra de três**. As outras histórias cobrem o restante do edital: MMC e MDC, razão e proporção, médias, juros simples, equações, sistemas, tabelas, medidas e geometria.
 > Cada história traz a **resolução passo a passo**, um **Fixe** e um bloco de **Português Vunesp**.
 > Personagens e lugares são fictícios (Fórum de Vila Esperança).
 

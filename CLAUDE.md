@@ -11,7 +11,7 @@ Site e material de estudo para o concurso de **Escrevente Técnico Judiciário d
 | `front-end/assets/` | `questao.js`, `memoria.js`, `ampulheta.js`, áudios e `gotech/` (visual da landing) |
 | `index.html` (raiz) | **Landing** de hero.gotech.education. Os CTAs levam a `front-end/` |
 | `docs/architecture.html` | Diagrama de arquitetura (skill `archify`). O deploy o publica em `/architecture/` (`build.sh`). Para regerar, use a skill e depois rode `python3 .github/scripts/architecture_rail.py` (põe o "Índice de nós" acima dos cards); os `*.json` ao lado são os recibos da geração |
-| `planos/` | Cronograma, regra 80/20 (`regra-pareto.md`) `temas-alta-probabilidade.md` e `temas-complementares.md` (estudado em aula, sem sinal de que cai sempre; só vai para os outros dois com evidência de frequência) |
+| `recursos/planos/` | **Privado** (não fica neste repositório público): cronogramas, regra 80/20 (`regra-pareto.md`), `temas-alta-probabilidade.md` e `temas-complementares.md` (estudado em aula, sem sinal de que cai sempre; só vai para os outros dois com evidência de frequência). Os da DPE-SP ficam em `recursos/planos/dpe-sp/`. Não recrie `planos/` na raiz nem copie esse conteúdo para o site |
 | `.github/` | `workflows/pages.yml` (deploy) e `scripts/` (`indice_markdown.py`, `build.sh`, `audios_*`, `serve.py`) |
 | `.claude/skills/` | Skills do projeto: links simbólicos para `recursos/.claude/skills/` |
 | `.promptlog/` | Registro de qualidade de prompts (skill `/prompt-qa`); fora do git |
@@ -53,7 +53,7 @@ Regras: questões **originais** (não copiar provas nem apostilas); gabarito dis
 
 ## Prioridade de estudo (marcas nos flash cards)
 
-🔴 = alta probabilidade (`planos/temas-alta-probabilidade.md`) · ⭐ = núcleo 80/20 (`planos/regra-pareto.md`). Artigo em **negrito** em tabela = núcleo. Nas questões das histórias (`estudar/`) a marca vem depois de `{Matéria}`: `**XII-5.** {Direito Processual Civil} ⭐🔥 enunciado` (⭐ núcleo 80/20, 🔥 alta probabilidade; o site mostra ao lado da matéria). Só marque se o tema está nos dois planos; o que está só em `temas-complementares.md` fica sem marca.
+🔴 = alta probabilidade (`recursos/planos/temas-alta-probabilidade.md`) · ⭐ = núcleo 80/20 (`recursos/planos/regra-pareto.md`). Artigo em **negrito** em tabela = núcleo. Nas questões das histórias (`estudar/`) a marca vem depois de `{Matéria}`: `**XII-5.** {Direito Processual Civil} ⭐🔥 enunciado` (⭐ núcleo 80/20, 🔥 alta probabilidade; o site mostra ao lado da matéria). Só marque se o tema está nos dois planos; o que está só em `recursos/planos/temas-complementares.md` fica sem marca.
 
 ## Deploy
 
@@ -62,6 +62,7 @@ Regras: questões **originais** (não copiar provas nem apostilas); gabarito dis
 ## Regras de trabalho
 
 - **Não faça commit nem push sem pedido.** Nunca `git push --force`. Não mexa em arquivos que não são do pedido: o usuário edita em paralelo (há mudanças pendentes em `DPE-SP`, `agent-build-gte`).
+- **Ampulheta única:** `front-end/assets/ampulheta.js` é a única cópia; `DPE-SP/index.html` o carrega por `../front-end/assets/` e o `build.sh` troca o caminho para `../TJ-SP/assets/` no site publicado. Não recrie `DPE-SP/assets/ampulheta.js`. A barra da prova (Resetar, Conferir, diálogo) ainda existe em cada `index.html`.
 - **`index.html` da raiz (landing) é editado à mão pelo usuário.** Altere sempre o arquivo atual, confira o hash (`cmp`) antes de gravar e nunca o regere por scripts.
 - **Raciocínio Lógico:** nos flash cards use **1 e 2** no lugar de p e q, **&** para "e" e **Ou** para "ou" (**Ou²** para "ou… ou…"), com legenda citando a notação dos livros.
 - Em `front-end/index.html`, mexa só nas linhas necessárias (há catálogos como `SECOES`, `EXTRA` e `LEIS`); confira o resultado com o parser antes de dar por pronto.

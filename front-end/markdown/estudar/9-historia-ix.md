@@ -3,7 +3,7 @@
 > Três matérias a partir do mesmo fato: **Lei 10.261/1968** (posse, exercício, tempo de serviço, acumulação e direito de petição, artigos 46 a 86, 171, 172, 239 e 240), **Constituição Federal** ([artigo 5º](?doc=direito/1-direito-constitucional#cf-art-5), XXXIV; artigo 12, §3º; artigo 37, III, XI e XVI) e **Código Penal** (artigos [304](?doc=direito/3-direito-penal#cp-art-304), [311-A](?doc=direito/3-direito-penal#cp-art-311-a), [316](?doc=direito/3-direito-penal#cp-art-316), [320](?doc=direito/3-direito-penal#cp-art-320), [324](?doc=direito/3-direito-penal#cp-art-324) e [339](?doc=direito/3-direito-penal#cp-art-339)).
 > Continua a História IV: o prazo de posse de Bruno estava correndo. Leia, responda as 24 questões e confira. Personagens e lugares são fictícios (Fórum de Vila Esperança).
 > Para usar em uma prova, simulado ou aula, ponha numa linha do arquivo: `<!-- historia: IX -->`.
-> Legenda das marcas nas questões: ⭐ = núcleo 80/20 (`planos/regra-pareto.md`) · 🔥 = alta probabilidade (`planos/temas-alta-probabilidade.md`). Questão sem marca: tema fora dos dois planos (veja `planos/temas-complementares.md`).
+> Legenda das marcas nas questões: ⭐ = núcleo 80/20 · 🔥 = alta probabilidade. Questão sem marca: tema fora desses dois grupos.
 
 ---
 

@@ -51,3 +51,5 @@ fi
 # app da DPE-SP (submódulo) em /DPE-SP/
 mkdir -p _site/DPE-SP
 cp -r DPE-SP/index.html DPE-SP/assets DPE-SP/markdown _site/DPE-SP/
+# a ampulheta é uma só (front-end/assets/ampulheta.js): no repositório o caminho é ../front-end/, no site publicado o app está em /TJ-SP/
+sed -i 's#\.\./front-end/assets/#../TJ-SP/assets/#g' _site/DPE-SP/index.html

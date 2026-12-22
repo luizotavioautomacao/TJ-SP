@@ -1,6 +1,6 @@
 # Histórias de fixação — Direito Processual Penal
 
-> Narrativas curtas para fixar os temas 🔴 de Processo Penal (`planos/temas-alta-probabilidade.md`) e o núcleo 80/20 (`planos/regra-pareto.md`): impedimento e suspeição, citação por edital, recursos no Júri e JECrim. Os fatos jurídicos vêm de `flash-cards/direito-processual-penal.md`.
+> Narrativas curtas para fixar os temas 🔴 de Processo Penal e o núcleo 80/20: impedimento e suspeição, citação por edital, recursos no Júri e JECrim. Os fatos jurídicos vêm de `flash-cards/direito-processual-penal.md`.
 > Cada história termina com um **Fixe** e um bloco de **Português Vunesp**.
 > Personagens e lugares são fictícios (Fórum de Vila Esperança).
 

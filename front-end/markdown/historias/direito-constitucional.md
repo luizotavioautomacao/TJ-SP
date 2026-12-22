@@ -1,6 +1,6 @@
 # Histórias de fixação — Direito Constitucional
 
-> Narrativas curtas para fixar os temas 🔴 de Constitucional (`planos/temas-alta-probabilidade.md`) e o núcleo 80/20 (`planos/regra-pareto.md`): artigo 5º e remédios, direitos sociais e nacionalidade, artigos 37 a 41 e artigo 92. Os fatos jurídicos vêm de `flash-cards/direito-constitucional.md`.
+> Narrativas curtas para fixar os temas 🔴 de Constitucional e o núcleo 80/20: artigo 5º e remédios, direitos sociais e nacionalidade, artigos 37 a 41 e artigo 92. Os fatos jurídicos vêm de `flash-cards/direito-constitucional.md`.
 > Cada história termina com um **Fixe** e um bloco de **Português Vunesp**.
 > Personagens e lugares são fictícios (Fórum de Vila Esperança).
 

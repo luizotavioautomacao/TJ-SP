@@ -7,7 +7,7 @@ Formato novo: cada bloco começa com uma **história**. As questões seguem semp
 3. **Direito**: os crimes e as esferas (penal, improbidade, administrativa, civil) que o mesmo fato gera
 4. **Raciocínio Lógico e Matemática** com dados da história e regras da lei
 
-Complementa os Simulados 1 e 2 sem repetir questões. Os temas seguem o núcleo 80/20 (`planos/regra-pareto.md` e `planos/temas-alta-probabilidade.md`) e a ordem do `mapa-direito.md`. Todas as questões foram elaboradas no estilo Vunesp e não são cópias de provas reais. Pessoas, empresas e o município são fictícios.
+Complementa os Simulados 1 e 2 sem repetir questões. Os temas seguem o núcleo 80/20 e a ordem do `mapa-direito.md`. Todas as questões foram elaboradas no estilo Vunesp e não são cópias de provas reais. Pessoas, empresas e o município são fictícios.
 
 | Bloco | Português | Direito | RL | Matemática | Total |
 |---|---|---|---|---|---|

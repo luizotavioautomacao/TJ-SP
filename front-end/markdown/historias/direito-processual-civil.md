@@ -1,6 +1,6 @@
 # Histórias de fixação — Direito Processual Civil
 
-> Narrativas curtas para fixar o núcleo 80/20 de Processo Civil (`planos/regra-pareto.md`) e os temas sugeridos em `planos/temas-alta-probabilidade.md`: prazos, atos processuais, citação e intimação, e Juizado Especial Cível. Os fatos jurídicos vêm de `flash-cards/direito-processual-civil.md`.
+> Narrativas curtas para fixar o núcleo 80/20 de Processo Civil e os temas sugeridos como de alta probabilidade: prazos, atos processuais, citação e intimação, e Juizado Especial Cível. Os fatos jurídicos vêm de `flash-cards/direito-processual-civil.md`.
 > Cada história termina com um **Fixe** e um bloco de **Português Vunesp**.
 > Personagens e lugares são fictícios (Fórum de Vila Esperança).
 

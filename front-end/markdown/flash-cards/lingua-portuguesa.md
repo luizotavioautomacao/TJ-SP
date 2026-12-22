@@ -1,8 +1,8 @@
 # Língua Portuguesa — TJ-SP Escrevente (Vunesp) — Tabela de revisão
 
 > **Marcas:**
-> - 🔴 **alta probabilidade** (`planos/temas-alta-probabilidade.md`)
-> - ⭐ **núcleo 80/20** (`planos/regra-pareto.md`)
+> - 🔴 **alta probabilidade**
+> - ⭐ **núcleo 80/20**
 >
 > São 16 questões na prova, e o núcleo cobre cerca de 13 (estimativa do plano). Cerca de metade é interpretação de texto.
 >

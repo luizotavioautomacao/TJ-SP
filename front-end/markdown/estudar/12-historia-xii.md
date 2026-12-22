@@ -3,7 +3,7 @@
 > Aulas de 17 a 21/12: **CPC** (artigos [193](?doc=direito/5-direito-processual-civil#cpc-art-193) a [235](?doc=direito/5-direito-processual-civil#cpc-art-235)): atos processuais, forma, tempo e lugar, prazos e contagem; e a aula de comunicação dos atos (cartas, citação e intimação, artigos [236](?doc=direito/5-direito-processual-civil#cpc-art-236) a [263](?doc=direito/5-direito-processual-civil#cpc-art-263)). Também **Língua Portuguesa** (concordância, porquês e regência), **Raciocínio Lógico** (condicional) e **Matemática** (conta com a multa do artigo 234).
 > Leia, responda as 20 questões e confira. Personagens, empresas e lugares são fictícios (Fórum de Vila Esperança).
 > Para usar em uma prova, simulado ou aula, ponha numa linha do arquivo: `<!-- historia: XII -->`.
-> Legenda das marcas nas questões: ⭐ = núcleo 80/20 (`planos/regra-pareto.md`) · 🔥 = alta probabilidade (`planos/temas-alta-probabilidade.md`). Questão sem marca: tema fora dos dois planos (veja `planos/temas-complementares.md`).
+> Legenda das marcas nas questões: ⭐ = núcleo 80/20 · 🔥 = alta probabilidade. Questão sem marca: tema fora desses dois grupos.
 
 ---
 

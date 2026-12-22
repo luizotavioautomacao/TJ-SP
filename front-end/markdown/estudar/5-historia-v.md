@@ -3,7 +3,7 @@
 > Constituição Federal: os **pares que a Vunesp adora confundir** (quadro final do flash card de Direito Constitucional), com os artigos de cada lado do par (artigo 5º, artigo 12, artigos 37 a 41 e artigo 92).
 > Leia a história, responda as 21 questões e confira. Personagens e lugares são fictícios (Fórum de Vila Esperança).
 > Para usar em uma prova, simulado ou aula, ponha numa linha do arquivo: `<!-- historia: V -->`.
-> Legenda das marcas nas questões: ⭐ = núcleo 80/20 (`planos/regra-pareto.md`) · 🔥 = alta probabilidade (`planos/temas-alta-probabilidade.md`). Questão sem marca: tema fora dos dois planos (veja `planos/temas-complementares.md`).
+> Legenda das marcas nas questões: ⭐ = núcleo 80/20 · 🔥 = alta probabilidade. Questão sem marca: tema fora desses dois grupos.
 
 ---
 

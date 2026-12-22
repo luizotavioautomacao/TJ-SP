@@ -3,7 +3,7 @@
 > Lei 10.261/1968, **artigos [241](?doc=direito/2-direito-administrativo#est-art-241) a [311](?doc=direito/2-direito-administrativo#est-art-311)**: deveres e proibições, penalidades e prescrição, e o procedimento disciplinar (seções 4, 5 e 6 do flash card de Direito Administrativo, com prioridade para os artigos ⭐).
 > Leia a história, responda as 20 questões e confira. Personagens e lugares são fictícios (Fórum de Vila Esperança).
 > Para usar em uma prova, simulado ou aula, ponha numa linha do arquivo: `<!-- historia: VI -->`.
-> Legenda das marcas nas questões: ⭐ = núcleo 80/20 (`planos/regra-pareto.md`) · 🔥 = alta probabilidade (`planos/temas-alta-probabilidade.md`). Questão sem marca: tema fora dos dois planos (veja `planos/temas-complementares.md`).
+> Legenda das marcas nas questões: ⭐ = núcleo 80/20 · 🔥 = alta probabilidade. Questão sem marca: tema fora desses dois grupos.
 
 ---
 

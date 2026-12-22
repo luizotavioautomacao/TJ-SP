@@ -1,6 +1,6 @@
 # Histórias de fixação — Legislação Interna do TJ-SP
 
-> Narrativas curtas para fixar os temas 🔴 de Legislação Interna (`planos/temas-alta-probabilidade.md`) e o núcleo 80/20 (`planos/regra-pareto.md`): teletrabalho (Res. 850/2021), eproc (Res. 963/2025) e Normas da Corregedoria (NSCGJ). A última história cobre o complemento: Plano de Cargos (LC 1.111/2010) e Regimento Interno. Os fatos vêm de `flash-cards/legislacao-interna.md`.
+> Narrativas curtas para fixar os temas 🔴 de Legislação Interna e o núcleo 80/20: teletrabalho (Res. 850/2021), eproc (Res. 963/2025) e Normas da Corregedoria (NSCGJ). A última história cobre o complemento: Plano de Cargos (LC 1.111/2010) e Regimento Interno. Os fatos vêm de `flash-cards/legislacao-interna.md`.
 > Cada história termina com um **Fixe** e um bloco de **Português Vunesp**.
 > Personagens e lugares são fictícios (Fórum de Vila Esperança).
 

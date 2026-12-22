@@ -14,7 +14,7 @@ Artigos do edital: **293 a 305; 307; 308; 311-A; 312 a 317; 319 a 333; 336 e 337
 - **Reclusão x detenção:** também é pegadinha frequente.
 - **Ação penal:** todos são de **ação pública incondicionada**, exceto o artigo 345 sem violência (**queixa**).
 - **Súmula 599 STJ:** o princípio da insignificância **não se aplica** aos crimes contra a Administração Pública.
-- **Artigo em negrito na coluna "Artigo"** = núcleo 80/20 (`planos/regra-pareto.md`) e temas 🔴 de `planos/temas-alta-probabilidade.md`: **299, 304, 311-A, 312, 316, 317, 320, 333, 339 e 347**. Priorize esses na revisão.
+- **Artigo em negrito na coluna "Artigo"** = núcleo 80/20 e temas 🔴 de alta probabilidade: **299, 304, 311-A, 312, 316, 317, 320, 333, 339 e 347**. Priorize esses na revisão.
 
 ---
 

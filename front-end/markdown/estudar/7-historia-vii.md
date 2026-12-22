@@ -3,7 +3,7 @@
 > Lei 10.261/1968, **artigos [312](?doc=direito/2-direito-administrativo#est-art-312) a [323](?doc=direito/2-direito-administrativo#est-art-323)** (recursos e revisão), e Lei 8.429/1992, **regras gerais** (só dolo, agente público, particular, herdeiros e sucessoras), conforme as seções 7 e 8 do flash card de Direito Administrativo, com prioridade para os artigos ⭐ e em negrito.
 > Continua a História VI. Leia, responda as 20 questões e confira. Personagens e lugares são fictícios (Fórum de Vila Esperança).
 > Para usar em uma prova, simulado ou aula, ponha numa linha do arquivo: `<!-- historia: VII -->`.
-> Legenda das marcas nas questões: ⭐ = núcleo 80/20 (`planos/regra-pareto.md`) · 🔥 = alta probabilidade (`planos/temas-alta-probabilidade.md`). Questão sem marca: tema fora dos dois planos (veja `planos/temas-complementares.md`).
+> Legenda das marcas nas questões: ⭐ = núcleo 80/20 · 🔥 = alta probabilidade. Questão sem marca: tema fora desses dois grupos.
 
 ---
 

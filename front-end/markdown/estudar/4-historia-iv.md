@@ -3,7 +3,7 @@
 > Lei 10.261/1968, **artigos [1º](?doc=direito/2-direito-administrativo#est-art-1) a [45](?doc=direito/2-direito-administrativo#est-art-45)** (conceitos e provimento), com eixo no **artigo 11**: as **7 formas de provimento**. Mnemônico: **NO-TRA-RAR**.
 > Leia a história em voz alta e repita as palavras em maiúsculas; depois responda as 21 questões e confira. As regras vêm do quadro 1 do flash card de Direito Administrativo (artigos 1º a 45) e dos artigos 52 e 86.
 > Personagens e lugares são fictícios (Fórum de Vila Esperança).
-> Legenda das marcas nas questões: ⭐ = núcleo 80/20 (`planos/regra-pareto.md`) · 🔥 = alta probabilidade (`planos/temas-alta-probabilidade.md`). Questão sem marca: tema fora dos dois planos (veja `planos/temas-complementares.md`).
+> Legenda das marcas nas questões: ⭐ = núcleo 80/20 · 🔥 = alta probabilidade. Questão sem marca: tema fora desses dois grupos.
 <!--Para usar em uma prova, simulado ou aula, ponha numa linha do arquivo: `<- historia: IV ->`. -->
 
 ---

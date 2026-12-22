@@ -12,10 +12,6 @@ Material de estudo para o concurso de **Escrevente Técnico Judiciário do TJ-SP
 ## Estrutura  
 
 ```
-planos/
-  cronograma.md                 Plano completo de 17 semanas (~404h, ~3h30/dia)
-  regra-pareto.md               Plano 80/20 focado nos temas que mais caem (~4h45/dia)
-  temas-alta-probabilidade.md   Revisão de véspera para a semana da prova (08–14/03)
 Makefile                        Submódulo recursos/: make recursos (baixar) · make atualizar · make status
 index.html                      Landing page da GoTech.Education (hero.gotech.education); CTAs levam a front-end/ e links antigos com ?s= ou ?doc= são redirecionados para lá
 front-end/
@@ -56,8 +52,8 @@ Os dois planos usam as mesmas três fases:
 2. **Teoria restante + questões** (18/01 – 21/02)
 3. **Revisão e simulados** (22/02 – 14/03)
 
-- **`cronograma.md`**: cobre o edital inteiro, com carga horária por disciplina e checklist semanal.
-- **`regra-pareto.md`**: dedica 80% do tempo aos 20% do conteúdo mais cobrado. O resto do edital e a redação ficam com o tempo restante.
+- **`cronograma.md`** (em `recursos/planos/`, privado): cobre o edital inteiro, com carga horária por disciplina e checklist semanal.
+- **`regra-pareto.md`** (em `recursos/planos/`, privado): dedica 80% do tempo aos 20% do conteúdo mais cobrado. O resto do edital e a redação ficam com o tempo restante.
 
 Direito é estudado pela **lei seca**, só nos artigos listados no edital. Informática e Matemática têm carga reduzida por serem pontos fortes.
 

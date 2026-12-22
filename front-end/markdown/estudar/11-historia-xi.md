@@ -3,7 +3,7 @@
 > Aulas de 04 a 07/12: **Lei 8.429/1992** (artigos [9º](?doc=direito/2-direito-administrativo#lia-art-9) e [10](?doc=direito/2-direito-administrativo#lia-art-10)), **CPC** (artigos [189](?doc=direito/5-direito-processual-civil#cpc-art-189) a [192](?doc=direito/5-direito-processual-civil#cpc-art-192)), **Excel** (fórmulas básicas, SOMA, MÉDIA, CONCAT, ARRED, HOJE e AGORA), **Língua Portuguesa** (transitividade e concordância) e **razão e proporção**.
 > Leia, responda as 13 questões e confira. Personagens, empresas e lugares são fictícios (Fórum de Vila Esperança).
 > Para usar em uma prova, simulado ou aula, ponha numa linha do arquivo: `<!-- historia: XI -->`.
-> Legenda das marcas nas questões: ⭐ = núcleo 80/20 (`planos/regra-pareto.md`) · 🔥 = alta probabilidade (`planos/temas-alta-probabilidade.md`). Questão sem marca: tema fora dos dois planos (veja `planos/temas-complementares.md`).
+> Legenda das marcas nas questões: ⭐ = núcleo 80/20 · 🔥 = alta probabilidade. Questão sem marca: tema fora desses dois grupos.
 
 ---
 

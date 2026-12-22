@@ -2,7 +2,7 @@
 
 > História do **Simulado 3**. Também fica sozinha na seção **Comece aqui: Questões para Estudar**.
 > Para usar em outra prova, simulado ou aula, ponha numa linha do arquivo: `<!-- historia: I -->`.
-> Legenda das marcas nas questões: ⭐ = núcleo 80/20 (`planos/regra-pareto.md`) · 🔥 = alta probabilidade (`planos/temas-alta-probabilidade.md`). Questão sem marca: tema fora dos dois planos (veja `planos/temas-complementares.md`).
+> Legenda das marcas nas questões: ⭐ = núcleo 80/20 · 🔥 = alta probabilidade. Questão sem marca: tema fora desses dois grupos.
 
 ---
 

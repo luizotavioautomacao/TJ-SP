@@ -1,6 +1,6 @@
 # Histórias de fixação — Direito Administrativo
 
-> Narrativas curtas para fixar os temas 🔴 de Administrativo (`planos/temas-alta-probabilidade.md`) e o núcleo 80/20 (`planos/regra-pareto.md`): Lei 10.261/1968 (provimento, deveres, proibições, penalidades e processo) e Lei de Improbidade (Lei 8.429/1992, com a Lei 14.230/2021). Os fatos jurídicos vêm de `flash-cards/direito-administrativo.md`.
+> Narrativas curtas para fixar os temas 🔴 de Administrativo e o núcleo 80/20: Lei 10.261/1968 (provimento, deveres, proibições, penalidades e processo) e Lei de Improbidade (Lei 8.429/1992, com a Lei 14.230/2021). Os fatos jurídicos vêm de `flash-cards/direito-administrativo.md`.
 > Cada história termina com um **Fixe** e um bloco de **Português Vunesp**.
 > Personagens e lugares são fictícios (Fórum de Vila Esperança).
 
