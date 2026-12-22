@@ -193,12 +193,15 @@
    "arquivo": "estudar/12-historia-xii.md",
    "pasta": "estudar",
    "titulo": "História XII — Os prazos de Caio",
-   "questoes": 15,
+   "questoes": 20,
    "tags": [
     "Prazos processuais",
     "Contagem de prazos",
     "Atos processuais",
     "Recesso forense",
+    "Cartas precatória e rogatória",
+    "Citação",
+    "Intimação",
     "CPC"
    ]
   },
@@ -1252,13 +1255,15 @@
     },
     "historia-xii.md": {
      "titulo": "Fixação — História XII",
-     "desc": "8 itens · Os prazos de Caio",
+     "desc": "11 itens · Os prazos de Caio",
      "tags": [
       "Prazos processuais",
       "Contagem de prazos",
       "Recesso forense",
       "Prazo em dobro",
       "Concordância",
+      "Cartas",
+      "Citação e intimação",
       "História XII"
      ],
      "ordem": 12
