@@ -680,6 +680,36 @@
    "questoes": 70
   },
   {
+   "arquivo": "redacao/tema-etica-transparencia-publica.md",
+   "pasta": "redacao",
+   "titulo": "Redação — Ética e transparência na administração pública: o combate à corrupção começa no balcão",
+   "questoes": 0
+  },
+  {
+   "arquivo": "redacao/tema-ia-no-judiciario.md",
+   "pasta": "redacao",
+   "titulo": "Redação — Inteligência artificial na Justiça",
+   "questoes": 0
+  },
+  {
+   "arquivo": "redacao/tema-linguagem-simples-justica.md",
+   "pasta": "redacao",
+   "titulo": "Redação — Linguagem simples na Justiça: como a clareza amplia o acesso do cidadão",
+   "questoes": 0
+  },
+  {
+   "arquivo": "redacao/tema-saude-mental-servidor.md",
+   "pasta": "redacao",
+   "titulo": "Redação — Saúde mental no serviço público: cuidar de quem atende o cidadão",
+   "questoes": 0
+  },
+  {
+   "arquivo": "redacao/tema-teletrabalho-servico-publico.md",
+   "pasta": "redacao",
+   "titulo": "Redação — Teletrabalho no serviço público: produtividade com responsabilidade",
+   "questoes": 0
+  },
+  {
    "arquivo": "revisao/revisao-historias-i-a-ix.md",
    "pasta": "revisao",
    "titulo": "Revisão — o que já caiu nas Histórias I a IX",
@@ -718,6 +748,12 @@
     "X",
     "XI"
    ]
+  },
+  {
+   "arquivo": "simulados/simulado5.md",
+   "pasta": "simulados",
+   "titulo": "Simulado 5 — TJ-SP Escrevente · Revisão geral (tudo o que já foi estudado)",
+   "questoes": 72
   },
   {
    "arquivo": "material/1-direito-constitucional/conteudo.md",
@@ -1419,6 +1455,69 @@
       "Cai muito"
      ],
      "ordem": 5
+    }
+   }
+  },
+  "redacao": {
+   "titulo": "✍️ Redação",
+   "tipo": "doc",
+   "arquivos": {
+    "tema-ia-no-judiciario.md": {
+     "titulo": "Tema: inteligência artificial na Justiça",
+     "desc": "Simulado 5 · proposta e redação resolvida",
+     "tags": [
+      "Tema quente",
+      "Dissertação",
+      "Inteligência artificial",
+      "Eficiência",
+      "Devido processo legal"
+     ],
+     "ordem": 5
+    },
+    "tema-saude-mental-servidor.md": {
+     "titulo": "Tema: saúde mental do servidor público",
+     "desc": "Simulado 1 · proposta e redação resolvida",
+     "tags": [
+      "Tema quente",
+      "Saúde mental",
+      "Serviço público",
+      "Eficiência"
+     ],
+     "ordem": 1
+    },
+    "tema-linguagem-simples-justica.md": {
+     "titulo": "Tema: linguagem simples na Justiça",
+     "desc": "Simulado 2 · proposta e redação resolvida",
+     "tags": [
+      "Tema quente",
+      "Linguagem simples",
+      "Acesso à Justiça",
+      "Publicidade"
+     ],
+     "ordem": 2
+    },
+    "tema-teletrabalho-servico-publico.md": {
+     "titulo": "Tema: teletrabalho no serviço público",
+     "desc": "Simulado 3 · proposta e redação resolvida",
+     "tags": [
+      "Tema quente",
+      "Teletrabalho",
+      "Produtividade",
+      "Eficiência"
+     ],
+     "ordem": 3
+    },
+    "tema-etica-transparencia-publica.md": {
+     "titulo": "Tema: ética e transparência na administração pública",
+     "desc": "Simulado 4 · proposta e redação resolvida",
+     "tags": [
+      "Tema quente",
+      "Ética",
+      "Transparência",
+      "Improbidade",
+      "Moralidade"
+     ],
+     "ordem": 4
     }
    }
   },

@@ -34,6 +34,14 @@ Complementa os Simulados 1 e 2 sem repetir questões. Os temas seguem o núcleo 
 
 ---
 
+## ✍️ Redação
+
+Faça a redação à mão (mín. 21 linhas), cronometrada, **antes** de clicar em Conferir. Depois de Conferir, a redação resolvida aparece no fim da página.
+
+<!-- redacao: tema-teletrabalho-servico-publico -->
+
+---
+
 # ✅ Gabarito comentado
 
 ## Fontes e mapa de correlação

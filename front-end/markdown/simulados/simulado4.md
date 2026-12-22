@@ -22,6 +22,14 @@ Revisão das aulas de **04 a 07/12** do cronograma 2, a partir da **História IX
 
 ---
 
+## ✍️ Redação
+
+Faça a redação à mão (mín. 21 linhas), cronometrada, **antes** de clicar em Conferir. Depois de Conferir, a redação resolvida aparece no fim da página.
+
+<!-- redacao: tema-etica-transparencia-publica -->
+
+---
+
 # ✅ Gabarito comentado
 
 ## Fontes e mapa de correlação

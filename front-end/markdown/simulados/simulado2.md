@@ -444,6 +444,14 @@ Conclui-se **necessariamente** que:
 ---
 ---
 
+## ✍️ Redação
+
+Faça a redação à mão (mín. 21 linhas), cronometrada, **antes** de clicar em Conferir. Depois de Conferir, a redação resolvida aparece no fim da página.
+
+<!-- redacao: tema-linguagem-simples-justica -->
+
+---
+
 # ✅ Gabarito comentado
 
 ## Direito Penal

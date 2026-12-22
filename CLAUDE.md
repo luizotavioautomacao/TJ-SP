@@ -26,7 +26,7 @@ Baixar: `make recursos` · atualizar: `make atualizar` · ver: `make status`.
 
 ## Seções do site (`front-end/markdown/`)
 
-`estudar/` (histórias numeradas em romanos, "Comece aqui") · `fixacao/` (quadro de cada história) · `aprofundamento/` · `direito/` (lei seca com `<a id>` por artigo) · `flash-cards/` (tabelas de revisão) · `exercicios/` (questões por matéria) · `simulados/` · `provas/` (oficiais, geradas dos PDFs) · `edital/` · `mapas/` · `memoria/` · `revisao/` · `historias/`.
+`estudar/` (histórias numeradas em romanos, "Comece aqui") · `fixacao/` (quadro de cada história) · `aprofundamento/` · `direito/` (lei seca com `<a id>` por artigo) · `flash-cards/` (tabelas de revisão) · `exercicios/` (questões por matéria) · `simulados/` · `redacao/` (módulo: proposta + redação resolvida, importado nos simulados por `<!-- redacao: tema -->`) · `provas/` (oficiais, geradas dos PDFs) · `edital/` · `mapas/` · `memoria/` · `revisao/` · `historias/`.
 
 ## Comandos
 

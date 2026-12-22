@@ -367,7 +367,7 @@ const SECOES = [
 ];
 const OUTROS = { pasta: '', titulo: '📁 Outros', tipo: 'auto' };
 // Ordem das seções na página inicial (vale também para as de secao.json); as não listadas vêm depois, e "Outros" por último
-const ORDEM_SECOES = ['estudar', 'direito', 'exercicios', 'fixacao', 'revisao', 'memoria', 'mapas', 'flash-cards', 'historias', 'simulados', 'provas', 'aprofundamento', 'edital'];
+const ORDEM_SECOES = ['estudar', 'direito', 'exercicios', 'fixacao', 'revisao', 'memoria', 'mapas', 'flash-cards', 'historias', 'simulados', 'redacao', 'provas', 'aprofundamento', 'edital'];
 
 // Opcional, por arquivo: id (mantém links ?s=... antigos e as respostas salvas), título e descrição.
 // Uma pasta também pode trazer essa configuração num secao.json próprio (ver .github/scripts/indice_markdown.py).
@@ -475,6 +475,23 @@ async function comporFixacao(texto) {
     } catch { mapa[id] = link; }
   }));
   return texto.replace(FIX_RE, (_, id) => mapa[id]);
+}
+// <!-- redacao: tema-x --> (no simulado): põe a proposta de redacao/tema-x.md no lugar da linha; a "## ✅ Redação resolvida"
+// do mesmo arquivo fica guardada em RED_RES e só aparece depois de Conferir
+const RED_RE = /^[ \t]*<!--\s*redacao:\s*([\w-]+)\s*-->[ \t]*$/gm;
+let RED_RES = '';
+async function comporRedacao(texto) {
+  RED_RES = '';
+  const ids = [...new Set([...texto.matchAll(RED_RE)].map(m => m[1]))], mapa = {};
+  await Promise.all(ids.map(async id => {
+    try {
+      const r = await fetch(`markdown/redacao/${id}.md`, { cache: 'no-cache' }); if (!r.ok) throw 0;
+      const t = await r.text(), i = t.search(/^##\s+✅\s*Redação resolvida/m), j = t.search(/^##\s+✍️\s*Proposta/m);
+      mapa[id] = { prop: (i >= 0 ? t.slice(j >= 0 ? j : 0, i) : t.slice(j >= 0 ? j : 0)).trim(), res: i >= 0 ? t.slice(i).trim() : '' };
+    } catch { mapa[id] = { prop: `> ⚠️ Redação ${id} não encontrada.`, res: '' }; }
+  }));
+  RED_RES = ids.map(id => mapa[id].res).filter(Boolean).join('\n\n');
+  return texto.replace(RED_RE, (_, id) => mapa[id].prop);
 }
 // estudar/<nº>-historia-<romano>.md
 const numeroRomano = r => [...r].reduce((t, c, i, v) => { const V = { I: 1, V: 5, X: 10, L: 50, C: 100, D: 500, M: 1000 }; return V[c] < (V[v[i + 1]] || 0) ? t - V[c] : t + V[c]; }, 0);
@@ -682,7 +699,7 @@ const periodosHtml = (stem, mapa) => {
 
 async function renderSimulado(sim) {
   let text;
-  try { const r = await fetch(sim.file, { cache: 'no-cache' }); if (!r.ok) throw 0; text = await comporFixacao(await comporHistorias(await r.text())); }
+  try { const r = await fetch(sim.file, { cache: 'no-cache' }); if (!r.ok) throw 0; text = await comporRedacao(await comporFixacao(await comporHistorias(await r.text()))); }
   catch { app.innerHTML = `${topo()}<p class="err">Não foi possível carregar o simulado.</p>`; return; }
 
   text = ajustaImagens(text, sim.file);
@@ -708,6 +725,7 @@ async function renderSimulado(sim) {
       <p class="hint">Os artigos destas questões explicados a fundo, com o link para a lei.</p>
       <ul>${data.aprof.map(id => { const it = ITENS.find(i => i.id === id); return `<li><a class="aprof-link" href="?doc=${encodeURIComponent(id)}">🔬 ${mdi(it ? it.titulo : id)}</a>${it?.tags ? etiquetas(it.tags) : ''}</li>`; }).join('')}</ul>
     </section>` : blocoLeis(qs)}
+    ${RED_RES ? `<section class="leis" id="redres" hidden><div class="md">${md(RED_RES)}</div></section>` : ''}
     ${data.footer ? `<div class="md">${md(data.footer)}</div>` : ''}`;
 
   const qsEl = document.getElementById('qs');
@@ -868,6 +886,7 @@ async function renderSimulado(sim) {
     const res = document.getElementById('result');
     const leisEl = document.getElementById('leis'); if (leisEl) leisEl.hidden = !state.checked;
     const aprofEl = document.getElementById('aprof'); if (aprofEl) aprofEl.hidden = !state.checked;
+    const redEl = document.getElementById('redres'); if (redEl) redEl.hidden = !state.checked;
     if (!state.checked) {
       // Antes de conferir: sumário das matérias para ir direto às questões (âncoras #sec-...)
       res.innerHTML = `<nav class="sumario" aria-label="Matérias da prova">

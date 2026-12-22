@@ -1,0 +1,63 @@
+{
+ "titulo": "✍️ Redação",
+ "tipo": "doc",
+ "arquivos": {
+  "tema-ia-no-judiciario.md": {
+   "titulo": "Tema: inteligência artificial na Justiça",
+   "desc": "Simulado 5 · proposta e redação resolvida",
+   "tags": [
+    "Tema quente",
+    "Dissertação",
+    "Inteligência artificial",
+    "Eficiência",
+    "Devido processo legal"
+   ],
+   "ordem": 5
+  },
+  "tema-saude-mental-servidor.md": {
+   "titulo": "Tema: saúde mental do servidor público",
+   "desc": "Simulado 1 · proposta e redação resolvida",
+   "tags": [
+    "Tema quente",
+    "Saúde mental",
+    "Serviço público",
+    "Eficiência"
+   ],
+   "ordem": 1
+  },
+  "tema-linguagem-simples-justica.md": {
+   "titulo": "Tema: linguagem simples na Justiça",
+   "desc": "Simulado 2 · proposta e redação resolvida",
+   "tags": [
+    "Tema quente",
+    "Linguagem simples",
+    "Acesso à Justiça",
+    "Publicidade"
+   ],
+   "ordem": 2
+  },
+  "tema-teletrabalho-servico-publico.md": {
+   "titulo": "Tema: teletrabalho no serviço público",
+   "desc": "Simulado 3 · proposta e redação resolvida",
+   "tags": [
+    "Tema quente",
+    "Teletrabalho",
+    "Produtividade",
+    "Eficiência"
+   ],
+   "ordem": 3
+  },
+  "tema-etica-transparencia-publica.md": {
+   "titulo": "Tema: ética e transparência na administração pública",
+   "desc": "Simulado 4 · proposta e redação resolvida",
+   "tags": [
+    "Tema quente",
+    "Ética",
+    "Transparência",
+    "Improbidade",
+    "Moralidade"
+   ],
+   "ordem": 4
+  }
+ }
+}
