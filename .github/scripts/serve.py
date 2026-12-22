@@ -14,7 +14,7 @@ from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
 
 
 class Handler(SimpleHTTPRequestHandler):
-    # Como no deploy (monta_site.sh): /architecture e /architecture/ mostram docs/architecture.html
+    # Como no deploy (build.sh): /architecture e /architecture/ mostram docs/architecture.html
     ROTAS = {'/architecture': '/docs/architecture.html'}
 
     def translate_path(self, path):

@@ -35,7 +35,7 @@ jobs:
       - name: Montar o site
         run: |
           python3 .github/scripts/indice_markdown.py   # gera front-end/markdown/index.json (não versionado)
-          bash .github/scripts/monta_site.sh
+          bash .github/scripts/build.sh
 
       - uses: actions/upload-pages-artifact@v3
         with:

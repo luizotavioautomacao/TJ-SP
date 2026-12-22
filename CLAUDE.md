@@ -10,9 +10,9 @@ Site e material de estudo para o concurso de **Escrevente Técnico Judiciário d
 | `front-end/markdown/<pasta>/` | **Cada pasta é uma seção do site.** `secao.json` na pasta dá título, tipo e ordem. Veja `front-end/README.md` |
 | `front-end/assets/` | `questao.js`, `memoria.js`, `ampulheta.js`, áudios e `gotech/` (visual da landing) |
 | `index.html` (raiz) | **Landing** de hero.gotech.education. Os CTAs levam a `front-end/` |
-| `docs/architecture.html` | Diagrama de arquitetura (skill `archify`). O deploy o publica em `/architecture/` (`monta_site.sh`). Para regerar, use a skill e depois rode `python3 .github/scripts/architecture_rail.py` (põe o "Índice de nós" acima dos cards); os `*.json` ao lado são os recibos da geração |
+| `docs/architecture.html` | Diagrama de arquitetura (skill `archify`). O deploy o publica em `/architecture/` (`build.sh`). Para regerar, use a skill e depois rode `python3 .github/scripts/architecture_rail.py` (põe o "Índice de nós" acima dos cards); os `*.json` ao lado são os recibos da geração |
 | `planos/` | Cronograma, regra 80/20 (`regra-pareto.md`) e `temas-alta-probabilidade.md` |
-| `.github/` | `workflows/pages.yml` (deploy) e `scripts/` (`indice_markdown.py`, `monta_site.sh`, `audios_*`, `serve.py`) |
+| `.github/` | `workflows/pages.yml` (deploy) e `scripts/` (`indice_markdown.py`, `build.sh`, `audios_*`, `serve.py`) |
 | `.claude/skills/` | Skills do projeto: links simbólicos para `recursos/.claude/skills/` |
 | `.promptlog/` | Registro de qualidade de prompts (skill `/prompt-qa`); fora do git |
 
@@ -57,7 +57,7 @@ Regras: questões **originais** (não copiar provas nem apostilas); gabarito dis
 
 ## Deploy
 
-`git push` na `main` dispara `pages.yml`: faz checkout **sem** `recursos/`, baixa só `DPE-SP/`, roda `indice_markdown.py` + `monta_site.sh` e publica `index.html` e `front-end/` no GitHub Pages (hero.gotech.education). Nada que dependa de `recursos/` aparece no site publicado.
+`git push` na `main` dispara `pages.yml`: faz checkout **sem** `recursos/`, baixa só `DPE-SP/`, roda `indice_markdown.py` + `build.sh` e publica `index.html` e `front-end/` no GitHub Pages (hero.gotech.education). Nada que dependa de `recursos/` aparece no site publicado.
 
 ## Regras de trabalho
 
