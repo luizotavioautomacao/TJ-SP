@@ -14,8 +14,8 @@ from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
 
 
 class Handler(SimpleHTTPRequestHandler):
-    # Como no deploy (build.sh): /architecture e /architecture/ mostram docs/architecture.html
-    ROTAS = {'/architecture': '/docs/architecture.html'}
+    # Como no deploy (build.sh): /architecture e /architecture/ mostram docs/architecture/architecture.html
+    ROTAS = {'/architecture': '/docs/architecture/architecture.html'}
 
     def translate_path(self, path):
         base, sep, resto = path.partition('?')

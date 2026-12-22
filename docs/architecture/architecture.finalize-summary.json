@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "ok": true,
+  "command": "finalize",
+  "status": "pass",
+  "type": "architecture",
+  "quality": "showcase",
+  "specification": {
+    "path": "/home/luizotavio/workspace/TJ-SP/docs/architecture/architecture.candidate.json",
+    "sha256": "c48b26f04c476142886476dc58664aece3d2d235bce27edfc99b6eef57861c96",
+    "bytes": 4187
+  },
+  "artifact": {
+    "path": "/home/luizotavio/workspace/TJ-SP/docs/architecture/architecture.html",
+    "sha256": "e84e7f9b0763dd36a8f675ae271c3d7b82f210b0ac0b6db3207eee5904b6bdb1",
+    "bytes": 1230993
+  },
+  "gates": {
+    "validate": "pass",
+    "deliver": "pass",
+    "check": "pass",
+    "browser-check": "pass"
+  },
+  "diagnostics": [],
+  "diagnosticSummary": {
+    "total": 0,
+    "shown": 0,
+    "truncated": false
+  },
+  "evidence": {
+    "receipt": "/home/luizotavio/workspace/TJ-SP/docs/architecture/architecture.finalize.json",
+    "summaryReceipt": "/home/luizotavio/workspace/TJ-SP/docs/architecture/architecture.finalize-summary.json",
+    "browserCheckReceipt": "/home/luizotavio/workspace/TJ-SP/docs/architecture/architecture.browser-check.json"
+  },
+  "update": {
+    "status": "current",
+    "installedVersion": "3.4.0",
+    "availableVersion": "3.4.0",
+    "releaseNotes": null,
+    "checkedAt": "2026-12-22T02:10:07.542Z",
+    "source": "cache",
+    "noticeRequired": false,
+    "noticeText": null
+  },
+  "visualReview": "not-requested",
+  "durationMs": 5855,
+  "browserCheck": {
+    "requested": true,
+    "ran": true
+  }
+}

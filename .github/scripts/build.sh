@@ -42,10 +42,10 @@ cat > _site/404.html <<'HTML'
 <p>Página não encontrada. <a href="/TJ-SP/">Ir para os estudos</a></p>
 HTML
 
-# diagrama de arquitetura (docs/architecture.html, gerado com a skill archify) em /architecture/
-if [ -f docs/architecture.html ]; then
+# diagrama de arquitetura (docs/architecture/architecture.html, gerado com a skill archify) em /architecture/
+if [ -f docs/architecture/architecture.html ]; then
   mkdir -p _site/architecture
-  cp docs/architecture.html _site/architecture/index.html
+  cp docs/architecture/architecture.html _site/architecture/index.html
 fi
 
 # app da DPE-SP (submódulo) em /DPE-SP/

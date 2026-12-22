@@ -1,12 +1,12 @@
 #!/usr/bin/env python3
-"""Pós-processa docs/architecture.html: no painel do diagrama, "Índice de nós" fica
+"""Pós-processa docs/architecture/architecture.html: no painel do diagrama, "Índice de nós" fica
 acima dos cards e, em desktop, abre com o painel à direita. O archify não tem opção para isso.
 Idempotente. Rode depois de cada `archify finalize`:
-    python3 .github/scripts/architecture_rail.py [docs/architecture.html]
+    python3 .github/scripts/architecture_rail.py [docs/architecture/architecture.html]
 """
 import sys
 
-ARQ = sys.argv[1] if len(sys.argv) > 1 else 'docs/architecture.html'
+ARQ = sys.argv[1] if len(sys.argv) > 1 else 'docs/architecture/architecture.html'
 MARCA = 'data-arquitetura-ordem-painel'
 CSS = f'''<style {MARCA}>
 /* Índice de nós acima dos cards (Sem build, Fonte privada) */

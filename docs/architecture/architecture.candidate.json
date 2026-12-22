@@ -4,7 +4,7 @@
  "meta": {
   "title": "Arquitetura do TJ-SP: do material de estudo ao site",
   "locale": "pt-BR",
-  "output": "docs/architecture.html",
+  "output": "docs/architecture/architecture.html",
   "quality_profile": "showcase"
  },
  "layout": {"mode": "auto"},

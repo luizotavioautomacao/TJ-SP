@@ -10,7 +10,7 @@ Site e material de estudo para o concurso de **Escrevente Técnico Judiciário d
 | `front-end/markdown/<pasta>/` | **Cada pasta é uma seção do site.** `secao.json` na pasta dá título, tipo e ordem. Veja `front-end/README.md` |
 | `front-end/assets/` | `questao.js`, `memoria.js`, `ampulheta.js`, áudios e `gotech/` (visual da landing) |
 | `index.html` (raiz) | **Landing** de hero.gotech.education. Os CTAs levam a `front-end/` |
-| `docs/architecture.html` | Diagrama de arquitetura (skill `archify`). O deploy o publica em `/architecture/` (`build.sh`). Para regerar, use a skill e depois rode `python3 .github/scripts/architecture_rail.py` (põe o "Índice de nós" acima dos cards); os `*.json` ao lado são os recibos da geração |
+| `docs/architecture/architecture.html` | Diagrama de arquitetura (skill `archify`). O deploy o publica em `/architecture/` (`build.sh`). Para regerar, use a skill e depois rode `python3 .github/scripts/architecture_rail.py` (põe o "Índice de nós" acima dos cards); os `*.json` ao lado são os recibos da geração |
 | `recursos/planos/` | **Privado** (não fica neste repositório público): cronogramas, regra 80/20 (`regra-pareto.md`), `temas-alta-probabilidade.md` e `temas-complementares.md` (estudado em aula, sem sinal de que cai sempre; só vai para os outros dois com evidência de frequência). Os da DPE-SP ficam em `recursos/planos/dpe-sp/`. Não recrie `planos/` na raiz nem copie esse conteúdo para o site |
 | `.github/` | `workflows/pages.yml` (deploy) e `scripts/` (`indice_markdown.py`, `build.sh`, `audios_*`, `serve.py`) |
 | `.claude/skills/` | Skills do projeto: links simbólicos para `recursos/.claude/skills/` |
@@ -32,7 +32,7 @@ Baixar: `make recursos` · atualizar: `make atualizar` · ver: `make status`.
 
 ```bash
 python3 .github/scripts/indice_markdown.py     # regenera front-end/markdown/index.json (rode após criar/apagar/renomear .md)
-python3 .github/scripts/serve.py 8000         # servidor local (com Range, para os áudios) → http://localhost:8000/front-end/ (pode já estar rodando; reinicie após mudar o serve.py). Também serve `/architecture` → `docs/architecture.html`, como no deploy
+python3 .github/scripts/serve.py 8000         # servidor local (com Range, para os áudios) → http://localhost:8000/front-end/ (pode já estar rodando; reinicie após mudar o serve.py). Também serve `/architecture` → `docs/architecture/architecture.html`, como no deploy
 node recursos/.claude/skills/questao-tjsp/scripts/proxima.js                      # próximo número romano de história
 node recursos/.claude/skills/simulado-tjsp/scripts/validar.js <arquivo.md>         # valida questões e gabarito
 ```

@@ -6,11 +6,11 @@
   "status": "pass",
   "visualReview": "not-requested",
   "provenance": "current",
-  "deliveryReceiptId": "2072a9d8-d31b-4df1-ac5c-159c087bf1f8",
+  "deliveryReceiptId": "51f7f95b-cbc5-41ad-8d71-22acda978734",
   "artifact": {
-    "path": "/home/luizotavio/workspace/TJ-SP/docs/architecture.html",
-    "sha256": "93b88ceee97096496c9da2c6d03f96ae4086d7e9e4d7738b61f619e5c49094a2",
-    "bytes": 1230560
+    "path": "/home/luizotavio/workspace/TJ-SP/docs/architecture/architecture.html",
+    "sha256": "e84e7f9b0763dd36a8f675ae271c3d7b82f210b0ac0b6db3207eee5904b6bdb1",
+    "bytes": 1230993
   },
   "state": {
     "detail": "read",
@@ -59,7 +59,7 @@
         "minimumProjectedNodeTextPx": 10.456214689265536,
         "minimumProjectedNonEdgeTextPx": 10.456214689265536,
         "minimumProjectedEdgeTextPx": 10.456214689265536,
-        "minimumProjectedNodeText": "Provas, apostilas, aulas",
+        "minimumProjectedNodeText": "Provas, livros, leis e planos por aluno",
         "minimumProjectedNodeTextDetail": "context",
         "minimumProjectedNodeTextOwner": {
           "kind": "node",
@@ -113,7 +113,7 @@
         "minimumProjectedNodeTextPx": 11,
         "minimumProjectedNonEdgeTextPx": 11,
         "minimumProjectedEdgeTextPx": 11,
-        "minimumProjectedNodeText": "Provas, apostilas, aulas",
+        "minimumProjectedNodeText": "Provas, livros, leis e planos por aluno",
         "minimumProjectedNodeTextDetail": "context",
         "minimumProjectedNodeTextOwner": {
           "kind": "node",
@@ -167,7 +167,7 @@
         "minimumProjectedNodeTextPx": 11,
         "minimumProjectedNonEdgeTextPx": 11,
         "minimumProjectedEdgeTextPx": 11,
-        "minimumProjectedNodeText": "Provas, apostilas, aulas",
+        "minimumProjectedNodeText": "Provas, livros, leis e planos por aluno",
         "minimumProjectedNodeTextDetail": "context",
         "minimumProjectedNodeTextOwner": {
           "kind": "node",
@@ -221,7 +221,7 @@
         "minimumProjectedNodeTextPx": 11,
         "minimumProjectedNonEdgeTextPx": 11,
         "minimumProjectedEdgeTextPx": 11,
-        "minimumProjectedNodeText": "Provas, apostilas, aulas",
+        "minimumProjectedNodeText": "Provas, livros, leis e planos por aluno",
         "minimumProjectedNodeTextDetail": "context",
         "minimumProjectedNodeTextOwner": {
           "kind": "node",
@@ -328,7 +328,7 @@
         "minimumProjectedNodeTextPx": 10.456214689265536,
         "minimumProjectedNonEdgeTextPx": 10.456214689265536,
         "minimumProjectedEdgeTextPx": 10.456214689265536,
-        "minimumProjectedNodeText": "Provas, apostilas, aulas",
+        "minimumProjectedNodeText": "Provas, livros, leis e planos por aluno",
         "minimumProjectedNodeTextDetail": "context",
         "minimumProjectedNodeTextOwner": {
           "kind": "node",
@@ -382,7 +382,7 @@
         "minimumProjectedNodeTextPx": 11,
         "minimumProjectedNonEdgeTextPx": 11,
         "minimumProjectedEdgeTextPx": 11,
-        "minimumProjectedNodeText": "Provas, apostilas, aulas",
+        "minimumProjectedNodeText": "Provas, livros, leis e planos por aluno",
         "minimumProjectedNodeTextDetail": "context",
         "minimumProjectedNodeTextOwner": {
           "kind": "node",
@@ -436,7 +436,7 @@
         "minimumProjectedNodeTextPx": 11,
         "minimumProjectedNonEdgeTextPx": 11,
         "minimumProjectedEdgeTextPx": 11,
-        "minimumProjectedNodeText": "Provas, apostilas, aulas",
+        "minimumProjectedNodeText": "Provas, livros, leis e planos por aluno",
         "minimumProjectedNodeTextDetail": "context",
         "minimumProjectedNodeTextOwner": {
           "kind": "node",
@@ -490,7 +490,7 @@
         "minimumProjectedNodeTextPx": 11,
         "minimumProjectedNonEdgeTextPx": 11,
         "minimumProjectedEdgeTextPx": 11,
-        "minimumProjectedNodeText": "Provas, apostilas, aulas",
+        "minimumProjectedNodeText": "Provas, livros, leis e planos por aluno",
         "minimumProjectedNodeTextDetail": "context",
         "minimumProjectedNodeTextOwner": {
           "kind": "node",
@@ -549,7 +549,7 @@
         "minimumProjectedNodeTextPx": 10.456214689265536,
         "minimumProjectedNonEdgeTextPx": 10.456214689265536,
         "minimumProjectedEdgeTextPx": 10.456214689265536,
-        "minimumProjectedNodeText": "Provas, apostilas, aulas",
+        "minimumProjectedNodeText": "Provas, livros, leis e planos por aluno",
         "minimumProjectedNodeTextDetail": "context",
         "minimumProjectedNodeTextOwner": {
           "kind": "node",
@@ -603,7 +603,7 @@
         "minimumProjectedNodeTextPx": 11,
         "minimumProjectedNonEdgeTextPx": 11,
         "minimumProjectedEdgeTextPx": 11,
-        "minimumProjectedNodeText": "Provas, apostilas, aulas",
+        "minimumProjectedNodeText": "Provas, livros, leis e planos por aluno",
         "minimumProjectedNodeTextDetail": "context",
         "minimumProjectedNodeTextOwner": {
           "kind": "node",
@@ -657,7 +657,7 @@
         "minimumProjectedNodeTextPx": 11,
         "minimumProjectedNonEdgeTextPx": 11,
         "minimumProjectedEdgeTextPx": 11,
-        "minimumProjectedNodeText": "Provas, apostilas, aulas",
+        "minimumProjectedNodeText": "Provas, livros, leis e planos por aluno",
         "minimumProjectedNodeTextDetail": "context",
         "minimumProjectedNodeTextOwner": {
           "kind": "node",
@@ -711,7 +711,7 @@
         "minimumProjectedNodeTextPx": 11,
         "minimumProjectedNonEdgeTextPx": 11,
         "minimumProjectedEdgeTextPx": 11,
-        "minimumProjectedNodeText": "Provas, apostilas, aulas",
+        "minimumProjectedNodeText": "Provas, livros, leis e planos por aluno",
         "minimumProjectedNodeTextDetail": "context",
         "minimumProjectedNodeTextOwner": {
           "kind": "node",
