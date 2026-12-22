@@ -38,7 +38,7 @@
 
 > 📚 Também é enriquecimento ilícito ter patrimônio **desproporcional** à renda; aí cabe ao agente provar a origem lícita. O artigo 9º **não exige dano** ao erário, exige o enriquecimento.
 
-> 🔎 **Lei 8.429, artigo 9º:** leia os incisos de vantagem patrimonial indevida (propina, uso de veículos e servidores em obra particular).
+> 🔎 **Lei 8.429, [artigo 9º](?doc=direito/2-direito-administrativo#lia-art-9):** leia os incisos de vantagem patrimonial indevida (propina, uso de veículos e servidores em obra particular).
 
 - [ ] A) que viola princípios (artigo 11), apenas.
 - [ ] B) que importa enriquecimento ilícito (artigo 9º).
@@ -46,11 +46,11 @@
 - [ ] D) culposo, punido só com multa.
 - [ ] E) nenhum, porque o processo não foi julgado.
 
-**VIII-4.** {Direito Administrativo} Sérgio dispensou indevidamente a licitação e causou perda comprovada de dinheiro público. Sobre o ato de improbidade do artigo 10 da Lei 8.429/1992, é correto afirmar que
+**VIII-4.** {Direito Administrativo} Sérgio dispensou indevidamente a licitação e causou perda comprovada de dinheiro público. Sobre o ato de improbidade do [artigo 10](?doc=direito/2-direito-administrativo#lia-art-10) da Lei 8.429/1992, é correto afirmar que
 
 > 📚 Também são do artigo 10: facilitar que terceiro enriqueça e conceder benefício fiscal sem as formalidades. O rol dos artigos 9º e 10 é **exemplificativo**; o do artigo 11 é **taxativo** desde 2021.
 
-> 🔎 **Lei 8.429, artigo 10:** leia o núcleo "perda patrimonial efetiva e comprovada" e os incisos sobre licitação.
+> 🔎 **Lei 8.429, [artigo 10](?doc=direito/2-direito-administrativo#lia-art-10):** leia o núcleo "perda patrimonial efetiva e comprovada" e os incisos sobre licitação.
 
 - [ ] A) dispensa a demonstração de dano.
 - [ ] B) admite a forma culposa, se houver imprudência.
@@ -58,11 +58,11 @@
 - [ ] D) exige perda patrimonial efetiva e comprovada.
 - [ ] E) só se aplica a quem enriqueceu.
 
-**VIII-5.** {Direito Administrativo} A nomeação feita por Carla, em troca de outra nomeação na Câmara, é ato de improbidade que viola princípios. Sobre o artigo 11 da Lei 8.429/1992, é correto afirmar que
+**VIII-5.** {Direito Administrativo} A nomeação feita por Carla, em troca de outra nomeação na Câmara, é ato de improbidade que viola princípios. Sobre o [artigo 11](?doc=direito/2-direito-administrativo#lia-art-11) da Lei 8.429/1992, é correto afirmar que
 
-> 📚 A **mera nomeação ou indicação política**, sem dolo com fim ilícito, não é improbidade (artigo 11, §5º). Compare: no Estatuto (Lei 10.261, artigo 244) a vedação vai só até o 2º grau.
+> 📚 A **mera nomeação ou indicação política**, sem dolo com fim ilícito, não é improbidade (artigo 11, §5º). Compare: no Estatuto (Lei 10.261, [artigo 244](?doc=direito/2-direito-administrativo#est-art-244)) a vedação vai só até o 2º grau.
 
-> 🔎 **Lei 8.429, artigo 11:** leia os incisos (segredo funcional, publicidade, concurso, prestação de contas, nepotismo) e os §§ sobre lesividade e indicação política.
+> 🔎 **Lei 8.429, [artigo 11](?doc=direito/2-direito-administrativo#lia-art-11):** leia os incisos (segredo funcional, publicidade, concurso, prestação de contas, nepotismo) e os §§ sobre lesividade e indicação política.
 
 - [ ] A) tem rol taxativo e inclui o nepotismo até o 3º grau, inclusive o cruzado.
 - [ ] B) tem rol exemplificativo e alcança qualquer conduta imoral.
@@ -70,11 +70,11 @@
 - [ ] D) o nepotismo cruzado não é improbidade.
 - [ ] E) exige perda patrimonial efetiva.
 
-**VIII-6.** {Direito Administrativo} Se condenada apenas pelo artigo 11 da Lei 8.429/1992, Carla
+**VIII-6.** {Direito Administrativo} Se condenada apenas pelo [artigo 11](?doc=direito/2-direito-administrativo#lia-art-11) da Lei 8.429/1992, Carla
 
 > 📚 Macete **14 – 12 – 4**: suspensão dos direitos políticos até 14 (artigo 9º) e até 12 (artigo 10) anos; proibição de contratar até 14, 12 e 4 anos. O artigo 11 não tem perda de bens acrescidos.
 
-> 🔎 **Lei 8.429, artigo 12:** compare os três incisos de sanções, lado a lado.
+> 🔎 **Lei 8.429, [artigo 12](?doc=direito/2-direito-administrativo#lia-art-12):** compare os três incisos de sanções, lado a lado.
 
 - [ ] A) perde a função e tem os direitos políticos suspensos por até 4 anos.
 - [ ] B) perde a função, mas não tem os direitos políticos suspensos.
@@ -82,11 +82,11 @@
 - [ ] D) tem os direitos políticos suspensos por até 12 anos.
 - [ ] E) fica proibida de contratar com o Poder Público por até 14 anos.
 
-**VIII-7.** {Direito Administrativo} Renato foi condenado pelo artigo 9º da Lei 8.429/1992. As sanções máximas de suspensão dos direitos políticos e de proibição de contratar com o Poder Público são, respectivamente,
+**VIII-7.** {Direito Administrativo} Renato foi condenado pelo [artigo 9º](?doc=direito/2-direito-administrativo#lia-art-9) da Lei 8.429/1992. As sanções máximas de suspensão dos direitos políticos e de proibição de contratar com o Poder Público são, respectivamente,
 
 > 📚 A perda da função atinge só o vínculo da **mesma qualidade e natureza** da época do ato (artigo 12, §1º). As sanções só são executadas **após o trânsito em julgado** (artigo 12, §9º).
 
-> 🔎 **Lei 8.429, artigo 12, I a III, e §9º:** leia os prazos de cada inciso e quando as sanções são executadas.
+> 🔎 **Lei 8.429, [artigo 12](?doc=direito/2-direito-administrativo#lia-art-12), I a III, e §9º:** leia os prazos de cada inciso e quando as sanções são executadas.
 
 - [ ] A) até 12 anos e até 12 anos.
 - [ ] B) até 8 anos e até 10 anos.
@@ -98,7 +98,7 @@
 
 > 📚 A multa pode ser **aumentada até o dobro** se for ineficaz pela situação econômica do réu (artigo 12, §2º). Para atos de menor ofensa, cabe só multa (artigo 12, §5º).
 
-> 🔎 **Lei 8.429, artigo 12, §§2º e 5º:** leia o aumento da multa e a sanção dos atos de menor ofensa.
+> 🔎 **Lei 8.429, [artigo 12](?doc=direito/2-direito-administrativo#lia-art-12), §§2º e 5º:** leia o aumento da multa e a sanção dos atos de menor ofensa.
 
 - [ ] A) é sempre de até 24 vezes a remuneração.
 - [ ] B) no artigo 9º, equivale ao acréscimo patrimonial; no artigo 10, ao dano; no artigo 11, vai até 24 vezes a remuneração.
@@ -108,11 +108,11 @@
 
 **VIII-9.** {Matemática} Suponha que Carla recebesse remuneração de R$ 4.500,00 (valor fictício para a questão), fosse condenada à multa civil máxima do artigo 11 e provasse incapacidade financeira, obtendo o maior parcelamento permitido. O valor de cada parcela seria de
 
-> 💡 **Lei 8.429, artigo 12, III, e artigo 18, §4º:** no artigo 11, multa civil de **até 24 vezes** a remuneração; o réu que prova incapacidade financeira pode parcelar em **até 48 parcelas** mensais.
+> 💡 **Lei 8.429, [artigo 12](?doc=direito/2-direito-administrativo#lia-art-12), III, e [artigo 18](?doc=direito/2-direito-administrativo#lia-art-18), [§4º](?doc=direito/2-direito-administrativo#lia-art-18-p-4):** no artigo 11, multa civil de **até 24 vezes** a remuneração; o réu que prova incapacidade financeira pode parcelar em **até 48 parcelas** mensais.
 
 > 📚 Faça em duas etapas: 24 × 4.500 = 108.000; 108.000 ÷ 48 = 2.250. Atalho: 24/48 = 1/2, então a parcela é metade da remuneração.
 
-> 🔎 **Lei 8.429, artigos 12 e 18:** leia as multas dos três incisos e o parcelamento.
+> 🔎 **Lei 8.429, artigos [12](?doc=direito/2-direito-administrativo#lia-art-12) e [18](?doc=direito/2-direito-administrativo#lia-art-18):** leia as multas dos três incisos e o parcelamento.
 
 - [ ] A) R$ 4.500,00.
 - [ ] B) R$ 1.125,00.
@@ -124,7 +124,7 @@
 
 > 📚 O réu é ouvido em **5 dias**, e a urgência **não se presume**. A medida pode ser **substituída** por caução, fiança bancária ou seguro-garantia, e as contas bancárias são as **últimas** da ordem.
 
-> 🔎 **Lei 8.429, artigo 16:** leia os requisitos, as vedações, a ordem dos bens e o recurso cabível.
+> 🔎 **Lei 8.429, [artigo 16](?doc=direito/2-direito-administrativo#lia-art-16):** leia os requisitos, as vedações, a ordem dos bens e o recurso cabível.
 
 - [ ] A) exige perigo de dano, garante só o ressarcimento (não a multa) e é vedada sobre até 40 salários mínimos em poupança e sobre o bem de família.
 - [ ] B) garante também o pagamento da multa civil.
@@ -134,9 +134,9 @@
 
 **VIII-11.** {Direito Administrativo} Sérgio foi afastado do cargo para não atrapalhar a coleta de provas. Pela Lei 8.429/1992, esse afastamento
 
-> 📚 Compare: na Lei 10.261 (artigo 266), o afastamento preventivo é de até **180 dias**. Na improbidade, a perda da função e a suspensão dos direitos políticos só valem **após o trânsito em julgado**.
+> 📚 Compare: na Lei 10.261 ([artigo 266](?doc=direito/2-direito-administrativo#est-art-266)), o afastamento preventivo é de até **180 dias**. Na improbidade, a perda da função e a suspensão dos direitos políticos só valem **após o trânsito em julgado**.
 
-> 🔎 **Lei 8.429, artigo 20:** leia o cabimento (instrução ou novos ilícitos) e o prazo do afastamento.
+> 🔎 **Lei 8.429, [artigo 20](?doc=direito/2-direito-administrativo#lia-art-20):** leia o cabimento (instrução ou novos ilícitos) e o prazo do afastamento.
 
 - [ ] A) dura até 180 dias, sem remuneração.
 - [ ] B) equivale à perda da função.
@@ -148,7 +148,7 @@
 
 > 📚 Interrompem a prescrição o ajuizamento, a sentença condenatória e os acórdãos que a confirmam. Há também **prescrição intercorrente**.
 
-> 🔎 **Lei 8.429, artigo 23, caput e §§4º, 5º e 8º:** leia o prazo, as causas de interrupção e a prescrição intercorrente.
+> 🔎 **Lei 8.429, [artigo 23](?doc=direito/2-direito-administrativo#lia-art-23), [caput](?doc=direito/2-direito-administrativo#lia-art-23) e §§4º, 5º e 8º:** leia o prazo, as causas de interrupção e a prescrição intercorrente.
 
 - [ ] A) prescreve em 5 anos do término do mandato.
 - [ ] B) é imprescritível.
@@ -160,7 +160,7 @@
 
 > 📚 O inquérito civil deve terminar em **365 dias**, prorrogável **uma vez**; depois, a ação deve ser proposta em **30 dias** (artigo 23, §§2º e 3º).
 
-> 🔎 **Lei 8.429, artigo 23, §§1º a 3º:** leia a suspensão e os prazos do inquérito civil.
+> 🔎 **Lei 8.429, [artigo 23](?doc=direito/2-direito-administrativo#lia-art-23), §§1º a 3º:** leia a suspensão e os prazos do inquérito civil.
 
 - [ ] A) 90 dias.
 - [ ] B) 180 dias.
@@ -172,7 +172,7 @@
 
 > 📚 O ANPC cabe na investigação, na ação ou na execução. O Tribunal de Contas apura o dano em **90 dias**. Descumprido, novo acordo só depois de **5 anos**.
 
-> 🔎 **Lei 8.429, artigo 17-B:** leia os requisitos e as consequências do descumprimento.
+> 🔎 **Lei 8.429, [artigo 17-B](?doc=direito/2-direito-administrativo#lia-art-17-b):** leia os requisitos e as consequências do descumprimento.
 
 - [ ] A) dispensa o ressarcimento, se houver confissão.
 - [ ] B) não precisa de homologação judicial.
@@ -184,7 +184,7 @@
 
 > 📚 O juiz indica a tipificação **sem mudar o fato principal** e só **um tipo** (artigo 9º, 10 ou 11) por ato. A condenação é no limite da participação, **sem solidariedade** (artigo 17-C, §2º).
 
-> 🔎 **Lei 8.429, artigos 17 e 17-C:** leia o rito, o que não se aplica na improbidade e a regra da tipificação.
+> 🔎 **Lei 8.429, artigos [17](?doc=direito/2-direito-administrativo#lia-art-17) e [17-C](?doc=direito/2-direito-administrativo#lia-art-17-c):** leia o rito, o que não se aplica na improbidade e a regra da tipificação.
 
 - [ ] A) segue o procedimento comum do CPC, com contestação em 30 dias, sem presunção de veracidade na revelia nem reexame necessário da improcedência.
 - [ ] B) segue rito especial, com contestação em 15 dias.
@@ -196,7 +196,7 @@
 
 > 📚 Representar é direito de **qualquer pessoa** (artigo 14); o crime está em fazê-lo **sabendo da inocência**. Se a autoridade rejeitar a representação, ainda cabe representar ao MP (artigo 14, §2º).
 
-> 🔎 **Lei 8.429, artigos 14 e 19:** leia quem pode representar e a pena do crime.
+> 🔎 **Lei 8.429, artigos [14](?doc=direito/2-direito-administrativo#lia-art-14) e [19](?doc=direito/2-direito-administrativo#lia-art-19):** leia quem pode representar e a pena do crime.
 
 - [ ] A) não tem consequência, porque representar é um direito.
 - [ ] B) é ato de improbidade do artigo 11.
@@ -208,7 +208,7 @@
 
 > 📚 Sentença civil ou penal que conclui pela **inexistência da conduta ou negativa de autoria** produz efeitos na improbidade (artigo 21, §3º). Sanções de outras esferas são **compensadas** (artigo 21, §5º).
 
-> 🔎 **Lei 8.429, artigo 21:** leia a independência das instâncias e os efeitos das sentenças de outras esferas.
+> 🔎 **Lei 8.429, [artigo 21](?doc=direito/2-direito-administrativo#lia-art-21):** leia a independência das instâncias e os efeitos das sentenças de outras esferas.
 
 - [ ] A) impede a ação de improbidade.
 - [ ] B) obriga a absolvição de Sérgio.
@@ -220,7 +220,7 @@
 
 > 📚 A comissão processante comunica a existência do procedimento ao **MP e ao Tribunal de Contas** (artigo 15).
 
-> 🔎 **Lei 8.429, artigo 13:** leia quando se apresenta a declaração e a consequência da recusa.
+> 🔎 **Lei 8.429, [artigo 13](?doc=direito/2-direito-administrativo#lia-art-13):** leia quando se apresenta a declaração e a consequência da recusa.
 
 - [ ] A) a declaração só é exigida de agentes políticos.
 - [ ] B) posse e exercício dependem da declaração; quem se recusa a apresentá-la ou a presta falsa é demitido.
@@ -242,7 +242,7 @@
 
 > 📚 A Lei 14.230/2021 também acabou com a improbidade **culposa**; por isso, atos culposos sem condenação definitiva não podem mais ser punidos como improbidade.
 
-> 🔎 **Lei 8.429, artigo 1º, e STF, Tema 1.199:** leia o que retroage e o que não retroage.
+> 🔎 **Lei 8.429, [artigo 1º](?doc=direito/2-direito-administrativo#lia-art-1), e STF, Tema 1.199:** leia o que retroage e o que não retroage.
 
 - [ ] A) não retroage para atingir condenações transitadas em julgado, aplica-se aos atos culposos ainda sem condenação definitiva, e os novos prazos de prescrição não retroagem.
 - [ ] B) retroage sempre, inclusive para desfazer condenações definitivas.
@@ -264,22 +264,22 @@
 |---|---|---|
 | VIII-1 | **C** | Período (4): Carla nomeou a sobrinha de um vereador em troca da nomeação do sobrinho dela na Câmara. |
 | VIII-2 | **E** | "Haver" com sentido de existir ou acontecer é impessoal: não tem sujeito e fica na 3ª pessoa do singular. |
-| VIII-3 | **B** | Lei 8.429, artigo 9º: auferir vantagem patrimonial indevida em razão do cargo, como receber propina, é enriquecimento ilícito. |
-| VIII-4 | **D** | Lei 8.429, artigo 10: exige ação ou omissão que cause perda patrimonial efetiva e comprovada; só dolosa; rol exemplificativo. |
-| VIII-5 | **A** | Lei 8.429, artigo 11: rol taxativo depois de 2021; inclui o nepotismo até o 3º grau, inclusive o cruzado. |
-| VIII-6 | **C** | Lei 8.429, artigo 12, III: o artigo 11 não tem perda da função nem suspensão dos direitos políticos. |
-| VIII-7 | **E** | Lei 8.429, artigo 12, I: no artigo 9º, suspensão dos direitos políticos até 14 anos e proibição de contratar até 14 anos. |
-| VIII-8 | **B** | Lei 8.429, artigo 12: multa equivalente ao acréscimo patrimonial (artigo 9º), ao dano (artigo 10) e até 24 vezes a remuneração (artigo 11). |
+| VIII-3 | **B** | Lei 8.429, [artigo 9º](?doc=direito/2-direito-administrativo#lia-art-9): auferir vantagem patrimonial indevida em razão do cargo, como receber propina, é enriquecimento ilícito. |
+| VIII-4 | **D** | Lei 8.429, [artigo 10](?doc=direito/2-direito-administrativo#lia-art-10): exige ação ou omissão que cause perda patrimonial efetiva e comprovada; só dolosa; rol exemplificativo. |
+| VIII-5 | **A** | Lei 8.429, [artigo 11](?doc=direito/2-direito-administrativo#lia-art-11): rol taxativo depois de 2021; inclui o nepotismo até o 3º grau, inclusive o cruzado. |
+| VIII-6 | **C** | Lei 8.429, [artigo 12](?doc=direito/2-direito-administrativo#lia-art-12), III: o [artigo 11](?doc=direito/2-direito-administrativo#lia-art-11) não tem perda da função nem suspensão dos direitos políticos. |
+| VIII-7 | **E** | Lei 8.429, [artigo 12](?doc=direito/2-direito-administrativo#lia-art-12), I: no [artigo 9º](?doc=direito/2-direito-administrativo#lia-art-9), suspensão dos direitos políticos até 14 anos e proibição de contratar até 14 anos. |
+| VIII-8 | **B** | Lei 8.429, [artigo 12](?doc=direito/2-direito-administrativo#lia-art-12): multa equivalente ao acréscimo patrimonial (artigo 9º), ao dano (artigo 10) e até 24 vezes a remuneração (artigo 11). |
 | VIII-9 | **D** | Artigo 12, III: 24 × R$ 4.500,00 = R$ 108.000,00; artigo 18, §4º: até 48 parcelas; 108.000 ÷ 48 = R$ 2.250,00. |
-| VIII-10 | **A** | Lei 8.429, artigo 16: exige perigo de dano, garante só o ressarcimento e é vedada sobre até 40 salários mínimos em poupança ou conta e sobre o bem de família. |
-| VIII-11 | **C** | Lei 8.429, artigo 20: afastamento sem prejuízo da remuneração, por até 90 dias, prorrogável uma vez, para a instrução ou para evitar novos ilícitos. |
-| VIII-12 | **E** | Lei 8.429, artigo 23: prescrição em 8 anos do fato (ou do fim da permanência); interrompida, recomeça pela metade, 4 anos. |
-| VIII-13 | **B** | Lei 8.429, artigo 23, §1º: o inquérito civil ou o processo administrativo suspende a prescrição por até 180 dias. |
-| VIII-14 | **D** | Lei 8.429, artigo 17-B: exige ressarcimento integral, reversão da vantagem, oitiva do ente lesado, aprovação do MP em 60 dias e homologação judicial. |
-| VIII-15 | **A** | Lei 8.429, artigo 17: procedimento comum do CPC, contestação em 30 dias; na improbidade não há presunção de veracidade na revelia, inversão do ônus contra o réu nem reexame necessário. |
-| VIII-16 | **C** | Lei 8.429, artigo 19: representar por improbidade sabendo da inocência é crime, com detenção de 6 a 10 meses e multa, além de indenizar. |
-| VIII-17 | **E** | Lei 8.429, artigo 21: a sanção independe da aprovação ou rejeição de contas pelo Tribunal de Contas. |
-| VIII-18 | **B** | Lei 8.429, artigo 13: posse e exercício dependem da declaração; recusar ou declarar falso leva à demissão; a declaração é atualizada anualmente e na saída. |
+| VIII-10 | **A** | Lei 8.429, [artigo 16](?doc=direito/2-direito-administrativo#lia-art-16): exige perigo de dano, garante só o ressarcimento e é vedada sobre até 40 salários mínimos em poupança ou conta e sobre o bem de família. |
+| VIII-11 | **C** | Lei 8.429, [artigo 20](?doc=direito/2-direito-administrativo#lia-art-20): afastamento sem prejuízo da remuneração, por até 90 dias, prorrogável uma vez, para a instrução ou para evitar novos ilícitos. |
+| VIII-12 | **E** | Lei 8.429, [artigo 23](?doc=direito/2-direito-administrativo#lia-art-23): prescrição em 8 anos do fato (ou do fim da permanência); interrompida, recomeça pela metade, 4 anos. |
+| VIII-13 | **B** | Lei 8.429, [artigo 23](?doc=direito/2-direito-administrativo#lia-art-23), [§1º](?doc=direito/2-direito-administrativo#lia-art-23-p-1): o inquérito civil ou o processo administrativo suspende a prescrição por até 180 dias. |
+| VIII-14 | **D** | Lei 8.429, [artigo 17-B](?doc=direito/2-direito-administrativo#lia-art-17-b): exige ressarcimento integral, reversão da vantagem, oitiva do ente lesado, aprovação do MP em 60 dias e homologação judicial. |
+| VIII-15 | **A** | Lei 8.429, [artigo 17](?doc=direito/2-direito-administrativo#lia-art-17): procedimento comum do CPC, contestação em 30 dias; na improbidade não há presunção de veracidade na revelia, inversão do ônus contra o réu nem reexame necessário. |
+| VIII-16 | **C** | Lei 8.429, [artigo 19](?doc=direito/2-direito-administrativo#lia-art-19): representar por improbidade sabendo da inocência é crime, com detenção de 6 a 10 meses e multa, além de indenizar. |
+| VIII-17 | **E** | Lei 8.429, [artigo 21](?doc=direito/2-direito-administrativo#lia-art-21): a sanção independe da aprovação ou rejeição de contas pelo Tribunal de Contas. |
+| VIII-18 | **B** | Lei 8.429, [artigo 13](?doc=direito/2-direito-administrativo#lia-art-13): posse e exercício dependem da declaração; recusar ou declarar falso leva à demissão; a declaração é atualizada anualmente e na saída. |
 | VIII-19 | **D** | Negação de "se P, então Q": "P e não Q", ou seja, "o ato é do artigo 11 e há perda da função". |
 | VIII-20 | **A** | STF, Tema 1.199: a Lei 14.230/2021 não retroage para condenações transitadas em julgado, aplica-se aos atos culposos sem condenação definitiva, e os novos prazos de prescrição não retroagem. |
 

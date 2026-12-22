@@ -1,6 +1,6 @@
 # História IV — O quadro NO-TRA-RAR
 
-> Lei 10.261/1968, **artigos 1º a 45** (conceitos e provimento), com eixo no **artigo 11**: as **7 formas de provimento**. Mnemônico: **NO-TRA-RAR**.
+> Lei 10.261/1968, **artigos [1º](?doc=direito/2-direito-administrativo#est-art-1) a [45](?doc=direito/2-direito-administrativo#est-art-45)** (conceitos e provimento), com eixo no **artigo 11**: as **7 formas de provimento**. Mnemônico: **NO-TRA-RAR**.
 > Leia a história em voz alta e repita as palavras em maiúsculas; depois responda as 21 questões e confira. As regras vêm do quadro 1 do flash card de Direito Administrativo (artigos 1º a 45) e dos artigos 52 e 86.
 > Personagens e lugares são fictícios (Fórum de Vila Esperança).
 <!--Para usar em uma prova, simulado ou aula, ponha numa linha do arquivo: `<- historia: IV ->`. -->
@@ -36,7 +36,7 @@
 > - **Remoção (artigos 43 e 44)** é um **deslocamento**: o funcionário continua no **mesmo cargo** e só muda de lugar, de uma repartição para outra da mesma Secretaria ou entre órgãos da mesma repartição. Pode ser a pedido ou *ex officio*; a permuta precisa da anuência dos chefes. Nenhum cargo é preenchido, então não há provimento. É o caso de Ivo.
 > - **Readaptação (artigos 41 e 42)** é a **investidura em cargo mais compatível com a capacidade** do funcionário, depois de **inspeção médica**, sem aumento nem redução de vencimento. O cargo muda, mas a lei manda fazer isso **por transferência**: a forma de provimento usada é a **TRANSFERÊNCIA**, e a readaptação é o **motivo** (a saúde). É o caso de Joana.
 >
-> **Pegadinha:** na **Lei 8.112/1990** (servidores federais), a readaptação **é** forma de provimento (artigo 8º); a remoção, também lá, não é. A prova do TJ-SP cobra a **Lei 10.261**, em que a readaptação fica fora do artigo 11.
+> **Pegadinha:** na **Lei 8.112/1990** (servidores federais), a readaptação **é** forma de provimento (artigo 8º); a remoção, também lá, não é. A prova do TJ-SP cobra a **Lei 10.261**, em que a readaptação fica fora do [artigo 11](?doc=direito/2-direito-administrativo#est-art-11).
 
 **IV-1.** {Língua Portuguesa} De acordo com o texto, Marta deixou duas pastas fora do quadro porque
 
@@ -74,11 +74,11 @@
 - [ ] D) Hugo voltaria sem receber nada à respeito do tempo fora.
 - [ ] E) Davi voltou à Seção de Pessoal com a decisão judicial.
 
-**IV-4.** {Direito Administrativo} Segundo o artigo 11 da Lei 10.261/1968, a alternativa que contém **apenas** formas de provimento de cargo público é:
+**IV-4.** {Direito Administrativo} Segundo o [artigo 11](?doc=direito/2-direito-administrativo#est-art-11) da Lei 10.261/1968, a alternativa que contém **apenas** formas de provimento de cargo público é:
 
 > 📚 Remoção (artigos 43 e 44) é deslocamento entre repartições, sem novo cargo. Readaptação (artigos 41 e 42) exige inspeção médica e é feita por transferência, mas não está na lista do artigo 11. Promoção e recondução também não estão na lista do artigo 11.
 
-> 🔎 **Lei 10.261, artigos 11 e 41 a 44:** leia a lista do artigo 11 e, em seguida, os artigos da readaptação e da remoção, que ficam logo depois das 7 formas e confundem na prova.
+> 🔎 **Lei 10.261, artigos [11](?doc=direito/2-direito-administrativo#est-art-11) e [41](?doc=direito/2-direito-administrativo#est-art-41) a [44](?doc=direito/2-direito-administrativo#est-art-44):** leia a lista do artigo 11 e, em seguida, os artigos da readaptação e da remoção, que ficam logo depois das 7 formas e confundem na prova.
 
 - [ ] A) nomeação, acesso, reversão e readmissão.
 - [ ] B) nomeação, remoção, reversão e aproveitamento.
@@ -90,7 +90,7 @@
 
 > 📚 Macete: reINTEGRAção = volta INTEIRA (com ressarcimento); reADMISSÃO = nova admissão, sem pagar o passado. O decreto de reintegração sai em até 30 dias do trânsito em julgado.
 
-> 🔎 **Lei 10.261, artigos 30 a 32 e 39 e 40:** compare, lado a lado, a reintegração (decisão judicial, cargo anterior, ressarcimento) com a readmissão (sem ressarcimento, tempo anterior só para aposentadoria e disponibilidade).
+> 🔎 **Lei 10.261, artigos [30](?doc=direito/2-direito-administrativo#est-art-30) a [32](?doc=direito/2-direito-administrativo#est-art-32) e [39](?doc=direito/2-direito-administrativo#est-art-39) e [40](?doc=direito/2-direito-administrativo#est-art-40):** compare, lado a lado, a reintegração (decisão judicial, cargo anterior, ressarcimento) com a readmissão (sem ressarcimento, tempo anterior só para aposentadoria e disponibilidade).
 
 - [ ] A) os dois são casos de readmissão, porque ambos tinham saído do serviço.
 - [ ] B) Davi foi readmitido e Hugo foi reintegrado, pois só Hugo saiu a pedido.
@@ -102,7 +102,7 @@
 
 > 📚 Macete das duas: REVERSÃO = aposentado (reVERte a aposentadoria); APROVEITAMENTO = disponibilidade (a Administração aproveita quem está parado). A reversão pode ser a pedido ou *ex officio*; o aproveitamento é obrigatório.
 
-> 🔎 **Lei 10.261, artigos 35 a 38:** veja quem é o servidor em cada caso (aposentado × em disponibilidade) e em que cargo ele volta.
+> 🔎 **Lei 10.261, artigos [35](?doc=direito/2-direito-administrativo#est-art-35) a [38](?doc=direito/2-direito-administrativo#est-art-38):** veja quem é o servidor em cada caso (aposentado × em disponibilidade) e em que cargo ele volta.
 
 - [ ] A) Fausto (aposentado) → aproveitamento.
 - [ ] B) Gilda (em disponibilidade) → reversão.
@@ -114,7 +114,7 @@
 
 > 📚 Não confunda acesso com transferência: na transferência o servidor passa para outro cargo efetivo, em regra de mesmo padrão (a pedido, pode ser inferior); no acesso ele sobe na mesma carreira, com maior responsabilidade.
 
-> 🔎 **Lei 10.261, artigos 26 a 29 e 33 e 34:** leia transferência e acesso em sequência; observe o interstício de 3 anos do acesso e a permuta, que é uma transferência a pedido dos dois servidores.
+> 🔎 **Lei 10.261, artigos [26](?doc=direito/2-direito-administrativo#est-art-26) a [29](?doc=direito/2-direito-administrativo#est-art-29) e [33](?doc=direito/2-direito-administrativo#est-art-33) e [34](?doc=direito/2-direito-administrativo#est-art-34):** leia transferência e acesso em sequência; observe o interstício de 3 anos do acesso e a permuta, que é uma transferência a pedido dos dois servidores.
 
 - [ ] A) é a transferência e exige interstício de 2 anos.
 - [ ] B) é o acesso e exige interstício de 3 anos de efetivo exercício.
@@ -122,9 +122,9 @@
 - [ ] D) é o acesso e dispensa qualquer tempo de exercício.
 - [ ] E) é a promoção e depende de concurso público externo.
 
-**IV-8.** {Direito Administrativo} Quando Celina for transferida, o cargo que ela ocupava ficará vago. Duas formas de provimento do artigo 11 também aparecem na lista de **vacância** do artigo 86 da Lei 10.261/1968. São elas:
+**IV-8.** {Direito Administrativo} Quando Celina for transferida, o cargo que ela ocupava ficará vago. Duas formas de provimento do artigo 11 também aparecem na lista de **vacância** do [artigo 86](?doc=direito/2-direito-administrativo#est-art-86) da Lei 10.261/1968. São elas:
 
-> 💡 **Lei 10.261, artigo 86 — vacância (6 formas): "EDiTA A Folha".** Quando um cargo fica vago, Marta **EDiTA A Folha** de vagas: **E**xoneração, **D**emissão, **T**ransferência, **A**cesso, **A**posentadoria e **F**alecimento (o "i" de EDiTA é só para ler).
+> 💡 **Lei 10.261, [artigo 86](?doc=direito/2-direito-administrativo#est-art-86) — vacância (6 formas): "EDiTA A Folha".** Quando um cargo fica vago, Marta **EDiTA A Folha** de vagas: **E**xoneração, **D**emissão, **T**ransferência, **A**cesso, **A**posentadoria e **F**alecimento (o "i" de EDiTA é só para ler).
 > 💡
 > 💡 **Para decorar com a história:** Hugo saiu por **EXONERAÇÃO** e Davi por **DEMISSÃO**, e os dois deixaram vagas. Celina, ao passar para outro cargo (**TRANSFERÊNCIA**), e Elisa, ao subir de cargo (**ACESSO**), deixam vago o cargo de onde saem. Fausto deixou o dele pela **APOSENTADORIA**, e a última vaga da folha veio de um **FALECIMENTO**.
 > 💡
@@ -132,7 +132,7 @@
 
 > 📚 A vacância (artigo 86) ocorre por exoneração, demissão, transferência, acesso, aposentadoria e falecimento. Exoneração não é pena; demissão é. Quem não entra em exercício no prazo é exonerado.
 
-> 🔎 **Lei 10.261, artigos 11 e 86:** ponha as duas listas lado a lado; as formas que aparecem nas duas são as que levam o servidor de um cargo a outro.
+> 🔎 **Lei 10.261, artigos [11](?doc=direito/2-direito-administrativo#est-art-11) e [86](?doc=direito/2-direito-administrativo#est-art-86):** ponha as duas listas lado a lado; as formas que aparecem nas duas são as que levam o servidor de um cargo a outro.
 
 - [ ] A) nomeação e reversão.
 - [ ] B) reintegração e readmissão.
@@ -152,7 +152,7 @@
 
 **IV-10.** {Matemática} A decisão que garantiu a volta de Davi transitou em julgado em 12 de agosto. Contando os dias corridos a partir do dia seguinte ao trânsito, a data-limite para o decreto de reintegração é
 
-> 💡 **Lei 10.261, artigos 30 a 32:** a reintegração é feita por decreto em até **30 dias** do trânsito em julgado da decisão.
+> 💡 **Lei 10.261, artigos [30](?doc=direito/2-direito-administrativo#est-art-30) a [32](?doc=direito/2-direito-administrativo#est-art-32):** a reintegração é feita por decreto em até **30 dias** do trânsito em julgado da decisão.
 > 💡
 > 💡 **Regra da mão (quantos dias tem o mês):** feche a mão e conte nos nós dos dedos, começando pelo indicador. **Dedo alto (nó) = 31 dias**; **dedo baixo (vão entre os nós) = 30 dias**.
 > 💡
@@ -162,7 +162,7 @@
 
 > 📚 Agosto é **dedo alto** na regra da mão, então tem 31 dias: de 13 a 31 de agosto são 19 dias; faltam 11, que vão até 11 de setembro. Na prova, conte primeiro quantos dias restam no mês.
 
-> 🔎 **Lei 10.261, artigos 30 a 32:** além do prazo, veja onde o servidor é reintegrado (no cargo anterior ou no resultante da transformação).
+> 🔎 **Lei 10.261, artigos [30](?doc=direito/2-direito-administrativo#est-art-30) a [32](?doc=direito/2-direito-administrativo#est-art-32):** além do prazo, veja onde o servidor é reintegrado (no cargo anterior ou no resultante da transformação).
 
 - [ ] A) 10 de setembro.
 - [ ] B) 12 de setembro.
@@ -170,11 +170,11 @@
 - [ ] D) 13 de setembro.
 - [ ] E) 9 de setembro.
 
-**IV-11.** {Direito Administrativo} Marta lembrou que o Estatuto também vale para o TJ-SP. Segundo o artigo 1º da Lei 10.261/1968, o Estatuto aplica-se
+**IV-11.** {Direito Administrativo} Marta lembrou que o Estatuto também vale para o TJ-SP. Segundo o [artigo 1º](?doc=direito/2-direito-administrativo#est-art-1) da Lei 10.261/1968, o Estatuto aplica-se
 
 > 📚 O Estatuto é estadual: não alcança servidores federais nem municipais. O artigo 3º completa o artigo 1º: funcionário público é a pessoa legalmente investida em cargo público.
 
-> 🔎 **Lei 10.261, artigos 1º a 3º:** leia o alcance (3 Poderes + Tribunal de Contas, salvo legislação especial) e, em seguida, o conceito de funcionário público.
+> 🔎 **Lei 10.261, artigos [1º](?doc=direito/2-direito-administrativo#est-art-1) a [3º](?doc=direito/2-direito-administrativo#est-art-3):** leia o alcance (3 Poderes + Tribunal de Contas, salvo legislação especial) e, em seguida, o conceito de funcionário público.
 
 - [ ] A) apenas aos funcionários do Poder Executivo estadual.
 - [ ] B) aos funcionários civis dos três Poderes do Estado e do Tribunal de Contas, exceto no que colidir com legislação especial.
@@ -182,11 +182,11 @@
 - [ ] D) aos três Poderes do Estado, excluído o Tribunal de Contas.
 - [ ] E) aos servidores dos Municípios paulistas, em qualquer caso.
 
-**IV-12.** {Direito Administrativo} Sobre os conceitos dos artigos 3º a 9º da Lei 10.261/1968, que Marta leu na primeira página do Estatuto, assinale a alternativa correta.
+**IV-12.** {Direito Administrativo} Sobre os conceitos dos artigos [3º](?doc=direito/2-direito-administrativo#est-art-3) a [9º](?doc=direito/2-direito-administrativo#est-art-9) da Lei 10.261/1968, que Marta leu na primeira página do Estatuto, assinale a alternativa correta.
 
 > 📚 Ordem do menor para o maior: cargo → classe → carreira → quadro. Os cargos são isolados ou de carreira (artigo 5º).
 
-> 🔎 **Lei 10.261, artigos 3º a 9º:** monte a escada cargo, classe, carreira e quadro e veja onde entram os cargos isolados.
+> 🔎 **Lei 10.261, artigos [3º](?doc=direito/2-direito-administrativo#est-art-3) a [9º](?doc=direito/2-direito-administrativo#est-art-9):** monte a escada cargo, classe, carreira e quadro e veja onde entram os cargos isolados.
 
 - [ ] A) Cargo é o conjunto de carreiras da mesma natureza.
 - [ ] B) Carreira é o conjunto de quadros do mesmo Poder.
@@ -198,7 +198,7 @@
 
 > 📚 O desvio de função é vedado; a exceção são as funções de chefia e direção e as comissões legais. Por isso a substituição de Seu Zé (chefia) não é desvio.
 
-> 🔎 **Lei 10.261, artigo 10:** leia a vedação e as exceções; depois compare com a substituição dos artigos 23 e 24.
+> 🔎 **Lei 10.261, [artigo 10](?doc=direito/2-direito-administrativo#est-art-10):** leia a vedação e as exceções; depois compare com a substituição dos artigos 23 e 24.
 
 - [ ] A) correta, porque é vedado atribuir ao funcionário serviços diversos dos do cargo, exceto funções de chefia e direção e comissões legais.
 - [ ] B) errada, porque o chefe pode atribuir qualquer serviço, desde que temporário.
@@ -210,7 +210,7 @@
 
 > 📚 Pegadinha: vitalício não é efetivo. Vitalício só nos casos da Constituição (magistrados, por exemplo); em comissão, quando a lei assim determinar.
 
-> 🔎 **Lei 10.261, artigo 13:** leia as três formas de caráter da nomeação e quando cada uma cabe.
+> 🔎 **Lei 10.261, [artigo 13](?doc=direito/2-direito-administrativo#est-art-13):** leia as três formas de caráter da nomeação e quando cada uma cabe.
 
 - [ ] A) vitalício, porque foi aprovado em concurso.
 - [ ] B) em comissão, porque todo escrevente começa em comissão.
@@ -220,11 +220,11 @@
 
 **IV-15.** {Matemática} No concurso de provas e títulos, Bruno obteve 80% da pontuação máxima das provas e 60% da pontuação máxima dos títulos. Somando provas e títulos, ele obteve
 
-> 💡 **Lei 10.261, artigo 14:** provas avaliadas de **0 a 100** pontos; títulos valem **no máximo 50** pontos.
+> 💡 **Lei 10.261, [artigo 14](?doc=direito/2-direito-administrativo#est-art-14):** provas avaliadas de **0 a 100** pontos; títulos valem **no máximo 50** pontos.
 
 > 📚 Calcule cada parte sobre o seu próprio máximo: 80% de 100 = 80; 60% de 50 = 30. Erro comum: aplicar 60% sobre 100.
 
-> 🔎 **Lei 10.261, artigos 14 e 20:** além das escalas, veja que a nomeação obedece à ordem de classificação.
+> 🔎 **Lei 10.261, artigos [14](?doc=direito/2-direito-administrativo#est-art-14) e [20](?doc=direito/2-direito-administrativo#est-art-20):** além das escalas, veja que a nomeação obedece à ordem de classificação.
 
 - [ ] A) 140 pontos.
 - [ ] B) 130 pontos.
@@ -241,7 +241,7 @@ Está correto o que se afirma em
 
 > 📚 A Vunesp gosta de misturar a escala das provas (0 a 100) com o teto dos títulos (50), que caiu em 2024.
 
-> 🔎 **Lei 10.261, artigos 14 e 20:** leia a exigência de concurso, as escalas de pontos e a regra da ordem de classificação.
+> 🔎 **Lei 10.261, artigos [14](?doc=direito/2-direito-administrativo#est-art-14) e [20](?doc=direito/2-direito-administrativo#est-art-20):** leia a exigência de concurso, as escalas de pontos e a regra da ordem de classificação.
 
 - [ ] A) I, apenas.
 - [ ] B) II, apenas.
@@ -253,7 +253,7 @@ Está correto o que se afirma em
 
 > 📚 A substituição é para cargo de chefia ou direção, no impedimento legal e temporário do titular. Não confunda com desvio de função (artigo 10), que é vedado.
 
-> 🔎 **Lei 10.261, artigos 23 e 24:** leia quando cabe a substituição e em quem ela recai.
+> 🔎 **Lei 10.261, artigos [23](?doc=direito/2-direito-administrativo#est-art-23) e [24](?doc=direito/2-direito-administrativo#est-art-24):** leia quando cabe a substituição e em quem ela recai.
 
 - [ ] A) cabe em qualquer cargo, inclusive nos de execução.
 - [ ] B) pode recair em particular contratado para a função.
@@ -265,7 +265,7 @@ Está correto o que se afirma em
 
 > 📚 A transferência *ex officio* é para cargo de mesmo padrão; a pedido, pode ser para padrão inferior. A permuta é uma transferência feita a requerimento dos dois funcionários.
 
-> 🔎 **Lei 10.261, artigos 26 a 29:** leia as duas modalidades (a pedido e *ex officio*), a regra do padrão e a permuta.
+> 🔎 **Lei 10.261, artigos [26](?doc=direito/2-direito-administrativo#est-art-26) a [29](?doc=direito/2-direito-administrativo#est-art-29):** leia as duas modalidades (a pedido e *ex officio*), a regra do padrão e a permuta.
 
 - [ ] A) o pedido é inválido, porque a transferência só pode ser para cargo de mesmo padrão.
 - [ ] B) a transferência só pode ser feita *ex officio*.
@@ -277,7 +277,7 @@ Está correto o que se afirma em
 
 > 📚 Remoção muda o lugar, não o cargo. Readaptação muda o cargo (por transferência) para um mais compatível com a capacidade, sem aumentar nem reduzir o vencimento.
 
-> 🔎 **Lei 10.261, artigos 41 a 44:** leia a readaptação (inspeção médica, vencimento) e a remoção (repartições, permuta com anuência dos chefes).
+> 🔎 **Lei 10.261, artigos [41](?doc=direito/2-direito-administrativo#est-art-41) a [44](?doc=direito/2-direito-administrativo#est-art-44):** leia a readaptação (inspeção médica, vencimento) e a remoção (repartições, permuta com anuência dos chefes).
 
 - [ ] A) os dois são formas de provimento do artigo 11.
 - [ ] B) nenhum dos dois é forma de provimento do artigo 11; a readaptação exige inspeção médica e não aumenta nem reduz o vencimento.
@@ -289,7 +289,7 @@ Está correto o que se afirma em
 
 > 📚 A vedação é só para o *ex officio*: a pedido, a remoção ou a transferência continuam possíveis no período.
 
-> 🔎 **Lei 10.261, artigo 45:** leia o período (antes e depois das eleições) e quais atos ficam vedados.
+> 🔎 **Lei 10.261, [artigo 45](?doc=direito/2-direito-administrativo#est-art-45):** leia o período (antes e depois das eleições) e quais atos ficam vedados.
 
 - [ ] A) de 3 meses antes até 6 meses depois das eleições.
 - [ ] B) de 6 meses antes até o dia das eleições.
@@ -299,7 +299,7 @@ Está correto o que se afirma em
 
 **IV-21.** {Direito Administrativo} A nomeação de Bruno foi publicada no Diário Oficial. Pela Lei 10.261/1968, sobre o prazo para ele tomar posse, é correto afirmar que
 
-> 💡 **Lei 10.261, artigo 60 — prazo do exercício:** depois da posse, o funcionário tem **30 dias** para entrar em exercício (assumir as atribuições), **prorrogável por mais 30**. Quem não entra em exercício no prazo é **exonerado** (artigo 86, § 1º, 3).
+> 💡 **Lei 10.261, [artigo 60](?doc=direito/2-direito-administrativo#est-art-60) — prazo do exercício:** depois da posse, o funcionário tem **30 dias** para entrar em exercício (assumir as atribuições), **prorrogável por mais 30**. Quem não entra em exercício no prazo é **exonerado** (artigo 86, § 1º, 3).
 
 > 📚 Compare as duas consequências: sem **posse** no prazo, o ato de provimento fica **sem efeito** (nunca houve investidura); sem **exercício** no prazo, o funcionário já empossado é **exonerado**.
 > 📚
@@ -308,7 +308,7 @@ Está correto o que se afirma em
 > 📚 - **Demissão é pena disciplinar** (artigo 251), aplicada por falta grave: procedimento irregular de natureza grave, ineficiência, aplicação indevida de dinheiro público ou inassiduidade, como faltar mais de 15 dias seguidos ou 20 dias úteis intercalados em 1 ano (artigo 256).
 > 📚 - Na história: Hugo saiu por **exoneração** e voltou por readmissão; Davi saiu por **demissão** e voltou por reintegração, porque ganhou na Justiça, com ressarcimento.
 
-> 🔎 **Lei 10.261, artigos 52, 53 e 60:** leia o prazo da posse, a suspensão do prazo para a perícia médica (até 120 dias) e o prazo do exercício.
+> 🔎 **Lei 10.261, artigos [52](?doc=direito/2-direito-administrativo#est-art-52), [53](?doc=direito/2-direito-administrativo#est-art-53) e [60](?doc=direito/2-direito-administrativo#est-art-60):** leia o prazo da posse, a suspensão do prazo para a perícia médica (até 120 dias) e o prazo do exercício.
 
 - [ ] A) é de 15 dias da publicação, prorrogável por mais 15.
 - [ ] B) é de 30 dias da publicação do ato de provimento, prorrogável por mais 30 a requerimento; sem posse no prazo, o ato de provimento fica sem efeito.

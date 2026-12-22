@@ -1,6 +1,6 @@
 # História XII — Os prazos de Caio
 
-> Aulas de 17 a 21/12: **CPC** (artigos 193 a 235): atos processuais, forma, tempo e lugar, prazos e contagem. Também **Língua Portuguesa** (concordância, porquês e regência), **Raciocínio Lógico** (condicional) e **Matemática** (conta com a multa do artigo 234).
+> Aulas de 17 a 21/12: **CPC** (artigos [193](?doc=direito/5-direito-processual-civil#cpc-art-193) a [235](?doc=direito/5-direito-processual-civil#cpc-art-235)): atos processuais, forma, tempo e lugar, prazos e contagem. Também **Língua Portuguesa** (concordância, porquês e regência), **Raciocínio Lógico** (condicional) e **Matemática** (conta com a multa do artigo 234).
 > Leia, responda as 15 questões e confira. Personagens, empresas e lugares são fictícios (Fórum de Vila Esperança).
 > Para usar em uma prova, simulado ou aula, ponha numa linha do arquivo: `<!-- historia: XII -->`.
 
@@ -48,7 +48,7 @@
 
 > 📚 Cuidado com os dois números: **48 horas** é o prazo para **comparecer** (intimação sem prazo); **5 dias** é o prazo para a parte **praticar ato**. Aqui, a parte vai se manifestar.
 
-> 🔎 **CPC, artigo 218, §§2º e 3º:** leia as duas hipóteses subsidiárias.
+> 🔎 **CPC, [artigo 218](?doc=direito/5-direito-processual-civil#cpc-art-218), §§2º e 3º:** leia as duas hipóteses subsidiárias.
 
 - [ ] A) 48 horas.
 - [ ] B) 5 dias.
@@ -60,7 +60,7 @@
 
 > 📚 **Disponibilização** (sexta) → **publicação** é o primeiro dia útil seguinte (segunda) → o prazo **começa no dia útil seguinte à publicação** (terça), que é o dia 1. Sábados e domingos não contam.
 
-> 🔎 **CPC, artigo 224, §§2º e 3º, e artigo 219:** leia a data de publicação, o início da contagem e a regra dos dias úteis.
+> 🔎 **CPC, [artigo 224](?doc=direito/5-direito-processual-civil#cpc-art-224), §§2º e 3º, e artigo 219:** leia a data de publicação, o início da contagem e a regra dos dias úteis.
 
 - [ ] A) 9 de dezembro de 2026.
 - [ ] B) 11 de dezembro de 2026.
@@ -72,7 +72,7 @@
 
 > 📚 Dia 1: sexta, 18/12. Depois, de **20 de dezembro a 20 de janeiro (inclusive)** o prazo fica **suspenso**: não se perde nem se conta. A contagem retoma em 21/01 (dia 2) e termina em 22/01 (dia 3).
 
-> 🔎 **CPC, artigo 220, caput:** leia o período de suspensão e quem o artigo inclui.
+> 🔎 **CPC, [artigo 220](?doc=direito/5-direito-processual-civil#cpc-art-220), [caput](?doc=direito/5-direito-processual-civil#cpc-art-220):** leia o período de suspensão e quem o artigo inclui.
 
 - [ ] A) 22 de janeiro de 2027.
 - [ ] B) 21 de janeiro de 2027.
@@ -84,7 +84,7 @@
 
 > 📚 O prazo em dobro do litisconsórcio exige **procuradores de escritórios distintos**, mas **não** depende de requerimento e **não vale** em autos eletrônicos.
 
-> 🔎 **CPC, artigo 229, caput e §2º:** leia a condição dos escritórios e a exceção dos autos eletrônicos.
+> 🔎 **CPC, [artigo 229](?doc=direito/5-direito-processual-civil#cpc-art-229), [caput](?doc=direito/5-direito-processual-civil#cpc-art-229) e §2º:** leia a condição dos escritórios e a exceção dos autos eletrônicos.
 
 - [ ] A) deferido, porque a parte pediu e os escritórios são distintos.
 - [ ] B) deferido, mas só se a Alfa também pedir.
@@ -96,7 +96,7 @@
 
 > 📚 No papel, o protocolo segue o **horário do fórum**. No eletrônico, vai **até as 24 horas** do último dia, no horário do juízo. Não confunda com as **6h às 20h** do artigo 212, que valem para os atos em geral.
 
-> 🔎 **CPC, artigo 213 (e artigo 212, §3º):** leia o limite do ato eletrônico e o do ato em autos físicos.
+> 🔎 **CPC, [artigo 213](?doc=direito/5-direito-processual-civil#cpc-art-213) (e [artigo 212](?doc=direito/5-direito-processual-civil#cpc-art-212), [§3º](?doc=direito/5-direito-processual-civil#cpc-art-212-p-3)):** leia o limite do ato eletrônico e o do ato em autos físicos.
 
 - [ ] A) intempestiva, porque os atos só podem ser praticados até as 20 horas.
 - [ ] B) intempestiva, porque o protocolo depende do expediente do fórum.
@@ -108,7 +108,7 @@
 
 > 📚 O lugar dos atos é, em regra, a **sede do juízo**. Mas o ato pode ocorrer fora por **deferência**, **interesse da justiça**, **natureza do ato** ou **obstáculo**. Testemunha com enfermidade é caso de obstáculo.
 
-> 🔎 **CPC, artigo 217 e artigo 449, parágrafo único:** leia a regra do lugar e a hipótese da testemunha impossibilitada.
+> 🔎 **CPC, [artigo 217](?doc=direito/5-direito-processual-civil#cpc-art-217) e [artigo 449](?doc=direito/5-direito-processual-civil#cpc-art-449), parágrafo único:** leia a regra do lugar e a hipótese da testemunha impossibilitada.
 
 - [ ] A) nula, porque todos os atos devem ocorrer na sede do juízo.
 - [ ] B) lícita, porque a enfermidade é obstáculo que autoriza o ato fora da sede.
@@ -120,7 +120,7 @@
 
 > 📚 Os prazos do juiz são **impróprios**: **5 dias** para despachos, **10** para decisões interlocutórias, **30** para sentenças. O excesso não anula o ato, mas pode ter consequência administrativa. Com motivo justificado, o juiz pode exceder por igual tempo.
 
-> 🔎 **CPC, artigos 226 e 227:** leia os três prazos e a possibilidade de exceder.
+> 🔎 **CPC, artigos [226](?doc=direito/5-direito-processual-civil#cpc-art-226) e [227](?doc=direito/5-direito-processual-civil#cpc-art-227):** leia os três prazos e a possibilidade de exceder.
 
 - [ ] A) nula, porque o prazo para decisões interlocutórias é de 5 dias e é preclusivo.
 - [ ] B) válida, porque o prazo para decisões interlocutórias é de 30 dias.
@@ -132,7 +132,7 @@
 
 > 📚 Pegadinha: **eletrônica** (portal) = dia útil seguinte à **consulta**; por **meio eletrônico** (e-mail) = **quinto dia útil** seguinte à **confirmação** do recebimento. Segunda 7/12: terça 8 (1º), quarta 9 (2º), quinta 10 (3º), sexta 11 (4º), segunda 14 (5º).
 
-> 🔎 **CPC, artigo 231, V e IX:** compare os dois incisos.
+> 🔎 **CPC, [artigo 231](?doc=direito/5-direito-processual-civil#cpc-art-231), V e IX:** compare os dois incisos.
 
 - [ ] A) dia útil seguinte à consulta, 8 de dezembro.
 - [ ] B) próprio dia da confirmação, 7 de dezembro.
@@ -144,7 +144,7 @@
 
 > 📚 Vencido o prazo, o direito se extingue **sem precisar de declaração do juiz** (preclusão temporal). A saída é provar **justa causa**: evento alheio à vontade da parte que a impediu de agir. Reconhecida, o juiz assina novo prazo.
 
-> 🔎 **CPC, artigo 223, caput e §§1º e 2º:** leia a ressalva e o conceito de justa causa.
+> 🔎 **CPC, [artigo 223](?doc=direito/5-direito-processual-civil#cpc-art-223), [caput](?doc=direito/5-direito-processual-civil#cpc-art-223) e §§1º e 2º:** leia a ressalva e o conceito de justa causa.
 
 - [ ] A) pode provar a justa causa e, se reconhecida, o juiz assina novo prazo.
 - [ ] B) só perde o direito depois de declaração judicial da preclusão.
@@ -156,7 +156,7 @@
 
 > 📚 Em comarca de transporte difícil, o juiz pode **prorrogar** até 2 meses (e mais, em calamidade). Mas é **vedado reduzir** prazo peremptório **sem anuência das partes**.
 
-> 🔎 **CPC, artigo 222, caput e §1º:** compare prorrogar e reduzir.
+> 🔎 **CPC, [artigo 222](?doc=direito/5-direito-processual-civil#cpc-art-222), [caput](?doc=direito/5-direito-processual-civil#cpc-art-222) e §1º:** compare prorrogar e reduzir.
 
 - [ ] A) válida, porque o juiz fixa livremente os prazos do processo.
 - [ ] B) válida, se o juiz motivar a decisão.
@@ -168,7 +168,7 @@
 
 > 📚 Metade de 1.620 é 810. Some as custas: 810 + 150.
 
-> 💡 **CPC, artigo 234, §2º:** intimado, o advogado que não devolve os autos em 3 dias perde a vista fora de cartório e paga multa de **metade do salário mínimo**.
+> 💡 **CPC, [artigo 234](?doc=direito/5-direito-processual-civil#cpc-art-234), [§2º](?doc=direito/5-direito-processual-civil#cpc-art-234-p-2):** intimado, o advogado que não devolve os autos em 3 dias perde a vista fora de cartório e paga multa de **metade do salário mínimo**.
 
 - [ ] A) R$ 810,00.
 - [ ] B) R$ 960,00.
@@ -199,19 +199,19 @@
 | XII-1 | **C** | "Fazer" indicando tempo é impessoal: "faz quatro dias". |
 | XII-2 | **A** | Pergunta indireta: "por que" (por qual motivo). |
 | XII-3 | **E** | Preferir X a Y. As demais usam "do que", "que" ou "mais". |
-| XII-4 | **B** | CPC, artigo 218, §3º: sem prazo legal nem judicial, o ato da parte tem 5 dias. As 48 horas (§2º) são só para comparecer. |
+| XII-4 | **B** | CPC, [artigo 218](?doc=direito/5-direito-processual-civil#cpc-art-218), [§3º](?doc=direito/5-direito-processual-civil#cpc-art-218-p-3): sem prazo legal nem judicial, o ato da parte tem 5 dias. As 48 horas (§2º) são só para comparecer. |
 | XII-5 | **D** | Disponibilização sexta (4/12); publicação segunda (7/12); contagem de terça (8/12) a segunda (14/12), em dias úteis: 8, 9, 10, 11 e 14. |
 | XII-6 | **A** | Publicação em 17/12; dia 1 em 18/12; suspensão de 20/12 a 20/1; dia 2 em 21/1 e dia 3 em 22/1 (artigos 220 e 224). |
-| XII-7 | **C** | CPC, artigo 229, §2º: o prazo em dobro não se aplica aos autos eletrônicos. Além disso, não depende de requerimento. |
-| XII-8 | **E** | CPC, artigo 213: ato eletrônico até as 24 horas do último dia. |
-| XII-9 | **B** | CPC, artigo 217 e artigo 449, parágrafo único: a enfermidade é obstáculo. |
-| XII-10 | **D** | CPC, artigos 226, II, e 227: prazo impróprio; o excesso não gera nulidade. |
-| XII-11 | **C** | CPC, artigo 231, IX: quinto dia útil seguinte à confirmação (e-mail). O inciso V (portal) é o dia útil seguinte à consulta. |
-| XII-12 | **A** | CPC, artigo 223, §§1º e 2º: justa causa afasta a preclusão e dá novo prazo. |
-| XII-13 | **E** | CPC, artigo 222, §1º: é vedado reduzir prazo peremptório sem anuência das partes. |
+| XII-7 | **C** | CPC, [artigo 229](?doc=direito/5-direito-processual-civil#cpc-art-229), [§2º](?doc=direito/5-direito-processual-civil#cpc-art-229-p-2): o prazo em dobro não se aplica aos autos eletrônicos. Além disso, não depende de requerimento. |
+| XII-8 | **E** | CPC, [artigo 213](?doc=direito/5-direito-processual-civil#cpc-art-213): ato eletrônico até as 24 horas do último dia. |
+| XII-9 | **B** | CPC, [artigo 217](?doc=direito/5-direito-processual-civil#cpc-art-217) e [artigo 449](?doc=direito/5-direito-processual-civil#cpc-art-449), parágrafo único: a enfermidade é obstáculo. |
+| XII-10 | **D** | CPC, artigos [226](?doc=direito/5-direito-processual-civil#cpc-art-226), II, e 227: prazo impróprio; o excesso não gera nulidade. |
+| XII-11 | **C** | CPC, [artigo 231](?doc=direito/5-direito-processual-civil#cpc-art-231), IX: quinto dia útil seguinte à confirmação (e-mail). O inciso V (portal) é o dia útil seguinte à consulta. |
+| XII-12 | **A** | CPC, [artigo 223](?doc=direito/5-direito-processual-civil#cpc-art-223), §§1º e 2º: justa causa afasta a preclusão e dá novo prazo. |
+| XII-13 | **E** | CPC, [artigo 222](?doc=direito/5-direito-processual-civil#cpc-art-222), [§1º](?doc=direito/5-direito-processual-civil#cpc-art-222-p-1): é vedado reduzir prazo peremptório sem anuência das partes. |
 | XII-14 | **B** | Multa = 1.620 ÷ 2 = 810; mais 150 de custas = 960. |
 | XII-15 | **D** | Contrapositiva: ~2 → ~1. A é a recíproca, B é a inversa, C é a conjunção, E troca a negação de lugar. |
 
 ## Fontes
 
-`recursos/benchmark/direito-processual/prazos-para-atos-processuais.md` (resumos de aula e slides com os artigos 218 a 235 do CPC) e flash card `direito-processual-civil.md` (seções 2 e 3).
+`recursos/benchmark/direito-processual/prazos-para-atos-processuais.md` (resumos de aula e slides com os artigos [218](?doc=direito/5-direito-processual-civil#cpc-art-218) a [235](?doc=direito/5-direito-processual-civil#cpc-art-235) do CPC) e flash card `direito-processual-civil.md` (seções 2 e 3).

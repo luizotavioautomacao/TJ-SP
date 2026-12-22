@@ -1,6 +1,6 @@
 # História VI — O processo de Renato
 
-> Lei 10.261/1968, **artigos 241 a 311**: deveres e proibições, penalidades e prescrição, e o procedimento disciplinar (seções 4, 5 e 6 do flash card de Direito Administrativo, com prioridade para os artigos ⭐).
+> Lei 10.261/1968, **artigos [241](?doc=direito/2-direito-administrativo#est-art-241) a [311](?doc=direito/2-direito-administrativo#est-art-311)**: deveres e proibições, penalidades e prescrição, e o procedimento disciplinar (seções 4, 5 e 6 do flash card de Direito Administrativo, com prioridade para os artigos ⭐).
 > Leia a história, responda as 20 questões e confira. Personagens e lugares são fictícios (Fórum de Vila Esperança).
 > Para usar em uma prova, simulado ou aula, ponha numa linha do arquivo: `<!-- historia: VI -->`.
 
@@ -44,7 +44,7 @@
 
 > 📚 O artigo 241 também traz o dever de **representar sobre irregularidades** de que tiver conhecimento e de guardar **sigilo** sobre despachos, decisões e providências. A dignidade exigida vale na vida pública **e na privada**.
 
-> 🔎 **Lei 10.261, artigo 241:** leia a lista de deveres inteira; a Vunesp troca "representar contra ordens manifestamente ilegais" por "cumprir todas as ordens".
+> 🔎 **Lei 10.261, [artigo 241](?doc=direito/2-direito-administrativo#est-art-241):** leia a lista de deveres inteira; a Vunesp troca "representar contra ordens manifestamente ilegais" por "cumprir todas as ordens".
 
 - [ ] A) o funcionário deve cumprir qualquer ordem superior e só depois reclamar.
 - [ ] B) a recusa a ordens superiores é sempre permitida.
@@ -56,7 +56,7 @@
 
 > 📚 Também são proibições do artigo 242: referir-se depreciativamente a autoridades (a crítica em trabalho assinado é permitida), entreter-se com atividades estranhas ao serviço, tratar de interesses particulares na repartição e usar material do serviço em serviço particular.
 
-> 🔎 **Lei 10.261, artigo 242:** leia as proibições ligadas ao dia a dia da repartição (comércio entre colegas, listas de donativos, retirada de documentos).
+> 🔎 **Lei 10.261, [artigo 242](?doc=direito/2-direito-administrativo#est-art-242):** leia as proibições ligadas ao dia a dia da repartição (comércio entre colegas, listas de donativos, retirada de documentos).
 
 - [ ] A) condutas permitidas, se feitas fora do horário de atendimento.
 - [ ] B) proibições: comércio entre colegas e retirada de documento sem prévia permissão.
@@ -64,11 +64,11 @@
 - [ ] D) deveres descumpridos que não geram nenhuma punição.
 - [ ] E) condutas proibidas apenas se houver prejuízo ao erário.
 
-**VI-5.** {Direito Administrativo} Renato quer saber o que poderia fazer sem violar o artigo 243 da Lei 10.261/1968. Ele **poderia**
+**VI-5.** {Direito Administrativo} Renato quer saber o que poderia fazer sem violar o [artigo 243](?doc=direito/2-direito-administrativo#est-art-243) da Lei 10.261/1968. Ele **poderia**
 
 > 📚 Ficam fora das proibições: participar de sociedade em que o **Estado é acionista** e dirigir ou integrar **cooperativas e associações de classe** (artigo 243, §ú, e 243-A). Advocacia administrativa leva a demissão a bem do serviço público (artigo 257, IX).
 
-> 🔎 **Lei 10.261, artigos 243 e 243-A:** veja as exceções dentro das próprias proibições (acionista, quotista ou comanditário; invenção própria; cônjuge ou parente até 2º grau).
+> 🔎 **Lei 10.261, artigos [243](?doc=direito/2-direito-administrativo#est-art-243) e [243-A](?doc=direito/2-direito-administrativo#est-art-243-a):** veja as exceções dentro das próprias proibições (acionista, quotista ou comanditário; invenção própria; cônjuge ou parente até 2º grau).
 
 - [ ] A) gerir uma empresa que mantém contratos com o Governo.
 - [ ] B) trabalhar, fora do expediente, numa empresa ligada à finalidade da repartição.
@@ -80,7 +80,7 @@
 
 > 📚 Compare: na Lei de Improbidade (artigo 11, XI), o nepotismo vai até o **3º grau**, inclusive o cruzado; no Estatuto, a vedação é até o **2º grau**.
 
-> 🔎 **Lei 10.261, artigo 244:** leia a vedação e a exceção (função de confiança e livre escolha, no máximo 2 auxiliares).
+> 🔎 **Lei 10.261, [artigo 244](?doc=direito/2-direito-administrativo#est-art-244):** leia a vedação e a exceção (função de confiança e livre escolha, no máximo 2 auxiliares).
 
 - [ ] A) é vedada: ninguém pode trabalhar sob ordens imediatas de parente até 2º grau, salvo função de confiança e livre escolha, até 2 auxiliares.
 - [ ] B) é permitida, porque irmã é parente de 3º grau.
@@ -92,7 +92,7 @@
 
 > 📚 O processo administrativo só fica **sobrestado** à espera de decisão judicial por **despacho motivado** da autoridade competente para punir (artigo 250, §3º). Se o fato também é crime, o inquérito policial é instaurado **simultaneamente** (artigo 302).
 
-> 🔎 **Lei 10.261, artigos 250 e 302:** leia a independência das esferas e a única absolvição criminal que traz o servidor de volta.
+> 🔎 **Lei 10.261, artigos [250](?doc=direito/2-direito-administrativo#est-art-250) e [302](?doc=direito/2-direito-administrativo#est-art-302):** leia a independência das esferas e a única absolvição criminal que traz o servidor de volta.
 
 - [ ] A) a punição administrativa depende da condenação criminal transitada em julgado.
 - [ ] B) a absolvição criminal por falta de provas obriga a reintegração.
@@ -104,7 +104,7 @@
 
 > 📚 As 6 penas: repreensão, suspensão, multa, demissão, demissão a bem do serviço público e cassação de aposentadoria ou disponibilidade. A cassação atinge o inativo que, **quando em atividade**, praticou falta punível com demissão (artigo 259). Pegadinha: a **suspensão do pagamento** de quem deixa de atender exigência com prazo certo (artigo 262) **não é pena disciplinar**.
 
-> 🔎 **Lei 10.261, artigos 251 e 259:** leia a lista de penas e as hipóteses de cassação de aposentadoria ou disponibilidade.
+> 🔎 **Lei 10.261, artigos [251](?doc=direito/2-direito-administrativo#est-art-251) e [259](?doc=direito/2-direito-administrativo#est-art-259):** leia a lista de penas e as hipóteses de cassação de aposentadoria ou disponibilidade.
 
 - [ ] A) Repreensão.
 - [ ] B) Multa.
@@ -116,7 +116,7 @@
 
 > 📚 A suspensão pode ser **convertida em multa** de 50% por dia de vencimento, e o servidor **continua trabalhando** (artigo 254, §2º). A dosimetria considera natureza e gravidade, danos, circunstâncias e antecedentes (artigo 252). Quem aplica (artigo 260): Chefes de Gabinete **até suspensão**, Coordenadores até suspensão de **60 dias**, Diretores de Departamento e Divisão até **30 dias**; com vários infratores, a autoridade da pena mais grave.
 
-> 🔎 **Lei 10.261, artigos 252 a 254:** leia quando cabe cada pena e o limite da suspensão.
+> 🔎 **Lei 10.261, artigos [252](?doc=direito/2-direito-administrativo#est-art-252) a [254](?doc=direito/2-direito-administrativo#est-art-254):** leia quando cabe cada pena e o limite da suspensão.
 
 - [ ] A) a repreensão pode ser verbal e a suspensão não tem limite de dias.
 - [ ] B) a repreensão é aplicada por escrito, por indisciplina ou falta de cumprimento dos deveres; a suspensão não excede 90 dias.
@@ -126,11 +126,11 @@
 
 **VI-10.** {Matemática} Suponha que, na sindicância, Renato tivesse sido suspenso por 20 dias e que a autoridade convertesse a suspensão em multa. Se o vencimento diário dele fosse de R$ 300,00 (valor fictício para a questão), o valor da multa seria de
 
-> 💡 **Lei 10.261, artigo 254, §2º:** a suspensão pode ser convertida em multa de **50% por dia** de vencimento, e o funcionário continua em serviço.
+> 💡 **Lei 10.261, [artigo 254](?doc=direito/2-direito-administrativo#est-art-254), [§2º](?doc=direito/2-direito-administrativo#est-art-254-p-2):** a suspensão pode ser convertida em multa de **50% por dia** de vencimento, e o funcionário continua em serviço.
 
 > 📚 Calcule o valor diário da multa primeiro (50% de 300 = 150) e só então multiplique pelos dias. Erro comum: multiplicar 300 por 20 e esquecer a metade.
 
-> 🔎 **Lei 10.261, artigo 254:** além da conversão, lembre o teto de 90 dias da suspensão.
+> 🔎 **Lei 10.261, [artigo 254](?doc=direito/2-direito-administrativo#est-art-254):** além da conversão, lembre o teto de 90 dias da suspensão.
 
 - [ ] A) R$ 6.000,00.
 - [ ] B) R$ 1.500,00.
@@ -142,7 +142,7 @@
 
 > 📚 Demissão simples (artigo 256): procedimento irregular grave, ineficiência (se impossível readaptar), aplicação indevida de dinheiro público e inassiduidade. A bem do serviço (artigo 257): crime contra a Administração, propina, insubordinação grave, ato de improbidade, entre outros. Na inassiduidade, **não se instaura** processo contra quem pediu exoneração, e o processo só de inassiduidade se extingue se o pedido vier até o interrogatório (artigos 309 e 310).
 
-> 🔎 **Lei 10.261, artigos 256 a 258:** compare as listas de demissão simples e a bem do serviço público; o ato de demissão cita sempre a disposição legal.
+> 🔎 **Lei 10.261, artigos [256](?doc=direito/2-direito-administrativo#est-art-256) a [258](?doc=direito/2-direito-administrativo#est-art-258):** compare as listas de demissão simples e a bem do serviço público; o ato de demissão cita sempre a disposição legal.
 
 - [ ] A) demissão a bem do serviço público.
 - [ ] B) repreensão.
@@ -154,7 +154,7 @@
 
 > 📚 Se a infração também é crime, vale o prazo da prescrição penal **em abstrato**, quando superior a 5 anos. A prescrição **não corre** enquanto o processo estiver sobrestado aguardando decisão judicial, durante o TAC e com a sindicância suspensa.
 
-> 🔎 **Lei 10.261, artigo 261:** leia os dois prazos, o início da contagem e o que interrompe e suspende a prescrição.
+> 🔎 **Lei 10.261, [artigo 261](?doc=direito/2-direito-administrativo#est-art-261):** leia os dois prazos, o início da contagem e o que interrompe e suspende a prescrição.
 
 - [ ] A) todas as penas prescrevem em 5 anos.
 - [ ] B) repreensão, suspensão e multa prescrevem em 5 anos; demissão em 2.
@@ -166,7 +166,7 @@
 
 > 📚 A apuração preliminar termina em **30 dias** (artigo 265). A sindicância admite até **3 testemunhas** por parte e termina em **60 dias**; o processo administrativo, em **90 dias** da citação, com portaria em **8 dias** improrrogáveis.
 
-> 🔎 **Lei 10.261, artigos 265, 269 e 270:** leia quando cabe cada procedimento; as Normas da Corregedoria (artigo 15) repetem a divisão.
+> 🔎 **Lei 10.261, artigos [265](?doc=direito/2-direito-administrativo#est-art-265), [269](?doc=direito/2-direito-administrativo#est-art-269) e [270](?doc=direito/2-direito-administrativo#est-art-270):** leia quando cabe cada procedimento; as Normas da Corregedoria (artigo 15) repetem a divisão.
 
 - [ ] A) Apuração preliminar: falta punível com demissão.
 - [ ] B) Sindicância: obrigatória para demissão a bem do serviço.
@@ -178,7 +178,7 @@
 
 > 📚 O afastamento preventivo conta como **efetivo exercício** e **não é descontado** da suspensão aplicada (artigo 267). Pode vir com medidas como atividades só burocráticas e recolhimento de arma e carteira.
 
-> 🔎 **Lei 10.261, artigos 266 e 267:** leia quem afasta, por quanto tempo e o efeito no vencimento.
+> 🔎 **Lei 10.261, artigos [266](?doc=direito/2-direito-administrativo#est-art-266) e [267](?doc=direito/2-direito-administrativo#est-art-267):** leia quem afasta, por quanto tempo e o efeito no vencimento.
 
 - [ ] A) é decidido pelo próprio chefe imediato, sem fundamentação.
 - [ ] B) dura até 180 dias, prorrogável uma vez por igual período, sem prejuízo dos vencimentos.
@@ -190,7 +190,7 @@
 
 > 📚 Acusado que não comparece é **revel**, e o revel recebe **advogado dativo** (artigos 280 e 281). O mandado de citação já avisa que haverá dativo se o acusado não constituir advogado. Sindicância e processo asseguram **contraditório e ampla defesa** (artigo 268). E não se declara nulidade de ato que **não influiu** na apuração da verdade ou na decisão (artigo 305).
 
-> 🔎 **Lei 10.261, artigos 278, 280 e 281:** leia os dois prazos da citação (pessoal e por edital) e a revelia.
+> 🔎 **Lei 10.261, artigos [278](?doc=direito/2-direito-administrativo#est-art-278), [280](?doc=direito/2-direito-administrativo#est-art-280) e [281](?doc=direito/2-direito-administrativo#est-art-281):** leia os dois prazos da citação (pessoal e por edital) e a revelia.
 
 - [ ] A) foi nula, porque deveria ocorrer com 10 dias de antecedência.
 - [ ] B) só poderia ser feita por edital.
@@ -202,7 +202,7 @@
 
 > 📚 Depois do interrogatório, há **3 dias** para requerer provas, com até **5 testemunhas** pelo presidente e por acusado (artigo 283). O relatório sai em **10 dias** após as alegações; o julgamento, em **20 dias** (artigos 293 e 295).
 
-> 🔎 **Lei 10.261, artigos 279, 283 e 292:** leia o dever do denunciante e os prazos da fase de provas e das alegações finais.
+> 🔎 **Lei 10.261, artigos [279](?doc=direito/2-direito-administrativo#est-art-279), [283](?doc=direito/2-direito-administrativo#est-art-283) e [292](?doc=direito/2-direito-administrativo#est-art-292):** leia o dever do denunciante e os prazos da fase de provas e das alegações finais.
 
 - [ ] A) o denunciante deve prestar declarações entre a citação e o interrogatório, e as alegações finais são apresentadas em 7 dias.
 - [ ] B) o denunciante pode se recusar a depor, e as alegações finais são em 15 dias.
@@ -214,7 +214,7 @@
 
 > 📚 Durante o TAC **não corre prescrição**, e o termo cumprido **extingue a punibilidade**. Parecida, a suspensão condicional da sindicância (artigos 267-N e 267-O) também exige mais de 5 anos de exercício e nenhuma punição nos últimos 5, mas impede ocupar cargo em comissão ou função de confiança.
 
-> 🔎 **Lei 10.261, artigos 267-E a 267-M:** leia o cabimento (extravio ou dano sem dolo), os requisitos e o prazo do TAC.
+> 🔎 **Lei 10.261, artigos [267-E](?doc=direito/2-direito-administrativo#est-art-267-e) a [267-M](?doc=direito/2-direito-administrativo#est-art-267-m):** leia o cabimento (extravio ou dano sem dolo), os requisitos e o prazo do TAC.
 
 - [ ] A) cabe em qualquer infração, inclusive dolosa.
 - [ ] B) dispensa o ressarcimento do dano.
@@ -226,7 +226,7 @@
 
 > 📚 Reabilitação (artigo 307): depois de **5 anos** de efetivo exercício contados do cumprimento da sanção, sem nova infração, ela não pode mais prejudicar o servidor, nem para reincidência.
 
-> 🔎 **Lei 10.261, artigo 307:** leia a reabilitação e os dois prazos de impedimento do parágrafo único.
+> 🔎 **Lei 10.261, [artigo 307](?doc=direito/2-direito-administrativo#est-art-307):** leia a reabilitação e os dois prazos de impedimento do parágrafo único.
 
 - [ ] A) 2 anos.
 - [ ] B) 5 anos.
@@ -248,7 +248,7 @@
 
 > 📚 Também não pode: amigo íntimo ou inimigo, cônjuge ou companheiro do denunciante ou do acusado, e subordinado do acusado. O presidente deve ocupar cargo **efetivo e confirmado** na carreira (artigo 271).
 
-> 🔎 **Lei 10.261, artigos 271 e 275:** leia quem preside e a lista de impedimentos (parentesco até 3º grau).
+> 🔎 **Lei 10.261, artigos [271](?doc=direito/2-direito-administrativo#est-art-271) e [275](?doc=direito/2-direito-administrativo#est-art-275):** leia quem preside e a lista de impedimentos (parentesco até 3º grau).
 
 - [ ] A) um servidor efetivo de outra vara, sem relação com o caso.
 - [ ] B) o chefe de uma seção diferente da de Renato.

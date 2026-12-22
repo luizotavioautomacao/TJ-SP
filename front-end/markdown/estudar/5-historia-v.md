@@ -42,7 +42,7 @@
 
 > 📚 **Ordem judicial: só de dia. Flagrante, desastre e socorro: dia ou noite.** O consentimento do morador permite a entrada a qualquer hora.
 
-> 🔎 **CF, artigo 5º, XI:** leia as quatro exceções à inviolabilidade da casa e a única que depende do horário.
+> 🔎 **CF, [artigo 5º](?doc=direito/1-direito-constitucional#cf-art-5), XI:** leia as quatro exceções à inviolabilidade da casa e a única que depende do horário.
 
 - [ ] A) a ordem judicial só pode ser cumprida durante o dia; em flagrante delito ou para prestar socorro, a entrada pode ocorrer a qualquer hora.
 - [ ] B) a ordem judicial pode ser cumprida de dia ou de noite.
@@ -54,7 +54,7 @@
 
 > 📚 A reunião deve ser **pacífica, sem armas**, em local aberto, e não pode frustrar outra já convocada para o mesmo local. A associação deve ter fins lícitos; a **paramilitar** é vedada. A **dissolução compulsória** só vem com decisão judicial **transitada em julgado** (XIX).
 
-> 🔎 **CF, artigo 5º, XVI a XXI:** compare "independentemente de autorização" na reunião e na criação de associações.
+> 🔎 **CF, [artigo 5º](?doc=direito/1-direito-constitucional#cf-art-5), XVI a XXI:** compare "independentemente de autorização" na reunião e na criação de associações.
 
 - [ ] A) a reunião depende de autorização da autoridade, e a associação, de registro prévio na Prefeitura.
 - [ ] B) a reunião depende de autorização, mas a associação não.
@@ -66,7 +66,7 @@
 
 > 📚 Ninguém é obrigado a se associar nem a permanecer associado (artigo 5º, XX). As associações, autorizadas expressamente, podem representar seus filiados (XXI).
 
-> 🔎 **CF, artigo 5º, XIX:** leia a diferença entre dissolução compulsória e suspensão das atividades.
+> 🔎 **CF, [artigo 5º](?doc=direito/1-direito-constitucional#cf-art-5), XIX:** leia a diferença entre dissolução compulsória e suspensão das atividades.
 
 - [ ] A) a associação pode ser dissolvida por ato do Prefeito, se houver interesse público.
 - [ ] B) a suspensão das atividades exige decisão judicial transitada em julgado.
@@ -78,7 +78,7 @@
 
 > 📚 A requisição exige **iminente perigo público**. A desapropriação pode ser por **necessidade ou utilidade pública, ou interesse social**.
 
-> 🔎 **CF, artigo 5º, XXIV e XXV:** compare o momento e a forma da indenização nas duas figuras.
+> 🔎 **CF, [artigo 5º](?doc=direito/1-direito-constitucional#cf-art-5), XXIV e XXV:** compare o momento e a forma da indenização nas duas figuras.
 
 - [ ] A) as duas exigem indenização prévia e em dinheiro.
 - [ ] B) na requisição, a indenização é posterior e só se houver dano; na desapropriação, é justa, prévia e em dinheiro.
@@ -90,7 +90,7 @@
 
 > 📚 Macete **RAÇÃO**: só **racismo** e **ação de grupos armados** são imprescritíveis. **TTTH** (tortura, tráfico, terrorismo e hediondos): inafiançáveis e sem graça ou anistia, mas **prescrevem**.
 
-> 🔎 **CF, artigo 5º, XLII a XLIV:** monte a tabela inafiançável × imprescritível × sem graça ou anistia.
+> 🔎 **CF, [artigo 5º](?doc=direito/1-direito-constitucional#cf-art-5), XLII a XLIV:** monte a tabela inafiançável × imprescritível × sem graça ou anistia.
 
 - [ ] A) o racismo é afiançável, e o tráfico é imprescritível.
 - [ ] B) os dois crimes são imprescritíveis.
@@ -102,7 +102,7 @@
 
 > 📚 O **nato nunca** é extraditado. O **estrangeiro** não é extraditado por **crime político ou de opinião** (artigo 5º, LII).
 
-> 🔎 **CF, artigo 5º, LI e LII:** leia as duas hipóteses de extradição do naturalizado e a proteção do estrangeiro.
+> 🔎 **CF, [artigo 5º](?doc=direito/1-direito-constitucional#cf-art-5), LI e LII:** leia as duas hipóteses de extradição do naturalizado e a proteção do estrangeiro.
 
 - [ ] A) pode ser extraditada, porque o envolvimento comprovado em tráfico permite a extradição do naturalizado, antes ou depois da naturalização.
 - [ ] B) não pode ser extraditada, porque o crime foi depois da naturalização.
@@ -114,7 +114,7 @@
 
 > 📚 **HC:** liberdade de locomoção, impetrado por qualquer pessoa, sem advogado. **MS:** direito líquido e certo **não amparado por HC ou HD** (residual).
 
-> 🔎 **CF, artigo 5º, LXVIII, LXIX e LXXII:** compare o objeto de cada remédio.
+> 🔎 **CF, [artigo 5º](?doc=direito/1-direito-constitucional#cf-art-5), LXVIII, LXIX e LXXII:** compare o objeto de cada remédio.
 
 - [ ] A) o habeas corpus.
 - [ ] B) o mandado de segurança.
@@ -126,7 +126,7 @@
 
 > 📚 O mandado de segurança e a ação popular **não** estão na lista de gratuidade para todos. A assistência jurídica integral e gratuita é para quem **comprovar insuficiência de recursos** (artigo 5º, LXXIV).
 
-> 🔎 **CF, artigo 5º, LXXIV, LXXVI e LXXVII:** leia quem tem direito a cada gratuidade.
+> 🔎 **CF, [artigo 5º](?doc=direito/1-direito-constitucional#cf-art-5), LXXIV, LXXVI e LXXVII:** leia quem tem direito a cada gratuidade.
 
 - [ ] A) o registro civil de nascimento e a certidão de óbito são gratuitos para todos.
 - [ ] B) o habeas corpus é gratuito só para os reconhecidamente pobres.
@@ -138,7 +138,7 @@
 
 > 📚 Artigo 12, I, "a": nascido **no Brasil**, ainda que de pais estrangeiros, desde que não estejam a serviço de seu país. Artigo 12, I, "b": nascido fora, de pai ou mãe **a serviço do Brasil**.
 
-> 🔎 **CF, artigo 12, I:** compare as alíneas "a", "b" e "c" (registro ou residência + opção depois da maioridade).
+> 🔎 **CF, [artigo 12](?doc=direito/1-direito-constitucional#cf-art-12), I:** compare as alíneas "a", "b" e "c" (registro ou residência + opção depois da maioridade).
 
 - [ ] A) estrangeiro, porque nasceu fora do Brasil.
 - [ ] B) brasileiro nato, porque foi registrado em repartição brasileira competente.
@@ -150,7 +150,7 @@
 
 > 📚 Originários de **países de língua portuguesa** podem se naturalizar com só **1 ano de residência ininterrupta** e idoneidade moral (artigo 12, II, "a"). Equiparação e naturalização são caminhos diferentes.
 
-> 🔎 **CF, artigo 12, §1º, e II, "a":** compare o português equiparado com o naturalizado de país lusófono.
+> 🔎 **CF, [artigo 12](?doc=direito/1-direito-constitucional#cf-art-12), [§1º](?doc=direito/1-direito-constitucional#cf-art-12-p-1), e II, "a":** compare o português equiparado com o naturalizado de país lusófono.
 
 - [ ] A) torna-se automaticamente brasileira naturalizada.
 - [ ] B) torna-se brasileira nata.
@@ -162,7 +162,7 @@
 
 > 📚 Os dois servem só para **direção, chefia e assessoramento**.
 
-> 🔎 **CF, artigo 37, II e V:** leia quem pode ocupar cada um e a ressalva do concurso para cargo em comissão.
+> 🔎 **CF, [artigo 37](?doc=direito/1-direito-constitucional#cf-art-37), II e V:** leia quem pode ocupar cada um e a ressalva do concurso para cargo em comissão.
 
 - [ ] A) as funções de confiança são exclusivas de servidores efetivos; os cargos em comissão admitem pessoas de fora, respeitados os percentuais mínimos de servidores de carreira.
 - [ ] B) as funções de confiança admitem pessoas de fora.
@@ -174,7 +174,7 @@
 
 > 📚 Lei complementar define as áreas de atuação da **fundação**. A proibição de acumular cargos alcança empregos e funções em todas essas entidades (artigo 37, XVII).
 
-> 🔎 **CF, artigo 37, XIX:** leia "cria" e "autoriza a criação".
+> 🔎 **CF, [artigo 37](?doc=direito/1-direito-constitucional#cf-art-37), XIX:** leia "cria" e "autoriza a criação".
 
 - [ ] A) a empresa pública é criada diretamente por lei.
 - [ ] B) a autarquia depende só de decreto.
@@ -186,7 +186,7 @@
 
 > 📚 Mandato **federal, estadual ou distrital**: o servidor fica afastado do cargo (artigo 38, I). Prefeito: afastado, pode **optar** pela remuneração (artigo 38, II).
 
-> 🔎 **CF, artigo 38, I a III:** compare as três situações de mandato eletivo.
+> 🔎 **CF, [artigo 38](?doc=direito/1-direito-constitucional#cf-art-38), I a III:** compare as três situações de mandato eletivo.
 
 - [ ] A) ele se afasta do cargo e opta pela remuneração.
 - [ ] B) ele perde o cargo efetivo.
@@ -196,9 +196,9 @@
 
 **V-16.** {Direito Constitucional} Tânia, estável, teve a demissão invalidada por sentença, e o colega estável que ocupava a vaga dela voltou ao cargo de origem. Pela Constituição Federal, os nomes dessas duas situações são, respectivamente,
 
-> 📚 Readaptação: na CF (artigo 37, §13), o servidor mantém a remuneração do **cargo de origem**; na Lei 10.261 (artigo 41), a readaptação não aumenta nem reduz o vencimento. Também é par que a Vunesp troca.
+> 📚 Readaptação: na CF ([artigo 37](?doc=direito/1-direito-constitucional#cf-art-37), [§13](?doc=direito/1-direito-constitucional#cf-art-37-p-13)), o servidor mantém a remuneração do **cargo de origem**; na Lei 10.261 ([artigo 41](?doc=direito/2-direito-administrativo#est-art-41)), a readaptação não aumenta nem reduz o vencimento. Também é par que a Vunesp troca.
 
-> 🔎 **CF, artigo 41, §§2º e 3º:** leia o destino do ocupante da vaga (recondução, aproveitamento ou disponibilidade).
+> 🔎 **CF, [artigo 41](?doc=direito/1-direito-constitucional#cf-art-41), §§2º e 3º:** leia o destino do ocupante da vaga (recondução, aproveitamento ou disponibilidade).
 
 - [ ] A) reversão e readaptação.
 - [ ] B) reintegração e recondução.
@@ -210,7 +210,7 @@
 
 > 📚 Extinto o cargo, o estável fica em **disponibilidade com remuneração proporcional ao tempo de serviço**, até ser aproveitado (artigo 41, §3º). Proporcional, não integral.
 
-> 🔎 **CF, artigo 40, §9º, e artigo 41, §3º:** ligue o tempo de serviço à disponibilidade.
+> 🔎 **CF, [artigo 40](?doc=direito/1-direito-constitucional#cf-art-40), [§9º](?doc=direito/1-direito-constitucional#cf-art-40-p-9), e [artigo 41](?doc=direito/1-direito-constitucional#cf-art-41), [§3º](?doc=direito/1-direito-constitucional#cf-art-41-p-3):** ligue o tempo de serviço à disponibilidade.
 
 - [ ] A) estabilidade e aposentadoria.
 - [ ] B) disponibilidade e aposentadoria.
@@ -220,11 +220,11 @@
 
 **V-18.** {Matemática} Um estrangeiro mora no Brasil, sem interrupção e sem condenação penal, desde 10 de março de 2010. Ele quer requerer a naturalização extraordinária. A primeira data em que cumpre o requisito de tempo de residência é
 
-> 💡 **CF, artigo 12, II, "b":** naturalização extraordinária para o estrangeiro residente há **mais de 15 anos ininterruptos**, sem condenação penal, que a requeira.
+> 💡 **CF, [artigo 12](?doc=direito/1-direito-constitucional#cf-art-12), II, "b":** naturalização extraordinária para o estrangeiro residente há **mais de 15 anos ininterruptos**, sem condenação penal, que a requeira.
 
 > 📚 Em 10 de março de 2025 ele completa exatamente 15 anos; "mais de 15" só a partir do dia seguinte. Pegadinha: a Vunesp troca "mais de 15" por "15".
 
-> 🔎 **CF, artigo 12, II:** compare a naturalização ordinária (lusófonos: 1 ano) com a extraordinária (mais de 15 anos).
+> 🔎 **CF, [artigo 12](?doc=direito/1-direito-constitucional#cf-art-12), II:** compare a naturalização ordinária (lusófonos: 1 ano) com a extraordinária (mais de 15 anos).
 
 - [ ] A) 11 de março de 2025.
 - [ ] B) 10 de março de 2025.
@@ -236,7 +236,7 @@
 
 > 📚 A estabilidade exige **avaliação especial de desempenho** por comissão (artigo 41, §4º). O estável também perde o cargo por **avaliação periódica de desempenho**, na forma de lei complementar (artigo 41, §1º).
 
-> 🔎 **CF, artigo 41, caput e §§1º e 4º:** leia as três formas de perda do cargo do estável.
+> 🔎 **CF, [artigo 41](?doc=direito/1-direito-constitucional#cf-art-41), [caput](?doc=direito/1-direito-constitucional#cf-art-41) e §§1º e 4º:** leia as três formas de perda do cargo do estável.
 
 - [ ] A) o vitalício perde o cargo por processo administrativo, e o estável só por sentença.
 - [ ] B) estabilidade e vitaliciedade se adquirem em 3 anos e se perdem do mesmo modo.
@@ -244,11 +244,11 @@
 - [ ] D) a vitaliciedade vale para todos os servidores do Judiciário.
 - [ ] E) o estável (servidor efetivo, após 3 anos) pode perder o cargo por processo administrativo; o vitalício (magistrados e MP) só por sentença judicial.
 
-**V-20.** {Direito Constitucional} Sobre os órgãos do Poder Judiciário (artigo 92 da Constituição Federal), é correto afirmar que
+**V-20.** {Direito Constitucional} Sobre os órgãos do Poder Judiciário ([artigo 92](?doc=direito/1-direito-constitucional#cf-art-92) da Constituição Federal), é correto afirmar que
 
 > 📚 O CNJ é órgão do Judiciário, mas **não tem jurisdição**. Tribunal de Contas, MP, Defensoria e OAB **não** são órgãos do Judiciário.
 
-> 🔎 **CF, artigo 92, §§1º e 2º:** compare a lista da sede com a lista da jurisdição nacional.
+> 🔎 **CF, [artigo 92](?doc=direito/1-direito-constitucional#cf-art-92), §§1º e 2º:** compare a lista da sede com a lista da jurisdição nacional.
 
 - [ ] A) o CNJ tem jurisdição em todo o território nacional.
 - [ ] B) o Tribunal de Contas é órgão do Poder Judiciário.
@@ -280,24 +280,24 @@
 |---|---|---|
 | V-1 | **B** | Período (3): os policiais ouviram pedidos de socorro e flagraram um crime. |
 | V-2 | **D** | "À noite" é locução adverbial de tempo com núcleo feminino; essas locuções levam acento grave. "Cumprir" é transitivo direto ("cumpri-lo"). |
-| V-3 | **A** | CF, artigo 5º, XI: a casa é inviolável, salvo flagrante delito, desastre ou socorro (a qualquer hora) ou, durante o dia, por determinação judicial. |
-| V-4 | **E** | CF, artigo 5º, XVI: reunião independentemente de autorização, exigido apenas prévio aviso. XVIII: a criação de associações independe de autorização. |
-| V-5 | **C** | CF, artigo 5º, XIX: dissolução compulsória só por decisão judicial transitada em julgado; suspensão das atividades por decisão judicial. Portaria do Prefeito não basta. |
-| V-6 | **B** | CF, artigo 5º, XXV: requisição em iminente perigo público, com indenização ulterior, se houver dano. XXIV: desapropriação com justa e prévia indenização em dinheiro. |
-| V-7 | **D** | CF, artigo 5º, XLII: racismo inafiançável e imprescritível. XLIII: tráfico inafiançável e insuscetível de graça ou anistia, mas não imprescritível. |
-| V-8 | **A** | CF, artigo 5º, LI: o naturalizado é extraditado por crime comum praticado antes da naturalização ou por envolvimento comprovado em tráfico de drogas, antes ou depois. |
-| V-9 | **E** | CF, artigo 5º, LXXII: habeas data para conhecer informações relativas à pessoa do impetrante em bancos de dados governamentais ou de caráter público. |
-| V-10 | **C** | CF, artigo 5º, LXXVII: HC e HD gratuitos para todos. LXXVI: registro civil de nascimento e certidão de óbito gratuitos só aos reconhecidamente pobres. |
-| V-11 | **B** | CF, artigo 12, I, "c": nascido no estrangeiro, de pai ou mãe brasileiros, registrado em repartição brasileira competente é brasileiro nato. |
-| V-12 | **D** | CF, artigo 12, §1º: ao português com residência permanente, havendo reciprocidade, são atribuídos os direitos de brasileiro, salvo os casos da Constituição. Ele é equiparado, não naturalizado. |
-| V-13 | **A** | CF, artigo 37, V: funções de confiança exclusivamente por servidores efetivos; cargos em comissão preenchidos por servidores de carreira nos percentuais mínimos da lei, admitindo pessoas de fora. |
-| V-14 | **E** | CF, artigo 37, XIX: lei específica cria a autarquia e autoriza a criação de empresa pública, sociedade de economia mista e fundação. |
-| V-15 | **C** | CF, artigo 38, III: havendo compatibilidade de horários, o vereador acumula cargo e mandato e recebe os dois; sem compatibilidade, afasta-se e opta. |
-| V-16 | **B** | CF, artigo 41, §2º: invalidada por sentença a demissão, o estável é reintegrado, e o ocupante da vaga, se estável, é reconduzido ao cargo de origem. |
-| V-17 | **D** | CF, artigo 40, §9º: o tempo de contribuição conta para aposentadoria, e o tempo de serviço correspondente, para disponibilidade. |
-| V-18 | **A** | CF, artigo 12, II, "b": mais de 15 anos ininterruptos. Em 10/3/2025 completa 15 anos; mais de 15, a partir de 11/3/2025. |
-| V-19 | **E** | CF, artigo 41: estabilidade após 3 anos de efetivo exercício; o estável perde o cargo por sentença, processo administrativo ou avaliação periódica. A vitaliciedade (magistrados e MP) só se perde por sentença judicial. |
-| V-20 | **C** | CF, artigo 92, §1º: STF, CNJ e Tribunais Superiores têm sede na Capital Federal. §2º: STF e Tribunais Superiores têm jurisdição em todo o território nacional (sem o CNJ). |
+| V-3 | **A** | CF, [artigo 5º](?doc=direito/1-direito-constitucional#cf-art-5), XI: a casa é inviolável, salvo flagrante delito, desastre ou socorro (a qualquer hora) ou, durante o dia, por determinação judicial. |
+| V-4 | **E** | CF, [artigo 5º](?doc=direito/1-direito-constitucional#cf-art-5), XVI: reunião independentemente de autorização, exigido apenas prévio aviso. XVIII: a criação de associações independe de autorização. |
+| V-5 | **C** | CF, [artigo 5º](?doc=direito/1-direito-constitucional#cf-art-5), XIX: dissolução compulsória só por decisão judicial transitada em julgado; suspensão das atividades por decisão judicial. Portaria do Prefeito não basta. |
+| V-6 | **B** | CF, [artigo 5º](?doc=direito/1-direito-constitucional#cf-art-5), XXV: requisição em iminente perigo público, com indenização ulterior, se houver dano. XXIV: desapropriação com justa e prévia indenização em dinheiro. |
+| V-7 | **D** | CF, [artigo 5º](?doc=direito/1-direito-constitucional#cf-art-5), XLII: racismo inafiançável e imprescritível. XLIII: tráfico inafiançável e insuscetível de graça ou anistia, mas não imprescritível. |
+| V-8 | **A** | CF, [artigo 5º](?doc=direito/1-direito-constitucional#cf-art-5), LI: o naturalizado é extraditado por crime comum praticado antes da naturalização ou por envolvimento comprovado em tráfico de drogas, antes ou depois. |
+| V-9 | **E** | CF, [artigo 5º](?doc=direito/1-direito-constitucional#cf-art-5), LXXII: habeas data para conhecer informações relativas à pessoa do impetrante em bancos de dados governamentais ou de caráter público. |
+| V-10 | **C** | CF, [artigo 5º](?doc=direito/1-direito-constitucional#cf-art-5), LXXVII: HC e HD gratuitos para todos. LXXVI: registro civil de nascimento e certidão de óbito gratuitos só aos reconhecidamente pobres. |
+| V-11 | **B** | CF, [artigo 12](?doc=direito/1-direito-constitucional#cf-art-12), I, "c": nascido no estrangeiro, de pai ou mãe brasileiros, registrado em repartição brasileira competente é brasileiro nato. |
+| V-12 | **D** | CF, [artigo 12](?doc=direito/1-direito-constitucional#cf-art-12), [§1º](?doc=direito/1-direito-constitucional#cf-art-12-p-1): ao português com residência permanente, havendo reciprocidade, são atribuídos os direitos de brasileiro, salvo os casos da Constituição. Ele é equiparado, não naturalizado. |
+| V-13 | **A** | CF, [artigo 37](?doc=direito/1-direito-constitucional#cf-art-37), V: funções de confiança exclusivamente por servidores efetivos; cargos em comissão preenchidos por servidores de carreira nos percentuais mínimos da lei, admitindo pessoas de fora. |
+| V-14 | **E** | CF, [artigo 37](?doc=direito/1-direito-constitucional#cf-art-37), XIX: lei específica cria a autarquia e autoriza a criação de empresa pública, sociedade de economia mista e fundação. |
+| V-15 | **C** | CF, [artigo 38](?doc=direito/1-direito-constitucional#cf-art-38), III: havendo compatibilidade de horários, o vereador acumula cargo e mandato e recebe os dois; sem compatibilidade, afasta-se e opta. |
+| V-16 | **B** | CF, [artigo 41](?doc=direito/1-direito-constitucional#cf-art-41), [§2º](?doc=direito/1-direito-constitucional#cf-art-41-p-2): invalidada por sentença a demissão, o estável é reintegrado, e o ocupante da vaga, se estável, é reconduzido ao cargo de origem. |
+| V-17 | **D** | CF, [artigo 40](?doc=direito/1-direito-constitucional#cf-art-40), [§9º](?doc=direito/1-direito-constitucional#cf-art-40-p-9): o tempo de contribuição conta para aposentadoria, e o tempo de serviço correspondente, para disponibilidade. |
+| V-18 | **A** | CF, [artigo 12](?doc=direito/1-direito-constitucional#cf-art-12), II, "b": mais de 15 anos ininterruptos. Em 10/3/2025 completa 15 anos; mais de 15, a partir de 11/3/2025. |
+| V-19 | **E** | CF, [artigo 41](?doc=direito/1-direito-constitucional#cf-art-41): estabilidade após 3 anos de efetivo exercício; o estável perde o cargo por sentença, processo administrativo ou avaliação periódica. A vitaliciedade (magistrados e MP) só se perde por sentença judicial. |
+| V-20 | **C** | CF, [artigo 92](?doc=direito/1-direito-constitucional#cf-art-92), [§1º](?doc=direito/1-direito-constitucional#cf-art-92-p-1): STF, CNJ e Tribunais Superiores têm sede na Capital Federal. §2º: STF e Tribunais Superiores têm jurisdição em todo o território nacional (sem o CNJ). |
 | V-21 | **B** | Contrapositiva de "Se P, então Q": "Se não Q, então não P". A é a recíproca; C, a inversa; D, a negação. |
 
 ## Fontes e cobertura

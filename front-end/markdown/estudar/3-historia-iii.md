@@ -79,9 +79,9 @@
 
 **III-7.** {Direito Administrativo} Na esfera disciplinar da Lei 10.261/1968, a conduta do servidor do balcão:
 
-> 📚 Quem pune (Lei 10.261, artigo 260): Chefes de Gabinete até a **suspensão**; Coordenadores até a suspensão de **60 dias**; Diretores até a de **30 dias**. Para repreensão, suspensão e multa, o procedimento é a **sindicância** (artigo 269).
+> 📚 Quem pune (Lei 10.261, [artigo 260](?doc=direito/2-direito-administrativo#est-art-260)): Chefes de Gabinete até a **suspensão**; Coordenadores até a suspensão de **60 dias**; Diretores até a de **30 dias**. Para repreensão, suspensão e multa, o procedimento é a **sindicância** (artigo 269).
 
-> 🔎 **Lei 10.261/1968, artigos 241, 242 e 253.** Leia lado a lado os **deveres** (241) e as **proibições** (242). A **repreensão**, sempre **por escrito**, é a pena para indisciplina ou falta de cumprimento dos deveres (253).
+> 🔎 **Lei 10.261/1968, artigos [241](?doc=direito/2-direito-administrativo#est-art-241), [242](?doc=direito/2-direito-administrativo#est-art-242) e [253](?doc=direito/2-direito-administrativo#est-art-253).** Leia lado a lado os **deveres** (241) e as **proibições** (242). A **repreensão**, sempre **por escrito**, é a pena para indisciplina ou falta de cumprimento dos deveres (253).
 
 - [ ] A) leva obrigatoriamente à demissão a bem do serviço público, porque todo crime gera essa pena.
 - [ ] B) descumpre o dever de tratar as pessoas com urbanidade e pode ser punida com repreensão, aplicada por escrito, sem prejuízo da responsabilidade penal.
@@ -117,7 +117,7 @@
 
 > 📚 Prazo em **dobro**: litisconsortes com advogados de escritórios diferentes (**só em autos físicos**, artigo 229), Fazenda, MP e Defensoria. Prazos do juiz (artigo 226): despacho **5**, decisão interlocutória **10**, sentença **30** dias.
 
-> 🔎 **CPC, artigos 219, 220, 224 e 1.003, § 5º.** Contam-se só os **dias úteis**, e só nos prazos processuais (219). O curso do prazo fica **suspenso de 20/12 a 20/1** (220). Exclui-se o dia do começo e inclui-se o do vencimento (224). Os recursos têm prazo de **15 dias**, exceto os embargos de declaração, que têm **5** (1.003, § 5º).
+> 🔎 **CPC, artigos [219](?doc=direito/5-direito-processual-civil#cpc-art-219), [220](?doc=direito/5-direito-processual-civil#cpc-art-220), [224](?doc=direito/5-direito-processual-civil#cpc-art-224) e [1.003](?doc=direito/5-direito-processual-civil#cpc-art-1003), § 5º.** Contam-se só os **dias úteis**, e só nos prazos processuais (219). O curso do prazo fica **suspenso de 20/12 a 20/1** (220). Exclui-se o dia do começo e inclui-se o do vencimento (224). Os recursos têm prazo de **15 dias**, exceto os embargos de declaração, que têm **5** (1.003, § 5º).
 
 - [ ] A) é contado em dias corridos, inclusive nos fins de semana.
 - [ ] B) é contado em dias úteis, incluindo o dia do começo.
@@ -127,9 +127,9 @@
 
 **III-11.** {Direito Processual Civil} Sobre a conduta do oficial de justiça descrita no período (5), de acordo com o Código de Processo Civil:
 
-> 📚 Também não se cita (CPC, artigo 244): quem está em **culto religioso**; **noivos** nos 3 primeiros dias após o casamento; **doente em estado grave**. A hora certa exige **2 procuras** sem encontrar o citando e suspeita de ocultação (artigo 252).
+> 📚 Também não se cita (CPC, [artigo 244](?doc=direito/5-direito-processual-civil#cpc-art-244)): quem está em **culto religioso**; **noivos** nos 3 primeiros dias após o casamento; **doente em estado grave**. A hora certa exige **2 procuras** sem encontrar o citando e suspeita de ocultação (artigo 252).
 
-> 🔎 **CPC, artigos 246, 249 e 254.** A citação é feita preferencialmente por **meio eletrônico**, em até **2 dias úteis** (246). Sem confirmação da citação eletrônica, ela é feita pelo correio, por oficial de justiça, pelo escrivão ou por edital (246, § 1º-A); o oficial de justiça também cita quando a citação pelo correio é frustrada (249). Feita a citação por **hora certa**, o escrivão envia carta, telegrama ou e-mail ao citado em **10 dias** (254).
+> 🔎 **CPC, artigos [246](?doc=direito/5-direito-processual-civil#cpc-art-246), [249](?doc=direito/5-direito-processual-civil#cpc-art-249) e [254](?doc=direito/5-direito-processual-civil#cpc-art-254).** A citação é feita preferencialmente por **meio eletrônico**, em até **2 dias úteis** (246). Sem confirmação da citação eletrônica, ela é feita pelo correio, por oficial de justiça, pelo escrivão ou por edital (246, § 1º-A); o oficial de justiça também cita quando a citação pelo correio é frustrada (249). Feita a citação por **hora certa**, o escrivão envia carta, telegrama ou e-mail ao citado em **10 dias** (254).
 
 - [ ] A) errou, porque a citação deve ser feita em qualquer circunstância.
 - [ ] B) errou, porque deveria ter feito a citação por hora certa.
@@ -189,8 +189,8 @@
 | III-7 | **B** | Lei 10.261: tratar as pessoas com **urbanidade** é dever (artigo 241). Falta de cumprimento dos deveres = **repreensão**, aplicada **por escrito** (artigo 253), conforme a gravidade (artigo 252). A responsabilidade administrativa **não exime** da penal (artigo 250). **Advertência não existe** na 10.261. |
 | III-8 | **D** | Res. 963/2025, artigo 21: prorroga-se para o **dia útil seguinte** o prazo que vence no dia se houver indisponibilidade **superior a 60 minutos entre 12h e 23h** ou **em qualquer período entre 23h01 e 24h**. A queda das 23h10 às 23h50 se encaixa na segunda hipótese, mesmo com só 40 minutos. |
 | III-9 | **A** | Res. 850, Cap. IV (artigos 28 e 32): vale para quem **tem filho ou dependente** com deficiência. O pedido vai **direto à Presidência**, com laudo técnico, **sem compensação** e **sem prejuízo da remuneração**, e o laudo é **anual**. Esses servidores **entram** no cálculo dos limites (artigo 28) e são **dispensados** da produtividade superior (artigo 18). |
-| III-10 | **C** | CPC, artigo 219: **dias úteis**. Artigo 224: **exclui o dia do começo e inclui o do vencimento**. Artigo 220: prazos suspensos de **20 de dezembro a 20 de janeiro**, inclusive. Ser idoso dá **prioridade de tramitação**, mas não prazo em dobro. |
-| III-11 | **E** | CPC, artigo 244: não se faz a citação, salvo para evitar o perecimento do direito, de **cônjuge, companheiro ou parente do morto** (linha reta, ou colateral até 2º grau) **no dia do falecimento e nos 7 dias seguintes**. O pai é parente em linha reta. |
+| III-10 | **C** | CPC, [artigo 219](?doc=direito/5-direito-processual-civil#cpc-art-219): **dias úteis**. Artigo 224: **exclui o dia do começo e inclui o do vencimento**. Artigo 220: prazos suspensos de **20 de dezembro a 20 de janeiro**, inclusive. Ser idoso dá **prioridade de tramitação**, mas não prazo em dobro. |
+| III-11 | **E** | CPC, [artigo 244](?doc=direito/5-direito-processual-civil#cpc-art-244): não se faz a citação, salvo para evitar o perecimento do direito, de **cônjuge, companheiro ou parente do morto** (linha reta, ou colateral até 2º grau) **no dia do falecimento e nos 7 dias seguintes**. O pai é parente em linha reta. |
 | III-12 | **B** | *Modus tollens*: de "Se P, então Q" e "não Q", conclui-se "**não P**". A e E não podem ser concluídas: a regra das 12h às 23h é uma hipótese à parte. A queda das 9h às 11h de fato não prorroga: das 0h01 às 11h59 nunca há prorrogação. |
 | III-13 | **D** | Proporção 1 : 12. 0,60 × 12 = **7,2 m**. |
 | III-14 | **A** | 2.400 × 1,15 = 2.760. Total: 2.760 + 3.000 = 5.760. Honorários: 20% de 5.760 = 1.152. Sobra: 5.760 − 1.152 = **R$ 4.608,00**. |

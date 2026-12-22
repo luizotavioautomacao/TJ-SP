@@ -52,7 +52,7 @@ O gabarito comentado está no fim do arquivo.
 - [ ] D) apenas quem exerce função pública por prazo superior a seis meses.
 - [ ] E) qualquer empregado de empresa privada, ainda que não preste serviço à Administração.
 
-**P5.** Fazer uso de qualquer dos papéis falsificados ou alterados a que se referem os artigos 297 a 302 do Código Penal sujeita o agente:
+**P5.** Fazer uso de qualquer dos papéis falsificados ou alterados a que se referem os artigos [297](?doc=direito/3-direito-penal#cp-art-297) a [302](?doc=direito/3-direito-penal#cp-art-302) do Código Penal sujeita o agente:
 
 - [ ] A) à pena de detenção de 1 a 6 meses, ou multa.
 - [ ] B) à pena cominada à falsificação ou à alteração.
@@ -64,7 +64,7 @@ O gabarito comentado está no fim do arquivo.
 
 ## 🏛️ Direito Constitucional
 
-**C1.** Segundo o artigo 5º, XI, da Constituição Federal, a casa é asilo inviolável do indivíduo, ninguém nela podendo penetrar sem consentimento do morador, salvo:
+**C1.** Segundo o [artigo 5º](?doc=direito/1-direito-constitucional#cf-art-5), XI, da Constituição Federal, a casa é asilo inviolável do indivíduo, ninguém nela podendo penetrar sem consentimento do morador, salvo:
 
 - [ ] A) por determinação judicial, a qualquer hora do dia ou da noite.
 - [ ] B) em caso de flagrante delito ou desastre, ou para prestar socorro, ou, durante o dia, por determinação judicial.
@@ -88,7 +88,7 @@ O gabarito comentado está no fim do arquivo.
 - [ ] D) até quatro anos, prorrogável uma vez, por até dois anos.
 - [ ] E) até dois anos, prorrogável sucessivamente, a critério da Administração.
 
-**C4.** Sobre a estabilidade do servidor público, prevista no artigo 41 da Constituição Federal, é correto afirmar:
+**C4.** Sobre a estabilidade do servidor público, prevista no [artigo 41](?doc=direito/1-direito-constitucional#cf-art-41) da Constituição Federal, é correto afirmar:
 
 - [ ] A) São estáveis, após dois anos de efetivo exercício, os servidores nomeados para cargo em comissão.
 - [ ] B) O servidor estável só perde o cargo em virtude de sentença judicial transitada em julgado.
@@ -96,7 +96,7 @@ O gabarito comentado está no fim do arquivo.
 - [ ] D) A avaliação especial de desempenho é facultativa para a aquisição da estabilidade.
 - [ ] E) A estabilidade é adquirida no ato da posse, para os aprovados em concurso público.
 
-**C5.** Nos termos do artigo 92 da Constituição Federal, **não** é órgão do Poder Judiciário:
+**C5.** Nos termos do [artigo 92](?doc=direito/1-direito-constitucional#cf-art-92) da Constituição Federal, **não** é órgão do Poder Judiciário:
 
 - [ ] A) o Conselho Nacional de Justiça.
 - [ ] B) o Superior Tribunal de Justiça.
@@ -136,7 +136,7 @@ O gabarito comentado está no fim do arquivo.
 - [ ] D) um cargo de professor com qualquer outro cargo público.
 - [ ] E) dois cargos em comissão, de livre nomeação e exoneração.
 
-**C10.** Entre os direitos dos trabalhadores urbanos e rurais previstos no artigo 7º da Constituição Federal, está:
+**C10.** Entre os direitos dos trabalhadores urbanos e rurais previstos no [artigo 7º](?doc=direito/1-direito-constitucional#cf-art-7) da Constituição Federal, está:
 
 - [ ] A) licença à gestante, sem prejuízo do emprego e do salário, com duração de 180 dias.
 - [ ] B) duração do trabalho normal não superior a oito horas diárias e quarenta horas semanais.

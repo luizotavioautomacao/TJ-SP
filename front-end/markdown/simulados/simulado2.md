@@ -63,7 +63,7 @@ O gabarito comentado está no fim do arquivo.
 
 ## 🏛️ Direito Constitucional
 
-**C1.** Segundo o artigo 5º, XII, da Constituição, é inviolável o sigilo da correspondência e das comunicações telegráficas, de dados e das comunicações telefônicas, salvo:
+**C1.** Segundo o [artigo 5º](?doc=direito/1-direito-constitucional#cf-art-5), XII, da Constituição, é inviolável o sigilo da correspondência e das comunicações telegráficas, de dados e das comunicações telefônicas, salvo:
 
 - [ ] A) por ordem da autoridade policial, em qualquer caso.
 - [ ] B) no caso das comunicações telefônicas, por ordem judicial, para fins de investigação criminal ou instrução processual penal.
@@ -95,7 +95,7 @@ O gabarito comentado está no fim do arquivo.
 - [ ] D) reintegração.
 - [ ] E) readaptação.
 
-**C5.** Segundo o artigo 92 da Constituição, o Supremo Tribunal Federal, o Conselho Nacional de Justiça e os Tribunais Superiores têm sede:
+**C5.** Segundo o [artigo 92](?doc=direito/1-direito-constitucional#cf-art-92) da Constituição, o Supremo Tribunal Federal, o Conselho Nacional de Justiça e os Tribunais Superiores têm sede:
 
 - [ ] A) em São Paulo.
 - [ ] B) no Rio de Janeiro.
@@ -135,7 +135,7 @@ O gabarito comentado está no fim do arquivo.
 - [ ] D) depende de autorização do Tribunal de Contas.
 - [ ] E) é permitida apenas em cargos em comissão.
 
-**C10.** Segundo o artigo 7º, XXXIII, da Constituição, é proibido qualquer trabalho a menores de:
+**C10.** Segundo o [artigo 7º](?doc=direito/1-direito-constitucional#cf-art-7), XXXIII, da Constituição, é proibido qualquer trabalho a menores de:
 
 - [ ] A) 14 anos, salvo na condição de aprendiz, a partir dos 12 anos.
 - [ ] B) 16 anos, salvo na condição de aprendiz, a partir dos 14 anos.
